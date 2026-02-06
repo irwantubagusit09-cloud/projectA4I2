@@ -8,8 +8,8 @@ export const translations = {
     },
     hero: {
       badge: "Redefining Digital Elegance",
-      title1: "Nurturing Ideas into",
-      title2: "Digital Pearls",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
       description: "Genesis Digital Pearl is an elite digital consultancy dedicated to crafting stable, luxurious, and world-class technological experiences for modern enterprises.",
       ctaPrimary: "Explore Our Vision",
       ctaSecondary: "Watch Showcase",
@@ -77,8 +77,8 @@ export const translations = {
     },
     hero: {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
-      title1: "Memelihara Ide menjadi",
-      title2: "Mutiara Digital",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
       description: "Genesis Digital Pearl adalah konsultan digital elit yang didedikasikan untuk merancang pengalaman teknologi kelas dunia yang stabil, mewah, dan canggih bagi perusahaan modern.",
       ctaPrimary: "Jelajahi Visi Kami",
       ctaSecondary: "Lihat Showcase",
