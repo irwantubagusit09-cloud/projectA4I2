@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -27,7 +26,7 @@ export function Hero() {
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-headline text-5xl md:text-7xl font-bold text-foreground leading-tight">
+          <h1 className="font-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight tracking-tighter whitespace-nowrap">
             {t.hero.title1} <span className="text-foreground italic drop-shadow-sm">{t.hero.title2}</span>
           </h1>
           
