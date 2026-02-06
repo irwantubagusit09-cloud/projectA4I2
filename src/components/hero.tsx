@@ -7,9 +7,12 @@ import { ArrowRight, Sparkles, Shield, Zap } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
+// Mengimpor gambar secara langsung dari folder src agar dapat diproses oleh Next.js
+import CustomHeroImage from "@/asset foto/WhatsApp Image 2026-02-06 at 19.27.41.jpeg";
+
 export function Hero() {
   const { t } = useLanguage();
-  const heroImage = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
+  const heroImageData = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
 
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
@@ -58,18 +61,21 @@ export function Hero() {
         </div>
 
         <div className="relative group animate-fade-in [animation-delay:200ms]">
+          {/* Dekorasi Bingkai Mewah */}
           <div className="absolute -inset-4 bg-secondary/20 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
-          <div className="relative aspect-[4/5] rounded-2xl overflow-hidden border-2 border-white/50 shadow-2xl">
+          <div className="relative aspect-[4/5] md:aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-muted">
             <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
+              src={CustomHeroImage}
+              alt={heroImageData.description}
               fill
-              className="object-cover scale-105 group-hover:scale-100 transition-transform duration-700"
-              data-ai-hint={heroImage.imageHint}
+              className="object-cover object-center scale-105 group-hover:scale-100 transition-transform duration-700"
               priority
             />
+            {/* Overlay halus untuk keanggunan */}
+            <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent pointer-events-none" />
           </div>
-          {/* Floating Element */}
+          
+          {/* Elemen Melayang */}
           <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:5s]">
             <p className="text-primary font-bold text-sm uppercase tracking-tighter mb-1">{t.hero.missionLabel}</p>
             <p className="text-muted-foreground text-xs italic">{t.hero.missionText}</p>
