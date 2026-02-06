@@ -5,11 +5,18 @@ import * as React from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { Menu, X, CircleDot } from "lucide-react";
+import { Menu, X, CircleDot, Languages, ChevronDown } from "lucide-react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = React.useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
+  const [currentLang, setCurrentLang] = React.useState("EN");
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -24,6 +31,37 @@ export function Navbar() {
     { name: "About", href: "#about" },
     { name: "Contact", href: "#contact" },
   ];
+
+  const languages = [
+    { code: "EN", name: "English" },
+    { code: "ID", name: "Indonesia" },
+  ];
+
+  const LanguageSwitcher = ({ className }: { className?: string }) => (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="ghost" size="sm" className={cn("gap-2 text-primary hover:text-secondary h-9 px-3 rounded-full border border-primary/10", className)}>
+          <Languages className="w-4 h-4" />
+          <span className="text-xs font-bold uppercase tracking-widest">{currentLang}</span>
+          <ChevronDown className="w-3 h-3 opacity-50" />
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end" className="w-40 rounded-xl">
+        {languages.map((lang) => (
+          <DropdownMenuItem
+            key={lang.code}
+            onClick={() => setCurrentLang(lang.code)}
+            className={cn(
+              "cursor-pointer font-medium text-sm",
+              currentLang === lang.code ? "text-secondary bg-primary/5" : "text-primary"
+            )}
+          >
+            {lang.name}
+          </DropdownMenuItem>
+        ))}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
 
   return (
     <nav
@@ -45,28 +83,36 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center space-x-8">
-          {navLinks.map((link) => (
-            <Link
-              key={link.name}
-              href={link.href}
-              className="text-sm font-medium hover:text-secondary transition-colors uppercase tracking-widest"
-            >
-              {link.name}
-            </Link>
-          ))}
-          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 border border-secondary/20 transition-all">
-            Get Started
-          </Button>
+        <div className="hidden md:flex items-center space-x-6">
+          <div className="flex items-center space-x-8 mr-4">
+            {navLinks.map((link) => (
+              <Link
+                key={link.name}
+                href={link.href}
+                className="text-sm font-medium hover:text-secondary transition-colors uppercase tracking-widest"
+              >
+                {link.name}
+              </Link>
+            ))}
+          </div>
+          <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
+            <LanguageSwitcher />
+            <Button className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 border border-secondary/20 transition-all">
+              Get Started
+            </Button>
+          </div>
         </div>
 
-        {/* Mobile Toggle */}
-        <button
-          className="md:hidden text-primary p-2"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-        >
-          {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
-        </button>
+        {/* Mobile Actions */}
+        <div className="flex items-center space-x-4 md:hidden">
+          <LanguageSwitcher />
+          <button
+            className="text-primary p-2"
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          >
+            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Menu */}
@@ -82,7 +128,7 @@ export function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Button className="w-full bg-primary text-primary-foreground rounded-full">
+          <Button className="w-full bg-primary text-primary-foreground rounded-full py-6 h-auto text-lg">
             Get Started
           </Button>
         </div>
