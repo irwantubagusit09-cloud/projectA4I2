@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-abstract",
+      "description": "Elegant emerald and gold abstract silk background",
+      "imageUrl": "https://images.unsplash.com/photo-1767472718833-3101a9a21b37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGVtZXJhbGR8ZW58MHx8fHwxNzcwMzc2NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract emerald"
+    },
+    {
+      "id": "about-office",
+      "description": "Modern minimalist luxury office architecture",
+      "imageUrl": "https://images.unsplash.com/photo-1724688078741-6d89e587e809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzcwMzc2NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury architecture"
+    },
+    {
+      "id": "team-meeting",
+      "description": "Professional team collaborating in a sleek boardroom",
+      "imageUrl": "https://images.unsplash.com/photo-1551836022-aadb801c60ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcm9mZXNzaW9uYWwlMjBtZWV0aW5nfGVufDB8fHx8MTc3MDI5ODIzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional meeting"
+    }
+  ]
 }

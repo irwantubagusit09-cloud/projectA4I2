@@ -1,0 +1,43 @@
+
+import Link from "next/link";
+import { CircleDot, Instagram, Linkedin, Twitter } from "lucide-react";
+
+export function Footer() {
+  return (
+    <footer className="bg-background py-16 border-t border-border">
+      <div className="container mx-auto px-6">
+        <div className="flex flex-col md:flex-row justify-between items-center mb-12 space-y-8 md:space-y-0">
+          <Link href="/" className="flex items-center space-x-2">
+            <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center border border-secondary shadow">
+              <CircleDot className="text-secondary w-5 h-5" />
+            </div>
+            <span className="font-headline font-bold text-lg tracking-tight text-primary">
+              Genesis <span className="text-secondary">Digital Pearl</span>
+            </span>
+          </Link>
+
+          <div className="flex space-x-8">
+            <Link href="#home" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Home</Link>
+            <Link href="#about" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">About</Link>
+            <Link href="#contact" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Contact</Link>
+            <Link href="#" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Privacy</Link>
+          </div>
+
+          <div className="flex space-x-4">
+            {[Twitter, Linkedin, Instagram].map((Icon, i) => (
+              <Link key={i} href="#" className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-white transition-all">
+                <Icon size={18} />
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="text-center border-t border-border pt-8">
+          <p className="text-sm text-muted-foreground">
+            © {new Date().getFullYear()} Genesis Digital Pearl. All rights reserved. Crafted with precision and elegance.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
