@@ -15,7 +15,7 @@ export function Hero() {
   const heroImageData = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden bg-background">
       {/* Background Decor */}
       <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 -skew-x-12 transform translate-x-20 hidden lg:block" />
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
@@ -27,8 +27,8 @@ export function Hero() {
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-headline text-5xl md:text-7xl font-bold text-primary leading-tight">
-            {t.hero.title1} <span className="text-secondary italic">{t.hero.title2}</span>
+          <h1 className="font-headline text-5xl md:text-7xl font-bold text-foreground leading-tight">
+            {t.hero.title1} <span className="text-secondary italic drop-shadow-sm">{t.hero.title2}</span>
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
@@ -36,7 +36,7 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 rounded-full px-8 py-6 h-auto text-lg group">
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group">
               {t.hero.ctaPrimary}
               <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
@@ -54,7 +54,7 @@ export function Hero() {
               <div key={i} className="space-y-1">
                 <stat.icon className="w-5 h-5 text-secondary mb-2" />
                 <p className="text-sm text-muted-foreground">{stat.label}</p>
-                <p className="text-xl font-bold text-primary">{stat.value}</p>
+                <p className="text-xl font-bold text-foreground">{stat.value}</p>
               </div>
             ))}
           </div>
