@@ -1,13 +1,17 @@
+"use client";
 
 import Link from "next/link";
 import { CircleDot, Instagram, Linkedin, Twitter } from "lucide-react";
+import { useLanguage } from "@/context/language-context";
 
 export function Footer() {
+  const { t } = useLanguage();
+
   return (
     <footer className="bg-background py-16 border-t border-border">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-center mb-12 space-y-8 md:space-y-0">
-          <Link href="/" className="flex items-center space-x-2">
+          <Link href="/" className="flex items-center space-x-2 group">
             <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center border border-secondary shadow">
               <CircleDot className="text-secondary w-5 h-5" />
             </div>
@@ -17,10 +21,10 @@ export function Footer() {
           </Link>
 
           <div className="flex space-x-8">
-            <Link href="#home" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Home</Link>
-            <Link href="#about" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">About</Link>
-            <Link href="#contact" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Contact</Link>
-            <Link href="#" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Privacy</Link>
+            <Link href="#home" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">{t.footer.links.home}</Link>
+            <Link href="#about" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">{t.footer.links.about}</Link>
+            <Link href="#contact" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">{t.footer.links.contact}</Link>
+            <Link href="#" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">{t.footer.links.privacy}</Link>
           </div>
 
           <div className="flex space-x-4">
@@ -34,7 +38,7 @@ export function Footer() {
 
         <div className="text-center border-t border-border pt-8">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Genesis Digital Pearl. All rights reserved. Crafted with precision and elegance.
+            © {new Date().getFullYear()} Genesis Digital Pearl. {t.footer.rights}
           </p>
         </div>
       </div>

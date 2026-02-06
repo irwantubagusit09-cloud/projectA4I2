@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -6,6 +5,7 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Menu, X, CircleDot, Languages, ChevronDown } from "lucide-react";
+import { useLanguage, type Language } from "@/context/language-context";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -16,7 +16,7 @@ import {
 export function Navbar() {
   const [isScrolled, setIsScrolled] = React.useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
-  const [currentLang, setCurrentLang] = React.useState("EN");
+  const { language, setLanguage, t } = useLanguage();
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -27,12 +27,12 @@ export function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Contact", href: "#contact" },
+    { name: t.nav.home, href: "#home" },
+    { name: t.nav.about, href: "#about" },
+    { name: t.nav.contact, href: "#contact" },
   ];
 
-  const languages = [
+  const languages: { code: Language; name: string }[] = [
     { code: "EN", name: "English" },
     { code: "ID", name: "Indonesia" },
   ];
@@ -42,7 +42,7 @@ export function Navbar() {
       <DropdownMenuTrigger asChild>
         <Button variant="ghost" size="sm" className={cn("gap-2 text-primary hover:text-secondary h-9 px-3 rounded-full border border-primary/10", className)}>
           <Languages className="w-4 h-4" />
-          <span className="text-xs font-bold uppercase tracking-widest">{currentLang}</span>
+          <span className="text-xs font-bold uppercase tracking-widest">{language}</span>
           <ChevronDown className="w-3 h-3 opacity-50" />
         </Button>
       </DropdownMenuTrigger>
@@ -50,10 +50,10 @@ export function Navbar() {
         {languages.map((lang) => (
           <DropdownMenuItem
             key={lang.code}
-            onClick={() => setCurrentLang(lang.code)}
+            onClick={() => setLanguage(lang.code)}
             className={cn(
               "cursor-pointer font-medium text-sm",
-              currentLang === lang.code ? "text-secondary bg-primary/5" : "text-primary"
+              language === lang.code ? "text-secondary bg-primary/5" : "text-primary"
             )}
           >
             {lang.name}
@@ -98,7 +98,7 @@ export function Navbar() {
           <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
             <LanguageSwitcher />
             <Button className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 border border-secondary/20 transition-all">
-              Get Started
+              {t.nav.getStarted}
             </Button>
           </div>
         </div>
@@ -129,7 +129,7 @@ export function Navbar() {
             </Link>
           ))}
           <Button className="w-full bg-primary text-primary-foreground rounded-full py-6 h-auto text-lg">
-            Get Started
+            {t.nav.getStarted}
           </Button>
         </div>
       )}

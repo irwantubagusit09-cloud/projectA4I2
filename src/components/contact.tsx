@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -7,8 +6,10 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Mail, Phone, MapPin, Send, CheckCircle2 } from "lucide-react";
+import { useLanguage } from "@/context/language-context";
 
 export function Contact() {
+  const { t } = useLanguage();
   const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -31,18 +32,18 @@ export function Contact() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="space-y-8">
             <div className="space-y-4">
-              <h2 className="text-secondary font-bold uppercase tracking-widest text-sm">Connect With Us</h2>
-              <h3 className="text-4xl md:text-5xl font-headline font-bold">Ready to Cultivate Your Digital Legacy?</h3>
+              <h2 className="text-secondary font-bold uppercase tracking-widest text-sm">{t.contact.badge}</h2>
+              <h3 className="text-4xl md:text-5xl font-headline font-bold">{t.contact.title}</h3>
               <p className="text-primary-foreground/70 text-lg leading-relaxed max-w-lg">
-                Whether you have a specific project in mind or just want to explore possibilities, our team of experts is ready to assist you.
+                {t.contact.description}
               </p>
             </div>
 
             <div className="space-y-6">
               {[
-                { icon: Mail, title: "Email Us", content: "concierge@genesispearl.com" },
-                { icon: Phone, title: "Call Us", content: "+1 (888) PEARL-DIGITAL" },
-                { icon: MapPin, title: "Visit Us", content: "Emerald Heights, Suite 1200, Singapore" },
+                { icon: Mail, title: t.contact.labels.email, content: "concierge@genesispearl.com" },
+                { icon: Phone, title: t.contact.labels.phone, content: "+1 (888) PEARL-DIGITAL" },
+                { icon: MapPin, title: t.contact.labels.visit, content: "Emerald Heights, Suite 1200, Singapore" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center space-x-4">
                   <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
@@ -64,49 +65,49 @@ export function Contact() {
                   <CheckCircle2 className="w-12 h-12 text-green-600" />
                 </div>
                 <div className="space-y-2">
-                  <h4 className="text-2xl font-bold">Message Sent Successfully!</h4>
-                  <p className="text-muted-foreground">Our consultants will reach out to you within 24 hours.</p>
+                  <h4 className="text-2xl font-bold">{t.contact.form.successTitle}</h4>
+                  <p className="text-muted-foreground">{t.contact.form.successDesc}</p>
                 </div>
                 <Button onClick={() => setSubmitted(false)} variant="outline" className="rounded-full">
-                  Send Another Message
+                  {t.contact.form.another}
                 </Button>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="space-y-2">
-                  <Label htmlFor="name" className="text-sm font-bold">Full Name</Label>
+                  <Label htmlFor="name" className="text-sm font-bold">{t.contact.form.nameLabel}</Label>
                   <Input 
                     id="name" 
-                    placeholder="E.g. Alexander Sterling" 
+                    placeholder={t.contact.form.namePlaceholder} 
                     required 
                     className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-6"
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="email" className="text-sm font-bold">Work Email</Label>
+                  <Label htmlFor="email" className="text-sm font-bold">{t.contact.form.emailLabel}</Label>
                   <Input 
                     id="email" 
                     type="email" 
-                    placeholder="alexander@company.com" 
+                    placeholder={t.contact.form.emailPlaceholder} 
                     required 
                     className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-6"
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="message" className="text-sm font-bold">Project Details</Label>
+                  <Label htmlFor="message" className="text-sm font-bold">{t.contact.form.projectLabel}</Label>
                   <Textarea 
                     id="message" 
-                    placeholder="Tell us about your digital goals..." 
+                    placeholder={t.contact.form.projectPlaceholder} 
                     required 
                     className="min-h-[150px] border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl p-4"
                   />
                 </div>
                 <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-6 h-auto text-lg group">
-                  Send Inquiry
+                  {t.contact.form.submit}
                   <Send className="ml-2 w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </Button>
                 <p className="text-center text-xs text-muted-foreground mt-4">
-                  By submitting this form, you agree to our privacy policy and data terms.
+                  {t.contact.form.terms}
                 </p>
               </form>
             )}

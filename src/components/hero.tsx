@@ -1,12 +1,13 @@
-
 "use client";
 
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles, Shield, Zap } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { useLanguage } from "@/context/language-context";
 
 export function Hero() {
+  const { t } = useLanguage();
   const heroImage = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
 
   return (
@@ -19,32 +20,32 @@ export function Hero() {
         <div className="space-y-8 animate-fade-in">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
             <Sparkles className="w-4 h-4 text-secondary" />
-            <span>Redefining Digital Elegance</span>
+            <span>{t.hero.badge}</span>
           </div>
           
           <h1 className="font-headline text-5xl md:text-7xl font-bold text-primary leading-tight">
-            Nurturing Ideas into <span className="text-secondary italic">Digital Pearls</span>
+            {t.hero.title1} <span className="text-secondary italic">{t.hero.title2}</span>
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Genesis Digital Pearl is an elite digital consultancy dedicated to crafting stable, luxurious, and world-class technological experiences for modern enterprises.
+            {t.hero.description}
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
             <Button size="lg" className="bg-primary hover:bg-primary/90 rounded-full px-8 py-6 h-auto text-lg group">
-              Explore Our Vision
+              {t.hero.ctaPrimary}
               <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
             <Button size="lg" variant="outline" className="border-secondary text-secondary hover:bg-secondary/10 rounded-full px-8 py-6 h-auto text-lg">
-              Watch Showcase
+              {t.hero.ctaSecondary}
             </Button>
           </div>
 
           <div className="grid grid-cols-3 gap-6 pt-8 border-t border-border">
             {[
-              { icon: Shield, label: "Stability", value: "99.9%" },
-              { icon: Zap, label: "Performance", value: "Ultra" },
-              { icon: Sparkles, label: "Quality", value: "Premium" },
+              { icon: Shield, label: t.hero.stats.stability, value: "99.9%" },
+              { icon: Zap, label: t.hero.stats.performance, value: "Ultra" },
+              { icon: Sparkles, label: t.hero.stats.quality, value: "Premium" },
             ].map((stat, i) => (
               <div key={i} className="space-y-1">
                 <stat.icon className="w-5 h-5 text-secondary mb-2" />
@@ -69,8 +70,8 @@ export function Hero() {
           </div>
           {/* Floating Element */}
           <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:5s]">
-            <p className="text-primary font-bold text-sm uppercase tracking-tighter mb-1">Our Mission</p>
-            <p className="text-muted-foreground text-xs italic">"To illuminate the digital landscape through precision and grace."</p>
+            <p className="text-primary font-bold text-sm uppercase tracking-tighter mb-1">{t.hero.missionLabel}</p>
+            <p className="text-muted-foreground text-xs italic">{t.hero.missionText}</p>
           </div>
         </div>
       </div>

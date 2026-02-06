@@ -1,27 +1,29 @@
+"use client";
 
 import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
 import { Users, History, Gem, Star } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { useLanguage } from "@/context/language-context";
 
 export function About() {
+  const { t } = useLanguage();
   const officeImage = PlaceHolderImages.find(img => img.id === "about-office")!;
-  const teamImage = PlaceHolderImages.find(img => img.id === "team-meeting")!;
 
   const values = [
     {
-      title: "Integrity",
-      desc: "We build trust through transparent actions and unwavering ethical standards.",
+      title: t.about.values.integrity.title,
+      desc: t.about.values.integrity.desc,
       icon: ShieldCheck,
     },
     {
-      title: "Excellence",
-      desc: "Our commitment to perfection is reflected in every pixel and line of code.",
+      title: t.about.values.excellence.title,
+      desc: t.about.values.excellence.desc,
       icon: Gem,
     },
     {
-      title: "Stability",
-      desc: "We provide solid foundations for digital growth that withstand the test of time.",
+      title: t.about.values.stability.title,
+      desc: t.about.values.stability.desc,
       icon: Star,
     }
   ];
@@ -50,10 +52,10 @@ export function About() {
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
-          <h2 className="text-gold font-bold uppercase tracking-widest text-sm">Our Legacy</h2>
-          <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary">Rooted in Luxury, Built for the Future</h3>
+          <h2 className="text-gold font-bold uppercase tracking-widest text-sm">{t.about.legacy}</h2>
+          <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary">{t.about.title}</h3>
           <p className="text-muted-foreground text-lg">
-            Since our inception, Genesis Digital Pearl has been the silent architect behind the most sophisticated digital ecosystems.
+            {t.about.description}
           </p>
         </div>
 
@@ -64,9 +66,9 @@ export function About() {
                 <History className="text-primary w-6 h-6" />
               </div>
               <div>
-                <h4 className="text-xl font-bold text-primary mb-2">Our History</h4>
+                <h4 className="text-xl font-bold text-primary mb-2">{t.about.historyTitle}</h4>
                 <p className="text-muted-foreground leading-relaxed">
-                  Founded in 2018, we began with a simple vision: to bring the meticulous attention to detail found in fine pearl harvesting to the world of enterprise software. What started as a small boutique consultancy has evolved into a global leader in premium digital solutions.
+                  {t.about.historyText}
                 </p>
               </div>
             </div>
@@ -76,9 +78,9 @@ export function About() {
                 <Users className="text-primary w-6 h-6" />
               </div>
               <div>
-                <h4 className="text-xl font-bold text-primary mb-2">The Elite Team</h4>
+                <h4 className="text-xl font-bold text-primary mb-2">{t.about.teamTitle}</h4>
                 <p className="text-muted-foreground leading-relaxed">
-                  Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence. We don't just build products; we cultivate relationships and drive sustainable innovation.
+                  {t.about.teamText}
                 </p>
               </div>
             </div>

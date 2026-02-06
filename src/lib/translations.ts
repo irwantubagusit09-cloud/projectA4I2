@@ -1,0 +1,140 @@
+export const translations = {
+  EN: {
+    nav: {
+      home: "Home",
+      about: "About",
+      contact: "Contact",
+      getStarted: "Get Started",
+    },
+    hero: {
+      badge: "Redefining Digital Elegance",
+      title1: "Nurturing Ideas into",
+      title2: "Digital Pearls",
+      description: "Genesis Digital Pearl is an elite digital consultancy dedicated to crafting stable, luxurious, and world-class technological experiences for modern enterprises.",
+      ctaPrimary: "Explore Our Vision",
+      ctaSecondary: "Watch Showcase",
+      stats: {
+        stability: "Stability",
+        performance: "Performance",
+        quality: "Quality",
+      },
+      missionLabel: "Our Mission",
+      missionText: '"To illuminate the digital landscape through precision and grace."',
+    },
+    about: {
+      legacy: "Our Legacy",
+      title: "Rooted in Luxury, Built for the Future",
+      description: "Since our inception, Genesis Digital Pearl has been the silent architect behind the most sophisticated digital ecosystems.",
+      historyTitle: "Our History",
+      historyText: "Founded in 2018, we began with a simple vision: to bring the meticulous attention to detail found in fine pearl harvesting to the world of enterprise software.",
+      teamTitle: "The Elite Team",
+      teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
+      values: {
+        integrity: { title: "Integrity", desc: "We build trust through transparent actions and unwavering ethical standards." },
+        excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
+        stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
+      }
+    },
+    contact: {
+      badge: "Connect With Us",
+      title: "Ready to Cultivate Your Digital Legacy?",
+      description: "Whether you have a specific project in mind or just want to explore possibilities, our team of experts is ready to assist you.",
+      labels: {
+        email: "Email Us",
+        phone: "Call Us",
+        visit: "Visit Us",
+      },
+      form: {
+        nameLabel: "Full Name",
+        namePlaceholder: "E.g. Alexander Sterling",
+        emailLabel: "Work Email",
+        emailPlaceholder: "alexander@company.com",
+        projectLabel: "Project Details",
+        projectPlaceholder: "Tell us about your digital goals...",
+        submit: "Send Inquiry",
+        successTitle: "Message Sent Successfully!",
+        successDesc: "Our consultants will reach out to you within 24 hours.",
+        another: "Send Another Message",
+        terms: "By submitting this form, you agree to our privacy policy and data terms.",
+      }
+    },
+    footer: {
+      rights: "All rights reserved. Crafted with precision and elegance.",
+      links: {
+        home: "Home",
+        about: "About",
+        contact: "Contact",
+        privacy: "Privacy",
+      }
+    }
+  },
+  ID: {
+    nav: {
+      home: "Beranda",
+      about: "Tentang Kami",
+      contact: "Kontak",
+      getStarted: "Mulai Sekarang",
+    },
+    hero: {
+      badge: "Mendefinisikan Ulang Keanggunan Digital",
+      title1: "Memelihara Ide menjadi",
+      title2: "Mutiara Digital",
+      description: "Genesis Digital Pearl adalah konsultan digital elit yang didedikasikan untuk merancang pengalaman teknologi kelas dunia yang stabil, mewah, dan canggih bagi perusahaan modern.",
+      ctaPrimary: "Jelajahi Visi Kami",
+      ctaSecondary: "Lihat Showcase",
+      stats: {
+        stability: "Stabilitas",
+        performance: "Performa",
+        quality: "Kualitas",
+      },
+      missionLabel: "Misi Kami",
+      missionText: '"Menerangi lanskap digital melalui presisi dan keanggunan."',
+    },
+    about: {
+      legacy: "Warisan Kami",
+      title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
+      description: "Sejak awal berdiri, Genesis Digital Pearl telah menjadi arsitek di balik ekosistem digital yang paling canggih.",
+      historyTitle: "Sejarah Kami",
+      historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian teliti terhadap detail seperti memanen mutiara ke dunia perangkat lunak perusahaan.",
+      teamTitle: "Tim Elit",
+      teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi hasrat yang sama untuk keunggulan.",
+      values: {
+        integrity: { title: "Integritas", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
+        excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
+        stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
+      }
+    },
+    contact: {
+      badge: "Hubungi Kami",
+      title: "Siap Menumbuhkan Warisan Digital Anda?",
+      description: "Apakah Anda memiliki proyek khusus atau hanya ingin menjelajahi berbagai kemungkinan, tim ahli kami siap membantu Anda.",
+      labels: {
+        email: "Email Kami",
+        phone: "Telepon Kami",
+        visit: "Kunjungi Kami",
+      },
+      form: {
+        nameLabel: "Nama Lengkap",
+        namePlaceholder: "Contoh: Alexander Sterling",
+        emailLabel: "Email Kerja",
+        emailPlaceholder: "alexander@perusahaan.com",
+        projectLabel: "Detail Proyek",
+        projectPlaceholder: "Ceritakan tentang tujuan digital Anda...",
+        submit: "Kirim Pertanyaan",
+        successTitle: "Pesan Berhasil Terkirim!",
+        successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
+        another: "Kirim Pesan Lain",
+        terms: "Dengan mengirimkan formulir ini, Anda menyetujui kebijakan privasi dan ketentuan data kami.",
+      }
+    },
+    footer: {
+      rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi dan keanggunan.",
+      links: {
+        home: "Beranda",
+        about: "Tentang",
+        contact: "Kontak",
+        privacy: "Privasi",
+      }
+    }
+  }
+};
