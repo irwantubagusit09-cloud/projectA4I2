@@ -28,7 +28,7 @@ export function Hero() {
           </div>
           
           <h1 className="font-headline text-5xl md:text-7xl font-bold text-foreground leading-tight">
-            {t.hero.title1} <span className="text-secondary italic drop-shadow-sm">{t.hero.title2}</span>
+            {t.hero.title1} <span className="text-foreground italic drop-shadow-sm">{t.hero.title2}</span>
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
