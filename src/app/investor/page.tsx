@@ -57,20 +57,20 @@ export default function InvestorPage() {
               { 
                 icon: Globe, 
                 label: t.investor.stats.growth, 
-                value: "12+ Nations", 
-                desc: "Strategic presence in key global luxury markets." 
+                value: t.investor.stats.growthVal, 
+                desc: t.investor.stats.growthDesc 
               },
               { 
                 icon: ShieldCheck, 
                 label: t.investor.stats.security, 
-                value: "A+ Rated", 
-                desc: "Unwavering commitment to digital asset protection." 
+                value: t.investor.stats.securityVal, 
+                desc: t.investor.stats.securityDesc 
               },
               { 
                 icon: TrendingUp, 
                 label: t.investor.stats.returns, 
-                value: "22% Annually", 
-                desc: "Strong historical and projected performance." 
+                value: t.investor.stats.returnsVal, 
+                desc: t.investor.stats.returnsDesc 
               }
             ].map((stat, i) => (
               <Card key={i} className="border-none shadow-none text-center group">
@@ -91,16 +91,16 @@ export default function InvestorPage() {
       {/* Detailed Info / CTA */}
       <section className="py-24">
         <div className="container mx-auto px-6 text-center max-w-3xl">
-          <h2 className="text-3xl font-bold text-primary mb-6">Transparency & Trust</h2>
+          <h2 className="text-3xl font-bold text-primary mb-6">{t.investor.transparency.title}</h2>
           <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-            We provide our investors with monthly performance reports, quarterly stakeholder briefings, and direct access to our leadership team. We believe that true luxury is built on a foundation of absolute clarity and integrity.
+            {t.investor.transparency.description}
           </p>
           <div className="p-12 bg-primary rounded-[3rem] text-white shadow-2xl relative overflow-hidden group">
             <div className="absolute inset-0 bg-gold-gradient opacity-0 group-hover:opacity-5 transition-opacity duration-700" />
-            <h3 className="text-2xl font-bold mb-4">Interested in more details?</h3>
-            <p className="text-primary-foreground/70 mb-8">Download our latest Investor Relations summary for a comprehensive look at our financial roadmap.</p>
+            <h3 className="text-2xl font-bold mb-4">{t.investor.transparency.interestTitle}</h3>
+            <p className="text-primary-foreground/70 mb-8">{t.investor.transparency.interestDesc}</p>
             <Button size="lg" variant="secondary" className="rounded-full px-8 gap-2 font-bold">
-              Download IR Deck <ArrowRight className="w-4 h-4" />
+              {t.investor.transparency.downloadCta} <ArrowRight className="w-4 h-4" />
             </Button>
           </div>
         </div>
