@@ -30,7 +30,7 @@ export const translations = {
       teamTitle: "The Elite Team",
       teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
       visionTitle: "Our Vision",
-      visionText: "To redefine the horizon of digital excellence by harvesting technological pearls that offer unmatched clarity, strength, and timeless value to global enterprises.",
+      visionText: "To be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.",
       values: {
         integrity: { title: "Integrity", desc: "We build trust through transparent actions and unwavering ethical standards." },
         excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
@@ -95,13 +95,13 @@ export const translations = {
     about: {
       legacy: "Warisan Kami",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
-      description: "Sejak awal berdiri, Genesis Digital Pearl telah menjadi arsitek di balik ekosistem digital yang paling canggih.",
+      description: "Since our inception, Genesis Digital Pearl has been the silent architect behind the most sophisticated digital ecosystems.",
       historyTitle: "Sejarah Kami",
       historyText: "Didirikan pada tahun 2018, we memulai dengan visi sederhana: membawa perhatian teliti terhadap detail seperti memanen mutiara ke dunia perangkat lunak perusahaan.",
       teamTitle: "Tim Elit",
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi hasrat yang sama untuk keunggulan.",
       visionTitle: "Visi Kami",
-      visionText: "Mendefinisikan ulang cakrawala keunggulan digital dengan menghasilkan solusi teknologi yang menawarkan kejelasan, kekuatan, dan nilai abadi yang tak tertandingi bagi perusahaan global.",
+      visionText: "Menjadi pelopor ekosistem digital mutiara laut selatan yang transparan, berkelanjutan, dan terpercaya bagi dunia",
       values: {
         integrity: { title: "Integritas", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
@@ -135,7 +135,7 @@ export const translations = {
       rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi dan keanggunan.",
       links: {
         home: "Beranda",
-        about: "Tentang",
+        about: "Tentang Kami",
         contact: "ROAD MAP",
         privacy: "Privasi",
       }
