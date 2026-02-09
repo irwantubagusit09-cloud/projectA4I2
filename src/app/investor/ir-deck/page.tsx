@@ -7,6 +7,7 @@ import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, FileText, Download, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
+import { cn } from "@/lib/utils";
 
 export default function IRDeckPage() {
   const { t } = useLanguage();
@@ -56,18 +57,33 @@ export default function IRDeckPage() {
                   {[
                     { title: t.irDeck.sections.financials, desc: "Detailed quarterly earnings, revenue growth, and profit margins." },
                     { title: t.irDeck.sections.roadmap, desc: "Visual representation of our upcoming technological innovations." },
-                    { title: t.irDeck.sections.governance, desc: "Our commitment to ethical business and corporate responsibility." }
-                  ].map((item, i) => (
-                    <div key={i} className="space-y-4 group">
-                      <div className="w-12 h-12 rounded-xl bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
-                        <CheckCircle2 className="w-6 h-6 text-secondary" />
+                    { title: t.irDeck.sections.governance, desc: "Our commitment to ethical business and corporate responsibility.", href: "/governance" }
+                  ].map((item, i) => {
+                    const content = (
+                      <div className="space-y-4 group h-full">
+                        <div className="w-12 h-12 rounded-xl bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+                          <CheckCircle2 className="w-6 h-6 text-secondary" />
+                        </div>
+                        <h3 className={cn(
+                          "text-xl font-bold text-primary transition-colors",
+                          item.href && "group-hover:text-secondary underline-offset-4 group-hover:underline"
+                        )}>
+                          {item.title}
+                        </h3>
+                        <p className="text-muted-foreground leading-relaxed">
+                          {item.desc}
+                        </p>
                       </div>
-                      <h3 className="text-xl font-bold text-primary">{item.title}</h3>
-                      <p className="text-muted-foreground leading-relaxed">
-                        {item.desc}
-                      </p>
-                    </div>
-                  ))}
+                    );
+
+                    return item.href ? (
+                      <Link key={i} href={item.href} className="block transition-transform hover:-translate-y-1">
+                        {content}
+                      </Link>
+                    ) : (
+                      <div key={i}>{content}</div>
+                    );
+                  })}
                 </div>
 
                 <div className="bg-primary/5 rounded-2xl p-8 text-center border border-primary/10">
