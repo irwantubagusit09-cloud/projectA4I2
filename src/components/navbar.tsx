@@ -77,7 +77,7 @@ export function Navbar() {
           <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105">
             <CircleDot className="text-secondary w-6 h-6" />
           </div>
-          <span className="font-headline font-bold text-xl tracking-tight text-primary">
+          <span className="font-axiforma font-light text-xl tracking-tight text-primary">
             Genesis <span className="text-secondary">Digital Pearl</span>
           </span>
         </Link>

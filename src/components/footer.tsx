@@ -15,7 +15,7 @@ export function Footer() {
             <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center border border-secondary shadow">
               <CircleDot className="text-secondary w-5 h-5" />
             </div>
-            <span className="font-headline font-bold text-lg tracking-tight text-primary">
+            <span className="font-axiforma font-light text-lg tracking-tight text-primary">
               Genesis <span className="text-secondary">Digital Pearl</span>
             </span>
           </Link>
