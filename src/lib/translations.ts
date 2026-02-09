@@ -20,7 +20,7 @@ export const translations = {
       ctaPrimary: "Explore Our Vision",
       ctaSecondary: "Our Projects",
       stats: {
-        stability: "Stability",
+        stability: "Partners",
         performance: "Performance",
         quality: "Quality",
       },
@@ -252,7 +252,7 @@ export const translations = {
       ctaPrimary: "Jelajahi Visi Kami",
       ctaSecondary: "Project Kami",
       stats: {
-        stability: "Stabilitas",
+        stability: "Mitra",
         performance: "Performa",
         quality: "Kualitas",
       },
