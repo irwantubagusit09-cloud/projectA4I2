@@ -1,6 +1,7 @@
 
 "use client";
 
+import { useState, useEffect } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -11,6 +12,27 @@ import Link from "next/link";
 
 export default function InvestorPage() {
   const { t } = useLanguage();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  // Prevent hydration mismatch by only rendering content that depends on translations after mount
+  if (!mounted) {
+    return (
+      <main className="min-h-screen bg-background">
+        <Navbar />
+        <div className="pt-40 pb-24 container mx-auto px-6 text-center">
+          <div className="animate-pulse space-y-4">
+            <div className="h-12 w-48 bg-muted mx-auto rounded-full" />
+            <div className="h-20 w-3/4 bg-muted mx-auto rounded-xl" />
+          </div>
+        </div>
+        <Footer />
+      </main>
+    );
+  }
 
   return (
     <main className="min-h-screen bg-background">
