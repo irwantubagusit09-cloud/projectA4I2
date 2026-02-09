@@ -35,7 +35,7 @@ export function Hero() {
           
           <div className="flex flex-col sm:flex-row gap-4">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group w-full sm:w-auto">
-              <Link href="#about">
+              <Link href="/about">
                 {t.hero.ctaPrimary}
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
@@ -82,7 +82,7 @@ export function Hero() {
           {/* Floating Element */}
           <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:5s] max-w-md">
             <p className="text-primary font-bold text-sm uppercase tracking-tighter mb-1">{t.hero.missionLabel}</p>
-            <p className="text-muted-foreground text-[10px] leading-relaxed italic">{t.hero.missionText}</p>
+            <p className="text-muted-foreground text-[10px] leading-relaxed italic">"{t.hero.missionText}"</p>
           </div>
         </div>
       </div>
