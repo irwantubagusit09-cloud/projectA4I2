@@ -72,3 +72,11 @@ html {
 .border-gold {
   border-color: #D4AF37;
 }
+
+/* Fallback for Axiforma if fonts are provided locally */
+@font-face {
+  font-family: 'Axiforma';
+  src: local('Axiforma Light'), local('Axiforma-Light');
+  font-weight: 300;
+  font-style: normal;
+}

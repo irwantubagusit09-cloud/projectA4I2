@@ -6,9 +6,6 @@ import { ArrowRight, Sparkles, Shield, Zap } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
-// Mengimpor gambar secara langsung dari folder src agar dapat diproses oleh Next.js
-import CustomHeroImage from "@/asset foto/WhatsApp Image 2026-02-06 at 19.27.41.jpeg";
-
 export function Hero() {
   const { t } = useLanguage();
   const heroImageData = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
@@ -26,8 +23,8 @@ export function Hero() {
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-headline text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground leading-tight tracking-tighter whitespace-nowrap">
-            {t.hero.title1} <span className="text-foreground italic drop-shadow-sm">{t.hero.title2}</span>
+          <h1 className="font-axiforma font-light text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-foreground leading-tight tracking-tighter whitespace-nowrap">
+            {t.hero.title1} <span className="font-axiforma font-light text-foreground italic drop-shadow-sm">{t.hero.title2}</span>
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
@@ -64,11 +61,12 @@ export function Hero() {
           <div className="absolute -inset-4 bg-secondary/20 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
           <div className="relative aspect-[4/5] md:aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-muted">
             <Image
-              src={CustomHeroImage}
+              src={heroImageData.imageUrl}
               alt={heroImageData.description}
               fill
               className="object-cover object-center scale-105 group-hover:scale-100 transition-transform duration-700"
               priority
+              data-ai-hint={heroImageData.imageHint}
             />
             {/* Overlay halus untuk keanggunan */}
             <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent pointer-events-none" />
