@@ -17,7 +17,7 @@ export const translations = {
       title2: "DIGITAL PEARL",
       description: "Genesis Digital Pearl is an elite digital consultancy dedicated to crafting stable, luxurious, and world-class technological experiences for modern enterprises.",
       ctaPrimary: "Explore Our Vision",
-      ctaSecondary: "Project Kami",
+      ctaSecondary: "Our Projects",
       stats: {
         stability: "Stability",
         performance: "Performance",
