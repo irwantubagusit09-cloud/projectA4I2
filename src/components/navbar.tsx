@@ -1,3 +1,4 @@
+
 "use client";
 
 import * as React from "react";
@@ -97,8 +98,10 @@ export function Navbar() {
           </div>
           <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
             <LanguageSwitcher />
-            <Button className="bg-black hover:bg-black/90 text-white rounded-full px-8 border border-secondary/20 transition-all">
-              {t.nav.getStarted}
+            <Button asChild className="bg-black hover:bg-black/90 text-white rounded-full px-8 border border-secondary/20 transition-all">
+              <Link href="/shop">
+                {t.nav.getStarted}
+              </Link>
             </Button>
           </div>
         </div>
@@ -128,8 +131,10 @@ export function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Button className="w-full bg-black hover:bg-black/90 text-white rounded-full py-6 h-auto text-lg">
-            {t.nav.getStarted}
+          <Button asChild className="w-full bg-black hover:bg-black/90 text-white rounded-full py-6 h-auto text-lg">
+            <Link href="/shop" onClick={() => setIsMobileMenuOpen(false)}>
+              {t.nav.getStarted}
+            </Link>
           </Button>
         </div>
       )}

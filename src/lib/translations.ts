@@ -9,6 +9,7 @@ export const translations = {
       projects: "Projects",
       governance: "Governance",
       getStarted: "Get Started",
+      shop: "Shop",
     },
     hero: {
       badge: "Redefining Digital Elegance",
@@ -132,6 +133,30 @@ export const translations = {
       },
       downloadNotice: "Click the button below to secure your copy of the full IR presentation."
     },
+    shop: {
+      badge: "Elite Marketplace",
+      title: "The Digital Pearl Collection",
+      description: "Discover exclusive digital-physical assets that redefine luxury in the modern age.",
+      buyNow: "Acquire Now",
+      viewDetails: "View Specifications",
+      items: [
+        {
+          name: "Genesis Core - Emerald Edition",
+          price: "$12,500",
+          desc: "Premium governance token integrated with physical emerald hardware access."
+        },
+        {
+          name: "Provenance NFT Certificate",
+          price: "$2,800",
+          desc: "Blockchain-verified authentication for rare South Sea pearl yields."
+        },
+        {
+          name: "Obsidian Node Secure Wallet",
+          price: "$4,900",
+          desc: "The ultimate cold-storage solution for high-value pearl assets."
+        }
+      ]
+    },
     contact: {
       badge: "Connect With Us",
       title: "Ready to Cultivate Your Digital Legacy?",
@@ -174,6 +199,7 @@ export const translations = {
       projects: "Proyek",
       governance: "Tata Kelola",
       getStarted: "Mulai Sekarang",
+      shop: "Toko",
     },
     hero: {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
@@ -296,6 +322,30 @@ export const translations = {
         governance: "Tata Kelola & Etika"
       },
       downloadNotice: "Klik tombol di bawah untuk mendapatkan salinan presentasi IR lengkap kami."
+    },
+    shop: {
+      badge: "Pasar Elit",
+      title: "Koleksi Mutiara Digital",
+      description: "Temukan aset digital-fisik eksklusif yang mendefinisikan ulang kemewahan di era modern.",
+      buyNow: "Dapatkan Sekarang",
+      viewDetails: "Lihat Spesifikasi",
+      items: [
+        {
+          name: "Genesis Core - Emerald Edition",
+          price: "$12,500",
+          desc: "Token tata kelola premium yang terintegrasi dengan akses perangkat keras zamrud fisik."
+        },
+        {
+          name: "Sertifikat NFT Provenans",
+          price: "$2,800",
+          desc: "Otentikasi berbasis blockchain untuk hasil mutiara Laut Selatan yang langka."
+        },
+        {
+          name: "Dompet Aman Obsidian Node",
+          price: "$4,900",
+          desc: "Solusi cold-storage utama untuk aset mutiara bernilai tinggi."
+        }
+      ]
     },
     contact: {
       badge: "Hubungi Kami",
