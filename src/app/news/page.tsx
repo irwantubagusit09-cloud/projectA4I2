@@ -9,6 +9,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 export default function NewsPage() {
   const { t } = useLanguage();
@@ -30,9 +31,16 @@ export default function NewsPage() {
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8 mb-20">
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
-              <Newspaper className="w-4 h-4 text-secondary" />
-              <span>{t.news.badge}</span>
+            <div className="flex justify-center">
+              <div className="w-44 h-44 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-xl overflow-hidden transition-transform hover:scale-105 relative">
+                <Image 
+                  src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                  alt="Genesis Digital Pearl Logo" 
+                  fill
+                  className="object-cover"
+                  priority
+                />
+              </div>
             </div>
             <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight">
               {t.news.title}
