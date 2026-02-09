@@ -25,7 +25,7 @@ export const translations = {
         quality: "Quality",
       },
       missionLabel: "Our Mission",
-      missionText: '"To illuminate the digital landscape through precision and grace."',
+      missionText: "1. Building a transparent and integrated south sea pearl digital ecosystem, by guaranteeing traceability, authenticity, and product integrity from upstream to downstream.",
     },
     projects: {
       badge: "Our Portfolio",
@@ -257,7 +257,7 @@ export const translations = {
         quality: "Kualitas",
       },
       missionLabel: "Misi Kami",
-      missionText: '"Menerangi lanskap digital melalui presisi dan keanggunan."',
+      missionText: "1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir.",
     },
     projects: {
       badge: "Portofolio Kami",
