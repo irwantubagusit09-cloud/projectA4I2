@@ -38,6 +38,18 @@ export const translations = {
         stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
       }
     },
+    investor: {
+      badge: "Investment Opportunities",
+      title: "Shape the Future of Luxury Digital Assets",
+      description: "Genesis Digital Pearl is scaling its vision to integrate physical excellence with digital trust. We invite strategic partners to join our global journey.",
+      stats: {
+        growth: "Global Reach",
+        security: "Asset Security",
+        returns: "Projected ROI",
+      },
+      cta: "Request Prospectus",
+      backToHome: "Back to Home",
+    },
     contact: {
       badge: "Connect With Us",
       title: "Ready to Cultivate Your Digital Legacy?",
@@ -97,18 +109,30 @@ export const translations = {
     about: {
       legacy: "Warisan Kami",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
-      description: "Since our inception, Genesis Digital Pearl has been the silent architect behind the most sophisticated digital ecosystems.",
+      description: "Sejak awal kami berdiri, Genesis Digital Pearl telah menjadi arsitek di balik ekosistem digital yang paling canggih.",
       historyTitle: "Sejarah Kami",
-      historyText: "Didirikan pada tahun 2018, we memulai dengan visi sederhana: membawa perhatian teliti terhadap detail seperti memanen mutiara ke dunia perangkat lunak perusahaan.",
+      historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian teliti terhadap detail seperti memanen mutiara ke dunia perangkat lunak perusahaan.",
       teamTitle: "Tim Elit",
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi hasrat yang sama untuk keunggulan.",
       visionTitle: "Visi Kami",
-      visionText: "Menjadi pelopor ekosistem digital mutiara laut selatan yang transparan, berkelanjutan, dan terpercaya bagi dunia",
+      visionText: "Menjadi pelopor ekosistem digital mutiara laut selatan yang transparan, berkelanjutan, dan terpercaya bagi dunia.",
       values: {
         integrity: { title: "Integritas", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
       }
+    },
+    investor: {
+      badge: "Peluang Investasi",
+      title: "Bentuk Masa Depan Aset Digital Mewah",
+      description: "Genesis Digital Pearl sedang memperluas visinya untuk mengintegrasikan keunggulan fisik dengan kepercayaan digital. Kami mengundang mitra strategis untuk bergabung dalam perjalanan global kami.",
+      stats: {
+        growth: "Jangkauan Global",
+        security: "Keamanan Aset",
+        returns: "Proyeksi ROI",
+      },
+      cta: "Minta Prospektus",
+      backToHome: "Kembali ke Beranda",
     },
     contact: {
       badge: "Hubungi Kami",

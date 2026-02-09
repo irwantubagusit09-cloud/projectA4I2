@@ -27,10 +27,10 @@ export function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: t.nav.home, href: "#home" },
-    { name: t.nav.about, href: "#about" },
-    { name: t.nav.contact, href: "#contact" },
-    { name: t.nav.investor, href: "#investor" },
+    { name: t.nav.home, href: "/#home" },
+    { name: t.nav.about, href: "/#about" },
+    { name: t.nav.contact, href: "/#contact" },
+    { name: t.nav.investor, href: "/investor" },
   ];
 
   const languages: { code: Language; name: string }[] = [
