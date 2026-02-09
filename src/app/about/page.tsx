@@ -5,9 +5,10 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { About } from "@/components/about";
 import { useLanguage } from "@/context/language-context";
-import { Shield, Target, History, Users, Gem, Star } from "lucide-react";
+import { Shield, Target, History, Users, Star } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 export default function AboutPage() {
   const { t } = useLanguage();
@@ -27,9 +28,16 @@ export default function AboutPage() {
       <section className="pt-40 pb-20 bg-white border-b border-border">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center space-y-8">
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
-              <Gem className="w-4 h-4 text-secondary" />
-              <span>{t.about.legacy}</span>
+            <div className="flex justify-center">
+              <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg overflow-hidden transition-transform hover:scale-105">
+                <Image 
+                  src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                  alt="Genesis Digital Pearl Logo" 
+                  width={64} 
+                  height={64} 
+                  className="object-cover"
+                />
+              </div>
             </div>
             <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight">
               {t.about.title}
