@@ -23,8 +23,8 @@ export function Hero() {
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-axiforma font-light text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-foreground leading-tight tracking-tighter whitespace-nowrap">
-            {t.hero.title1} <span className="font-axiforma font-light text-foreground italic drop-shadow-sm">{t.hero.title2}</span>
+          <h1 className="font-axiforma font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-foreground leading-tight tracking-tighter whitespace-nowrap">
+            {t.hero.title1} <span className="font-axiforma font-bold text-foreground italic drop-shadow-sm">{t.hero.title2}</span>
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
