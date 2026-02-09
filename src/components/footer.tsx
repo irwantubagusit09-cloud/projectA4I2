@@ -14,12 +14,12 @@ export function Footer() {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-center mb-12 space-y-8 md:space-y-0">
           <Link href="/" className="flex items-center space-x-2 group">
-            <div className="w-8 h-8 rounded-lg bg-white flex items-center justify-center border border-secondary shadow overflow-hidden">
+            <div className="w-9 h-9 rounded-lg bg-white flex items-center justify-center border border-secondary shadow overflow-hidden">
               <Image 
                 src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                 alt="Genesis Digital Pearl Logo" 
-                width={32} 
-                height={32} 
+                width={36} 
+                height={36} 
                 className="object-cover w-full h-full"
               />
             </div>
