@@ -69,7 +69,7 @@ export default function ProjectsPage() {
 
                   <div className="pt-4">
                     <Button variant="ghost" className="p-0 text-primary hover:text-secondary group/btn font-bold gap-2">
-                      View Details <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                      {t.projects.viewDetails} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                     </Button>
                   </div>
                 </CardContent>

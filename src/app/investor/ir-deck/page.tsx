@@ -35,7 +35,7 @@ export default function IRDeckPage() {
                   <div className="space-y-6 max-w-2xl">
                     <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-bold uppercase tracking-widest">
                       <FileText className="w-4 h-4" />
-                      <span>Document Hub</span>
+                      <span>{t.irDeck.documentHub}</span>
                     </div>
                     <h1 className="text-4xl md:text-5xl font-bold text-primary leading-tight">
                       {t.irDeck.title}
@@ -55,12 +55,12 @@ export default function IRDeckPage() {
 
                 <div className="grid md:grid-cols-3 gap-12 pt-12 border-t border-border">
                   {[
-                    { title: t.irDeck.sections.financials, desc: "Detailed quarterly earnings, revenue growth, and profit margins." },
-                    { title: t.irDeck.sections.roadmap, desc: "Visual representation of our upcoming technological innovations." },
-                    { title: t.irDeck.sections.governance, desc: "Our commitment to ethical business and corporate responsibility.", href: "/governance" }
+                    { title: t.irDeck.sections.financials, desc: t.irDeck.sections.financialsDesc },
+                    { title: t.irDeck.sections.roadmap, desc: t.irDeck.sections.roadmapDesc },
+                    { title: t.irDeck.sections.governance, desc: t.irDeck.sections.governanceDesc, href: "/governance" }
                   ].map((item, i) => {
                     const content = (
-                      <div className="space-y-4 group h-full">
+                      <div className="space-y-4 group h-full text-left">
                         <div className="w-12 h-12 rounded-xl bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
                           <CheckCircle2 className="w-6 h-6 text-secondary" />
                         </div>

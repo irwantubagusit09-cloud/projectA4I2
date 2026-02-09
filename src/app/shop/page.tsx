@@ -104,7 +104,7 @@ export default function ShopPage() {
                     <div className="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center">
                       <Gem className="w-6 h-6 text-secondary" />
                     </div>
-                    <p className="text-sm font-medium uppercase tracking-widest text-secondary">Elite Concierge Service</p>
+                    <p className="text-sm font-medium uppercase tracking-widest text-secondary">{t.shop.inquiry.conciergeLabel}</p>
                   </div>
                 </div>
                 

@@ -64,7 +64,7 @@ export default function NewsPage() {
                       </p>
                       <div className="pt-4">
                         <Button variant="ghost" className="p-0 text-primary hover:text-secondary group/btn font-bold gap-2">
-                          Read More <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                          {t.news.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                         </Button>
                       </div>
                     </div>

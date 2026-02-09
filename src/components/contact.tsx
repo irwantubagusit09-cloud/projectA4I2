@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -43,7 +44,7 @@ export function Contact() {
               {[
                 { icon: Mail, title: t.contact.labels.email, content: "concierge@genesispearl.com" },
                 { icon: Phone, title: t.contact.labels.phone, content: "+1 (888) PEARL-DIGITAL" },
-                { icon: MapPin, title: t.contact.labels.visit, content: "Emerald Heights, Suite 1200, Singapore" },
+                { icon: MapPin, title: t.contact.labels.visit, content: t.contact.visitContent },
               ].map((item, i) => (
                 <div key={i} className="flex items-center space-x-4">
                   <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">

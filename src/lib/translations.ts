@@ -31,6 +31,7 @@ export const translations = {
       badge: "Our Portfolio",
       title: "Pioneering Digital Excellence",
       description: "Explore our signature projects where sophisticated technology meets the timeless elegance of the South Sea pearls.",
+      viewDetails: "View Details",
       items: [
         {
           title: "Digital Provenance Registry",
@@ -80,6 +81,7 @@ export const translations = {
       title: "Latest Strategic Updates",
       description: "Stay informed about Genesis Digital Pearl's global milestones, technological breakthroughs, and luxury ecosystem developments.",
       backToHome: "Back to Home",
+      readMore: "Read More",
       items: [
         {
           date: "Oct 24, 2023",
@@ -150,10 +152,14 @@ export const translations = {
       title: "Investor Relations Deck",
       description: "A comprehensive overview of our financial performance, strategic milestones, and future projections.",
       backToInvestor: "Back to Investor Page",
+      documentHub: "Document Hub",
       sections: {
         financials: "Financial Performance",
+        financialsDesc: "Detailed quarterly earnings, revenue growth, and profit margins.",
         roadmap: "Strategic Roadmap",
-        governance: "Governance & Ethics"
+        roadmapDesc: "Visual representation of our upcoming technological innovations.",
+        governance: "Governance & Ethics",
+        governanceDesc: "Our commitment to ethical business and corporate responsibility."
       },
       downloadNotice: "Click the button below to secure your copy of the full IR presentation."
     },
@@ -183,6 +189,7 @@ export const translations = {
       inquiry: {
         title: "Bespoke Inquiries",
         subtitle: "Request a Private Consultation",
+        conciergeLabel: "Elite Concierge Service",
         name: "Full Name",
         email: "Private Email",
         product: "Preferred Asset",
@@ -200,6 +207,7 @@ export const translations = {
         phone: "Call Us",
         visit: "Visit Us",
       },
+      visitContent: "Emerald Heights, Suite 1200, Singapore",
       form: {
         nameLabel: "Full Name",
         namePlaceholder: "E.g. Alexander Sterling",
@@ -255,6 +263,7 @@ export const translations = {
       badge: "Portofolio Kami",
       title: "Memelopori Keunggulan Digital",
       description: "Jelajahi proyek-proyek unggulan kami di mana teknologi canggih bertemu dengan keanggunan abadi mutiara Laut Selatan.",
+      viewDetails: "Lihat Detail",
       items: [
         {
           title: "Registri Provenans Digital",
@@ -278,11 +287,11 @@ export const translations = {
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       description: "Sejak awal kami berdiri, Genesis Digital Pearl telah menjadi arsitek di balik ekosistem digital yang paling canggih.",
       historyTitle: "Sejarah Kami",
-      historyText: "Founded in 2018, we began with a simple vision: to bring the meticulous attention to detail found in fine pearl harvesting to the world of enterprise software.",
+      historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
       teamTitle: "Tim Elit",
-      teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
+      teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi gairah umum untuk keunggulan.",
       visionTitle: "Visi Kami",
-      visionText: "To be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.",
+      visionText: "Menjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.",
       values: {
         integrity: { title: "Integritas", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
@@ -304,6 +313,7 @@ export const translations = {
       title: "Pembaruan Strategis Terbaru",
       description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, dan pengembangan ekosistem mewah kami.",
       backToHome: "Kembali ke Beranda",
+      readMore: "Baca Selengkapnya",
       items: [
         {
           date: "24 Okt 2023",
@@ -374,10 +384,14 @@ export const translations = {
       title: "Dek Hubungan Investor",
       description: "Tinjauan komprehensif mengenai kinerja keuangan, pencapaian strategis, dan proyeksi masa depan kami.",
       backToInvestor: "Kembali ke Halaman Investor",
+      documentHub: "Pusat Dokumen",
       sections: {
         financials: "Kinerja Keuangan",
+        financialsDesc: "Pendapatan kuartalan terperinci, pertumbuhan pendapatan, dan margin keuntungan.",
         roadmap: "Peta Jalan Strategis",
-        governance: "Tata Kelola & Etika"
+        roadmapDesc: "Representasi visual dari inovasi teknologi kami yang akan datang.",
+        governance: "Tata Kelola & Etika",
+        governanceDesc: "Komitmen kami terhadap bisnis yang etis dan tanggung jawab perusahaan."
       },
       downloadNotice: "Klik tombol di bawah untuk mendapatkan salinan presentasi IR lengkap kami."
     },
@@ -407,6 +421,7 @@ export const translations = {
       inquiry: {
         title: "Pertanyaan Eksklusif",
         subtitle: "Ajukan Konsultasi Pribadi",
+        conciergeLabel: "Layanan Concierge Elit",
         name: "Nama Lengkap",
         email: "Email Pribadi",
         product: "Aset yang Diminati",
@@ -424,6 +439,7 @@ export const translations = {
         phone: "Telepon Kami",
         visit: "Kunjungi Kami",
       },
+      visitContent: "Emerald Heights, Suite 1200, Singapura",
       form: {
         nameLabel: "Nama Lengkap",
         namePlaceholder: "Contoh: Alexander Sterling",
