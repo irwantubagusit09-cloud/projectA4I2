@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -23,8 +24,8 @@ export function Hero() {
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-axiforma font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-foreground leading-tight tracking-tighter whitespace-nowrap">
-            {t.hero.title1} <span className="font-axiforma font-bold text-foreground italic drop-shadow-sm">{t.hero.title2}</span>
+          <h1 className="font-axiforma font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-foreground leading-tight tracking-tighter whitespace-nowrap">
+            {t.hero.title1} <span className="italic">{t.hero.title2}</span>
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
@@ -36,7 +37,7 @@ export function Hero() {
               {t.hero.ctaPrimary}
               <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
-            <Button size="lg" variant="outline" className="border-secondary text-secondary hover:bg-secondary/10 rounded-full px-8 py-6 h-auto text-lg">
+            <Button size="lg" variant="outline" className="border-foreground text-foreground hover:bg-foreground/5 rounded-full px-8 py-6 h-auto text-lg">
               {t.hero.ctaSecondary}
             </Button>
           </div>
@@ -59,17 +60,18 @@ export function Hero() {
         <div className="relative group animate-fade-in [animation-delay:200ms]">
           {/* Luxury Frame Decoration */}
           <div className="absolute -inset-4 bg-secondary/20 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
-          <div className="relative aspect-[4/5] md:aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-muted">
+          <div className="relative aspect-[4/5] md:aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-muted min-h-[400px]">
             <Image
               src={heroImageData.imageUrl}
               alt={heroImageData.description}
               fill
+              unoptimized
               className="object-cover object-center scale-105 group-hover:scale-100 transition-transform duration-700"
               priority
               data-ai-hint={heroImageData.imageHint}
             />
-            {/* Subtle overlay */}
-            <div className="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors pointer-events-none" />
+            {/* Subtle overlay removed for maximum clarity */}
+            <div className="absolute inset-0 bg-black/5 pointer-events-none" />
           </div>
           
           {/* Floating Element */}
