@@ -29,12 +29,12 @@ export default function AboutPage() {
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center space-y-8">
             <div className="flex justify-center">
-              <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg overflow-hidden transition-transform hover:scale-105">
+              <div className="w-24 h-24 rounded-full bg-white flex items-center justify-center border border-secondary shadow-xl overflow-hidden transition-transform hover:scale-105">
                 <Image 
                   src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                   alt="Genesis Digital Pearl Logo" 
-                  width={64} 
-                  height={64} 
+                  width={96} 
+                  height={96} 
                   className="object-cover"
                 />
               </div>
