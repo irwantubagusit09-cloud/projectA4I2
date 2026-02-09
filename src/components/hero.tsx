@@ -57,7 +57,7 @@ export function Hero() {
         </div>
 
         <div className="relative group animate-fade-in [animation-delay:200ms]">
-          {/* Dekorasi Bingkai Mewah */}
+          {/* Luxury Frame Decoration */}
           <div className="absolute -inset-4 bg-secondary/20 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
           <div className="relative aspect-[4/5] md:aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-muted">
             <Image
@@ -68,11 +68,11 @@ export function Hero() {
               priority
               data-ai-hint={heroImageData.imageHint}
             />
-            {/* Overlay halus untuk keanggunan */}
-            <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent pointer-events-none" />
+            {/* Subtle overlay */}
+            <div className="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors pointer-events-none" />
           </div>
           
-          {/* Elemen Melayang */}
+          {/* Floating Element */}
           <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:5s]">
             <p className="text-primary font-bold text-sm uppercase tracking-tighter mb-1">{t.hero.missionLabel}</p>
             <p className="text-muted-foreground text-xs italic">{t.hero.missionText}</p>
