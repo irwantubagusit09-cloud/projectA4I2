@@ -30,6 +30,7 @@ export function Navbar() {
   const navLinks = [
     { name: t.nav.home, href: "/#home" },
     { name: t.nav.about, href: "/#about" },
+    { name: t.nav.projects, href: "/projects" },
     { name: t.nav.investor, href: "/investor" },
   ];
 

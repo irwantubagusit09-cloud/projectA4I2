@@ -6,6 +6,7 @@ export const translations = {
       about: "About",
       contact: "ROAD MAP",
       investor: "Investor",
+      projects: "Projects",
       governance: "Governance",
       getStarted: "Get Started",
     },
@@ -23,6 +24,28 @@ export const translations = {
       },
       missionLabel: "Our Mission",
       missionText: '"To illuminate the digital landscape through precision and grace."',
+    },
+    projects: {
+      badge: "Our Portfolio",
+      title: "Pioneering Digital Excellence",
+      description: "Explore our signature projects where sophisticated technology meets the timeless elegance of the South Sea pearls.",
+      items: [
+        {
+          title: "Digital Provenance Registry",
+          desc: "A blockchain-powered certification system ensuring the absolute authenticity and ethical origin of every pearl in our ecosystem.",
+          category: "Technology"
+        },
+        {
+          title: "Pearl Sustainable Farm AI",
+          desc: "Advanced sensor arrays and AI models monitoring ocean health and optimize cultivation conditions with zero environmental impact.",
+          category: "Sustainability"
+        },
+        {
+          title: "Luxury Marketplace 2.0",
+          desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
+          category: "Marketplace"
+        }
+      ]
     },
     about: {
       legacy: "Our Legacy",
@@ -115,6 +138,7 @@ export const translations = {
       about: "Tentang Kami",
       contact: "ROAD MAP",
       investor: "Investor",
+      projects: "Proyek",
       governance: "Tata Kelola",
       getStarted: "Mulai Sekarang",
     },
@@ -132,6 +156,28 @@ export const translations = {
       },
       missionLabel: "Misi Kami",
       missionText: '"Menerangi lanskap digital melalui presisi dan keanggunan."',
+    },
+    projects: {
+      badge: "Portofolio Kami",
+      title: "Memelopori Keunggulan Digital",
+      description: "Jelajahi proyek-proyek unggulan kami di mana teknologi canggih bertemu dengan keanggunan abadi mutiara Laut Selatan.",
+      items: [
+        {
+          title: "Registri Provenans Digital",
+          desc: "Sistem sertifikasi berbasis blockchain yang memastikan keaslian mutlak dan asal-usul etis setiap mutiara dalam ekosistem kami.",
+          category: "Teknologi"
+        },
+        {
+          title: "AI Pertanian Mutiara Berkelanjutan",
+          desc: "Array sensor canggih dan model AI yang memantau kesehatan laut dan mengoptimalkan kondisi budidaya dengan nol dampak lingkungan.",
+          category: "Keberlanjutan"
+        },
+        {
+          title: "Marketplace Mewah 2.0",
+          desc: "Platform perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui harga yang transparan.",
+          category: "Pasar"
+        }
+      ]
     },
     about: {
       legacy: "Warisan Kami",

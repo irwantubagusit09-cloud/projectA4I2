@@ -41,7 +41,7 @@ export function Hero() {
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-foreground text-foreground hover:bg-foreground/5 rounded-full px-8 py-6 h-auto text-lg w-full sm:w-auto">
-              <Link href="/governance">
+              <Link href="/projects">
                 {t.hero.ctaSecondary}
               </Link>
             </Button>
