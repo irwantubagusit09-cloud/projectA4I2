@@ -25,7 +25,7 @@ export const translations = {
         quality: "Quality",
       },
       missionLabel: "Our Mission",
-      missionText: "1. Building a transparent and integrated south sea pearl digital ecosystem, by guaranteeing traceability, authenticity, and product integrity from upstream to downstream. 2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording. 3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers. 4. Establishing new technology-driven and good governance standards in the pearl industry to enhance market trust and international competitiveness. 5. Driving sustainable and ethical pearl industry growth by prioritizing innovation, regulatory compliance, and positive environmental and social impact.",
+      missionText: "To be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.",
     },
     projects: {
       badge: "Our Portfolio",
@@ -257,7 +257,7 @@ export const translations = {
         quality: "Kualitas",
       },
       missionLabel: "Misi Kami",
-      missionText: "1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir. 2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi. 3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global. 4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional. 5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
+      missionText: "Menjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia",
     },
     projects: {
       badge: "Portofolio Kami",
