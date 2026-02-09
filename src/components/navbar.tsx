@@ -31,7 +31,6 @@ export function Navbar() {
     { name: t.nav.home, href: "/#home" },
     { name: t.nav.about, href: "/#about" },
     { name: t.nav.investor, href: "/investor" },
-    { name: t.nav.governance, href: "/governance" },
   ];
 
   const languages: { code: Language; name: string }[] = [
