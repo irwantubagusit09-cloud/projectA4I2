@@ -3,7 +3,7 @@ export const translations = {
     nav: {
       home: "Home",
       about: "About",
-      contact: "Contact",
+      contact: "ROAD MAP",
       getStarted: "Get Started",
     },
     hero: {
@@ -65,7 +65,7 @@ export const translations = {
       links: {
         home: "Home",
         about: "About",
-        contact: "Contact",
+        contact: "ROAD MAP",
         privacy: "Privacy",
       }
     }
@@ -74,7 +74,7 @@ export const translations = {
     nav: {
       home: "Beranda",
       about: "Tentang Kami",
-      contact: "Kontak",
+      contact: "ROAD MAP",
       getStarted: "Mulai Sekarang",
     },
     hero: {
@@ -136,7 +136,7 @@ export const translations = {
       links: {
         home: "Beranda",
         about: "Tentang",
-        contact: "Kontak",
+        contact: "ROAD MAP",
         privacy: "Privasi",
       }
     }
