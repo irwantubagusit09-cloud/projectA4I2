@@ -25,7 +25,7 @@ export const translations = {
         quality: "Quality",
       },
       missionLabel: "Our Mission",
-      missionText: "1. Building a transparent and integrated south sea pearl digital ecosystem, by guaranteeing traceability, authenticity, and product integrity from upstream to downstream.",
+      missionText: "1. Building a transparent and integrated south sea pearl digital ecosystem, by guaranteeing traceability, authenticity, and product integrity from upstream to downstream. 2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.",
     },
     projects: {
       badge: "Our Portfolio",
@@ -257,7 +257,7 @@ export const translations = {
         quality: "Kualitas",
       },
       missionLabel: "Misi Kami",
-      missionText: "1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir.",
+      missionText: "1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir. 2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.",
     },
     projects: {
       badge: "Portofolio Kami",
