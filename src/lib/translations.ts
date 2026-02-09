@@ -62,7 +62,7 @@ export const translations = {
         description: "We provide our investors with monthly performance reports, quarterly stakeholder briefings, and direct access to our leadership team. We believe that true luxury is built on a foundation of absolute clarity and integrity.",
         interestTitle: "Interested in more details?",
         interestDesc: "Download our latest Investor Relations summary for a comprehensive look at our financial roadmap.",
-        downloadCta: "Download IR Deck",
+        downloadCta: "IR Deck",
       }
     },
     irDeck: {
@@ -171,7 +171,7 @@ export const translations = {
         description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, dan akses langsung ke tim kepemimpinan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan dan integritas absolut.",
         interestTitle: "Tertarik dengan detail lebih lanjut?",
         interestDesc: "Unduh ringkasan Hubungan Investor terbaru kami untuk melihat peta jalan keuangan kami yang komprehensif.",
-        downloadCta: "Unduh IR Deck",
+        downloadCta: "IR Deck",
       }
     },
     irDeck: {
