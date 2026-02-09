@@ -6,13 +6,17 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
-import { ShoppingBag, Gem, ShieldCheck, Cpu, ArrowRight, ArrowLeft } from "lucide-react";
+import { ShoppingBag, Gem, ShieldCheck, Cpu, ArrowRight, ArrowLeft, Send, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
 import Link from "next/link";
 
 export default function ShopPage() {
   const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
@@ -21,6 +25,12 @@ export default function ShopPage() {
   if (!mounted) return null;
 
   const productIcons = [Gem, Cpu, ShieldCheck];
+
+  const handleInquirySubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitted(true);
+    setTimeout(() => setSubmitted(false), 5000);
+  };
 
   return (
     <main className="min-h-screen bg-background">
@@ -79,6 +89,76 @@ export default function ShopPage() {
                 </Card>
               );
             })}
+          </div>
+
+          {/* Exclusive Inquiry Form Section */}
+          <div className="mt-32 max-w-4xl mx-auto">
+            <Card className="border-none shadow-2xl bg-white rounded-[3rem] overflow-hidden border border-primary/5">
+              <div className="grid md:grid-cols-2">
+                <div className="p-12 bg-primary text-white flex flex-col justify-center space-y-6">
+                  <h2 className="text-3xl font-bold font-headline">{t.shop.inquiry.title}</h2>
+                  <p className="text-primary-foreground/70 text-lg leading-relaxed">
+                    {t.shop.inquiry.subtitle}
+                  </p>
+                  <div className="pt-8 flex items-center space-x-4">
+                    <div className="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center">
+                      <Gem className="w-6 h-6 text-secondary" />
+                    </div>
+                    <p className="text-sm font-medium uppercase tracking-widest text-secondary">Elite Concierge Service</p>
+                  </div>
+                </div>
+                
+                <div className="p-12">
+                  {submitted ? (
+                    <div className="h-full flex flex-col items-center justify-center space-y-6 text-center animate-in zoom-in-95">
+                      <div className="w-20 h-20 bg-green-50 rounded-full flex items-center justify-center">
+                        <CheckCircle2 className="w-12 h-12 text-green-600" />
+                      </div>
+                      <p className="text-primary font-bold text-lg">{t.shop.inquiry.success}</p>
+                    </div>
+                  ) : (
+                    <form onSubmit={handleInquirySubmit} className="space-y-6">
+                      <div className="space-y-2">
+                        <Label htmlFor="shop-name" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t.shop.inquiry.name}</Label>
+                        <Input 
+                          id="shop-name" 
+                          required 
+                          className="rounded-xl border-primary/10 bg-background/50 focus:border-secondary h-12"
+                        />
+                      </div>
+                      <div className="space-y-2">
+                        <Label htmlFor="shop-email" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t.shop.inquiry.email}</Label>
+                        <Input 
+                          id="shop-email" 
+                          type="email" 
+                          required 
+                          className="rounded-xl border-primary/10 bg-background/50 focus:border-secondary h-12"
+                        />
+                      </div>
+                      <div className="space-y-2">
+                        <Label htmlFor="shop-product" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t.shop.inquiry.product}</Label>
+                        <Input 
+                          id="shop-product" 
+                          className="rounded-xl border-primary/10 bg-background/50 focus:border-secondary h-12"
+                        />
+                      </div>
+                      <div className="space-y-2">
+                        <Label htmlFor="shop-message" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t.shop.inquiry.message}</Label>
+                        <Textarea 
+                          id="shop-message" 
+                          required 
+                          className="rounded-xl border-primary/10 bg-background/50 focus:border-secondary min-h-[100px]"
+                        />
+                      </div>
+                      <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-6 h-auto font-bold text-lg group">
+                        {t.shop.inquiry.submit}
+                        <Send className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                      </Button>
+                    </form>
+                  )}
+                </div>
+              </div>
+            </Card>
           </div>
 
           <div className="mt-24 text-center">

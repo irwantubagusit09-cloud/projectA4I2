@@ -155,7 +155,17 @@ export const translations = {
           price: "$4,900",
           desc: "The ultimate cold-storage solution for high-value pearl assets."
         }
-      ]
+      ],
+      inquiry: {
+        title: "Bespoke Inquiries",
+        subtitle: "Request a Private Consultation",
+        name: "Full Name",
+        email: "Private Email",
+        product: "Preferred Asset",
+        message: "Specific Requirements",
+        submit: "Submit Request",
+        success: "Your inquiry has been received by our concierge team."
+      }
     },
     contact: {
       badge: "Connect With Us",
@@ -243,11 +253,11 @@ export const translations = {
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       description: "Sejak awal kami berdiri, Genesis Digital Pearl telah menjadi arsitek di balik ekosistem digital yang paling canggih.",
       historyTitle: "Sejarah Kami",
-      historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian teliti terhadap detail seperti memanen mutiara ke dunia perangkat lunak perusahaan.",
+      historyText: "Founded in 2018, we began with a simple vision: to bring the meticulous attention to detail found in fine pearl harvesting to the world of enterprise software.",
       teamTitle: "Tim Elit",
-      teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi hasrat yang sama untuk keunggulan.",
+      teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
       visionTitle: "Visi Kami",
-      visionText: "Menjadi pelopor ekosistem digital mutiara laut selatan yang transparan, berkelanjutan, dan terpercaya bagi dunia.",
+      visionText: "To be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.",
       values: {
         integrity: { title: "Integritas", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
@@ -345,7 +355,17 @@ export const translations = {
           price: "$4,900",
           desc: "Solusi cold-storage utama untuk aset mutiara bernilai tinggi."
         }
-      ]
+      ],
+      inquiry: {
+        title: "Pertanyaan Eksklusif",
+        subtitle: "Ajukan Konsultasi Pribadi",
+        name: "Nama Lengkap",
+        email: "Email Pribadi",
+        product: "Aset yang Diminati",
+        message: "Persyaratan Khusus",
+        submit: "Kirim Permintaan",
+        success: "Permintaan Anda telah diterima oleh tim concierge kami."
+      }
     },
     contact: {
       badge: "Hubungi Kami",
