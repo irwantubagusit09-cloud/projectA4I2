@@ -29,6 +29,8 @@ export const translations = {
       historyText: "Founded in 2018, we began with a simple vision: to bring the meticulous attention to detail found in fine pearl harvesting to the world of enterprise software.",
       teamTitle: "The Elite Team",
       teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
+      visionTitle: "Our Vision",
+      visionText: "To redefine the horizon of digital excellence by harvesting technological pearls that offer unmatched clarity, strength, and timeless value to global enterprises.",
       values: {
         integrity: { title: "Integrity", desc: "We build trust through transparent actions and unwavering ethical standards." },
         excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
@@ -98,6 +100,8 @@ export const translations = {
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian teliti terhadap detail seperti memanen mutiara ke dunia perangkat lunak perusahaan.",
       teamTitle: "Tim Elit",
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi hasrat yang sama untuk keunggulan.",
+      visionTitle: "Visi Perusahaan",
+      visionText: "Mendefinisikan ulang cakrawala keunggulan digital dengan menghasilkan solusi teknologi yang menawarkan kejelasan, kekuatan, dan nilai abadi yang tak tertandingi bagi perusahaan global.",
       values: {
         integrity: { title: "Integritas", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
