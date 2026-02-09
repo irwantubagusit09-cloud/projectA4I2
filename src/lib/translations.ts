@@ -4,6 +4,7 @@ export const translations = {
     nav: {
       home: "Home",
       about: "About",
+      news: "News",
       contact: "ROAD MAP",
       investor: "Investor",
       projects: "Projects",
@@ -73,6 +74,29 @@ export const translations = {
           desc: "Every line of code is written with maximum precision for optimal performance."
         }
       }
+    },
+    news: {
+      badge: "Corporate News",
+      title: "Latest Strategic Updates",
+      description: "Stay informed about Genesis Digital Pearl's global milestones, technological breakthroughs, and luxury ecosystem developments.",
+      backToHome: "Back to Home",
+      items: [
+        {
+          date: "Oct 24, 2023",
+          title: "New Strategic Partnership in Singapore",
+          desc: "Genesis Digital Pearl announces a long-term partnership with leading luxury retailers to digitize pearl provenance."
+        },
+        {
+          date: "Nov 12, 2023",
+          title: "AI Optimization Milestone",
+          desc: "Our Sustainable Farm AI has achieved a 15% increase in harvesting precision through deep learning updates."
+        },
+        {
+          date: "Dec 05, 2023",
+          title: "Expanding to European Markets",
+          desc: "We are proud to announce our upcoming digital consultancy presence in Paris and Milan."
+        }
+      ]
     },
     governance: {
       badge: "Governance",
@@ -204,6 +228,7 @@ export const translations = {
     nav: {
       home: "Beranda",
       about: "Tentang Kami",
+      news: "Berita",
       contact: "ROAD MAP",
       investor: "Investor",
       projects: "Proyek",
@@ -273,6 +298,29 @@ export const translations = {
           desc: "Setiap baris kode ditulis dengan ketelitian maksimal untuk performa optimal."
         }
       }
+    },
+    news: {
+      badge: "Berita Korporat",
+      title: "Pembaruan Strategis Terbaru",
+      description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, dan pengembangan ekosistem mewah kami.",
+      backToHome: "Kembali ke Beranda",
+      items: [
+        {
+          date: "24 Okt 2023",
+          title: "Kemitraan Strategis Baru di Singapura",
+          desc: "Genesis Digital Pearl mengumumkan kemitraan jangka panjang dengan pengecer mewah terkemuka untuk mendigitalisasi asal-usul mutiara."
+        },
+        {
+          date: "12 Nov 2023",
+          title: "Pencapaian Optimalisasi AI",
+          desc: "Sustainable Farm AI kami telah mencapai peningkatan presisi panen sebesar 15% melalui pembaruan deep learning."
+        },
+        {
+          date: "05 Des 2023",
+          title: "Memperluas ke Pasar Eropa",
+          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris dan Milan."
+        }
+      ]
     },
     governance: {
       badge: "Tata Kelola",

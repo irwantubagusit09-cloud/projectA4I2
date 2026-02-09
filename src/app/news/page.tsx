@@ -1,0 +1,91 @@
+
+"use client";
+
+import { Navbar } from "@/components/navbar";
+import { Footer } from "@/components/footer";
+import { useLanguage } from "@/context/language-context";
+import { Newspaper, Calendar, ArrowRight, ArrowLeft } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { useState, useEffect } from "react";
+
+export default function NewsPage() {
+  const { t } = useLanguage();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
+  return (
+    <main className="min-h-screen bg-background">
+      <Navbar />
+      
+      <section className="pt-40 pb-24 relative overflow-hidden">
+        {/* Background Decor */}
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20" />
+        
+        <div className="container mx-auto px-6 relative z-10">
+          <div className="max-w-4xl mx-auto text-center space-y-8 mb-20">
+            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+              <Newspaper className="w-4 h-4 text-secondary" />
+              <span>{t.news.badge}</span>
+            </div>
+            <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight">
+              {t.news.title}
+            </h1>
+            <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto">
+              {t.news.description}
+            </p>
+          </div>
+
+          <div className="grid gap-8 max-w-5xl mx-auto">
+            {t.news.items.map((news: any, i: number) => (
+              <Card key={i} className="border-none shadow-xl bg-white rounded-[2rem] overflow-hidden group hover:shadow-2xl transition-all duration-500">
+                <CardContent className="p-0">
+                  <div className="grid md:grid-cols-[1fr_2fr]">
+                    <div className="bg-primary/5 p-10 flex flex-col justify-center items-center text-center space-y-4 border-r border-border/50">
+                      <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
+                        <Calendar className="w-6 h-6 text-secondary" />
+                      </div>
+                      <p className="font-bold text-primary uppercase tracking-widest text-xs">
+                        {news.date}
+                      </p>
+                    </div>
+                    <div className="p-10 space-y-4">
+                      <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors">
+                        {news.title}
+                      </h3>
+                      <p className="text-muted-foreground text-lg leading-relaxed">
+                        {news.desc}
+                      </p>
+                      <div className="pt-4">
+                        <Button variant="ghost" className="p-0 text-primary hover:text-secondary group/btn font-bold gap-2">
+                          Read More <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                        </Button>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          <div className="mt-20 text-center">
+            <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary/5">
+              <Link href="/">
+                <ArrowLeft className="w-5 h-5" />
+                {t.news.backToHome}
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}
