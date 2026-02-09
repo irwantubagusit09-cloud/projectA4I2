@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -66,8 +67,8 @@ export default function AboutPage() {
             
             <div className="grid gap-6">
               {[
-                { icon: Shield, title: "Security First", desc: "Protokol perlindungan data tingkat tinggi untuk semua ekosistem digital kami." },
-                { icon: Target, title: "Precision Driven", desc: "Setiap baris kode ditulis dengan ketelitian maksimal untuk performa optimal." }
+                { icon: Shield, title: t.about.features.security.title, desc: t.about.features.security.desc },
+                { icon: Target, title: t.about.features.precision.title, desc: t.about.features.precision.desc }
               ].map((item, i) => (
                 <Card key={i} className="bg-white/5 border-white/10 text-white hover:bg-white/10 transition-colors">
                   <CardContent className="p-8 flex items-start space-x-6">

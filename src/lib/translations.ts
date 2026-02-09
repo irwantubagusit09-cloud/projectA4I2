@@ -61,6 +61,16 @@ export const translations = {
         integrity: { title: "Integrity", desc: "We build trust through transparent actions and unwavering ethical standards." },
         excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
         stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
+      },
+      features: {
+        security: {
+          title: "Security First",
+          desc: "High-level data protection protocols for all our digital ecosystems."
+        },
+        precision: {
+          title: "Precision Driven",
+          desc: "Every line of code is written with maximum precision for optimal performance."
+        }
       }
     },
     governance: {
@@ -216,6 +226,16 @@ export const translations = {
         integrity: { title: "Integritas", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
+      },
+      features: {
+        security: {
+          title: "Prioritas Keamanan",
+          desc: "Protokol perlindungan data tingkat tinggi untuk semua ekosistem digital kami."
+        },
+        precision: {
+          title: "Berbasis Presisi",
+          desc: "Setiap baris kode ditulis dengan ketelitian maksimal untuk performa optimal."
+        }
       }
     },
     governance: {
