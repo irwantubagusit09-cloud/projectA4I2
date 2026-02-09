@@ -4,6 +4,7 @@ export const translations = {
       home: "Home",
       about: "About",
       contact: "ROAD MAP",
+      investor: "Investor",
       getStarted: "Get Started",
     },
     hero: {
@@ -75,6 +76,7 @@ export const translations = {
       home: "Beranda",
       about: "Tentang Kami",
       contact: "ROAD MAP",
+      investor: "Investor",
       getStarted: "Mulai Sekarang",
     },
     hero: {

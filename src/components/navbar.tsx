@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -31,6 +30,7 @@ export function Navbar() {
     { name: t.nav.home, href: "#home" },
     { name: t.nav.about, href: "#about" },
     { name: t.nav.contact, href: "#contact" },
+    { name: t.nav.investor, href: "#investor" },
   ];
 
   const languages: { code: Language; name: string }[] = [
