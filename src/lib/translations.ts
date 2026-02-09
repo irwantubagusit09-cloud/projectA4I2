@@ -16,7 +16,7 @@ export const translations = {
       title2: "DIGITAL PEARL",
       description: "Genesis Digital Pearl is an elite digital consultancy dedicated to crafting stable, luxurious, and world-class technological experiences for modern enterprises.",
       ctaPrimary: "Explore Our Vision",
-      ctaSecondary: "Our Projects",
+      ctaSecondary: "Project Kami",
       stats: {
         stability: "Stability",
         performance: "Performance",
@@ -62,6 +62,29 @@ export const translations = {
         excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
         stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
       }
+    },
+    governance: {
+      badge: "Governance",
+      title: "Corporate Governance",
+      description: "The ethical principles and operational standards that underpin every decision at Genesis Digital Pearl.",
+      items: [
+        { 
+          title: "Business Ethics", 
+          desc: "We uphold integrity in every interaction, ensuring full transparency for all stakeholders." 
+        },
+        { 
+          title: "Regulatory Compliance", 
+          desc: "Our entire digital system is designed to comply with international legal standards and global data protection." 
+        },
+        { 
+          title: "Asset Security", 
+          desc: "Multi-layered security protocols to protect physical and digital assets within the southern sea pearl ecosystem." 
+        },
+        { 
+          title: "Quality Standards", 
+          desc: "Our commitment to excellence is measured through regular audits and top-tier industry certifications." 
+        }
+      ]
     },
     investor: {
       badge: "Investment Opportunities",
@@ -194,6 +217,29 @@ export const translations = {
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
       }
+    },
+    governance: {
+      badge: "Tata Kelola",
+      title: "Tata Kelola Perusahaan",
+      description: "Prinsip-prinsip etika dan standar operasional yang mendasari setiap keputusan di Genesis Digital Pearl.",
+      items: [
+        { 
+          title: "Etika Bisnis", 
+          desc: "Kami menjunjung tinggi integritas dalam setiap interaksi, memastikan transparansi penuh bagi semua pemangku kepentingan." 
+        },
+        { 
+          title: "Kepatuhan Regulasi", 
+          desc: "Seluruh sistem digital kami dirancang untuk mematuhi standar hukum internasional dan perlindungan data global." 
+        },
+        { 
+          title: "Keamanan Aset", 
+          desc: "Protokol keamanan berlapis untuk melindungi aset fisik dan digital dalam ekosistem mutiara laut selatan." 
+        },
+        { 
+          title: "Standar Kualitas", 
+          desc: "Komitmen kami terhadap keunggulan diukur melalui audit berkala dan sertifikasi industri tingkat atas." 
+        }
+      ]
     },
     investor: {
       badge: "Peluang Investasi",
