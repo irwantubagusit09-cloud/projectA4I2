@@ -2,6 +2,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles, Shield, Zap } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -33,13 +34,17 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group">
-              {t.hero.ctaPrimary}
-              <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
-            </Button>
-            <Button size="lg" variant="outline" className="border-foreground text-foreground hover:bg-foreground/5 rounded-full px-8 py-6 h-auto text-lg">
-              {t.hero.ctaSecondary}
-            </Button>
+            <Link href="#about" className="w-full sm:w-auto">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group w-full">
+                {t.hero.ctaPrimary}
+                <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
+              </Button>
+            </Link>
+            <Link href="#contact" className="w-full sm:w-auto">
+              <Button size="lg" variant="outline" className="border-foreground text-foreground hover:bg-foreground/5 rounded-full px-8 py-6 h-auto text-lg w-full">
+                {t.hero.ctaSecondary}
+              </Button>
+            </Link>
           </div>
 
           <div className="grid grid-cols-3 gap-6 pt-8 border-t border-border">
@@ -70,7 +75,8 @@ export function Hero() {
               priority
               data-ai-hint={heroImageData.imageHint}
             />
-            <div className="absolute inset-0 bg-black/5 pointer-events-none" />
+            {/* Reduced overlay opacity to make image clearer */}
+            <div className="absolute inset-0 bg-black/0 pointer-events-none" />
           </div>
           
           {/* Floating Element */}
