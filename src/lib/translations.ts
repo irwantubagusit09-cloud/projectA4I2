@@ -100,7 +100,7 @@ export const translations = {
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian teliti terhadap detail seperti memanen mutiara ke dunia perangkat lunak perusahaan.",
       teamTitle: "Tim Elit",
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi hasrat yang sama untuk keunggulan.",
-      visionTitle: "Visi Perusahaan",
+      visionTitle: "Visi Kami",
       visionText: "Mendefinisikan ulang cakrawala keunggulan digital dengan menghasilkan solusi teknologi yang menawarkan kejelasan, kekuatan, dan nilai abadi yang tak tertandingi bagi perusahaan global.",
       values: {
         integrity: { title: "Integritas", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
