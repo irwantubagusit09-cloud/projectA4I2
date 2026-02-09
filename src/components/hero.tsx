@@ -24,7 +24,7 @@ export function Hero() {
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-axiforma font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-foreground leading-tight tracking-tighter whitespace-nowrap">
+          <h1 className="font-axiforma font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-foreground leading-tight tracking-tighter whitespace-nowrap">
             {t.hero.title1} <span className="italic">{t.hero.title2}</span>
           </h1>
           
@@ -70,7 +70,6 @@ export function Hero() {
               priority
               data-ai-hint={heroImageData.imageHint}
             />
-            {/* Subtle overlay removed for maximum clarity */}
             <div className="absolute inset-0 bg-black/5 pointer-events-none" />
           </div>
           
