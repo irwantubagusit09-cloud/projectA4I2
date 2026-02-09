@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -38,12 +39,12 @@ export default function InvestorPage() {
               <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 h-auto text-lg">
                 {t.investor.cta}
               </Button>
-              <Link href="/">
-                <Button size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2">
+              <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2">
+                <Link href="/">
                   <ArrowLeft className="w-5 h-5" />
                   {t.investor.backToHome}
-                </Button>
-              </Link>
+                </Link>
+              </Button>
             </div>
           </div>
         </div>
@@ -96,14 +97,14 @@ export default function InvestorPage() {
             {t.investor.transparency.description}
           </p>
           <div className="p-12 bg-primary rounded-[3rem] text-white shadow-2xl relative overflow-hidden group">
-            <div className="absolute inset-0 bg-gold-gradient opacity-0 group-hover:opacity-5 transition-opacity duration-700" />
+            <div className="absolute inset-0 bg-gold-gradient opacity-0 group-hover:opacity-5 transition-opacity duration-700 pointer-events-none" />
             <h3 className="text-2xl font-bold mb-4">{t.investor.transparency.interestTitle}</h3>
             <p className="text-primary-foreground/70 mb-8">{t.investor.transparency.interestDesc}</p>
-            <Link href="/investor/ir-deck">
-              <Button size="lg" variant="secondary" className="rounded-full px-8 gap-2 font-bold">
+            <Button asChild size="lg" variant="secondary" className="rounded-full px-8 gap-2 font-bold relative z-10">
+              <Link href="/investor/ir-deck">
                 {t.investor.transparency.downloadCta} <ArrowRight className="w-4 h-4" />
-              </Button>
-            </Link>
+              </Link>
+            </Button>
           </div>
         </div>
       </section>

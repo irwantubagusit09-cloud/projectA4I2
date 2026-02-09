@@ -1,3 +1,4 @@
+
 export const translations = {
   EN: {
     nav: {
@@ -5,6 +6,7 @@ export const translations = {
       about: "About",
       contact: "ROAD MAP",
       investor: "Investor",
+      governance: "Governance",
       getStarted: "Get Started",
     },
     hero: {
@@ -113,6 +115,7 @@ export const translations = {
       about: "Tentang Kami",
       contact: "ROAD MAP",
       investor: "Investor",
+      governance: "Tata Kelola",
       getStarted: "Mulai Sekarang",
     },
     hero: {

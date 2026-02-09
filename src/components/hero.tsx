@@ -34,17 +34,17 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="#about" className="w-full sm:w-auto">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group w-full">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group w-full sm:w-auto">
+              <Link href="#about">
                 {t.hero.ctaPrimary}
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
-              </Button>
-            </Link>
-            <Link href="#contact" className="w-full sm:w-auto">
-              <Button size="lg" variant="outline" className="border-foreground text-foreground hover:bg-foreground/5 rounded-full px-8 py-6 h-auto text-lg w-full">
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="border-foreground text-foreground hover:bg-foreground/5 rounded-full px-8 py-6 h-auto text-lg w-full sm:w-auto">
+              <Link href="/governance">
                 {t.hero.ctaSecondary}
-              </Button>
-            </Link>
+              </Link>
+            </Button>
           </div>
 
           <div className="grid grid-cols-3 gap-6 pt-8 border-t border-border">

@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -20,12 +21,12 @@ export default function IRDeckPage() {
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
-            <Link href="/investor">
-              <Button variant="ghost" className="mb-8 gap-2 text-primary hover:text-secondary group transition-colors">
+            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:text-secondary group transition-colors">
+              <Link href="/investor">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                 {t.irDeck.backToInvestor}
-              </Button>
-            </Link>
+              </Link>
+            </Button>
             
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
