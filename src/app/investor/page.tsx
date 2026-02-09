@@ -99,9 +99,11 @@ export default function InvestorPage() {
             <div className="absolute inset-0 bg-gold-gradient opacity-0 group-hover:opacity-5 transition-opacity duration-700" />
             <h3 className="text-2xl font-bold mb-4">{t.investor.transparency.interestTitle}</h3>
             <p className="text-primary-foreground/70 mb-8">{t.investor.transparency.interestDesc}</p>
-            <Button size="lg" variant="secondary" className="rounded-full px-8 gap-2 font-bold">
-              {t.investor.transparency.downloadCta} <ArrowRight className="w-4 h-4" />
-            </Button>
+            <Link href="/investor/ir-deck">
+              <Button size="lg" variant="secondary" className="rounded-full px-8 gap-2 font-bold">
+                {t.investor.transparency.downloadCta} <ArrowRight className="w-4 h-4" />
+              </Button>
+            </Link>
           </div>
         </div>
       </section>

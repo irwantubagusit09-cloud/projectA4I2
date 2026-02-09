@@ -63,6 +63,17 @@ export const translations = {
         downloadCta: "Download IR Deck",
       }
     },
+    irDeck: {
+      title: "Investor Relations Deck",
+      description: "A comprehensive overview of our financial performance, strategic milestones, and future projections.",
+      backToInvestor: "Back to Investor Page",
+      sections: {
+        financials: "Financial Performance",
+        roadmap: "Strategic Roadmap",
+        governance: "Governance & Ethics"
+      },
+      downloadNotice: "Click the button below to secure your copy of the full IR presentation."
+    },
     contact: {
       badge: "Connect With Us",
       title: "Ready to Cultivate Your Digital Legacy?",
@@ -159,6 +170,17 @@ export const translations = {
         interestDesc: "Unduh ringkasan Hubungan Investor terbaru kami untuk melihat peta jalan keuangan kami yang komprehensif.",
         downloadCta: "Unduh IR Deck",
       }
+    },
+    irDeck: {
+      title: "Dek Hubungan Investor",
+      description: "Tinjauan komprehensif mengenai kinerja keuangan, pencapaian strategis, dan proyeksi masa depan kami.",
+      backToInvestor: "Kembali ke Halaman Investor",
+      sections: {
+        financials: "Kinerja Keuangan",
+        roadmap: "Peta Jalan Strategis",
+        governance: "Tata Kelola & Etika"
+      },
+      downloadNotice: "Klik tombol di bawah untuk mendapatkan salinan presentasi IR lengkap kami."
     },
     contact: {
       badge: "Hubungi Kami",
