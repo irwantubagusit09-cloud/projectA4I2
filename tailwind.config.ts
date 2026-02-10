@@ -11,8 +11,8 @@ export default {
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
-        headline: ['Axiforma', 'Inter', 'sans-serif'],
-        axiforma: ['Axiforma', 'sans-serif'],
+        headline: ['Inter', 'sans-serif'],
+        axiforma: ['Inter', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {

@@ -53,10 +53,10 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-body font-light antialiased;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply text-primary;
+    @apply text-primary font-headline font-light tracking-wider;
   }
 }
 
@@ -76,9 +76,11 @@ html {
   border-color: #D4AF37;
 }
 
-@font-face {
-  font-family: 'Axiforma';
-  src: local('Axiforma Light'), local('Axiforma-Light');
-  font-weight: 300;
-  font-style: normal;
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-scale-in {
+  animation: scale-in 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }

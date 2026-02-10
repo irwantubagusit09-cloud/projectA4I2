@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -18,28 +17,28 @@ export function Hero() {
       <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 -skew-x-12 transform translate-x-20 hidden lg:block" />
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
 
-      <div className="container mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-16 items-center">
-        <div className="space-y-10 animate-fade-in flex flex-col items-center text-center lg:items-center">
+      <div className="container mx-auto px-6 relative z-10 flex flex-col items-center">
+        <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl">
           <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em]">
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-inter font-light text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-primary leading-tight tracking-[0.15em] md:tracking-[0.25em] uppercase max-w-2xl">
+          <h1 className="font-headline font-light text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-primary leading-tight tracking-[0.15em] md:tracking-[0.25em] uppercase">
             {t.hero.title1} {t.hero.title2}
           </h1>
           
-          <p className="text-sm md:text-base text-muted-foreground max-w-lg leading-relaxed font-light italic">
+          <p className="text-sm md:text-base text-muted-foreground max-w-2xl leading-relaxed font-light italic">
             {t.hero.description}
           </p>
           
           <div className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto">
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 h-auto text-lg group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 h-auto text-lg group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
               <Link href="/about">
                 {t.hero.ctaPrimary}
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-10 py-7 h-auto text-lg w-full sm:w-auto transition-all duration-300 active:scale-95">
+            <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-10 py-7 h-auto text-lg w-full sm:w-auto transition-all duration-300 active:scale-95 font-light">
               <Link href="/projects">
                 {t.hero.ctaSecondary}
               </Link>
@@ -53,17 +52,17 @@ export function Hero() {
               { label: t.hero.stats.quality, value: "Premium" },
             ].map((stat, i) => (
               <div key={i} className="space-y-1">
-                <p className="text-[10px] uppercase tracking-widest text-muted-foreground">{stat.label}</p>
-                <p className="text-lg font-bold text-primary">{stat.value}</p>
+                <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-light">{stat.label}</p>
+                <p className="text-lg font-light text-primary">{stat.value}</p>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="relative group animate-scale-in [animation-delay:200ms]">
+        <div className="relative group animate-scale-in [animation-delay:200ms] mt-16 w-full max-w-3xl">
           {/* Luxury Frame Decoration */}
           <div className="absolute -inset-6 bg-secondary/10 rounded-2xl blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-          <div className="relative aspect-[4/5] md:aspect-square lg:aspect-[4/5] rounded-[3rem] overflow-hidden border-4 border-white shadow-2xl bg-muted min-h-[450px]">
+          <div className="relative aspect-video rounded-[3rem] overflow-hidden border-4 border-white shadow-2xl bg-muted">
             <Image
               src={heroImageData.imageUrl}
               alt={heroImageData.description}
@@ -79,7 +78,7 @@ export function Hero() {
           {/* Floating Element */}
           <div className="absolute -bottom-8 -left-8 bg-white/95 backdrop-blur-md p-8 rounded-2xl shadow-2xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:6s] max-w-xs z-20">
             <p className="text-secondary font-bold text-[10px] uppercase tracking-[0.2em] mb-2">{t.hero.missionLabel}</p>
-            <p className="text-primary/80 text-[11px] leading-relaxed italic whitespace-pre-line">{t.hero.missionText}</p>
+            <p className="text-primary/80 text-[11px] leading-relaxed italic whitespace-pre-line font-light">{t.hero.missionText}</p>
           </div>
         </div>
       </div>
