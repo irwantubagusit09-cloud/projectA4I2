@@ -75,10 +75,12 @@ export function Hero() {
             <div className="absolute inset-0 bg-black/5 pointer-events-none group-hover:bg-black/0 transition-colors duration-500" />
           </div>
           
-          {/* Floating Element */}
-          <div className="absolute -bottom-8 -left-8 bg-white/95 backdrop-blur-md p-8 rounded-2xl shadow-2xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:6s] max-w-xs z-20">
+          {/* Floating Element - Adjusted width to be longer (max-w-xl) */}
+          <div className="absolute -bottom-8 -left-4 md:-left-12 bg-white/95 backdrop-blur-md p-6 md:p-8 rounded-2xl shadow-2xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:6s] max-w-xl z-20">
             <p className="text-secondary font-bold text-[10px] uppercase tracking-[0.2em] mb-2">{t.hero.missionLabel}</p>
-            <p className="text-primary/80 text-[11px] leading-relaxed italic whitespace-pre-line font-light">{t.hero.missionText}</p>
+            <p className="text-primary/80 text-[11px] leading-relaxed italic whitespace-pre-line font-light">
+              {t.hero.missionText}
+            </p>
           </div>
         </div>
       </div>
