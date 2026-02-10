@@ -65,7 +65,7 @@ export const translations = {
       historyText: "Founded in 2018, we began with a simple vision: to bring the meticulous attention to detail found in fine pearl harvesting to the world of enterprise software.",
       teamTitle: "The Elite Team",
       teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
-      visionTitle: "Our Mission",
+      visionTitle: "Our Vision & Mission",
       visionText: "1. Building a transparent and integrated South Sea pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream. 2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording. 3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers. 4. Establishing new technology-driven and good governance standards in the pearl industry to enhance market trust and international competitiveness. 5. Driving sustainable and ethical pearl industry growth by prioritizing innovation, regulatory compliance, and positive environmental and social impact.",
       values: {
         integrity: { 
@@ -341,7 +341,7 @@ export const translations = {
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
       teamTitle: "Tim Elit",
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi gairah umum untuk keunggulan.",
-      visionTitle: "Misi Kami",
+      visionTitle: "Visi & Misi Kami",
       visionText: "1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir. 2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi. 3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global. 4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional. 5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
@@ -391,7 +391,7 @@ export const translations = {
         { title: "Kelangkaan", desc: "Mutiara sangat langka; diperkirakan kurang dari 1 dari 10.000 tiram liar menghasilkan mutiara berkualitas permata." },
         { title: "Komposisi", desc: "Karena tidak memiliki inti manik-emani buatan manusia, pada dasarnya mutiara ini sepenuhnya padat." },
         { title: "Penampilan", desc: "Bentuknya seringkali tidak beraturan (barok), meskipun ada juga yang berbentuk bulat sempurna." },
-        { title: "Jenis", desc: "Mereka dapat hidup di air asin maupun air tawar, dan memiliki berbagai warna mulai dari putih dan merah muda hingga hitam." }
+        { title: "Jenis", desc: "Mereka dapat hidup di air asin maupun air tawar, and memiliki berbagai warna mulai dari putih dan merah muda hingga hitam." }
       ]
     },
     news: {
