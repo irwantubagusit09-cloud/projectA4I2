@@ -6,7 +6,7 @@ import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, Gem, Sparkles, ShieldCheck, Users } from "lucide-react";
-import Link from "link";
+import Link from "next/link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
