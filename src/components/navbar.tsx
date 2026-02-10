@@ -91,15 +91,15 @@ export function Navbar() {
   return (
     <nav
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 md:px-12",
+        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 md:px-12",
         isScrolled 
           ? "bg-background/95 backdrop-blur-md shadow-md py-4" 
           : "bg-transparent py-6"
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <Link href="/" className="flex items-center group">
-          <div className="w-11 h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
+        <Link href="/" className="flex items-center group shrink-0">
+          <div className="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
             <Image 
               src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
               alt="Genesis Digital Pearl Logo" 
@@ -110,18 +110,18 @@ export function Navbar() {
           </div>
         </Link>
 
+        {/* Elegant Responsive Time/Date Display */}
+        <div className="flex items-center space-x-2 md:space-x-3 text-[8px] md:text-[10px] font-bold uppercase tracking-wider md:tracking-[0.2em] text-muted-foreground/80 bg-white/40 backdrop-blur-sm px-3 py-1.5 rounded-full border border-primary/5 shadow-sm mx-2">
+          <Clock className="w-2.5 h-2.5 md:w-3 md:h-3 text-secondary" />
+          <div className="flex items-center space-x-1 md:space-x-2">
+            <span className="hidden sm:inline text-primary/80">{formattedDate}</span>
+            <span className="hidden sm:inline opacity-30">|</span>
+            <span className="text-secondary font-mono whitespace-nowrap">{formattedTime}</span>
+          </div>
+        </div>
+
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center space-x-6 text-primary">
-          {/* Elegant Time/Date Display */}
-          <div className="hidden lg:flex items-center space-x-3 text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground/60 border-r border-primary/10 pr-6 mr-2">
-            <Clock className="w-3 h-3 text-secondary" />
-            <div className="flex items-center space-x-2">
-              <span className="text-primary/80">{formattedDate}</span>
-              <span className="opacity-30">|</span>
-              <span className="text-secondary min-w-[80px] text-right font-mono">{formattedTime}</span>
-            </div>
-          </div>
-
           <div className="flex items-center space-x-8 mr-4">
             {navLinks.map((link) => (
               <Link
@@ -144,13 +144,13 @@ export function Navbar() {
         </div>
 
         {/* Mobile Actions */}
-        <div className="flex items-center space-x-4 md:hidden">
+        <div className="flex items-center space-x-2 md:hidden">
           <LanguageSwitcher />
           <button
             className="text-primary p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
-            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
       </div>
