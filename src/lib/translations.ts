@@ -23,7 +23,7 @@ export const translations = {
         performance: "Performance",
         quality: "Quality",
       },
-      missionLabel: "Our Vision",
+      missionLabel: "Core value",
       missionText: "To be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.",
     },
     projects: {
@@ -299,7 +299,7 @@ export const translations = {
         performance: "Performa",
         quality: "Kualitas",
       },
-      missionLabel: "Visi Kami",
+      missionLabel: "Core value",
       missionText: "Menjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.",
     },
     projects: {
@@ -437,7 +437,7 @@ export const translations = {
         },
         { 
           title: "Standar Kualitas", 
-          desc: "Komitmen kami terhadap keunggulan diukur melalui audit berkala dan sertifikasi industri tingkat atas." 
+          desc: "Kami komitmen terhadap keunggulan diukur melalui audit berkala dan sertifikasi industri tingkat atas." 
         }
       ]
     },
