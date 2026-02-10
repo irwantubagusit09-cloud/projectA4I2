@@ -84,6 +84,7 @@ export const translations = {
       title: "The Essence of South Sea Pearls",
       subtitle: "A Journey Through Nature's Finest Gem",
       backToAbout: "Back to About",
+      karakteristikHeader: "Key Characteristics of Natural Pearls",
       intro: "South Sea pearls are renowned for their exceptional size, thick nacre, and satiny luster. They are the 'Queen of Pearls,' harvested from the Pinctada maxima oyster.",
       sections: [
         {
@@ -336,6 +337,7 @@ export const translations = {
       title: "Esensi Mutiara Laut Selatan",
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
       backToAbout: "Kembali ke Tentang Kami",
+      karakteristikHeader: "Karakteristik Utama Mutiara Alami",
       intro: "Mutiara Laut Selatan terkenal karena ukurannya yang luar biasa, nacre yang tebal, dan kilau seperti satin. Mereka adalah 'Ratu Mutiara', dipanen dari tiram Pinctada maxima.",
       sections: [
         {

@@ -62,9 +62,16 @@ export default function PearlDetailsPage() {
                           {i === 0 ? <Sparkles className="w-6 h-6 text-secondary" /> : <ShieldCheck className="w-6 h-6 text-secondary" />}
                         </div>
                         <h3 className="text-2xl font-bold text-primary">{section.title}</h3>
-                        <p className="leading-relaxed">
-                          {section.content}
-                        </p>
+                        <div className="space-y-4">
+                          <p className="leading-relaxed">
+                            {section.content}
+                          </p>
+                          {i === 0 && (
+                            <p className="font-bold text-primary mt-2">
+                              {t.pearlDetails.karakteristikHeader}
+                            </p>
+                          )}
+                        </div>
                       </div>
                     ))}
                   </div>
