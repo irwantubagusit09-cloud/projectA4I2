@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Users, History, Gem, Star, Target, ArrowRight, Award, FileCheck } from "lucide-react";
+import { Users, History, Gem, Star, Target, ArrowRight, Award, FileCheck, Library } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
@@ -48,6 +48,12 @@ export function About() {
       desc: t.about.values.digitalCertificate.desc,
       icon: FileCheck,
       href: "/projects"
+    },
+    {
+      title: t.about.values.museumHeritage.title,
+      desc: t.about.values.museumHeritage.desc,
+      icon: Library,
+      href: "/pearl-details"
     }
   ];
 

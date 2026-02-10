@@ -69,7 +69,8 @@ export const translations = {
         stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
         ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." },
-        digitalCertificate: { title: "Digital Certificate", desc: "Immutable blockchain-backed certification ensuring absolute provenance and authenticity for every natural pearl in our ecosystem." }
+        digitalCertificate: { title: "Digital Certificate", desc: "Immutable blockchain-backed certification ensuring absolute provenance and authenticity for every natural pearl in our ecosystem." },
+        museumHeritage: { title: "Museum & Heritage", desc: "A curated digital journey through the centuries-old history and cultural significance of the South Sea pearl." }
       },
       features: {
         security: {
@@ -173,7 +174,7 @@ export const translations = {
         returnsDesc: "Strong historical and projected performance.",
       },
       cta: "Request Prospectus",
-      backToHome: "Back to Home",
+      backToHome: "Kembali ke Beranda",
       transparency: {
         title: "Transparency & Trust",
         description: "We provide our investors with monthly performance reports, quarterly stakeholder briefings, and direct access to our leadership team. We believe that true luxury is built on a foundation of absolute clarity and integrity.",
@@ -185,84 +186,84 @@ export const translations = {
     irDeck: {
       title: "Investor Relations Deck",
       description: "A comprehensive overview of our financial performance, strategic milestones, and future projections.",
-      backToInvestor: "Back to Investor Page",
-      documentHub: "Document Hub",
+      backToInvestor: "Kembali ke Halaman Investor",
+      documentHub: "Pusat Dokumen",
       sections: {
         financials: "Financial Performance",
         financialsDesc: "Detailed quarterly earnings, revenue growth, and profit margins.",
         roadmap: "Strategic Roadmap",
         roadmapDesc: "Visual representation of our upcoming technological innovations.",
-        governance: "Governance & Ethics",
-        governanceDesc: "Our commitment to ethical business and corporate responsibility."
+        governance: "Tata Kelola & Etika",
+        governanceDesc: "Komitmen kami terhadap bisnis yang etis dan tanggung jawab perusahaan."
       },
-      downloadNotice: "Click the button below to secure your copy of the full IR presentation."
+      downloadNotice: "Klik tombol di bawah untuk mendapatkan salinan presentasi IR lengkap kami."
     },
     shop: {
-      badge: "Elite Marketplace",
-      title: "The Digital Pearl Collection",
-      description: "Discover exclusive digital-physical assets that redefine luxury in the modern age.",
-      buyNow: "Acquire Now",
-      viewDetails: "View Specifications",
+      badge: "Pasar Elit",
+      title: "Koleksi Mutiara Digital",
+      description: "Temukan aset digital-fisik eksklusif yang mendefinisikan ulang kemewahan di era modern.",
+      buyNow: "Dapatkan Sekarang",
+      viewDetails: "Lihat Spesifikasi",
       items: [
         {
           name: "Genesis Core - Emerald Edition",
           price: "$12,500",
-          desc: "Premium governance token integrated with physical emerald hardware access."
+          desc: "Token tata kelola premium yang terintegrasi dengan akses perangkat keras zamrud fisik."
         },
         {
-          name: "Provenance NFT Certificate",
+          name: "Sertifikat NFT Provenans",
           price: "$2,800",
-          desc: "Blockchain-verified authentication for rare South Sea pearl yields."
+          desc: "Otentikasi berbasis blockchain untuk hasil mutiara Laut Selatan yang langka."
         },
         {
-          name: "Obsidian Node Secure Wallet",
+          name: "Dompet Aman Obsidian Node",
           price: "$4,900",
-          desc: "The ultimate cold-storage solution for high-value pearl assets."
+          desc: "Solusi cold-storage utama untuk aset mutiara bernilai tinggi."
         }
       ],
       inquiry: {
-        title: "Bespoke Inquiries",
-        subtitle: "Request a Private Consultation",
-        conciergeLabel: "Elite Concierge Service",
-        name: "Full Name",
-        email: "Private Email",
-        product: "Preferred Asset",
-        message: "Specific Requirements",
-        submit: "Submit Request",
-        success: "Your inquiry has been received by our concierge team."
+        title: "Pertanyaan Eksklusif",
+        subtitle: "Ajukan Konsultasi Pribadi",
+        conciergeLabel: "Layanan Concierge Elit",
+        name: "Nama Lengkap",
+        email: "Email Pribadi",
+        product: "Aset yang Diminati",
+        message: "Persyaratan Khusus",
+        submit: "Kirim Permintaan",
+        success: "Permintaan Anda telah diterima oleh tim concierge kami."
       }
     },
     contact: {
-      badge: "Connect With Us",
-      title: "Ready to Cultivate Your Digital Legacy?",
-      description: "Whether you have a specific project in mind or just want to explore possibilities, our team of experts is ready to assist you.",
+      badge: "Hubungi Kami",
+      title: "Siap Menumbuhkan Warisan Digital Anda?",
+      description: "Apakah Anda memiliki proyek khusus atau hanya ingin menjelajahi berbagai kemungkinan, tim ahli kami siap membantu Anda.",
       labels: {
-        email: "Email Us",
-        phone: "Call Us",
-        visit: "Visit Us",
+        email: "Email Kami",
+        phone: "Telepon Kami",
+        visit: "Kunjungi Kami",
       },
-      visitContent: "Emerald Heights, Suite 1200, Singapore",
+      visitContent: "Emerald Heights, Suite 1200, Singapura",
       form: {
-        nameLabel: "Full Name",
-        namePlaceholder: "E.g. Alexander Sterling",
-        emailLabel: "Work Email",
-        emailPlaceholder: "alexander@company.com",
-        projectLabel: "Project Details",
-        projectPlaceholder: "Tell us about your digital goals...",
-        submit: "Send Inquiry",
-        successTitle: "Message Sent Successfully!",
-        successDesc: "Our consultants will reach out to you within 24 hours.",
-        another: "Send Another Message",
-        terms: "By submitting this form, you agree to our privacy policy and data terms.",
+        nameLabel: "Nama Lengkap",
+        namePlaceholder: "Contoh: Alexander Sterling",
+        emailLabel: "Email Kerja",
+        emailPlaceholder: "alexander@perusahaan.com",
+        projectLabel: "Detail Proyek",
+        projectPlaceholder: "Ceritakan tentang tujuan digital Anda...",
+        submit: "Kirim Pertanyaan",
+        successTitle: "Pesan Berhasil Terkirim!",
+        successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
+        another: "Pesan Lain",
+        terms: "Dengan mengirimkan formulir ini, Anda menyetujui kebijakan privasi dan ketentuan data kami.",
       }
     },
     footer: {
-      rights: "All rights reserved. Crafted with precision and elegance.",
+      rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi dan keanggunan.",
       links: {
-        home: "Home",
-        about: "About",
+        home: "Beranda",
+        about: "Tentang Kami",
         contact: "ROAD MAP",
-        privacy: "Privacy",
+        privacy: "Privasi",
       }
     }
   },
@@ -336,7 +337,8 @@ export const translations = {
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
         ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
-        digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." }
+        digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
+        museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya mutiara Laut Selatan." }
       },
       features: {
         security: {
