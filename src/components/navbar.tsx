@@ -110,13 +110,13 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Elegant Responsive Time/Date Display */}
-        <div className="flex items-center space-x-2 md:space-x-3 text-[8px] md:text-[10px] font-bold uppercase tracking-wider md:tracking-[0.2em] text-muted-foreground/80 bg-white/40 backdrop-blur-sm px-3 py-1.5 rounded-full border border-primary/5 shadow-sm mx-2 overflow-hidden">
+        {/* Elegant Responsive Time/Date Display with Emerald Background */}
+        <div className="flex items-center space-x-2 md:space-x-3 text-[8px] md:text-[10px] font-bold uppercase tracking-wider md:tracking-[0.2em] text-primary-foreground bg-primary px-3 py-1.5 rounded-full border border-secondary/30 shadow-lg mx-2 overflow-hidden animate-in fade-in zoom-in duration-500">
           <Clock className="w-2.5 h-2.5 md:w-3 md:h-3 text-secondary shrink-0" />
           <div className="flex items-center space-x-1 md:space-x-2 whitespace-nowrap">
-            <span className="text-primary/80">{formattedDate}</span>
-            <span className="opacity-30">|</span>
-            <span className="text-secondary font-mono">{formattedTime}</span>
+            <span className="text-primary-foreground/90">{formattedDate}</span>
+            <span className="text-secondary/50">|</span>
+            <span className="text-secondary font-mono font-bold">{formattedTime}</span>
           </div>
         </div>
 
