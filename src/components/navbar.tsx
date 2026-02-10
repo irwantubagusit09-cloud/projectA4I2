@@ -69,13 +69,13 @@ export function Navbar() {
           variant="ghost" 
           size="sm" 
           className={cn(
-            "gap-2 text-primary hover:text-secondary h-9 px-3 rounded-full border border-primary/10 transition-all duration-200 active:scale-95 bg-white/50 backdrop-blur-sm shadow-sm hover:shadow-md", 
+            "group gap-2 text-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-200 active:scale-95 bg-white/50 backdrop-blur-sm shadow-sm hover:shadow-md [&[data-state=open]>svg.chevron]:rotate-180", 
             className
           )}
         >
-          <Languages className="w-4 h-4 text-secondary" />
-          <span className="text-xs font-bold uppercase tracking-widest">{language}</span>
-          <ChevronDown className="w-3 h-3 opacity-50 group-data-[state=open]:rotate-180 transition-transform" />
+          <Languages className="w-4 h-4 text-secondary shrink-0" />
+          <span className="text-xs font-bold uppercase tracking-widest min-w-[1.5rem] text-center">{language}</span>
+          <ChevronDown className="chevron w-3 h-3 opacity-50 transition-transform duration-300" />
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-48 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 animate-in fade-in zoom-in-95 duration-200">
@@ -112,7 +112,7 @@ export function Navbar() {
           : "bg-transparent py-6"
       )}
     >
-      <div className="max-w-7xl mx-auto flex items-center justify-between">
+      <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
         <Link href="/" className="flex items-center group shrink-0">
           <div className="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
             <Image 
@@ -126,7 +126,7 @@ export function Navbar() {
         </Link>
 
         {/* Elegant Responsive Time/Date Display */}
-        <div className="flex items-center space-x-2 md:space-x-3 text-[8px] md:text-[10px] font-bold uppercase tracking-wider md:tracking-[0.2em] text-primary-foreground bg-primary px-3 py-1.5 rounded-full border border-secondary/30 shadow-lg mx-2 overflow-hidden animate-in fade-in zoom-in duration-500">
+        <div className="flex items-center space-x-2 md:space-x-3 text-[8px] md:text-[10px] font-bold uppercase tracking-wider md:tracking-[0.2em] text-primary-foreground bg-primary px-3 py-1.5 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
           <Clock className="w-2.5 h-2.5 md:w-3 md:h-3 text-secondary shrink-0" />
           <div className="flex items-center space-x-1 md:space-x-2 whitespace-nowrap">
             <span className="text-primary-foreground/90">{formattedDate}</span>
@@ -151,7 +151,7 @@ export function Navbar() {
           </div>
           <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
             <LanguageSwitcher />
-            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95">
+            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-10">
               <Link href="/shop">
                 {t.nav.getStarted}
               </Link>
@@ -163,10 +163,11 @@ export function Navbar() {
         <div className="flex items-center space-x-2 md:hidden">
           <LanguageSwitcher />
           <button
-            className="text-primary p-2 transition-transform active:scale-90"
+            className="text-primary p-2 transition-transform active:scale-90 hover:text-secondary"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            aria-label="Toggle Menu"
           >
-            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
           </button>
         </div>
       </div>
