@@ -5,17 +5,17 @@
 @layer base {
   :root {
     --background: 0 0% 96%; /* #F5F5F5 Off-white */
-    --foreground: 131 35% 10%;
+    --foreground: 0 0% 0%; /* Hitam Pekat */
     --card: 0 0% 100%;
-    --card-foreground: 131 35% 10%;
+    --card-foreground: 0 0% 0%;
     --popover: 0 0% 100%;
-    --popover-foreground: 131 35% 10%;
+    --popover-foreground: 0 0% 0%;
     --primary: 131 35% 25%; /* #285430 Deep Emerald */
     --primary-foreground: 0 0% 98%;
     --secondary: 46 65% 52%; /* #D4AF37 Gold */
     --secondary-foreground: 0 0% 10%;
     --muted: 0 0% 90%;
-    --muted-foreground: 131 10% 40%;
+    --muted-foreground: 0 0% 0%; /* Hitam Pekat untuk teks deskripsi */
     --accent: 46 65% 52%; /* Gold */
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;

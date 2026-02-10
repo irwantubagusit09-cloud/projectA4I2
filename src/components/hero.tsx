@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -25,7 +24,7 @@ export function Hero() {
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-axiforma font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-foreground leading-tight tracking-tighter whitespace-nowrap">
+          <h1 className="font-axiforma font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-primary leading-tight tracking-tighter whitespace-nowrap">
             {t.hero.title1} <span className="italic">{t.hero.title2}</span>
           </h1>
           
