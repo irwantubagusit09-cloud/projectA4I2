@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -68,7 +67,7 @@ export default function ProjectsPage() {
                   </div>
 
                   <div className="pt-4">
-                    <Button variant="ghost" className="p-0 text-primary hover:text-secondary group/btn font-bold gap-2">
+                    <Button variant="ghost" className="p-0 text-primary hover:text-secondary hover:bg-transparent group/btn font-bold gap-2">
                       {t.projects.viewDetails} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                     </Button>
                   </div>
@@ -78,7 +77,7 @@ export default function ProjectsPage() {
           </div>
 
           <div className="mt-20 text-center">
-            <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2">
+            <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-md hover:shadow-lg active:scale-95">
               <Link href="/">
                 <ArrowLeft className="w-5 h-5" />
                 {t.investor.backToHome}

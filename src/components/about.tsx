@@ -207,7 +207,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   )}
                 </div>
                 <div className="pt-6">
-                  <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary group/btn font-bold gap-2">
+                  <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary hover:bg-transparent group/btn font-bold gap-2">
                     <Link href={value.href}>
                       {t.about.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                     </Link>
