@@ -20,7 +20,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.integrity.title,
       desc: t.about.values.integrity.desc,
-      icon: ShieldCheck,
+      icon: Gem,
       href: "/pearl-details",
       imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
       imageHint: "natural pearl"
@@ -28,7 +28,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
-      icon: Gem,
+      icon: Star,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
       imageHint: "luxury jewelry"
@@ -36,7 +36,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.stability.title,
       desc: t.about.values.stability.desc,
-      icon: Star,
+      icon: Target,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
       imageHint: "luxury emerald"
@@ -75,31 +75,11 @@ export function About({ isHomePage = false }: AboutProps) {
     }
   ];
 
-  function ShieldCheck({ className }: { className?: string }) {
-    return (
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        width="24"
-        height="24"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className={className}
-      >
-        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
-        <path d="m9 12 2 2 4-4" />
-      </svg>
-    );
-  }
-
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <h2 className="text-gold font-bold uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
+          <h2 className="text-secondary font-bold uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
           <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary animate-fade-in [animation-delay:200ms]">{t.about.title}</h3>
           <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms]">
             {t.about.description}
@@ -213,7 +193,7 @@ export function About({ isHomePage = false }: AboutProps) {
           {values.map((value, i) => (
             <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-all group animate-fade-in overflow-hidden" style={{ animationDelay: `${700 + (i * 100)}ms` }}>
               {value.imageUrl && (
-                <div className="relative aspect-video overflow-hidden">
+                <Link href={value.href} className="block relative aspect-video overflow-hidden">
                   <Image 
                     src={value.imageUrl}
                     alt={value.title}
@@ -222,14 +202,18 @@ export function About({ isHomePage = false }: AboutProps) {
                     data-ai-hint={value.imageHint}
                   />
                   <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                </div>
+                </Link>
               )}
               <CardContent className="p-8 flex flex-col h-full">
                 <div className="space-y-4 flex-1">
                   {!isHomePage && (
                     <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
                   )}
-                  <h4 className="text-xl font-bold text-primary">{value.title}</h4>
+                  <Link href={value.href} className="block">
+                    <h4 className="text-xl font-bold text-primary hover:text-secondary transition-colors cursor-pointer">
+                      {value.title}
+                    </h4>
+                  </Link>
                   {!isHomePage && (
                     <p className="text-muted-foreground text-sm leading-relaxed">{value.desc}</p>
                   )}
