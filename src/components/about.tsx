@@ -108,20 +108,22 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         </div>
 
-        {/* Video Section 2 (Bottom: 18.01.20) */}
-        <div className="max-w-5xl mx-auto mb-24">
-          <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
-            <video 
-              className="w-full h-full object-cover"
-              controls
-              playsInline
-              poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
-            >
-              <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2018.01.20.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
+        {/* Video Section 2 (Bottom: 18.01.20) - Hidden on Home Page */}
+        {!isHomePage && (
+          <div className="max-w-5xl mx-auto mb-24">
+            <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
+              <video 
+                className="w-full h-full object-cover"
+                controls
+                playsInline
+                poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
+              >
+                <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2018.01.20.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
           </div>
-        </div>
+        )}
 
         {!isHomePage && (
           <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
