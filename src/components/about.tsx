@@ -93,22 +93,26 @@ export function About({ isHomePage = false }: AboutProps) {
           </p>
         </div>
 
-        {/* Video Section 1 (Top: 17.25.21) */}
+        {/* Video Section 1 (Top) */}
         <div className="max-w-5xl mx-auto mb-12">
           <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
             <video 
+              key={isHomePage ? "home-video" : "about-video"}
               className="w-full h-full object-cover"
               controls
               playsInline
               poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.17.03.jpeg"
             >
-              <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+              <source 
+                src={isHomePage ? "/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2019.03.24.mp4" : "/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4"} 
+                type="video/mp4" 
+              />
               Your browser does not support the video tag.
             </video>
           </div>
         </div>
 
-        {/* Video Section 2 (Bottom: 18.01.20) - Hidden on Home Page */}
+        {/* Video Section 2 (Bottom) - Hidden on Home Page */}
         {!isHomePage && (
           <div className="max-w-5xl mx-auto mb-24">
             <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
@@ -169,7 +173,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   <Target className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-bold text-primary mb-2">{t.about.visionTitle}</h4>
+                  <h4 className="text-xl font-bold text-secondary mb-2">{t.about.visionTitle}</h4>
                   <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
                     {t.about.visionText}
                   </p>
