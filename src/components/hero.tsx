@@ -23,7 +23,7 @@ export function Hero() {
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-inter font-thin text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-primary leading-tight tracking-[0.2em] uppercase whitespace-nowrap">
+          <h1 className="font-inter font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-primary leading-tight tracking-[0.2em] uppercase whitespace-nowrap">
             {t.hero.title1} {t.hero.title2}
           </h1>
           
