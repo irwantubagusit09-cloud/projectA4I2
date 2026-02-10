@@ -41,9 +41,9 @@ export default function AboutPage() {
             <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight animate-fade-in [animation-delay:200ms]">
               {t.about.title}
             </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms]">
+            <h2 className="text-xl text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms]">
               {t.about.description}
-            </p>
+            </h2>
           </div>
         </div>
       </section>
@@ -83,7 +83,7 @@ export default function AboutPage() {
                       <item.icon className="w-6 h-6 text-secondary" />
                     </div>
                     <div>
-                      <h3 className="text-xl font-bold mb-2">{item.title}</h3>
+                      <h3 className="text-xl font-bold mb-2 text-secondary">{item.title}</h3>
                       <p className="text-primary-foreground/60 leading-relaxed">{item.desc}</p>
                     </div>
                   </CardContent>
