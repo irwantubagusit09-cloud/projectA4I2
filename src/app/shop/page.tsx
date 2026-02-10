@@ -76,12 +76,12 @@ export default function ShopPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 mt-24">
+          <div className="grid md:grid-cols-2 gap-12 mt-24 max-w-6xl mx-auto">
             {t.shop.items.map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
-                <Card key={i} className="border-none shadow-2xl bg-white rounded-[2.5rem] overflow-hidden group hover:-translate-y-3 transition-all duration-500">
-                  <div className="h-72 bg-muted relative overflow-hidden">
+                <Card key={i} className="border-none shadow-2xl bg-white rounded-[3rem] overflow-hidden group hover:-translate-y-3 transition-all duration-500">
+                  <div className="h-96 bg-muted relative overflow-hidden">
                     {productImage && (
                       <Image 
                         src={productImage.imageUrl} 
@@ -94,23 +94,23 @@ export default function ShopPage() {
                     <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-40 transition-opacity duration-700" />
                     <div className="absolute inset-0 bg-gold-gradient opacity-0 group-hover:opacity-10 transition-opacity duration-700" />
                   </div>
-                  <CardContent className="p-10 space-y-4">
+                  <CardContent className="p-12 space-y-6">
                     <div className="flex justify-between items-center">
-                      <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors">
+                      <h3 className="text-3xl font-bold text-primary group-hover:text-secondary transition-colors">
                         {product.name}
                       </h3>
                     </div>
-                    <p className="text-3xl font-bold text-secondary">{product.price}</p>
-                    <p className="text-foreground leading-relaxed">
+                    <p className="text-4xl font-bold text-secondary">{product.price}</p>
+                    <p className="text-lg text-foreground leading-relaxed">
                       {product.desc}
                     </p>
                   </CardContent>
-                  <CardFooter className="px-10 pb-10 pt-0 flex flex-col space-y-4">
-                    <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-6 h-auto text-lg group">
+                  <CardFooter className="px-12 pb-12 pt-0 flex flex-col space-y-4">
+                    <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl py-8 h-auto text-xl group font-bold">
                       {t.shop.buyNow}
-                      <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                      <ArrowRight className="ml-2 w-6 h-6 group-hover:translate-x-1 transition-transform" />
                     </Button>
-                    <Button variant="ghost" className="w-full text-foreground hover:text-primary">
+                    <Button variant="ghost" className="w-full text-foreground hover:text-primary text-lg">
                       {t.shop.viewDetails}
                     </Button>
                   </CardFooter>
