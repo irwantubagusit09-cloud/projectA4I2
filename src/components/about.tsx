@@ -132,7 +132,7 @@ export function About() {
               </div>
               <div>
                 <h4 className="text-xl font-bold text-primary mb-2">{t.about.visionTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
                   {t.about.visionText}
                 </p>
               </div>

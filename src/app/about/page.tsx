@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -58,7 +57,7 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
               <h2 className="text-3xl md:text-4xl font-bold">{t.about.visionTitle}</h2>
-              <p className="text-primary-foreground/80 text-lg leading-relaxed">
+              <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line">
                 {t.about.visionText}
               </p>
               <div className="grid grid-cols-2 gap-8 pt-8">
