@@ -15,6 +15,72 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 
+interface LanguageSwitcherProps {
+  className?: string;
+  language: Language;
+  setLanguage: (lang: Language) => void;
+  isMobileMenuOpen?: boolean;
+  setIsMobileMenuOpen?: (open: boolean) => void;
+}
+
+const LanguageSwitcher = ({ 
+  className, 
+  language, 
+  setLanguage, 
+  isMobileMenuOpen, 
+  setIsMobileMenuOpen 
+}: LanguageSwitcherProps) => {
+  const languages: { code: Language; name: string }[] = [
+    { code: "EN", name: "English" },
+    { code: "ID", name: "Indonesia" },
+  ];
+
+  return (
+    <DropdownMenu modal={false}>
+      <DropdownMenuTrigger asChild>
+        <Button 
+          variant="ghost" 
+          size="sm" 
+          className={cn(
+            "group flex items-center gap-2 text-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-colors duration-200 bg-white/50 backdrop-blur-sm shadow-sm hover:shadow-md cursor-pointer select-none", 
+            className
+          )}
+        >
+          <Languages className="w-4 h-4 text-secondary shrink-0" />
+          <span className="text-xs font-bold uppercase tracking-widest min-w-[1.5rem] text-center">{language}</span>
+          <ChevronDown className="w-3 h-3 opacity-50 transition-transform duration-300 group-data-[state=open]:rotate-180" />
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent 
+        align="end" 
+        sideOffset={8}
+        className="w-48 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100]"
+      >
+        {languages.map((lang) => (
+          <DropdownMenuItem
+            key={lang.code}
+            onSelect={() => {
+              setLanguage(lang.code);
+              if (setIsMobileMenuOpen) setIsMobileMenuOpen(false);
+            }}
+            className={cn(
+              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none focus:bg-primary/5",
+              language === lang.code 
+                ? "text-secondary bg-primary shadow-inner" 
+                : "text-primary hover:bg-primary/5"
+            )}
+          >
+            <div className="flex items-center justify-between w-full">
+              {lang.name}
+              {language === lang.code && <div className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />}
+            </div>
+          </DropdownMenuItem>
+        ))}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+};
+
 export function Navbar() {
   const [isScrolled, setIsScrolled] = React.useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
@@ -44,11 +110,6 @@ export function Navbar() {
     { name: t.nav.investor, href: "/investor" },
   ];
 
-  const languages: { code: Language; name: string }[] = [
-    { code: "EN", name: "English" },
-    { code: "ID", name: "Indonesia" },
-  ];
-
   const formattedTime = currentTime ? currentTime.toLocaleTimeString(language === 'ID' ? 'id-ID' : 'en-US', {
     hour: '2-digit',
     minute: '2-digit',
@@ -61,51 +122,6 @@ export function Navbar() {
     month: 'short',
     day: 'numeric'
   }) : '';
-
-  const LanguageSwitcher = ({ className }: { className?: string }) => (
-    <DropdownMenu modal={false}>
-      <DropdownMenuTrigger asChild>
-        <Button 
-          variant="ghost" 
-          size="sm" 
-          className={cn(
-            "group flex items-center gap-2 text-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-200 active:scale-95 bg-white/50 backdrop-blur-sm shadow-sm hover:shadow-md cursor-pointer select-none", 
-            className
-          )}
-        >
-          <Languages className="w-4 h-4 text-secondary shrink-0" />
-          <span className="text-xs font-bold uppercase tracking-widest min-w-[1.5rem] text-center">{language}</span>
-          <ChevronDown className="w-3 h-3 opacity-50 transition-transform duration-300 group-data-[state=open]:rotate-180" />
-        </Button>
-      </DropdownMenuTrigger>
-      <DropdownMenuContent 
-        align="end" 
-        sideOffset={8}
-        className="w-48 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100]"
-      >
-        {languages.map((lang) => (
-          <DropdownMenuItem
-            key={lang.code}
-            onSelect={() => {
-              setLanguage(lang.code);
-              if (isMobileMenuOpen) setIsMobileMenuOpen(false);
-            }}
-            className={cn(
-              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none focus:bg-primary/5",
-              language === lang.code 
-                ? "text-secondary bg-primary shadow-inner" 
-                : "text-primary hover:bg-primary/5"
-            )}
-          >
-            <div className="flex items-center justify-between w-full">
-              {lang.name}
-              {language === lang.code && <div className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />}
-            </div>
-          </DropdownMenuItem>
-        ))}
-      </DropdownMenuContent>
-    </DropdownMenu>
-  );
 
   return (
     <nav
@@ -154,7 +170,10 @@ export function Navbar() {
             ))}
           </div>
           <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
-            <LanguageSwitcher />
+            <LanguageSwitcher 
+              language={language} 
+              setLanguage={setLanguage} 
+            />
             <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-10">
               <Link href="/shop">
                 {t.nav.getStarted}
@@ -166,7 +185,11 @@ export function Navbar() {
         {/* Mobile & Tablet Actions */}
         <div className="flex items-center space-x-2 lg:hidden">
           <div className="hidden sm:block">
-            <LanguageSwitcher />
+            <LanguageSwitcher 
+              language={language} 
+              setLanguage={setLanguage} 
+              setIsMobileMenuOpen={setIsMobileMenuOpen}
+            />
           </div>
           <button
             className="text-primary p-2 transition-transform active:scale-90 hover:text-secondary"
@@ -184,17 +207,12 @@ export function Navbar() {
           <div className="sm:hidden pb-2 border-b">
             <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground mb-3 px-4">Select Language</p>
             <div className="flex gap-2 px-4">
-              {languages.map((lang) => (
-                <Button
-                  key={lang.code}
-                  variant={language === lang.code ? "default" : "outline"}
-                  size="sm"
-                  className="rounded-full flex-1 font-bold text-xs"
-                  onClick={() => setLanguage(lang.code)}
-                >
-                  {lang.name}
-                </Button>
-              ))}
+              <LanguageSwitcher 
+                language={language} 
+                setLanguage={setLanguage} 
+                setIsMobileMenuOpen={setIsMobileMenuOpen}
+                className="w-full justify-between"
+              />
             </div>
           </div>
           {navLinks.map((link) => (
