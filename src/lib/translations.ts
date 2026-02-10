@@ -46,6 +46,11 @@ export const translations = {
           title: "Luxury Marketplace 2.0",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
+        },
+        {
+          title: "Digital Certificate",
+          desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network.",
+          category: "Security"
         }
       ]
     },
@@ -314,6 +319,11 @@ export const translations = {
           title: "Marketplace Mewah 2.0",
           desc: "Platform perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui harga yang transparan.",
           category: "Pasar"
+        },
+        {
+          title: "Sertifikat Digital",
+          desc: "Identitas digital yang tidak dapat diubah untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat.",
+          category: "Keamanan"
         }
       ]
     },
@@ -399,7 +409,7 @@ export const translations = {
         {
           date: "05 Des 2023",
           title: "Memperluas ke Pasar Eropa",
-          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris dan Milan."
+          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris and Milan."
         }
       ]
     },
