@@ -10,7 +10,7 @@
     --card-foreground: 0 0% 0%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
-    --primary: 131 35% 25%; /* #285430 Deep Emerald */
+    --primary: 153 47% 12%; /* #0A261D Deep Emerald Green */
     --primary-foreground: 0 0% 98%;
     --secondary: 46 65% 52%; /* #D4AF37 Gold */
     --secondary-foreground: 0 0% 10%;
@@ -20,30 +20,30 @@
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 131 20% 85%;
-    --input: 131 20% 85%;
+    --border: 153 20% 85%;
+    --input: 153 20% 85%;
     --ring: 46 65% 52%;
     --radius: 0.75rem;
   }
   .dark {
-    --background: 131 35% 10%;
+    --background: 153 35% 10%;
     --foreground: 0 0% 98%;
-    --card: 131 35% 12%;
+    --card: 153 35% 12%;
     --card-foreground: 0 0% 98%;
-    --popover: 131 35% 12%;
+    --popover: 153 35% 12%;
     --popover-foreground: 0 0% 98%;
     --primary: 46 65% 52%;
-    --primary-foreground: 131 35% 10%;
-    --secondary: 131 35% 25%;
+    --primary-foreground: 153 35% 10%;
+    --secondary: 153 35% 25%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 131 20% 20%;
-    --muted-foreground: 131 10% 65%;
+    --muted: 153 20% 20%;
+    --muted-foreground: 153 10% 65%;
     --accent: 46 65% 52%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 131 20% 20%;
-    --input: 131 20% 20%;
+    --border: 153 20% 20%;
+    --input: 153 20% 20%;
     --ring: 46 65% 52%;
   }
 }
@@ -54,6 +54,9 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-primary;
   }
 }
 
@@ -73,7 +76,6 @@ html {
   border-color: #D4AF37;
 }
 
-/* Fallback for Axiforma if fonts are provided locally */
 @font-face {
   font-family: 'Axiforma';
   src: local('Axiforma Light'), local('Axiforma-Light');
