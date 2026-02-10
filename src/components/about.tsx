@@ -226,7 +226,9 @@ export function About({ isHomePage = false }: AboutProps) {
               )}
               <CardContent className="p-8 flex flex-col h-full">
                 <div className="space-y-4 flex-1">
-                  <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
+                  {!isHomePage && (
+                    <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
+                  )}
                   <h4 className="text-xl font-bold text-primary">{value.title}</h4>
                   {!isHomePage && (
                     <p className="text-muted-foreground text-sm leading-relaxed">{value.desc}</p>

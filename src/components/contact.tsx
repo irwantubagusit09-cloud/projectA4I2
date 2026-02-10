@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -6,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { Mail, Phone, MapPin, Send, CheckCircle2 } from "lucide-react";
+import { Send, CheckCircle2 } from "lucide-react";
 import { useLanguage } from "@/context/language-context";
 
 export function Contact() {
@@ -42,14 +41,11 @@ export function Contact() {
 
             <div className="space-y-6">
               {[
-                { icon: Mail, title: t.contact.labels.email, content: "concierge@genesispearl.com" },
-                { icon: Phone, title: t.contact.labels.phone, content: "+1 (888) PEARL-DIGITAL" },
-                { icon: MapPin, title: t.contact.labels.visit, content: t.contact.visitContent },
+                { title: t.contact.labels.email, content: "concierge@genesispearl.com" },
+                { title: t.contact.labels.phone, content: "+1 (888) PEARL-DIGITAL" },
+                { title: t.contact.labels.visit, content: t.contact.visitContent },
               ].map((item, i) => (
                 <div key={i} className="flex items-center space-x-4">
-                  <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
-                    <item.icon className="w-6 h-6 text-secondary" />
-                  </div>
                   <div>
                     <p className="text-secondary text-sm font-bold uppercase tracking-tighter">{item.title}</p>
                     <p className="text-white text-lg">{item.content}</p>

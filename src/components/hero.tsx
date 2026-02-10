@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles, Shield, Zap } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
@@ -20,7 +20,6 @@ export function Hero() {
       <div className="container mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
         <div className="space-y-8 animate-fade-in">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
-            <Sparkles className="w-4 h-4 text-secondary" />
             <span>{t.hero.badge}</span>
           </div>
           
@@ -48,12 +47,11 @@ export function Hero() {
 
           <div className="grid grid-cols-3 gap-6 pt-8 border-t border-border">
             {[
-              { icon: Shield, label: t.hero.stats.stability, value: "99.9%" },
-              { icon: Zap, label: t.hero.stats.performance, value: "Ultra" },
-              { icon: Sparkles, label: t.hero.stats.quality, value: "Premium" },
+              { label: t.hero.stats.stability, value: "99.9%" },
+              { label: t.hero.stats.performance, value: "Ultra" },
+              { label: t.hero.stats.quality, value: "Premium" },
             ].map((stat, i) => (
               <div key={i} className="space-y-1">
-                <stat.icon className="w-5 h-5 text-secondary mb-2" />
                 <p className="text-sm text-muted-foreground">{stat.label}</p>
                 <p className="text-xl font-bold text-foreground">{stat.value}</p>
               </div>
