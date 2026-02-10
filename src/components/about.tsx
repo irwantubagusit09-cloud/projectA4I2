@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Users, History, Gem, Star, Target, ArrowRight, Award, FileCheck, Library } from "lucide-react";
+import { Users, History, Gem, Star, Target, ArrowRight, Award, FileCheck, Library, Building2 } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
@@ -90,6 +90,18 @@ export function About() {
 
         <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
           <div className="space-y-8">
+            <div className="flex items-start space-x-4">
+              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                <Building2 className="text-primary w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold text-primary mb-2">{t.about.profileTitle}</h4>
+                <p className="text-muted-foreground leading-relaxed">
+                  {t.about.profileText}
+                </p>
+              </div>
+            </div>
+
             <div className="flex items-start space-x-4">
               <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
                 <History className="text-primary w-6 h-6" />

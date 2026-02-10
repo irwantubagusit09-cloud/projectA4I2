@@ -59,6 +59,8 @@ export const translations = {
       readMore: "Read More",
       title: "Rooted in Luxury, Built for the Future",
       description: "Since our inception, Genesis Digital Pearl has been the silent architect behind the most sophisticated digital ecosystems.",
+      profileTitle: "Company Profile",
+      profileText: "PT. Genesis Digital Pearl is a leading digital architecture firm that bridges the gap between raw natural luxury and refined technology.",
       historyTitle: "Our History",
       historyText: "Founded in 2018, we began with a simple vision: to bring the meticulous attention to detail found in fine pearl harvesting to the world of enterprise software.",
       teamTitle: "The Elite Team",
@@ -201,6 +203,7 @@ export const translations = {
         governance: "Tata Kelola & Etika",
         governanceDesc: "Komitmen kami terhadap bisnis yang etis dan tanggung jawab perusahaan."
       },
+      downloadCta: "IR Deck",
       downloadNotice: "Klik tombol di bawah untuk mendapatkan salinan presentasi IR lengkap kami."
     },
     shop: {
@@ -332,6 +335,8 @@ export const translations = {
       readMore: "Baca Selanjutnya",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       description: "Sejak awal kami berdiri, Genesis Digital Pearl telah menjadi arsitek di balik ekosistem digital yang paling canggih.",
+      profileTitle: "Profil Perusahaan",
+      profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kemewahan alam dengan teknologi tinggi.",
       historyTitle: "Sejarah Kami",
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
       teamTitle: "Tim Elit",
@@ -384,7 +389,7 @@ export const translations = {
       characteristicsList: [
         { title: "Pembentukan (Tanpa Campur Tangan Manusia)", desc: "Terbentuk secara alami ketika puing-puing asing masuk ke jaringan lunak moluska. Makhluk tersebut mempertahankan diri dengan melapisi benda tersebut dengan nacre (mutiara)." },
         { title: "Kelangkaan", desc: "Mutiara sangat langka; diperkirakan kurang dari 1 dari 10.000 tiram liar menghasilkan mutiara berkualitas permata." },
-        { title: "Komposisi", desc: "Karena tidak memiliki inti manik-manik buatan manusia, pada dasarnya mutiara ini sepenuhnya padat." },
+        { title: "Komposisi", desc: "Karena tidak memiliki inti manik-emani buatan manusia, pada dasarnya mutiara ini sepenuhnya padat." },
         { title: "Penampilan", desc: "Bentuknya seringkali tidak beraturan (barok), meskipun ada juga yang berbentuk bulat sempurna." },
         { title: "Jenis", desc: "Mereka dapat hidup di air asin maupun air tawar, dan memiliki berbagai warna mulai dari putih dan merah muda hingga hitam." }
       ]
@@ -474,6 +479,7 @@ export const translations = {
         governance: "Tata Kelola & Etika",
         governanceDesc: "Komitmen kami terhadap bisnis yang etis dan tanggung jawab perusahaan."
       },
+      downloadCta: "IR Deck",
       downloadNotice: "Klik tombol di bawah untuk mendapatkan salinan presentasi IR lengkap kami."
     },
     shop: {
