@@ -67,6 +67,7 @@ export const translations = {
         },
         excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
         stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
+        whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." }
       },
       features: {
         security: {
@@ -331,6 +332,7 @@ export const translations = {
         },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
+        whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." }
       },
       features: {
         security: {
@@ -375,7 +377,7 @@ export const translations = {
       badge: "Berita Korporat",
       title: "Pembaruan Strategis Terbaru",
       description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, dan pengembangan ekosistem mewah kami.",
-      backToHome: "Kembali ke Beranda",
+      backToHome: "Beranda",
       readMore: "Baca Selengkapnya",
       items: [
         {

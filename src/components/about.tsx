@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -31,6 +30,12 @@ export function About() {
       desc: t.about.values.stability.desc,
       icon: Star,
       href: "/news"
+    },
+    {
+      title: t.about.values.whoWeAre.title,
+      desc: t.about.values.whoWeAre.desc,
+      icon: Users,
+      href: "/pearl-details"
     }
   ];
 
@@ -118,14 +123,14 @@ export function About() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {values.map((value, i) => (
             <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-shadow group">
               <CardContent className="p-8 flex flex-col h-full">
                 <div className="space-y-4 flex-1">
                   <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
                   <h4 className="text-xl font-bold text-primary">{value.title}</h4>
-                  <p className="text-muted-foreground">{value.desc}</p>
+                  <p className="text-muted-foreground text-sm leading-relaxed">{value.desc}</p>
                 </div>
                 <div className="pt-6">
                   <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary group/btn font-bold gap-2">
