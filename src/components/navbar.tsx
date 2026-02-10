@@ -6,7 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Languages, ChevronDown } from "lucide-react";
+import { Menu, X, Languages, ChevronDown, Clock } from "lucide-react";
 import { useLanguage, type Language } from "@/context/language-context";
 import {
   DropdownMenu,
@@ -18,6 +18,7 @@ import {
 export function Navbar() {
   const [isScrolled, setIsScrolled] = React.useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
+  const [currentTime, setCurrentTime] = React.useState<Date | null>(null);
   const { language, setLanguage, t } = useLanguage();
 
   React.useEffect(() => {
@@ -25,7 +26,15 @@ export function Navbar() {
       setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    
+    // Time update effect
+    setCurrentTime(new Date());
+    const timer = setInterval(() => setCurrentTime(new Date()), 1000);
+    
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      clearInterval(timer);
+    };
   }, []);
 
   const navLinks = [
@@ -39,6 +48,18 @@ export function Navbar() {
     { code: "EN", name: "English" },
     { code: "ID", name: "Indonesia" },
   ];
+
+  const formattedTime = currentTime ? currentTime.toLocaleTimeString(language === 'ID' ? 'id-ID' : 'en-US', {
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: true
+  }) : '';
+
+  const formattedDate = currentTime ? currentTime.toLocaleDateString(language === 'ID' ? 'id-ID' : 'en-US', {
+    weekday: 'short',
+    month: 'short',
+    day: 'numeric'
+  }) : '';
 
   const LanguageSwitcher = ({ className }: { className?: string }) => (
     <DropdownMenu>
@@ -90,6 +111,16 @@ export function Navbar() {
 
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center space-x-6 text-primary">
+          {/* Elegant Time/Date Display */}
+          <div className="hidden lg:flex items-center space-x-3 text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground/60 border-r border-primary/10 pr-6 mr-2">
+            <Clock className="w-3 h-3 text-secondary" />
+            <div className="flex items-center space-x-2">
+              <span className="text-primary/80">{formattedDate}</span>
+              <span className="opacity-30">|</span>
+              <span className="text-secondary">{formattedTime}</span>
+            </div>
+          </div>
+
           <div className="flex items-center space-x-8 mr-4">
             {navLinks.map((link) => (
               <Link
