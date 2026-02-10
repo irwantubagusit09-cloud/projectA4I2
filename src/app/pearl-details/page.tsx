@@ -1,11 +1,10 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Gem, Sparkles, ShieldCheck } from "lucide-react";
+import { ArrowLeft, Gem, Sparkles, ShieldCheck, Users } from "lucide-react";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
@@ -60,39 +59,42 @@ export default function PearlDetailsPage() {
                   </p>
                   
                   <div className="grid md:grid-cols-2 gap-12 mt-16">
-                    {t.pearlDetails.sections.map((section: any, i: number) => (
-                      <div key={i} className="space-y-4 p-8 bg-primary/5 rounded-3xl border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
-                        <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
-                          {i === 0 ? <Sparkles className="w-6 h-6 text-secondary" /> : <ShieldCheck className="w-6 h-6 text-secondary" />}
+                    {t.pearlDetails.sections.map((section: any, i: number) => {
+                      const Icon = i === 0 ? Users : i === 1 ? Sparkles : ShieldCheck;
+                      return (
+                        <div key={i} className="space-y-4 p-8 bg-primary/5 rounded-3xl border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
+                          <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
+                            <Icon className="w-6 h-6 text-secondary" />
+                          </div>
+                          <h3 className="text-2xl font-bold text-primary">{section.title}</h3>
+                          <div className="space-y-4">
+                            <p className="leading-relaxed">
+                              {section.content}
+                            </p>
+                            {i === 1 && (
+                              <div className="mt-6 space-y-6">
+                                <p className="font-bold text-primary border-b border-primary/10 pb-2">
+                                  {t.pearlDetails.karakteristikHeader}
+                                </p>
+                                <ul className="space-y-4">
+                                  {t.pearlDetails.characteristicsList.map((char: any, j: number) => (
+                                    <li key={j} className="flex items-start gap-4 group/item">
+                                      <div className="mt-1.5 w-5 h-5 rounded-full bg-secondary/20 flex items-center justify-center shrink-0 group-hover/item:bg-secondary/40 transition-colors">
+                                        <div className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
+                                      </div>
+                                      <div>
+                                        <span className="font-bold text-primary block mb-1">{char.title}</span>
+                                        <span className="text-sm text-muted-foreground leading-relaxed">{char.desc}</span>
+                                      </div>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </div>
+                            )}
+                          </div>
                         </div>
-                        <h3 className="text-2xl font-bold text-primary">{section.title}</h3>
-                        <div className="space-y-4">
-                          <p className="leading-relaxed">
-                            {section.content}
-                          </p>
-                          {i === 0 && (
-                            <div className="mt-6 space-y-6">
-                              <p className="font-bold text-primary border-b border-primary/10 pb-2">
-                                {t.pearlDetails.karakteristikHeader}
-                              </p>
-                              <ul className="space-y-4">
-                                {t.pearlDetails.characteristicsList.map((char: any, j: number) => (
-                                  <li key={j} className="flex items-start gap-4 group/item">
-                                    <div className="mt-1.5 w-5 h-5 rounded-full bg-secondary/20 flex items-center justify-center shrink-0 group-hover/item:bg-secondary/40 transition-colors">
-                                      <div className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
-                                    </div>
-                                    <div>
-                                      <span className="font-bold text-primary block mb-1">{char.title}</span>
-                                      <span className="text-sm text-muted-foreground leading-relaxed">{char.desc}</span>
-                                    </div>
-                                  </li>
-                                ))}
-                              </ul>
-                            </div>
-                          )}
-                        </div>
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
 

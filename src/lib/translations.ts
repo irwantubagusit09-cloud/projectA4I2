@@ -87,6 +87,10 @@ export const translations = {
       intro: "South Sea pearls are renowned for their exceptional size, thick nacre, and satiny luster. They are the 'Queen of Pearls,' harvested from the Pinctada maxima oyster.",
       sections: [
         {
+          title: "Who We Are",
+          content: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology, ensuring the legacy of the South Sea continues in the digital age."
+        },
+        {
           title: "What Is a Pearl",
           content: "Here is a deeper explanation of what defines a natural pearl:"
         },
@@ -346,6 +350,10 @@ export const translations = {
       karakteristikHeader: "Karakteristik Utama Mutiara Alami",
       intro: "Mutiara Laut Selatan terkenal karena ukurannya yang luar biasa, nacre yang tebal, dan kilau seperti satin. Mereka adalah 'Ratu Mutiara', dipanen dari tiram Pinctada maxima.",
       sections: [
+        {
+          title: "Siapa Kami",
+          content: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni, memastikan warisan Laut Selatan terus berlanjut di era digital."
+        },
         {
           title: "Apa Itu Mutiara",
           content: "Berikut penjelasan lebih mendalam tentang apa yang mendefinisikan mutiara alami:"
