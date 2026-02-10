@@ -113,7 +113,7 @@ export function About({ isHomePage = false }: AboutProps) {
 
         {/* Video Section 2 (Bottom) - Hidden on Home Page */}
         {!isHomePage && (
-          <div className="max-w-5xl mx-auto mb-24 animate-scale-in [animation-delay:300ms]">
+          <div className="max-w-5xl mx-auto mb-24 animate-scale-in">
             <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
               <video 
                 className="w-full h-full object-cover"
@@ -180,7 +180,7 @@ export function About({ isHomePage = false }: AboutProps) {
               </div>
             </div>
 
-            <div className="relative animate-scale-in [animation-delay:600ms]">
+            <div className="relative animate-scale-in">
               <div className="absolute -top-6 -right-6 w-3/4 h-3/4 border-2 border-secondary/30 rounded-2xl z-0" />
               <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl z-10 border-4 border-white group">
                 <Image
