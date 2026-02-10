@@ -2,6 +2,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Users, History, Gem, Star, Target, ArrowRight } from "lucide-react";
@@ -124,8 +125,10 @@ export function About() {
                   <p className="text-muted-foreground">{value.desc}</p>
                 </div>
                 <div className="pt-6">
-                  <Button variant="ghost" className="p-0 h-auto text-primary hover:text-secondary group/btn font-bold gap-2">
-                    {t.about.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                  <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary group/btn font-bold gap-2">
+                    <Link href="/news">
+                      {t.about.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                    </Link>
                   </Button>
                 </div>
               </CardContent>
