@@ -49,7 +49,7 @@ export const translations = {
         },
         {
           title: "Digital Certificate",
-          desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network.",
+          desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network. Every pearl we certify is inspected, recorded, and presented with full responsibility to the buyer, to history, and to future generations.",
           category: "Security"
         }
       ]
@@ -322,7 +322,7 @@ export const translations = {
         },
         {
           title: "Sertifikat Digital",
-          desc: "Identitas digital yang tidak dapat diubah untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat.",
+          desc: "Identitas digital yang tidak dapat diubah untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, dan disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, dan kepada generasi mendatang.",
           category: "Keamanan"
         }
       ]
