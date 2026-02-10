@@ -67,7 +67,8 @@ export const translations = {
         },
         excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
         stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
-        whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." }
+        whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
+        ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." }
       },
       features: {
         security: {
@@ -332,7 +333,8 @@ export const translations = {
         },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
-        whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." }
+        whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
+        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." }
       },
       features: {
         security: {

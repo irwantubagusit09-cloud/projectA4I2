@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Users, History, Gem, Star, Target, ArrowRight } from "lucide-react";
+import { Users, History, Gem, Star, Target, ArrowRight, Award } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
@@ -36,6 +36,12 @@ export function About() {
       desc: t.about.values.whoWeAre.desc,
       icon: Users,
       href: "/pearl-details"
+    },
+    {
+      title: t.about.values.ourAuthority.title,
+      desc: t.about.values.ourAuthority.desc,
+      icon: Award,
+      href: "/governance"
     }
   ];
 
@@ -123,7 +129,7 @@ export function About() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
           {values.map((value, i) => (
             <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-shadow group">
               <CardContent className="p-8 flex flex-col h-full">
