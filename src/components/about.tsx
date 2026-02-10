@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -181,7 +182,9 @@ export function About({ isHomePage = false }: AboutProps) {
                 <div className="space-y-4 flex-1">
                   <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
                   <h4 className="text-xl font-bold text-primary">{value.title}</h4>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{value.desc}</p>
+                  {!isHomePage && (
+                    <p className="text-muted-foreground text-sm leading-relaxed">{value.desc}</p>
+                  )}
                 </div>
                 <div className="pt-6">
                   <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary group/btn font-bold gap-2">
