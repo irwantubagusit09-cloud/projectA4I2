@@ -19,6 +19,7 @@ export default function PearlDetailsPage() {
   }, []);
 
   const formationImage = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
+  const digitalPearlImage = PlaceHolderImages.find(img => img.id === "digital-pearl")!;
 
   if (!mounted) return null;
 
@@ -94,6 +95,7 @@ export default function PearlDetailsPage() {
                   </div>
                 </div>
 
+                {/* Primary Large Image */}
                 <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-inner bg-muted mt-12 group">
                   <Image 
                     src={formationImage.imageUrl} 
@@ -103,6 +105,21 @@ export default function PearlDetailsPage() {
                     data-ai-hint={formationImage.imageHint}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
+                </div>
+
+                {/* Secondary Image Column (Below and Right) */}
+                <div className="grid md:grid-cols-2 gap-8 mt-8">
+                  <div className="hidden md:block" /> {/* Spacer for left side */}
+                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in">
+                    <Image 
+                      src={digitalPearlImage.imageUrl} 
+                      alt={digitalPearlImage.description} 
+                      fill 
+                      className="object-cover transition-transform duration-700 group-hover:scale-110"
+                      data-ai-hint={digitalPearlImage.imageHint}
+                    />
+                    <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity" />
+                  </div>
                 </div>
               </div>
             </div>
