@@ -177,6 +177,18 @@ export const translations = {
         { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
       ]
     },
+    financials: {
+      badge: "Financial Performance",
+      title: "Solid Foundation for Exponential Growth",
+      description: "Our financial architecture is designed for stability and high-yield returns, mirroring the perfection of our natural assets.",
+      metrics: {
+        revenue: "Revenue Growth",
+        ebitda: "EBITDA Margin",
+        assets: "Assets Under Management",
+        efficiency: "Operational Efficiency"
+      },
+      backToIRDeck: "Back to IR Deck"
+    },
     investor: {
       badge: "Investment Opportunities",
       title: "Shape the Future of Luxury Digital Assets",
@@ -328,7 +340,7 @@ export const translations = {
         {
           title: "Pearl Sustainable Farm AI",
           desc: "Sensor canggih dan model AI yang memantau kesehatan laut serta mengoptimalkan kondisi budidaya dengan dampak lingkungan nol.",
-          category: "Keberlanjutan"
+          category: "Teknologi"
         },
         {
           title: "Marketplace Mewah 2.0",
@@ -464,6 +476,18 @@ export const translations = {
         { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
         { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
       ]
+    },
+    financials: {
+      badge: "Kinerja Keuangan",
+      title: "Fondasi Kokoh untuk Pertumbuhan Eksponensial",
+      description: "Arsitektur keuangan kami dirancang untuk stabilitas dan imbal hasil tinggi, mencerminkan kesempurnaan aset alami kami.",
+      metrics: {
+        revenue: "Pertumbuhan Pendapatan",
+        ebitda: "Margin EBITDA",
+        assets: "Aset dalam Kelolaan",
+        efficiency: "Efisiensi Operasional"
+      },
+      backToIRDeck: "Kembali ke IR Deck"
     },
     investor: {
       badge: "Peluang Investasi",

@@ -54,7 +54,7 @@ export default function IRDeckPage() {
 
                 <div className="grid md:grid-cols-3 gap-12 pt-12 border-t border-border">
                   {[
-                    { title: t.irDeck.sections.financials, desc: t.irDeck.sections.financialsDesc },
+                    { title: t.irDeck.sections.financials, desc: t.irDeck.sections.financialsDesc, href: "/investor/financials" },
                     { title: t.irDeck.sections.roadmap, desc: t.irDeck.sections.roadmapDesc, href: "/investor/roadmap" },
                     { title: t.irDeck.sections.governance, desc: t.irDeck.sections.governanceDesc, href: "/governance" }
                   ].map((item, i) => {
