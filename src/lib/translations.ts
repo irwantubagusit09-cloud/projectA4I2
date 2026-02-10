@@ -166,6 +166,17 @@ export const translations = {
         }
       ]
     },
+    roadmap: {
+      badge: "Strategic Roadmap",
+      title: "Navigating the Future",
+      description: "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust.",
+      items: [
+        { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
+        { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
+        { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
+        { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
+      ]
+    },
     investor: {
       badge: "Investment Opportunities",
       title: "Shape the Future of Luxury Digital Assets",
@@ -441,6 +452,17 @@ export const translations = {
           title: "Standar Kualitas", 
           desc: "Kami komitmen terhadap keunggulan diukur melalui audit berkala dan sertifikasi industri tingkat atas." 
         }
+      ]
+    },
+    roadmap: {
+      badge: "Peta Jalan Strategis",
+      title: "Mengarungi Masa Depan",
+      description: "Perjalanan kami dari warisan Indonesia menuju ekosistem digital global yang mewah dan terpercaya.",
+      items: [
+        { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
+        { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT dan pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
+        { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
+        { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
       ]
     },
     investor: {
