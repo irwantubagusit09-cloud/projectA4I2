@@ -8,6 +8,7 @@ import { ArrowLeft, Gem, Sparkles, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function PearlDetailsPage() {
   const { t } = useLanguage();
@@ -16,6 +17,8 @@ export default function PearlDetailsPage() {
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  const formationImage = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
 
   if (!mounted) return null;
 
@@ -91,15 +94,15 @@ export default function PearlDetailsPage() {
                   </div>
                 </div>
 
-                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-inner bg-muted mt-12">
+                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-inner bg-muted mt-12 group">
                   <Image 
-                    src="https://picsum.photos/seed/pearls/1200/500" 
-                    alt="Lustrous Pearls" 
+                    src={formationImage.imageUrl} 
+                    alt={formationImage.description} 
                     fill 
-                    className="object-cover"
-                    data-ai-hint="luxury pearls"
+                    className="object-cover transition-transform duration-1000 group-hover:scale-105"
+                    data-ai-hint={formationImage.imageHint}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
                 </div>
               </div>
             </div>

@@ -23,6 +23,12 @@
       "description": "A symbolic digital pearl representing technological excellence",
       "imageUrl": "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?q=80&w=1080",
       "imageHint": "digital pearl"
+    },
+    {
+      "id": "pearl-formation-detail",
+      "description": "Natural South Sea pearl formation detail",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.17.03.jpeg",
+      "imageHint": "natural pearl"
     }
   ]
 }
