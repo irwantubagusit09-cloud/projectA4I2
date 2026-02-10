@@ -89,7 +89,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center space-x-6">
+        <div className="hidden md:flex items-center space-x-6 text-primary">
           <div className="flex items-center space-x-8 mr-4">
             {navLinks.map((link) => (
               <Link
@@ -103,7 +103,7 @@ export function Navbar() {
           </div>
           <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
             <LanguageSwitcher />
-            <Button asChild className="bg-black hover:bg-black/90 text-white rounded-full px-8 border border-secondary/20 transition-all">
+            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 border border-secondary/20 transition-all">
               <Link href="/shop">
                 {t.nav.getStarted}
               </Link>
@@ -131,12 +131,12 @@ export function Navbar() {
               key={link.name}
               href={link.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-lg font-medium py-2 hover:text-secondary transition-colors"
+              className="text-lg font-medium py-2 hover:text-secondary transition-colors text-primary"
             >
               {link.name}
             </Link>
           ))}
-          <Button asChild className="w-full bg-black hover:bg-black/90 text-white rounded-full py-6 h-auto text-lg">
+          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 h-auto text-lg">
             <Link href="/shop" onClick={() => setIsMobileMenuOpen(false)}>
               {t.nav.getStarted}
             </Link>
