@@ -81,7 +81,7 @@ export function Hero() {
           {/* Floating Element */}
           <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:5s] max-w-md">
             <p className="text-primary font-bold text-sm uppercase tracking-tighter mb-1">{t.hero.missionLabel}</p>
-            <p className="text-muted-foreground text-[10px] leading-relaxed italic">"{t.hero.missionText}"</p>
+            <p className="text-muted-foreground text-[10px] leading-relaxed italic whitespace-pre-line">{t.hero.missionText}</p>
           </div>
         </div>
       </div>

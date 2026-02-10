@@ -24,7 +24,7 @@ export const translations = {
         quality: "Quality",
       },
       missionLabel: "Core value",
-      missionText: "To be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.",
+      missionText: "• Our commitment: products are safe from producer to consumer with authentic traceability technology.\n• The only pearl industry transforming using NFT digital certificates.\n• Managing asset value to be more transparent and valuable in the future.",
     },
     projects: {
       badge: "Our Portfolio",
@@ -221,7 +221,7 @@ export const translations = {
         {
           name: "Sertifikat NFT Provenans",
           price: "$2,800",
-          desc: "Otentikasi berbasis blockchain untuk hasil mutiara Laut Selatan yang langka."
+          desc: "Otentikasi berbasis blockchain for rare South Sea pearl yields."
         },
         {
           name: "Dompet Aman Obsidian Node",
@@ -262,16 +262,16 @@ export const translations = {
         successTitle: "Pesan Berhasil Terkirim!",
         successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
         another: "Pesan Lain",
-        terms: "Dengan mengirimkan formulir ini, Anda menyetujui kebijakan privasi dan ketentuan data kami.",
+        terms: "By submitting this form, you agree to our privacy policy and data terms.",
       }
     },
     footer: {
-      rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi dan keanggunan.",
+      rights: "All rights reserved. Crafted with precision and elegance.",
       links: {
-        home: "Beranda",
-        about: "Tentang Kami",
+        home: "Home",
+        about: "About Us",
         contact: "ROAD MAP",
-        privacy: "Privasi",
+        privacy: "Privacy",
       }
     }
   },
@@ -300,7 +300,7 @@ export const translations = {
         quality: "Kualitas",
       },
       missionLabel: "Core value",
-      missionText: "Menjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.",
+      missionText: "• Komitmen kami produk aman dari produsen sampai kepada konsumen dengan teknologi autentic traceability.\n• Satu satunya industri mutiara yang bertansformasi menggunakan sertifikat digital NFT.\n• Mengelola nilai aset menjadi lebih transparan dan bernilai di masa depan.",
     },
     projects: {
       badge: "Portofolio Kami",
@@ -397,7 +397,7 @@ export const translations = {
     news: {
       badge: "Berita Korporat",
       title: "Pembaruan Strategis Terbaru",
-      description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, dan pengembangan ekosistem mewah kami.",
+      description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, and pengembangan ekosistem mewah kami.",
       backToHome: "Beranda",
       readMore: "Baca Selengkapnya",
       items: [
