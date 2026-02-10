@@ -33,13 +33,13 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group w-full sm:w-auto">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-lg shadow-primary/20">
               <Link href="/about">
                 {t.hero.ctaPrimary}
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-foreground text-foreground hover:bg-foreground/5 rounded-full px-8 py-6 h-auto text-lg w-full sm:w-auto">
+            <Button asChild size="lg" variant="outline" className="border-foreground text-foreground hover:bg-foreground hover:text-white rounded-full px-8 py-6 h-auto text-lg w-full sm:w-auto transition-all duration-300 active:scale-95">
               <Link href="/projects">
                 {t.hero.ctaSecondary}
               </Link>
@@ -61,25 +61,25 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative group animate-fade-in [animation-delay:200ms]">
+        <div className="relative group animate-scale-in [animation-delay:200ms]">
           {/* Luxury Frame Decoration */}
-          <div className="absolute -inset-4 bg-secondary/20 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
+          <div className="absolute -inset-4 bg-secondary/10 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
           <div className="relative aspect-[4/5] md:aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-muted min-h-[400px]">
             <Image
               src={heroImageData.imageUrl}
               alt={heroImageData.description}
               fill
               unoptimized
-              className="object-cover object-center scale-105 group-hover:scale-100 transition-transform duration-700"
+              className="object-cover object-center scale-105 group-hover:scale-110 transition-transform duration-1000"
               priority
               data-ai-hint={heroImageData.imageHint}
             />
             {/* Reduced overlay opacity to make image clearer */}
-            <div className="absolute inset-0 bg-black/0 pointer-events-none" />
+            <div className="absolute inset-0 bg-black/5 pointer-events-none group-hover:bg-black/0 transition-colors duration-500" />
           </div>
           
           {/* Floating Element */}
-          <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:5s] max-w-md">
+          <div className="absolute -bottom-6 -left-6 bg-white/95 backdrop-blur-md p-6 rounded-xl shadow-2xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:5s] max-w-md z-20">
             <p className="text-primary font-bold text-sm uppercase tracking-tighter mb-1">{t.hero.missionLabel}</p>
             <p className="text-muted-foreground text-[10px] leading-relaxed italic whitespace-pre-line">{t.hero.missionText}</p>
           </div>
