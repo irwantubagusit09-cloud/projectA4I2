@@ -65,23 +65,38 @@ export function Navbar() {
   const LanguageSwitcher = ({ className }: { className?: string }) => (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="sm" className={cn("gap-2 text-primary hover:text-secondary h-9 px-3 rounded-full border border-primary/10", className)}>
-          <Languages className="w-4 h-4" />
+        <Button 
+          variant="ghost" 
+          size="sm" 
+          className={cn(
+            "gap-2 text-primary hover:text-secondary h-9 px-3 rounded-full border border-primary/10 transition-all duration-200 active:scale-95 bg-white/50 backdrop-blur-sm shadow-sm hover:shadow-md", 
+            className
+          )}
+        >
+          <Languages className="w-4 h-4 text-secondary" />
           <span className="text-xs font-bold uppercase tracking-widest">{language}</span>
-          <ChevronDown className="w-3 h-3 opacity-50" />
+          <ChevronDown className="w-3 h-3 opacity-50 group-data-[state=open]:rotate-180 transition-transform" />
         </Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="w-40 rounded-xl">
+      <DropdownMenuContent align="end" className="w-48 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 animate-in fade-in zoom-in-95 duration-200">
         {languages.map((lang) => (
           <DropdownMenuItem
             key={lang.code}
-            onClick={() => setLanguage(lang.code)}
+            onClick={() => {
+              setLanguage(lang.code);
+              if (isMobileMenuOpen) setIsMobileMenuOpen(false);
+            }}
             className={cn(
-              "cursor-pointer font-medium text-sm",
-              language === lang.code ? "text-secondary bg-primary/5" : "text-primary"
+              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all",
+              language === lang.code 
+                ? "text-secondary bg-primary shadow-inner" 
+                : "text-primary hover:bg-primary/5"
             )}
           >
-            {lang.name}
+            <div className="flex items-center justify-between w-full">
+              {lang.name}
+              {language === lang.code && <div className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />}
+            </div>
           </DropdownMenuItem>
         ))}
       </DropdownMenuContent>
@@ -110,7 +125,7 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Elegant Responsive Time/Date Display with Emerald Background */}
+        {/* Elegant Responsive Time/Date Display */}
         <div className="flex items-center space-x-2 md:space-x-3 text-[8px] md:text-[10px] font-bold uppercase tracking-wider md:tracking-[0.2em] text-primary-foreground bg-primary px-3 py-1.5 rounded-full border border-secondary/30 shadow-lg mx-2 overflow-hidden animate-in fade-in zoom-in duration-500">
           <Clock className="w-2.5 h-2.5 md:w-3 md:h-3 text-secondary shrink-0" />
           <div className="flex items-center space-x-1 md:space-x-2 whitespace-nowrap">
@@ -127,15 +142,16 @@ export function Navbar() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-sm font-medium hover:text-secondary transition-colors uppercase tracking-widest"
+                className="text-sm font-bold hover:text-secondary transition-colors uppercase tracking-widest relative group"
               >
                 {link.name}
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all group-hover:w-full" />
               </Link>
             ))}
           </div>
           <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
             <LanguageSwitcher />
-            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 border border-secondary/20 transition-all">
+            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95">
               <Link href="/shop">
                 {t.nav.getStarted}
               </Link>
@@ -147,7 +163,7 @@ export function Navbar() {
         <div className="flex items-center space-x-2 md:hidden">
           <LanguageSwitcher />
           <button
-            className="text-primary p-2"
+            className="text-primary p-2 transition-transform active:scale-90"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -157,18 +173,18 @@ export function Navbar() {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 md:hidden p-6 flex flex-col space-y-4 shadow-xl">
+        <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 md:hidden p-6 flex flex-col space-y-4 shadow-xl rounded-b-3xl">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-lg font-medium py-2 hover:text-secondary transition-colors text-primary"
+              className="text-lg font-bold py-3 px-4 rounded-2xl hover:bg-primary/5 hover:text-secondary transition-all text-primary uppercase tracking-widest"
             >
               {link.name}
             </Link>
           ))}
-          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 h-auto text-lg">
+          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl py-6 h-auto text-lg font-bold shadow-lg">
             <Link href="/shop" onClick={() => setIsMobileMenuOpen(false)}>
               {t.nav.getStarted}
             </Link>
