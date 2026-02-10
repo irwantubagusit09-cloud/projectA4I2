@@ -56,7 +56,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
-              <h2 className="text-3xl md:text-4xl font-bold">{t.about.visionTitle}</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-secondary">{t.about.visionTitle}</h2>
               <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line">
                 {t.about.visionText}
               </p>
