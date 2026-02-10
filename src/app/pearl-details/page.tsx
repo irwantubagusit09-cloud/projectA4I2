@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -42,25 +43,25 @@ export default function PearlDetailsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-20 h-20 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto">
+                  <div className="w-20 h-20 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto animate-fade-in">
                     <Gem className="w-10 h-10 text-secondary" />
                   </div>
-                  <h1 className="text-4xl md:text-5xl font-bold text-primary leading-tight">
+                  <h1 className="text-4xl md:text-5xl font-bold text-primary leading-tight animate-fade-in [animation-delay:200ms]">
                     {t.pearlDetails.title}
                   </h1>
-                  <p className="text-xl text-secondary font-medium tracking-wide uppercase">
+                  <p className="text-xl text-secondary font-medium tracking-wide uppercase animate-fade-in [animation-delay:400ms]">
                     {t.pearlDetails.subtitle}
                   </p>
                 </div>
 
                 <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
-                  <p className="text-center text-xl italic mb-12">
+                  <p className="text-center text-xl italic mb-12 animate-fade-in [animation-delay:600ms]">
                     {t.pearlDetails.intro}
                   </p>
                   
                   <div className="grid md:grid-cols-2 gap-12 mt-16">
                     {t.pearlDetails.sections.map((section: any, i: number) => (
-                      <div key={i} className="space-y-4 p-8 bg-primary/5 rounded-3xl border border-primary/10 hover:border-secondary/30 transition-colors">
+                      <div key={i} className="space-y-4 p-8 bg-primary/5 rounded-3xl border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
                         <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
                           {i === 0 ? <Sparkles className="w-6 h-6 text-secondary" /> : <ShieldCheck className="w-6 h-6 text-secondary" />}
                         </div>
@@ -96,7 +97,7 @@ export default function PearlDetailsPage() {
                 </div>
 
                 {/* Primary Large Image */}
-                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-inner bg-muted mt-12 group">
+                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-inner bg-muted mt-12 group animate-fade-in [animation-delay:1000ms]">
                   <Image 
                     src={formationImage.imageUrl} 
                     alt={formationImage.description} 
@@ -110,7 +111,7 @@ export default function PearlDetailsPage() {
                 {/* Secondary Image Column (Below and Right) */}
                 <div className="grid md:grid-cols-2 gap-8 mt-8">
                   <div className="hidden md:block" /> {/* Spacer for left side */}
-                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in">
+                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in [animation-delay:1200ms]">
                     <Image 
                       src={digitalPearlImage.imageUrl} 
                       alt={digitalPearlImage.description} 
@@ -118,7 +119,9 @@ export default function PearlDetailsPage() {
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                       data-ai-hint={digitalPearlImage.imageHint}
                     />
-                    <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity" />
+                    <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                    {/* Inner Gold Border Overlay on Hover */}
+                    <div className="absolute inset-4 border border-secondary/0 group-hover:border-secondary/30 transition-all duration-700 pointer-events-none rounded-[1.5rem]" />
                   </div>
                 </div>
               </div>
