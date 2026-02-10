@@ -21,43 +21,57 @@ export function About({ isHomePage = false }: AboutProps) {
       title: t.about.values.integrity.title,
       desc: t.about.values.integrity.desc,
       icon: ShieldCheck,
-      href: "/pearl-details"
+      href: "/pearl-details",
+      imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
+      imageHint: "natural pearl"
     },
     {
       title: t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
       icon: Gem,
-      href: "/news"
+      href: "/news",
+      imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
+      imageHint: "luxury jewelry"
     },
     {
       title: t.about.values.stability.title,
       desc: t.about.values.stability.desc,
       icon: Star,
-      href: "/news"
+      href: "/news",
+      imageUrl: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
+      imageHint: "luxury emerald"
     },
     {
       title: t.about.values.whoWeAre.title,
       desc: t.about.values.whoWeAre.desc,
       icon: Users,
-      href: "/pearl-details"
+      href: "/pearl-details",
+      imageUrl: PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
+      imageHint: "luxury pearl"
     },
     {
       title: t.about.values.ourAuthority.title,
       desc: t.about.values.ourAuthority.desc,
       icon: Award,
-      href: "/governance"
+      href: "/governance",
+      imageUrl: officeImage.imageUrl,
+      imageHint: "luxury office"
     },
     {
       title: t.about.values.digitalCertificate.title,
       desc: t.about.values.digitalCertificate.desc,
       icon: FileCheck,
-      href: "/projects"
+      href: "/projects",
+      imageUrl: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
+      imageHint: "digital certificate"
     },
     {
       title: t.about.values.museumHeritage.title,
       desc: t.about.values.museumHeritage.desc,
       icon: Library,
-      href: "/pearl-details"
+      href: "/pearl-details",
+      imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
+      imageHint: "natural pearl"
     }
   ];
 
@@ -197,7 +211,19 @@ export function About({ isHomePage = false }: AboutProps) {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {values.map((value, i) => (
-            <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-all group animate-fade-in" style={{ animationDelay: `${700 + (i * 100)}ms` }}>
+            <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-all group animate-fade-in overflow-hidden" style={{ animationDelay: `${700 + (i * 100)}ms` }}>
+              {value.imageUrl && (
+                <div className="relative aspect-video overflow-hidden">
+                  <Image 
+                    src={value.imageUrl}
+                    alt={value.title}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                    data-ai-hint={value.imageHint}
+                  />
+                  <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                </div>
+              )}
               <CardContent className="p-8 flex flex-col h-full">
                 <div className="space-y-4 flex-1">
                   <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
