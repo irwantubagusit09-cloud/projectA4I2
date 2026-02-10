@@ -88,7 +88,7 @@ export const translations = {
       sections: [
         {
           title: "What Is a Pearl",
-          content: "Unlike cultured pearls, natural pearls occur purely by chance. A microscopic irritant enters the oyster, and over many years, it is coated in countless layers of crystalline nacre."
+          content: "Here is a deeper explanation of what defines a natural pearl:"
         },
         {
           title: "Rarity and Value",
@@ -340,7 +340,7 @@ export const translations = {
       sections: [
         {
           title: "Apa Itu Mutiara",
-          content: "Berbeda dengan mutiara budidaya, mutiara alami terjadi murni karena kebetulan. Iritan mikroskopis masuk ke dalam tiram, dan selama bertahun-tahun, dilapisi oleh lapisan nacre kristal yang tak terhitung jumlahnya."
+          content: "Berikut penjelasan lebih mendalam tentang apa yang mendefinisikan mutiara alami:"
         },
         {
           title: "Kelangkaan dan Nilai",
