@@ -52,6 +52,7 @@ export function Navbar() {
   const formattedTime = currentTime ? currentTime.toLocaleTimeString(language === 'ID' ? 'id-ID' : 'en-US', {
     hour: '2-digit',
     minute: '2-digit',
+    second: '2-digit',
     hour12: true
   }) : '';
 
@@ -117,7 +118,7 @@ export function Navbar() {
             <div className="flex items-center space-x-2">
               <span className="text-primary/80">{formattedDate}</span>
               <span className="opacity-30">|</span>
-              <span className="text-secondary">{formattedTime}</span>
+              <span className="text-secondary min-w-[80px] text-right font-mono">{formattedTime}</span>
             </div>
           </div>
 
