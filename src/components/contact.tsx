@@ -34,7 +34,7 @@ export function Contact() {
           <div className="space-y-8">
             <div className="space-y-4">
               <h2 className="text-secondary font-bold uppercase tracking-widest text-sm">{t.contact.badge}</h2>
-              <h3 className="text-4xl md:text-5xl font-headline font-bold">{t.contact.title}</h3>
+              <h3 className="text-4xl md:text-5xl font-headline font-bold text-secondary">{t.contact.title}</h3>
               <p className="text-primary-foreground/70 text-lg leading-relaxed max-w-lg">
                 {t.contact.description}
               </p>
