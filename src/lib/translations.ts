@@ -1,4 +1,3 @@
-
 export const translations = {
   EN: {
     nav: {
@@ -95,6 +94,13 @@ export const translations = {
           title: "Rarity and Value",
           content: "A single natural South Sea pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
         }
+      ],
+      characteristicsList: [
+        { title: "Formation (No Human Intervention)", desc: "Formed naturally when foreign debris enters the mollusk's soft tissue. The creature defends itself by coating the object with nacre (pearl)." },
+        { title: "Rarity", desc: "Pearls are extremely rare; it is estimated that less than 1 in 10,000 wild oysters produce gem-quality pearls." },
+        { title: "Composition", desc: "Lacking a man-made bead nucleus, these pearls are essentially solid nacre." },
+        { title: "Appearance", desc: "Their shapes are often irregular (baroque), although some perfectly round ones do exist." },
+        { title: "Types", desc: "They can live in both saltwater and freshwater, and come in various colors ranging from white and pink to black." }
       ]
     },
     news: {
@@ -348,6 +354,13 @@ export const translations = {
           title: "Kelangkaan dan Nilai",
           content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk dan ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
         }
+      ],
+      characteristicsList: [
+        { title: "Pembentukan (Tanpa Campur Tangan Manusia)", desc: "Terbentuk secara alami ketika puing-puing asing masuk ke jaringan lunak moluska. Makhluk tersebut mempertahankan diri dengan melapisi benda tersebut dengan nacre (mutiara)." },
+        { title: "Kelangkaan", desc: "Mutiara sangat langka; diperkirakan kurang dari 1 dari 10.000 tiram liar menghasilkan mutiara berkualitas permata." },
+        { title: "Komposisi", desc: "Karena tidak memiliki inti manik-manik buatan manusia, pada dasarnya mutiara ini sepenuhnya padat." },
+        { title: "Penampilan", desc: "Bentuknya seringkali tidak beraturan (barok), meskipun ada juga yang berbentuk bulat sempurna." },
+        { title: "Jenis", desc: "Mereka dapat hidup di air asin maupun air tawar, dan memiliki berbagai warna mulai dari putih dan merah muda hingga hitam." }
       ]
     },
     news: {
