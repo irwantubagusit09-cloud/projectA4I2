@@ -69,25 +69,29 @@ export function Navbar() {
           variant="ghost" 
           size="sm" 
           className={cn(
-            "group gap-2 text-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-200 active:scale-95 bg-white/50 backdrop-blur-sm shadow-sm hover:shadow-md [&[data-state=open]>svg.chevron]:rotate-180", 
+            "group flex items-center gap-2 text-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-200 active:scale-95 bg-white/50 backdrop-blur-sm shadow-sm hover:shadow-md cursor-pointer select-none", 
             className
           )}
         >
           <Languages className="w-4 h-4 text-secondary shrink-0" />
           <span className="text-xs font-bold uppercase tracking-widest min-w-[1.5rem] text-center">{language}</span>
-          <ChevronDown className="chevron w-3 h-3 opacity-50 transition-transform duration-300" />
+          <ChevronDown className="w-3 h-3 opacity-50 transition-transform duration-300 group-data-[state=open]:rotate-180" />
         </Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="w-48 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 animate-in fade-in zoom-in-95 duration-200">
+      <DropdownMenuContent 
+        align="end" 
+        sideOffset={8}
+        className="w-48 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100]"
+      >
         {languages.map((lang) => (
           <DropdownMenuItem
             key={lang.code}
-            onClick={() => {
+            onSelect={() => {
               setLanguage(lang.code);
               if (isMobileMenuOpen) setIsMobileMenuOpen(false);
             }}
             className={cn(
-              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all",
+              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none focus:bg-primary/5",
               language === lang.code 
                 ? "text-secondary bg-primary shadow-inner" 
                 : "text-primary hover:bg-primary/5"
