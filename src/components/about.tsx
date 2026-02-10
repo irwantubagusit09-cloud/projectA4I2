@@ -8,7 +8,11 @@ import { Users, History, Gem, Star, Target, ArrowRight, Award, FileCheck, Librar
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
-export function About() {
+interface AboutProps {
+  isHomePage?: boolean;
+}
+
+export function About({ isHomePage = false }: AboutProps) {
   const { t } = useLanguage();
   const officeImage = PlaceHolderImages.find(img => img.id === "about-office")!;
 
@@ -88,70 +92,72 @@ export function About() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
-          <div className="space-y-8">
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                <Building2 className="text-primary w-6 h-6" />
+        {!isHomePage && (
+          <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
+            <div className="space-y-8">
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                  <Building2 className="text-primary w-6 h-6" />
+                </div>
+                <div>
+                  <h4 className="text-xl font-bold text-primary mb-2">{t.about.profileTitle}</h4>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {t.about.profileText}
+                  </p>
+                </div>
               </div>
-              <div>
-                <h4 className="text-xl font-bold text-primary mb-2">{t.about.profileTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed">
-                  {t.about.profileText}
-                </p>
+
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                  <History className="text-primary w-6 h-6" />
+                </div>
+                <div>
+                  <h4 className="text-xl font-bold text-primary mb-2">{t.about.historyTitle}</h4>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {t.about.historyText}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                  <Users className="text-primary w-6 h-6" />
+                </div>
+                <div>
+                  <h4 className="text-xl font-bold text-primary mb-2">{t.about.teamTitle}</h4>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {t.about.teamText}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start space-x-4">
+                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                  <Target className="text-primary w-6 h-6" />
+                </div>
+                <div>
+                  <h4 className="text-xl font-bold text-primary mb-2">{t.about.visionTitle}</h4>
+                  <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                    {t.about.visionText}
+                  </p>
+                </div>
               </div>
             </div>
 
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                <History className="text-primary w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="text-xl font-bold text-primary mb-2">{t.about.historyTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed">
-                  {t.about.historyText}
-                </p>
-              </div>
-            </div>
-
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                <Users className="text-primary w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="text-xl font-bold text-primary mb-2">{t.about.teamTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed">
-                  {t.about.teamText}
-                </p>
-              </div>
-            </div>
-
-            <div className="flex items-start space-x-4">
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                <Target className="text-primary w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="text-xl font-bold text-primary mb-2">{t.about.visionTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
-                  {t.about.visionText}
-                </p>
+            <div className="relative">
+              <div className="absolute -top-6 -right-6 w-3/4 h-3/4 border-2 border-secondary/30 rounded-2xl z-0" />
+              <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl z-10 border-4 border-white">
+                <Image
+                  src={officeImage.imageUrl}
+                  alt={officeImage.description}
+                  fill
+                  className="object-cover"
+                  data-ai-hint={officeImage.imageHint}
+                />
               </div>
             </div>
           </div>
-
-          <div className="relative">
-            <div className="absolute -top-6 -right-6 w-3/4 h-3/4 border-2 border-secondary/30 rounded-2xl z-0" />
-            <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl z-10 border-4 border-white">
-              <Image
-                src={officeImage.imageUrl}
-                alt={officeImage.description}
-                fill
-                className="object-cover"
-                data-ai-hint={officeImage.imageHint}
-              />
-            </div>
-          </div>
-        </div>
+        )}
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {values.map((value, i) => (

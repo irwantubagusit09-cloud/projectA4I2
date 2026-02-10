@@ -209,59 +209,59 @@ export const translations = {
     shop: {
       badge: "Pasar Elit",
       title: "Koleksi Mutiara Digital",
-      description: "Temukan aset digital-fisik eksklusif yang mendefinisikan ulang kemewahan di era modern.",
-      buyNow: "Dapatkan Sekarang",
-      viewDetails: "Lihat Spesifikasi",
+      description: "Discover exclusive digital-physical assets that redefine luxury in the modern era.",
+      buyNow: "Get Now",
+      viewDetails: "View Details",
       items: [
         {
           name: "Genesis Core - Emerald Edition",
           price: "$12,500",
-          desc: "Token tata kelola premium yang terintegrasi dengan akses perangkat keras zamrud fisik."
+          desc: "Premium governance token integrated with physical emerald hardware access."
         },
         {
-          name: "Sertifikat NFT Provenans",
+          name: "NFT Provenance Certificate",
           price: "$2,800",
-          desc: "Otentikasi berbasis blockchain for rare South Sea pearl yields."
+          desc: "Blockchain-based authentication for rare South Sea pearl yields."
         },
         {
-          name: "Dompet Aman Obsidian Node",
+          name: "Obsidian Node Secure Wallet",
           price: "$4,900",
-          desc: "Solusi cold-storage utama untuk aset mutiara bernilai tinggi."
+          desc: "The ultimate cold-storage solution for high-value pearl assets."
         }
       ],
       inquiry: {
-        title: "Pertanyaan Eksklusif",
-        subtitle: "Ajukan Sertifikat Pribadi",
-        conciergeLabel: "Layanan Concierge Elit",
-        name: "Nama Lengkap",
-        email: "Email Pribadi",
-        product: "Aset yang Diminati",
-        message: "Persyaratan Khusus",
-        submit: "Kirim Permintaan",
-        success: "Permintaan Anda telah diterima oleh tim concierge kami."
+        title: "Exclusive Inquiry",
+        subtitle: "Apply for Private Certification",
+        conciergeLabel: "Elite Concierge Service",
+        name: "Full Name",
+        email: "Private Email",
+        product: "Interested Asset",
+        message: "Special Requirements",
+        submit: "Send Request",
+        success: "Your request has been received by our concierge team."
       }
     },
     contact: {
-      badge: "Hubungi Kami",
-      title: "Siap Menumbuhkan Warisan Digital Anda?",
-      description: "Apakah Anda memiliki proyek khusus atau hanya ingin menjelajahi berbagai kemungkinan, tim ahli kami siap membantu Anda.",
+      badge: "Contact Us",
+      title: "Ready to Grow Your Digital Legacy?",
+      description: "Whether you have a specific project or just want to explore possibilities, our team of experts is ready to help.",
       labels: {
-        email: "Email Kami",
-        phone: "Telepon Kami",
-        visit: "Kunjungi Kami",
+        email: "Our Email",
+        phone: "Our Phone",
+        visit: "Our Office",
       },
-      visitContent: "Emerald Heights, Suite 1200, Singapura",
+      visitContent: "Emerald Heights, Suite 1200, Singapore",
       form: {
-        nameLabel: "Nama Lengkap",
-        namePlaceholder: "Contoh: Alexander Sterling",
-        emailLabel: "Email Kerja",
-        emailPlaceholder: "alexander@perusahaan.com",
-        projectLabel: "Detail Proyek",
-        projectPlaceholder: "Ceritakan tentang tujuan digital Anda...",
-        submit: "Kirim Pertanyaan",
-        successTitle: "Pesan Berhasil Terkirim!",
-        successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
-        another: "Pesan Lain",
+        nameLabel: "Full Name",
+        namePlaceholder: "e.g. Alexander Sterling",
+        emailLabel: "Work Email",
+        emailPlaceholder: "alexander@company.com",
+        projectLabel: "Project Details",
+        projectPlaceholder: "Tell us about your digital goals...",
+        submit: "Send Inquiry",
+        successTitle: "Message Sent Successfully!",
+        successDesc: "Our consultant will reach out to you within 24 hours.",
+        another: "Send Another",
         terms: "By submitting this form, you agree to our privacy policy and data terms.",
       }
     },
@@ -309,23 +309,23 @@ export const translations = {
       viewDetails: "Lihat Detail",
       items: [
         {
-          title: "Registri Provenans Digital",
-          desc: "Sistem sertifikasi berbasis blockchain yang memastikan keaslian mutlak dan asal-usul etis setiap mutiara dalam ekosistem kami.",
+          title: "Registri Digital Provenance",
+          desc: "Sistem sertifikasi bertenaga blockchain yang memastikan keaslian absolut dan asal etis dari setiap mutiara dalam ekosistem kami.",
           category: "Teknologi"
         },
         {
-          title: "AI Pertanian Mutiara Berkelanjutan",
-          desc: "Array sensor canggih dan model AI yang memantau kesehatan laut dan mengoptimalkan kondisi budidaya dengan nol dampak lingkungan.",
+          title: "Pearl Sustainable Farm AI",
+          desc: "Sensor canggih dan model AI yang memantau kesehatan laut serta mengoptimalkan kondisi budidaya dengan dampak lingkungan nol.",
           category: "Keberlanjutan"
         },
         {
           title: "Marketplace Mewah 2.0",
-          desc: "Platform perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui harga yang transparan.",
+          desc: "Platform perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui transparansi harga.",
           category: "Pasar"
         },
         {
           title: "Sertifikat Digital",
-          desc: "Identitas digital yang tidak dapat diubah untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, dan disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, dan kepada generasi mendatang.",
+          desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, dan disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, dan kepada generasi mendatang.",
           category: "Keamanan"
         }
       ]
