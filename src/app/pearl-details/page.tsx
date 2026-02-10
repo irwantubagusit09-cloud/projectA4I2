@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -5,7 +6,7 @@ import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, Gem, Sparkles, ShieldCheck, Users } from "lucide-react";
-import Link from "next/link";
+import Link from "link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -98,7 +99,7 @@ export default function PearlDetailsPage() {
                   </div>
                 </div>
 
-                {/* Video Section Instead of Primary Large Image */}
+                {/* Video Section */}
                 <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-black mt-12 animate-fade-in [animation-delay:1000ms]">
                   <video 
                     className="w-full h-full object-cover"
@@ -106,7 +107,7 @@ export default function PearlDetailsPage() {
                     playsInline
                     poster={formationImage.imageUrl}
                   >
-                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2018.01.20.mp4" type="video/mp4" />
                     Your browser does not support the video tag.
                   </video>
                 </div>
@@ -123,7 +124,6 @@ export default function PearlDetailsPage() {
                       data-ai-hint={digitalPearlImage.imageHint}
                     />
                     <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                    {/* Inner Gold Border Overlay on Hover */}
                     <div className="absolute inset-4 border border-secondary/0 group-hover:border-secondary/30 transition-all duration-700 pointer-events-none rounded-[1.5rem]" />
                   </div>
                 </div>
