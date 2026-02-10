@@ -15,7 +15,7 @@ export const translations = {
       badge: "Redefining Digital Elegance",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "Genesis Digital Pearl is an elite digital consultancy dedicated to crafting stable, luxurious, and world-class technological experiences for modern enterprises.",
+      description: "PT. Genesis Digital Pearl was born from a 17-year journey exploring the Indonesian archipelago, starting from a small voyage discovering invaluable marine treasures such as natural pearls, ancient pearls, and other rare artifacts obtained from local traditional divers. From that passion, in 2010 we established pearl cultivation in Lombok waters and built trust-based strategic partnership networks. Tempered by various industry challenges, we are committed to creating authentic, transparent, and world-class pearl trade, transforming into a digital ecosystem that brings Indonesia's natural luxury to global markets and investors.",
       ctaPrimary: "Explore GDP",
       ctaSecondary: "Our Projects",
       stats: {
@@ -288,7 +288,7 @@ export const translations = {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "Genesis Digital Pearl adalah konsultan digital elit yang didedikasikan untuk merancang pengalaman teknologi kelas dunia yang stabil, mewah, dan canggih bagi perusahaan modern.",
+      description: "PT. Genesis Digital Pearl lahir dari perjalanan 17 tahun lalu menelusuri perairan nusantara, bermula dari pelayaran kecil menemukan harta laut tak ternilai yaitu mutiara alam, mutiara purba, dan banyak benda Langka lainnya diperoleh dari penyelam tradisoinal masyarakat setempat. Dari ketertarikan itu, 2010 kami membangun budidaya mutiara di perairan Lombok serta jaringan kemitraan strategis berbasis kepercayaan. Ditempa oleh berbagai tantangan industri, kami berkomitmen menciptakan perdagangan mutiara yang autentik, transparan, dan berkelas dunia bertransformasi ke dalam ekosistem digital menghadirkan kemewahan alami Indonesia bagi pasar dan investor global.",
       ctaPrimary: "Jelajahi GDP",
       ctaSecondary: "Project Kami",
       stats: {
