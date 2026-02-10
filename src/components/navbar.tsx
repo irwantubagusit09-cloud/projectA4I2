@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -42,7 +41,7 @@ const LanguageSwitcher = ({
           variant="ghost" 
           size="sm" 
           className={cn(
-            "group flex items-center gap-2 text-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm hover:shadow-md cursor-pointer select-none hover:bg-white hover:border-secondary/30", 
+            "group flex items-center gap-2 text-primary hover:bg-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm hover:shadow-md cursor-pointer select-none", 
             className
           )}
         >
@@ -50,7 +49,7 @@ const LanguageSwitcher = ({
           <span className="text-xs font-bold uppercase tracking-widest min-w-[1.5rem] text-center transition-colors group-hover:text-secondary">
             {language}
           </span>
-          <ChevronDown className="w-3 h-3 opacity-50 transition-transform duration-300 group-data-[state=open]:rotate-180 group-hover:text-secondary group-hover:opacity-100" />
+          <ChevronDown className="w-3 h-3 opacity-50 transition-transform duration-300 group-data-[state=open]:rotate-180 group-hover:text-secondary" />
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent 
