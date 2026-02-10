@@ -116,9 +116,9 @@ export function Navbar() {
           : "bg-transparent py-6"
       )}
     >
-      <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 md:gap-4">
         <Link href="/" className="flex items-center group shrink-0">
-          <div className="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
+          <div className="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
             <Image 
               src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
               alt="Genesis Digital Pearl Logo" 
@@ -129,18 +129,18 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Elegant Responsive Time/Date Display */}
-        <div className="flex items-center space-x-2 md:space-x-3 text-[8px] md:text-[10px] font-bold uppercase tracking-wider md:tracking-[0.2em] text-primary-foreground bg-primary px-3 py-1.5 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
-          <Clock className="w-2.5 h-2.5 md:w-3 md:h-3 text-secondary shrink-0" />
-          <div className="flex items-center space-x-1 md:space-x-2 whitespace-nowrap">
+        {/* Professional & Responsive Time/Date Display */}
+        <div className="flex items-center space-x-2 md:space-x-3 text-[9px] md:text-[10px] font-bold uppercase tracking-tight md:tracking-[0.2em] text-primary-foreground bg-primary px-3 md:px-4 py-1.5 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
+          <Clock className="w-3 h-3 text-secondary shrink-0" />
+          <div className="flex items-center space-x-1.5 md:space-x-2 whitespace-nowrap">
             <span className="text-primary-foreground/90">{formattedDate}</span>
             <span className="text-secondary/50">|</span>
-            <span className="text-secondary font-mono font-bold">{formattedTime}</span>
+            <span className="text-secondary font-mono font-bold tracking-normal">{formattedTime}</span>
           </div>
         </div>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center space-x-6 text-primary">
+        <div className="hidden lg:flex items-center space-x-6 text-primary">
           <div className="flex items-center space-x-8 mr-4">
             {navLinks.map((link) => (
               <Link
@@ -163,22 +163,40 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* Mobile Actions */}
-        <div className="flex items-center space-x-2 md:hidden">
-          <LanguageSwitcher />
+        {/* Mobile & Tablet Actions */}
+        <div className="flex items-center space-x-2 lg:hidden">
+          <div className="hidden sm:block">
+            <LanguageSwitcher />
+          </div>
           <button
             className="text-primary p-2 transition-transform active:scale-90 hover:text-secondary"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle Menu"
           >
-            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
       </div>
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 md:hidden p-6 flex flex-col space-y-4 shadow-xl rounded-b-3xl">
+        <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 lg:hidden p-6 flex flex-col space-y-4 shadow-xl rounded-b-3xl">
+          <div className="sm:hidden pb-2 border-b">
+            <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground mb-3 px-4">Select Language</p>
+            <div className="flex gap-2 px-4">
+              {languages.map((lang) => (
+                <Button
+                  key={lang.code}
+                  variant={language === lang.code ? "default" : "outline"}
+                  size="sm"
+                  className="rounded-full flex-1 font-bold text-xs"
+                  onClick={() => setLanguage(lang.code)}
+                >
+                  {lang.name}
+                </Button>
+              ))}
+            </div>
+          </div>
           {navLinks.map((link) => (
             <Link
               key={link.name}
