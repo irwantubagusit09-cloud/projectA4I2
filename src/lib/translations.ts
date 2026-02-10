@@ -87,7 +87,7 @@ export const translations = {
       intro: "South Sea pearls are renowned for their exceptional size, thick nacre, and satiny luster. They are the 'Queen of Pearls,' harvested from the Pinctada maxima oyster.",
       sections: [
         {
-          title: "Natural Formation",
+          title: "What Is a Pearl",
           content: "Unlike cultured pearls, natural pearls occur purely by chance. A microscopic irritant enters the oyster, and over many years, it is coated in countless layers of crystalline nacre."
         },
         {
@@ -339,7 +339,7 @@ export const translations = {
       intro: "Mutiara Laut Selatan terkenal karena ukurannya yang luar biasa, nacre yang tebal, dan kilau seperti satin. Mereka adalah 'Ratu Mutiara', dipanen dari tiram Pinctada maxima.",
       sections: [
         {
-          title: "Pembentukan Alami",
+          title: "Apa Itu Mutiara",
           content: "Berbeda dengan mutiara budidaya, mutiara alami terjadi murni karena kebetulan. Iritan mikroskopis masuk ke dalam tiram, dan selama bertahun-tahun, dilapisi oleh lapisan nacre kristal yang tak terhitung jumlahnya."
         },
         {
