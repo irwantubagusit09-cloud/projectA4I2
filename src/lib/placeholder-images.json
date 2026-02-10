@@ -29,6 +29,24 @@
       "description": "Natural South Sea pearl formation detail",
       "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.17.03.jpeg",
       "imageHint": "natural pearl"
+    },
+    {
+      "id": "product-genesis-core",
+      "description": "Genesis Core Emerald Edition Product",
+      "imageUrl": "https://images.unsplash.com/photo-1669867660200-810bd0921333?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlbWVyYWxkJTIwZ2VtfGVufDB8fHx8MTc3MDcwNjgzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "emerald gem"
+    },
+    {
+      "id": "product-nft-cert",
+      "description": "NFT Provenance Certificate Product",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg",
+      "imageHint": "digital certificate"
+    },
+    {
+      "id": "product-obsidian-wallet",
+      "description": "Obsidian Node Secure Wallet Product",
+      "imageUrl": "https://images.unsplash.com/photo-1765446925669-063ffc68d85b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsdXh1cnklMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc3MDcwNjgzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury technology"
     }
   ]
 }

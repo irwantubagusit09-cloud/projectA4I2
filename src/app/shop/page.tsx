@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -12,6 +13,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import Link from "next/link";
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function ShopPage() {
   const { t } = useLanguage();
@@ -24,7 +26,11 @@ export default function ShopPage() {
 
   if (!mounted) return null;
 
-  const productIcons = [Gem, Cpu, ShieldCheck];
+  const productImages = [
+    PlaceHolderImages.find(img => img.id === "product-genesis-core"),
+    PlaceHolderImages.find(img => img.id === "product-nft-cert"),
+    PlaceHolderImages.find(img => img.id === "product-obsidian-wallet"),
+  ];
 
   const handleInquirySubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -72,12 +78,21 @@ export default function ShopPage() {
 
           <div className="grid md:grid-cols-3 gap-8 mt-24">
             {t.shop.items.map((product: any, i: number) => {
-              const Icon = productIcons[i];
+              const productImage = productImages[i];
               return (
                 <Card key={i} className="border-none shadow-2xl bg-white rounded-[2.5rem] overflow-hidden group hover:-translate-y-3 transition-all duration-500">
-                  <div className="h-64 bg-primary/5 relative flex items-center justify-center overflow-hidden">
+                  <div className="h-72 bg-muted relative overflow-hidden">
+                    {productImage && (
+                      <Image 
+                        src={productImage.imageUrl} 
+                        alt={productImage.description} 
+                        fill 
+                        className="object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-ai-hint={productImage.imageHint}
+                      />
+                    )}
+                    <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-40 transition-opacity duration-700" />
                     <div className="absolute inset-0 bg-gold-gradient opacity-0 group-hover:opacity-10 transition-opacity duration-700" />
-                    <Icon className="w-24 h-24 text-secondary/40 group-hover:scale-110 group-hover:text-secondary transition-all duration-700" />
                   </div>
                   <CardContent className="p-10 space-y-4">
                     <div className="flex justify-between items-center">
