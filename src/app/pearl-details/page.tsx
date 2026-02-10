@@ -20,7 +20,7 @@ export default function PearlDetailsPage() {
   }, []);
 
   const formationImage = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
-  const digitalPearlImage = PlaceHolderImages.find(img => img.id === "digital-pearl")!;
+  const luxuryShowcaseImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
 
   if (!mounted) return null;
 
@@ -130,11 +130,11 @@ export default function PearlDetailsPage() {
                   <div className="hidden md:block" /> {/* Spacer for left side */}
                   <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in [animation-delay:1200ms]">
                     <Image 
-                      src={digitalPearlImage.imageUrl} 
-                      alt={digitalPearlImage.description} 
+                      src={luxuryShowcaseImage.imageUrl} 
+                      alt={luxuryShowcaseImage.description} 
                       fill 
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
-                      data-ai-hint={digitalPearlImage.imageHint}
+                      data-ai-hint={luxuryShowcaseImage.imageHint}
                     />
                     <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                     <div className="absolute inset-4 border border-secondary/0 group-hover:border-secondary/30 transition-all duration-700 pointer-events-none rounded-[1.5rem]" />
