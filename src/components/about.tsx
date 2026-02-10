@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -86,15 +85,15 @@ export function About({ isHomePage = false }: AboutProps) {
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <h2 className="text-gold font-bold uppercase tracking-widest text-sm">{t.about.legacy}</h2>
-          <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary">{t.about.title}</h3>
-          <p className="text-muted-foreground text-lg">
+          <h2 className="text-gold font-bold uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
+          <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary animate-fade-in [animation-delay:200ms]">{t.about.title}</h3>
+          <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms]">
             {t.about.description}
           </p>
         </div>
 
         {/* Video Section 1 (Top) */}
-        <div className="max-w-5xl mx-auto mb-12">
+        <div className="max-w-5xl mx-auto mb-12 animate-scale-in">
           <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
             <video 
               key={isHomePage ? "home-video" : "about-video"}
@@ -114,7 +113,7 @@ export function About({ isHomePage = false }: AboutProps) {
 
         {/* Video Section 2 (Bottom) - Hidden on Home Page */}
         {!isHomePage && (
-          <div className="max-w-5xl mx-auto mb-24">
+          <div className="max-w-5xl mx-auto mb-24 animate-scale-in [animation-delay:300ms]">
             <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
               <video 
                 className="w-full h-full object-cover"
@@ -131,7 +130,7 @@ export function About({ isHomePage = false }: AboutProps) {
 
         {!isHomePage && (
           <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
-            <div className="space-y-8">
+            <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
               <div className="flex items-start space-x-4">
                 <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
                   <Building2 className="text-primary w-6 h-6" />
@@ -181,14 +180,14 @@ export function About({ isHomePage = false }: AboutProps) {
               </div>
             </div>
 
-            <div className="relative">
+            <div className="relative animate-scale-in [animation-delay:600ms]">
               <div className="absolute -top-6 -right-6 w-3/4 h-3/4 border-2 border-secondary/30 rounded-2xl z-0" />
-              <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl z-10 border-4 border-white">
+              <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl z-10 border-4 border-white group">
                 <Image
                   src={officeImage.imageUrl}
                   alt={officeImage.description}
                   fill
-                  className="object-cover"
+                  className="object-cover transition-transform duration-1000 group-hover:scale-110"
                   data-ai-hint={officeImage.imageHint}
                 />
               </div>
@@ -198,7 +197,7 @@ export function About({ isHomePage = false }: AboutProps) {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {values.map((value, i) => (
-            <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-shadow group">
+            <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-all group animate-fade-in" style={{ animationDelay: `${700 + (i * 100)}ms` }}>
               <CardContent className="p-8 flex flex-col h-full">
                 <div className="space-y-4 flex-1">
                   <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />

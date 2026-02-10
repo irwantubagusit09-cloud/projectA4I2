@@ -27,7 +27,7 @@ export default function AboutPage() {
       <section className="pt-40 pb-20 bg-white border-b border-border">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center space-y-8">
-            <div className="flex justify-center animate-fade-in">
+            <div className="flex justify-center animate-scale-in">
               <div className="w-44 h-44 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-xl overflow-hidden transition-transform hover:scale-105 relative">
                 <Image 
                   src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
@@ -55,7 +55,7 @@ export default function AboutPage() {
       <section className="py-24 bg-primary text-white">
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
-            <div className="space-y-8">
+            <div className="space-y-8 animate-fade-in">
               <h2 className="text-3xl md:text-4xl font-bold text-secondary">{t.about.visionTitle}</h2>
               <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line">
                 {t.about.visionText}
@@ -77,7 +77,7 @@ export default function AboutPage() {
                 { icon: Shield, title: t.about.features.security.title, desc: t.about.features.security.desc },
                 { icon: Target, title: t.about.features.precision.title, desc: t.about.features.precision.desc }
               ].map((item, i) => (
-                <Card key={i} className="bg-white/5 border-white/10 text-white hover:bg-white/10 transition-colors">
+                <Card key={i} className="bg-white/5 border-white/10 text-white hover:bg-white/10 transition-colors animate-fade-in" style={{ animationDelay: `${(i + 1) * 200}ms` }}>
                   <CardContent className="p-8 flex items-start space-x-6">
                     <div className="w-12 h-12 bg-secondary/20 rounded-xl flex items-center justify-center shrink-0">
                       <item.icon className="w-6 h-6 text-secondary" />
