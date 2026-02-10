@@ -18,20 +18,20 @@ export function Hero() {
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
 
       <div className="container mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
-        <div className="space-y-8 animate-fade-in">
+        <div className="space-y-8 animate-fade-in flex flex-col items-center text-center lg:items-start lg:text-left">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
             <span>{t.hero.badge}</span>
           </div>
           
-          <h1 className="font-inter font-light text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-primary leading-tight tracking-[0.1em] md:tracking-[0.2em] uppercase">
+          <h1 className="font-inter font-light text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-primary leading-tight tracking-[0.1em] md:tracking-[0.2em] uppercase">
             {t.hero.title1} {t.hero.title2}
           </h1>
           
-          <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed font-light">
+          <p className="text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed font-light">
             {t.hero.description}
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start w-full sm:w-auto">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 h-auto text-lg group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-lg shadow-primary/20">
               <Link href="/about">
                 {t.hero.ctaPrimary}
@@ -45,7 +45,7 @@ export function Hero() {
             </Button>
           </div>
 
-          <div className="grid grid-cols-3 gap-6 pt-8 border-t border-border">
+          <div className="grid grid-cols-3 gap-6 pt-8 border-t border-border w-full">
             {[
               { label: t.hero.stats.stability, value: "99.9%" },
               { label: t.hero.stats.performance, value: "Ultra" },
