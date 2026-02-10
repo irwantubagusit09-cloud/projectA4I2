@@ -1,8 +1,10 @@
+
 "use client";
 
 import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
-import { Users, History, Gem, Star, Target } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Users, History, Gem, Star, Target, ArrowRight } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
@@ -115,10 +117,17 @@ export function About() {
         <div className="grid md:grid-cols-3 gap-8">
           {values.map((value, i) => (
             <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-shadow group">
-              <CardContent className="p-8 space-y-4">
-                <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
-                <h4 className="text-xl font-bold text-primary">{value.title}</h4>
-                <p className="text-muted-foreground">{value.desc}</p>
+              <CardContent className="p-8 flex flex-col h-full">
+                <div className="space-y-4 flex-1">
+                  <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
+                  <h4 className="text-xl font-bold text-primary">{value.title}</h4>
+                  <p className="text-muted-foreground">{value.desc}</p>
+                </div>
+                <div className="pt-6">
+                  <Button variant="ghost" className="p-0 h-auto text-primary hover:text-secondary group/btn font-bold gap-2">
+                    {t.about.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                  </Button>
+                </div>
               </CardContent>
             </Card>
           ))}
