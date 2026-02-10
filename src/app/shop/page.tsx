@@ -82,7 +82,7 @@ export default function ShopPage() {
               const productImage = productImages[i];
               return (
                 <Card key={i} className="border-none shadow-[0_32px_64px_-15px_rgba(0,0,0,0.15)] bg-white rounded-[3.5rem] overflow-hidden group hover:-translate-y-4 transition-all duration-700">
-                  <div className="aspect-[4/3] bg-white relative overflow-hidden p-12">
+                  <div className="aspect-[4/3] bg-white relative overflow-hidden p-20">
                     {productImage && (
                       <Image 
                         src={productImage.imageUrl} 
