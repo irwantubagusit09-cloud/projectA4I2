@@ -82,19 +82,18 @@ export default function ShopPage() {
               const productImage = productImages[i];
               return (
                 <Card key={i} className="border-none shadow-[0_32px_64px_-15px_rgba(0,0,0,0.15)] bg-white rounded-[3.5rem] overflow-hidden group hover:-translate-y-4 transition-all duration-700">
-                  <div className="aspect-[4/3] bg-muted relative overflow-hidden">
+                  <div className="aspect-[4/3] bg-white relative overflow-hidden p-12">
                     {productImage && (
                       <Image 
                         src={productImage.imageUrl} 
                         alt={productImage.description} 
                         fill 
-                        className="object-cover transition-transform duration-1000 group-hover:scale-110"
+                        className="object-contain transition-transform duration-1000 group-hover:scale-105"
                         data-ai-hint={productImage.imageHint}
                         priority={i < 2}
                       />
                     )}
-                    <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-30 transition-opacity duration-700" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-60" />
+                    <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-10 transition-opacity duration-700 pointer-events-none" />
                   </div>
                   <CardContent className="p-16 space-y-8">
                     <div className="space-y-4">
