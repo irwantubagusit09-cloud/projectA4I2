@@ -63,7 +63,7 @@ export function Navbar() {
   }) : '';
 
   const LanguageSwitcher = ({ className }: { className?: string }) => (
-    <DropdownMenu>
+    <DropdownMenu modal={false}>
       <DropdownMenuTrigger asChild>
         <Button 
           variant="ghost" 
