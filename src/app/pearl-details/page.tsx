@@ -98,16 +98,17 @@ export default function PearlDetailsPage() {
                   </div>
                 </div>
 
-                {/* Primary Large Image */}
-                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-inner bg-muted mt-12 group animate-fade-in [animation-delay:1000ms]">
-                  <Image 
-                    src={formationImage.imageUrl} 
-                    alt={formationImage.description} 
-                    fill 
-                    className="object-cover transition-transform duration-1000 group-hover:scale-105"
-                    data-ai-hint={formationImage.imageHint}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
+                {/* Video Section Instead of Primary Large Image */}
+                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-black mt-12 animate-fade-in [animation-delay:1000ms]">
+                  <video 
+                    className="w-full h-full object-cover"
+                    controls
+                    playsInline
+                    poster={formationImage.imageUrl}
+                  >
+                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
                 </div>
 
                 {/* Secondary Image Column (Below and Right) */}
