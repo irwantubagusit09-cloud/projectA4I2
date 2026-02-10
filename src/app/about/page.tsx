@@ -28,7 +28,7 @@ export default function AboutPage() {
       <section className="pt-40 pb-20 bg-white border-b border-border">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center space-y-8">
-            <div className="flex justify-center">
+            <div className="flex justify-center animate-fade-in">
               <div className="w-44 h-44 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-xl overflow-hidden transition-transform hover:scale-105 relative">
                 <Image 
                   src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
@@ -39,10 +39,10 @@ export default function AboutPage() {
                 />
               </div>
             </div>
-            <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight">
+            <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight animate-fade-in [animation-delay:200ms]">
               {t.about.title}
             </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed">
+            <p className="text-xl text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms]">
               {t.about.description}
             </p>
           </div>

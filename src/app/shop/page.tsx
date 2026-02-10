@@ -45,7 +45,7 @@ export default function ShopPage() {
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
             {/* Corporate Logo Header */}
-            <div className="flex justify-center">
+            <div className="flex justify-center animate-fade-in">
               <div className="w-44 h-44 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-xl overflow-hidden transition-transform hover:scale-105 relative">
                 <Image 
                   src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
