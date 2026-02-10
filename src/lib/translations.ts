@@ -80,6 +80,22 @@ export const translations = {
         }
       }
     },
+    pearlDetails: {
+      title: "The Essence of South Sea Pearls",
+      subtitle: "A Journey Through Nature's Finest Gem",
+      backToAbout: "Back to About",
+      intro: "South Sea pearls are renowned for their exceptional size, thick nacre, and satiny luster. They are the 'Queen of Pearls,' harvested from the Pinctada maxima oyster.",
+      sections: [
+        {
+          title: "Natural Formation",
+          content: "Unlike cultured pearls, natural pearls occur purely by chance. A microscopic irritant enters the oyster, and over many years, it is coated in countless layers of crystalline nacre."
+        },
+        {
+          title: "Rarity and Value",
+          content: "A single natural South Sea pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
+        }
+      ]
+    },
     news: {
       badge: "Corporate News",
       title: "Latest Strategic Updates",
@@ -315,6 +331,22 @@ export const translations = {
           desc: "Setiap baris kode ditulis dengan ketelitian maksimal untuk performa optimal."
         }
       }
+    },
+    pearlDetails: {
+      title: "Esensi Mutiara Laut Selatan",
+      subtitle: "Perjalanan Melalui Permata Alam Terbaik",
+      backToAbout: "Kembali ke Tentang Kami",
+      intro: "Mutiara Laut Selatan terkenal karena ukurannya yang luar biasa, nacre yang tebal, dan kilau seperti satin. Mereka adalah 'Ratu Mutiara', dipanen dari tiram Pinctada maxima.",
+      sections: [
+        {
+          title: "Pembentukan Alami",
+          content: "Berbeda dengan mutiara budidaya, mutiara alami terjadi murni karena kebetulan. Iritan mikroskopis masuk ke dalam tiram, dan selama bertahun-tahun, dilapisi oleh lapisan nacre kristal yang tak terhitung jumlahnya."
+        },
+        {
+          title: "Kelangkaan dan Nilai",
+          content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk dan ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
+        }
+      ]
     },
     news: {
       badge: "Berita Korporat",

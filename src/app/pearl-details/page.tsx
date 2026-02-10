@@ -1,0 +1,92 @@
+
+"use client";
+
+import { Navbar } from "@/components/navbar";
+import { Footer } from "@/components/footer";
+import { useLanguage } from "@/context/language-context";
+import { Button } from "@/components/ui/button";
+import { ArrowLeft, Gem, Sparkles, ShieldCheck } from "lucide-react";
+import Link from "next/link";
+import { useState, useEffect } from "react";
+import Image from "next/image";
+
+export default function PearlDetailsPage() {
+  const { t } = useLanguage();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
+  return (
+    <main className="min-h-screen bg-background">
+      <Navbar />
+      
+      <section className="pt-40 pb-24 relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-1/4 h-full bg-primary/5 -skew-x-12 transform translate-x-10" />
+        
+        <div className="container mx-auto px-6 relative z-10">
+          <div className="max-w-4xl mx-auto">
+            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:text-secondary group transition-colors">
+              <Link href="/about">
+                <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                {t.pearlDetails.backToAbout}
+              </Link>
+            </Button>
+            
+            <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
+              <div className="p-12 md:p-16 space-y-12">
+                <div className="text-center space-y-6">
+                  <div className="w-20 h-20 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto">
+                    <Gem className="w-10 h-10 text-secondary" />
+                  </div>
+                  <h1 className="text-4xl md:text-5xl font-bold text-primary leading-tight">
+                    {t.pearlDetails.title}
+                  </h1>
+                  <p className="text-xl text-secondary font-medium tracking-wide uppercase">
+                    {t.pearlDetails.subtitle}
+                  </p>
+                </div>
+
+                <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
+                  <p className="text-center text-xl italic mb-12">
+                    {t.pearlDetails.intro}
+                  </p>
+                  
+                  <div className="grid md:grid-cols-2 gap-12 mt-16">
+                    {t.pearlDetails.sections.map((section: any, i: number) => (
+                      <div key={i} className="space-y-4 p-8 bg-primary/5 rounded-3xl border border-primary/10 hover:border-secondary/30 transition-colors">
+                        <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
+                          {i === 0 ? <Sparkles className="w-6 h-6 text-secondary" /> : <ShieldCheck className="w-6 h-6 text-secondary" />}
+                        </div>
+                        <h3 className="text-2xl font-bold text-primary">{section.title}</h3>
+                        <p className="leading-relaxed">
+                          {section.content}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-inner bg-muted mt-12">
+                  <Image 
+                    src="https://picsum.photos/seed/pearls/1200/500" 
+                    alt="Lustrous Pearls" 
+                    fill 
+                    className="object-cover"
+                    data-ai-hint="luxury pearls"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}

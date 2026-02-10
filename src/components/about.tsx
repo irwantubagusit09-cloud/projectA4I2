@@ -18,16 +18,19 @@ export function About() {
       title: t.about.values.integrity.title,
       desc: t.about.values.integrity.desc,
       icon: ShieldCheck,
+      href: "/pearl-details"
     },
     {
       title: t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
       icon: Gem,
+      href: "/news"
     },
     {
       title: t.about.values.stability.title,
       desc: t.about.values.stability.desc,
       icon: Star,
+      href: "/news"
     }
   ];
 
@@ -126,7 +129,7 @@ export function About() {
                 </div>
                 <div className="pt-6">
                   <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary group/btn font-bold gap-2">
-                    <Link href="/news">
+                    <Link href={value.href}>
                       {t.about.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                     </Link>
                   </Button>
