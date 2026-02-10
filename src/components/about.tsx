@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -70,8 +71,8 @@ export function About({ isHomePage = false }: AboutProps) {
       desc: t.about.values.museumHeritage.desc,
       icon: Library,
       href: "/pearl-details",
-      imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
-      imageHint: "natural pearl"
+      imageUrl: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
+      imageHint: "pearl history"
     }
   ];
 
