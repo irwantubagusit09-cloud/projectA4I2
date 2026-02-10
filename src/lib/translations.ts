@@ -146,6 +146,7 @@ export const translations = {
       badge: "Governance",
       title: "Corporate Governance",
       description: "The ethical principles and operational standards that underpin every decision at Genesis Digital Pearl.",
+      backToHome: "Back to Home",
       items: [
         { 
           title: "Business Ethics", 
@@ -181,7 +182,7 @@ export const translations = {
         returnsDesc: "Strong historical and projected performance.",
       },
       cta: "Request Prospectus",
-      backToHome: "Kembali ke Beranda",
+      backToHome: "Back to Home",
       transparency: {
         title: "Transparency & Trust",
         description: "We provide our investors with monthly performance reports, quarterly stakeholder briefings, and direct access to our leadership team. We believe that true luxury is built on a foundation of absolute clarity and integrity.",
@@ -193,22 +194,22 @@ export const translations = {
     irDeck: {
       title: "Investor Relations Deck",
       description: "A comprehensive overview of our financial performance, strategic milestones, and future projections.",
-      backToInvestor: "Kembali ke Halaman Investor",
-      documentHub: "Pusat Dokumen",
+      backToInvestor: "Back to Investor Page",
+      documentHub: "Document Hub",
       sections: {
         financials: "Financial Performance",
         financialsDesc: "Detailed quarterly earnings, revenue growth, and profit margins.",
         roadmap: "Strategic Roadmap",
         roadmapDesc: "Visual representation of our upcoming technological innovations.",
-        governance: "Tata Kelola & Etika",
-        governanceDesc: "Komitmen kami terhadap bisnis yang etis dan tanggung jawab perusahaan."
+        governance: "Governance & Ethics",
+        governanceDesc: "Our commitment to ethical business and corporate responsibility."
       },
       downloadCta: "IR Deck",
-      downloadNotice: "Klik tombol di bawah untuk mendapatkan salinan presentasi IR lengkap kami."
+      downloadNotice: "Click the button below to get a full copy of our IR presentation."
     },
     shop: {
-      badge: "Pasar Elit",
-      title: "Koleksi Mutiara Digital",
+      badge: "Elite Marketplace",
+      title: "Digital Pearl Collection",
       description: "Discover exclusive digital-physical assets that redefine luxury in the modern era.",
       buyNow: "Get Now",
       viewDetails: "View Details",
@@ -422,6 +423,7 @@ export const translations = {
       badge: "Tata Kelola",
       title: "Tata Kelola Perusahaan",
       description: "Prinsip-prinsip etika dan standar operasional yang mendasari setiap keputusan di Genesis Digital Pearl.",
+      backToHome: "Kembali ke Beranda",
       items: [
         { 
           title: "Etika Bisnis", 
@@ -468,7 +470,7 @@ export const translations = {
     },
     irDeck: {
       title: "Dek Hubungan Investor",
-      description: "Tinjauan komprehensif mengenai kinerja keuangan, pencapaian strategis, dan proyeksi masa depan kami.",
+      description: "Tinjauan komprehensif mengenai kinerja keuangan, pencapaian strategis, and proyeksi masa depan kami.",
       backToInvestor: "Kembali ke Halaman Investor",
       documentHub: "Pusat Dokumen",
       sections: {

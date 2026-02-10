@@ -1,11 +1,12 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
-import { Shield, BookOpen, Scale, Award } from "lucide-react";
+import { Shield, BookOpen, Scale, Award, ArrowLeft } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import { useState, useEffect } from "react";
 
 export default function GovernancePage() {
@@ -26,20 +27,29 @@ export default function GovernancePage() {
       
       <section className="pt-40 pb-24">
         <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center space-y-8 mb-20">
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
-              <Shield className="w-4 h-4 text-secondary" />
-              <span>{t.governance.badge}</span>
+          <div className="max-w-4xl mx-auto">
+            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:text-secondary group transition-colors">
+              <Link href="/">
+                <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                {t.governance.backToHome}
+              </Link>
+            </Button>
+            
+            <div className="text-center space-y-8 mb-20">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+                <Shield className="w-4 h-4 text-secondary" />
+                <span>{t.governance.badge}</span>
+              </div>
+              <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary">
+                {t.governance.title}
+              </h1>
+              <p className="text-xl text-muted-foreground leading-relaxed">
+                {t.governance.description}
+              </p>
             </div>
-            <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary">
-              {t.governance.title}
-            </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed">
-              {t.governance.description}
-            </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             {t.governance.items.map((item: any, i: number) => {
               const Icon = icons[i];
               return (
