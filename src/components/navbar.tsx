@@ -66,10 +66,10 @@ const LanguageSwitcher = ({
               if (setIsMobileMenuOpen) setIsMobileMenuOpen(false);
             }}
             className={cn(
-              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none focus:bg-primary/5",
+              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none",
               language === lang.code 
-                ? "text-secondary bg-primary shadow-inner" 
-                : "text-primary hover:bg-primary/5"
+                ? "text-secondary bg-primary shadow-inner focus:bg-primary focus:text-secondary hover:bg-primary hover:text-secondary" 
+                : "text-primary hover:text-secondary focus:text-secondary focus:bg-primary/5 hover:bg-primary/5"
             )}
           >
             <div className="flex items-center justify-between w-full">
@@ -95,7 +95,6 @@ export function Navbar() {
     };
     window.addEventListener("scroll", handleScroll);
     
-    // Time update effect
     setCurrentTime(new Date());
     const timer = setInterval(() => setCurrentTime(new Date()), 1000);
     
@@ -147,7 +146,6 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Professional & Responsive Time/Date Display */}
         <div className="flex items-center space-x-2 md:space-x-3 text-[9px] md:text-[10px] font-bold uppercase tracking-tight md:tracking-[0.2em] text-primary-foreground bg-primary px-3 md:px-4 py-1.5 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
           <Clock className="w-3 h-3 text-secondary shrink-0" />
           <div className="flex items-center space-x-1.5 md:space-x-2 whitespace-nowrap">
@@ -157,7 +155,6 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* Desktop Nav */}
         <div className="hidden lg:flex items-center space-x-6 text-primary">
           <div className="flex items-center space-x-8 mr-4">
             {navLinks.map((link) => (
@@ -184,7 +181,6 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* Mobile & Tablet Actions */}
         <div className="flex items-center space-x-2 lg:hidden">
           <div className="hidden sm:block">
             <LanguageSwitcher 
@@ -203,7 +199,6 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu */}
       {isMobileMenuOpen && (
         <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 lg:hidden p-6 flex flex-col space-y-4 shadow-xl rounded-b-3xl">
           <div className="sm:hidden pb-2 border-b">
