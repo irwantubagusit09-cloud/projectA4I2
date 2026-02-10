@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Users, History, Gem, Star, Target, ArrowRight, Award, FileCheck, Library, Building2, Play } from "lucide-react";
+import { Users, History, Gem, Star, Target, ArrowRight, Award, FileCheck, Library, Building2 } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
@@ -94,22 +94,16 @@ export function About({ isHomePage = false }: AboutProps) {
 
         {/* Video Section */}
         <div className="max-w-5xl mx-auto mb-24">
-          <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-muted group">
-            <div className="absolute inset-0 z-10 flex items-center justify-center bg-primary/20 group-hover:bg-primary/10 transition-colors">
-              <div className="w-20 h-20 md:w-28 md:h-28 rounded-full bg-secondary flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform cursor-pointer">
-                <Play className="w-8 h-8 md:w-12 md:h-12 text-white fill-white ml-1" />
-              </div>
-            </div>
-            {/* Placeholder for Video Thumbnail */}
-            <Image
-              src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=2000"
-              alt="Corporate Profile Video"
-              fill
-              className="object-cover transition-transform duration-700 group-hover:scale-105"
-              data-ai-hint="luxury emerald"
-            />
-            {/* Overlay for a more premium look */}
-            <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent pointer-events-none" />
+          <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
+            <video 
+              className="w-full h-full object-cover"
+              controls
+              playsInline
+              poster="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=2000"
+            >
+              <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
 
