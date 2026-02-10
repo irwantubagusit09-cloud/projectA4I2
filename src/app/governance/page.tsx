@@ -29,9 +29,9 @@ export default function GovernancePage() {
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:text-secondary group transition-colors">
-              <Link href="/">
+              <Link href="/investor/ir-deck">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-                {t.governance.backToHome}
+                {t.governance.backToIRDeck}
               </Link>
             </Button>
             

@@ -146,7 +146,7 @@ export const translations = {
       badge: "Governance",
       title: "Corporate Governance",
       description: "The ethical principles and operational standards that underpin every decision at Genesis Digital Pearl.",
-      backToHome: "Back to Home",
+      backToIRDeck: "Back to IR Deck",
       items: [
         { 
           title: "Business Ethics", 
@@ -423,7 +423,7 @@ export const translations = {
       badge: "Tata Kelola",
       title: "Tata Kelola Perusahaan",
       description: "Prinsip-prinsip etika dan standar operasional yang mendasari setiap keputusan di Genesis Digital Pearl.",
-      backToHome: "Kembali ke Beranda",
+      backToIRDeck: "Kembali ke IR Deck",
       items: [
         { 
           title: "Etika Bisnis", 
