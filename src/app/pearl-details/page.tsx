@@ -54,6 +54,19 @@ export default function PearlDetailsPage() {
                   </p>
                 </div>
 
+                {/* Top Video Section (17.25.21) */}
+                <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-black mt-8 animate-fade-in [animation-delay:500ms]">
+                  <video 
+                    className="w-full h-full object-cover"
+                    controls
+                    playsInline
+                    poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.17.03.jpeg"
+                  >
+                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+
                 <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
                   <p className="text-center text-xl italic mb-12 animate-fade-in [animation-delay:600ms]">
                     {t.pearlDetails.intro}
@@ -99,7 +112,7 @@ export default function PearlDetailsPage() {
                   </div>
                 </div>
 
-                {/* Video Section */}
+                {/* Bottom Video Section (18.01.20) */}
                 <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-black mt-12 animate-fade-in [animation-delay:1000ms]">
                   <video 
                     className="w-full h-full object-cover"
