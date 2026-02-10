@@ -61,7 +61,10 @@ export const translations = {
       visionTitle: "Our Mission",
       visionText: "1. Building a transparent and integrated South Sea pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream. 2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording. 3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers. 4. Establishing new technology-driven and good governance standards in the pearl industry to enhance market trust and international competitiveness. 5. Driving sustainable and ethical pearl industry growth by prioritizing innovation, regulatory compliance, and positive environmental and social impact.",
       values: {
-        integrity: { title: "What Is a Pearl", desc: "We build trust through transparent actions and unwavering ethical standards." },
+        integrity: { 
+          title: "What Is a Pearl", 
+          desc: "Natural pearls are extremely rare organic gems, formed entirely in the wild without human intervention when a mollusk (such as an oyster) coats an accidental irritant—like a parasite or shell fragment—with layers of nacre. Unlike cultured pearls, these have no nucleus, are 100% nacre, and are highly valuable." 
+        },
         excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
         stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
       },
@@ -293,7 +296,10 @@ export const translations = {
       visionTitle: "Misi Kami",
       visionText: "1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir. 2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi. 3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global. 4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional. 5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
-        integrity: { title: "Apa Itu Mutiara", desc: "Kami membangun kepercayaan melalui tindakan transparan dan standar etika yang teguh." },
+        integrity: { 
+          title: "Apa Itu Mutiara", 
+          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—seperti parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
+        },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
       },
