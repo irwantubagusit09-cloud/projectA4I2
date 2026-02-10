@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -66,7 +65,7 @@ export default function ShopPage() {
               {t.shop.title}
             </h1>
             
-            <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto">
+            <p className="text-xl text-foreground font-bold leading-relaxed max-w-2xl mx-auto">
               {t.shop.description}
             </p>
           </div>
@@ -87,7 +86,7 @@ export default function ShopPage() {
                       </h3>
                     </div>
                     <p className="text-3xl font-bold text-secondary">{product.price}</p>
-                    <p className="text-muted-foreground leading-relaxed">
+                    <p className="text-foreground leading-relaxed">
                       {product.desc}
                     </p>
                   </CardContent>
@@ -96,7 +95,7 @@ export default function ShopPage() {
                       {t.shop.buyNow}
                       <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                     </Button>
-                    <Button variant="ghost" className="w-full text-muted-foreground hover:text-primary">
+                    <Button variant="ghost" className="w-full text-foreground hover:text-primary">
                       {t.shop.viewDetails}
                     </Button>
                   </CardFooter>
@@ -111,7 +110,7 @@ export default function ShopPage() {
               <div className="grid md:grid-cols-2">
                 <div className="p-12 bg-primary text-white flex flex-col justify-center space-y-6">
                   <h2 className="text-3xl font-bold font-headline">{t.shop.inquiry.title}</h2>
-                  <p className="text-primary-foreground/70 text-lg leading-relaxed">
+                  <p className="text-white text-lg leading-relaxed">
                     {t.shop.inquiry.subtitle}
                   </p>
                   <div className="pt-8 flex items-center space-x-4">
@@ -133,7 +132,7 @@ export default function ShopPage() {
                   ) : (
                     <form onSubmit={handleInquirySubmit} className="space-y-6">
                       <div className="space-y-2">
-                        <Label htmlFor="shop-name" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t.shop.inquiry.name}</Label>
+                        <Label htmlFor="shop-name" className="text-xs font-bold uppercase tracking-wider text-foreground">{t.shop.inquiry.name}</Label>
                         <Input 
                           id="shop-name" 
                           required 
@@ -141,7 +140,7 @@ export default function ShopPage() {
                         />
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="shop-email" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t.shop.inquiry.email}</Label>
+                        <Label htmlFor="shop-email" className="text-xs font-bold uppercase tracking-wider text-foreground">{t.shop.inquiry.email}</Label>
                         <Input 
                           id="shop-email" 
                           type="email" 
@@ -150,14 +149,14 @@ export default function ShopPage() {
                         />
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="shop-product" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t.shop.inquiry.product}</Label>
+                        <Label htmlFor="shop-product" className="text-xs font-bold uppercase tracking-wider text-foreground">{t.shop.inquiry.product}</Label>
                         <Input 
                           id="shop-product" 
                           className="rounded-xl border-primary/10 bg-background/50 focus:border-secondary h-12"
                         />
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="shop-message" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t.shop.inquiry.message}</Label>
+                        <Label htmlFor="shop-message" className="text-xs font-bold uppercase tracking-wider text-foreground">{t.shop.inquiry.message}</Label>
                         <Textarea 
                           id="shop-message" 
                           required 

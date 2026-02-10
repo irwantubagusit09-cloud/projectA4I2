@@ -228,7 +228,7 @@ export const translations = {
       ],
       inquiry: {
         title: "Pertanyaan Eksklusif",
-        subtitle: "Ajukan Konsultasi Pribadi",
+        subtitle: "Ajukan Sertifikat Pribadi",
         conciergeLabel: "Layanan Concierge Elit",
         name: "Nama Lengkap",
         email: "Email Pribadi",
@@ -341,7 +341,7 @@ export const translations = {
       values: {
         integrity: { 
           title: "Apa Itu Mutiara", 
-          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—seperti parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
+          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
         },
         excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
@@ -362,7 +362,7 @@ export const translations = {
       }
     },
     pearlDetails: {
-      title: "Esensi Mutiara Laut Selatan",
+      title: "Karakteristik Mutiara Laut Selatan",
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
       backToAbout: "Kembali ke Tentang Kami",
       karakteristikHeader: "Karakteristik Utama Mutiara Alami",
@@ -501,7 +501,7 @@ export const translations = {
       ],
       inquiry: {
         title: "Pertanyaan Eksklusif",
-        subtitle: "Ajukan Konsultasi Pribadi",
+        subtitle: "Ajukan Sertifikat Pribadi",
         conciergeLabel: "Layanan Concierge Elit",
         name: "Nama Lengkap",
         email: "Email Pribadi",
