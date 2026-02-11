@@ -186,6 +186,8 @@ export const translations = {
       items: [
         { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
         { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
+        { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
+        { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
         { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
         { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
       ]
@@ -294,7 +296,7 @@ export const translations = {
         nameLabel: "Full Name",
         namePlaceholder: "e.g. Alexander Sterling",
         emailLabel: "Work Email",
-        emailPlaceholder: "alexander@company.com",
+        emailPlaceholder: "alexander@perusahaan.com",
         photoLabel: "Attach Photo",
         projectLabel: "Project Details",
         projectPlaceholder: "Tell us about your digital goals...",
@@ -396,7 +398,7 @@ export const translations = {
           title: "Apa Itu Mutiara", 
           desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, and sangat berharga." 
         },
-        excellence: { title: "Farmer", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
+        excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
         stability: { title: "PRODUK KAMI", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
         businessPartner: { title: "MITRA BISNIS", desc: "Aliansi strategis dengan penyelam tradisional and rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah and teknologi digital yang murni." },
@@ -418,7 +420,7 @@ export const translations = {
     pearlDetails: {
       title: "Karakteristik Mutiara Laut Selatan",
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
-      backToHome: "Kembali ke Beranda",
+      backToHome: "Beranda",
       karakteristikHeader: "Karakteristik Utama Mutiara Alami",
       intro: "Sebagian besar mutiara laut selatan dunia lahir dari perairan Indonesia — dari Lombok, Sumbawa, Maluku hingga Papua Namun selama ini, dominasi volume tidak berbanding lurus dengan kendali nilai. Inilah celah strategis yang ingin kami tutup: mengubah penguasaan sumber daya menjadi penguasaan standar. Faktanya pinctada maxima terbaik di dunia berasal dari perairan Indonesia yang berarti salah satu kualitas mutiara memenuhi kriteria kilau, ukuran, bentuk, permukaan dan warna terbaik berada di kedalaman laut Nusantara.",
       sections: [
@@ -431,7 +433,7 @@ export const translations = {
           content: "Berikut penjelasan lebih mendalam tentang apa yang mendefinisikan mutiara alami:"
         },
         {
-          title: "Farmer",
+          title: "Pembudidaya",
           content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk and ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
         }
       ],
@@ -450,16 +452,6 @@ export const translations = {
       backToHome: "Beranda",
       readMore: "Baca Selengkapnya",
       items: [
-        {
-          date: "24 Okt 2023",
-          title: "Kemitraan Strategis Baru di Singapura",
-          desc: "Genesis Digital Pearl mengumumkan kemitraan jangka panjang dengan pengecer mewah terkemuka untuk mendigitalisasi asal-usul mutiara."
-        },
-        {
-          date: "12 Nov 2023",
-          title: "Pencapaian Optimalisasi AI",
-          desc: "Sustainable Farm AI kami telah mencapai peningkatan presisi panen sebesar 15% melalui pembaruan deep learning."
-        },
         {
           date: "24 Okt 2023",
           title: "Kemitraan Strategis Baru di Singapura",
