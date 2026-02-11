@@ -192,8 +192,10 @@ export function About({ isHomePage = false }: AboutProps) {
                 </p>
               </div>
 
-              <div>
-                <h4 className="text-xl font-light text-secondary mb-2 tracking-widest uppercase">{t.about.visionTitle}</h4>
+              <div className="pt-4">
+                <div className="inline-flex items-center px-8 py-3 rounded-full bg-secondary text-primary text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105">
+                  {t.about.visionTitle}
+                </div>
                 <p className="text-muted-foreground leading-relaxed whitespace-pre-line font-light italic">
                   {t.about.visionText}
                 </p>
