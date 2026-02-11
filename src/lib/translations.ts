@@ -72,7 +72,7 @@ export const translations = {
           title: "What Is a Pearl", 
           desc: "Natural pearls are extremely rare organic gems, formed entirely in the wild without human intervention when a mollusk (such as an oyster) coats an accidental irritant—like a parasite or shell fragment—with layers of nacre. Unlike cultured pearls, these have no nucleus, are 100% nacre, and are highly valuable." 
         },
-        excellence: { title: "Excellence", desc: "Our commitment to perfection is reflected in every pixel and line of code." },
+        excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea pearls." },
         stability: { title: "Stability", desc: "We provide solid foundations for digital growth that withstand the test of time." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
         ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." },
@@ -370,7 +370,7 @@ export const translations = {
       historyTitle: "Sejarah Kami",
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
       teamTitle: "Tim Elit",
-      historyText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, and pemikir strategis yang berbagi gairah umum untuk keunggulan.",
+      teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, and pemikir strategis yang berbagi gairah umum untuk keunggulan.",
       visionTitle: "Visi & Misi Kami",
       visionText: "Visi:\nMenjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMisi:\n1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
@@ -378,7 +378,7 @@ export const translations = {
           title: "Apa Itu Mutiara", 
           desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
         },
-        excellence: { title: "Keunggulan", desc: "Komitmen kami terhadap kesempurnaan tercermin dalam setiap piksel dan baris kode." },
+        excellence: { title: "Petani", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
         stability: { title: "Stabilitas", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
         ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
