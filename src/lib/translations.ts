@@ -279,7 +279,7 @@ export const translations = {
       description: "Whether you have a specific project or just want to explore possibilities, our team of experts is ready to help.",
       labels: {
         email: "EMAIL",
-        phone: "Our Phone",
+        phone: "PHONE",
         visit: "Address",
       },
       emailContent: "ptgenesisdigitalpearl@gmail.com",
@@ -409,7 +409,7 @@ export const translations = {
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
       backToAbout: "Kembali ke Tentang Kami",
       karakteristikHeader: "Karakteristik Utama Mutiara Alami",
-      intro: "Mutiara Laut Selatan terkenal karena ukurannya yang luar biasa, nacre yang tebal, dan kilau seperti satin. Mereka adalah 'Ratu Mutiara', dipanen dari tiram Pinctada maxima.",
+      intro: "Mutiara Laut Selatan terkenal karena ukurannya yang luar biasa, nacre yang tebal, and kilau seperti satin. Mereka adalah 'Ratu Mutiara', dipanen dari tiram Pinctada maxima.",
       sections: [
         {
           title: "Siapa Kami",
@@ -589,7 +589,7 @@ export const translations = {
       description: "Apakah Anda memiliki proyek khusus atau hanya ingin menjelajahi berbagai kemungkinan, tim ahli kami siap membantu Anda.",
       labels: {
         email: "EMAIL",
-        phone: "Telepon Kami",
+        phone: "PHONE",
         visit: "Alamat",
       },
       emailContent: "ptgenesisdigitalpearl@gmail.com",
