@@ -41,12 +41,12 @@ export function Hero() {
         </div>
         
         {/* Floating Mission Badge - Desktop/Tablet Only */}
-        <div className="absolute -bottom-10 left-12 z-20 animate-fade-in [animation-delay:1000ms] hidden md:block">
+        <div className="absolute -bottom-6 left-12 z-20 animate-fade-in [animation-delay:1000ms] hidden md:block">
           <div className="animate-float">
             <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-2xl border border-secondary/20 w-fit">
               <div className="flex flex-col space-y-1">
                 <p className="text-secondary font-bold text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
-                <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
+                <p className="text-primary/80 text-[10px] rounded-sm italic whitespace-pre-line font-light">
                   {t.hero.missionText}
                 </p>
               </div>
@@ -61,12 +61,14 @@ export function Hero() {
           
           {/* Mobile Mission Badge - Shown only on small screens */}
           <div className="md:hidden w-full max-w-[300px] mb-4">
-            <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-secondary/20">
-              <div className="flex flex-col space-y-1 text-left">
-                <p className="text-secondary font-bold text-[8px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
-                <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
-                  {t.hero.missionText}
-                </p>
+            <div className="animate-float">
+              <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-secondary/20">
+                <div className="flex flex-col space-y-1 text-left">
+                  <p className="text-secondary font-bold text-[8px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
+                  <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
+                    {t.hero.missionText}
+                  </p>
+                </div>
               </div>
             </div>
           </div>
