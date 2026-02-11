@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -20,28 +21,28 @@ export function About({ isHomePage = false }: AboutProps) {
 
   const values = [
     {
-      title: t.about.values.integrity.title,
+      title: t.about.values.integrity.title, // "What Is a Pearl"
       desc: t.about.values.integrity.desc,
-      href: "/pearl-details",
+      href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
       imageHint: "natural pearl"
     },
     {
-      title: t.about.values.excellence.title,
+      title: t.about.values.excellence.title, // "Farmer"
       desc: t.about.values.excellence.desc,
-      href: "/pearl-details",
+      href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
       imageHint: "luxury jewelry"
     },
     {
-      title: t.about.values.stability.title,
+      title: t.about.values.stability.title, // "PRODUCTS"
       desc: t.about.values.stability.desc,
       href: "/shop",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
       imageHint: "luxury emerald"
     },
     {
-      title: t.about.values.businessPartner.title,
+      title: t.about.values.businessPartner.title, // "BUSINESS PARTNERS"
       desc: t.about.values.businessPartner.desc,
       href: "/investor",
       imageUrl: PlaceHolderImages.find(img => img.id === "team-meeting")?.imageUrl,
@@ -72,7 +73,7 @@ export function About({ isHomePage = false }: AboutProps) {
         </div>
 
         {/* HEADER SECTION: SISTEM GDP */}
-        <div className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
+        <div id="services" className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
           <h3 className="text-2xl md:text-3xl font-light text-primary tracking-widest uppercase">
             {t.about.systemTitle}
           </h3>
@@ -174,14 +175,14 @@ export function About({ isHomePage = false }: AboutProps) {
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
               <div>
                 <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.historyTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed font-light italic">
+                <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
                   {t.about.historyText}
                 </p>
               </div>
 
               <div>
                 <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.teamTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed font-light italic">
+                <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
                   {t.about.teamText}
                 </p>
               </div>
@@ -192,7 +193,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 </div>
                 <div className="text-muted-foreground leading-relaxed font-light italic space-y-4">
                   {t.about.visionText.split('\n\n').map((paragraph, pIdx) => (
-                    <p key={pIdx} className="whitespace-pre-line">
+                    <p key={pIdx} className="whitespace-pre-line text-justify">
                       {paragraph.split('\n').map((line, lIdx) => {
                         const isHeader = /^(Vision|Mission|Visi|Misi):/.test(line);
                         if (isHeader) {
