@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -145,7 +146,7 @@ export function About({ isHomePage = false }: AboutProps) {
         </div>
 
         {/* Values Carousel Section - Now positioned under Video & System Header */}
-        <div className="relative px-4 md:px-12 mb-24">
+        <div className="relative px-4 md:px-12 mb-24 mt-20">
           <Carousel
             opts={{
               align: "start",
