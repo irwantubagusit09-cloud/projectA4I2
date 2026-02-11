@@ -212,9 +212,9 @@ export function About({ isHomePage = false }: AboutProps) {
               ))}
             </CarouselContent>
             
-            {/* Elegant Side Navigation Buttons */}
-            <CarouselPrevious className="hidden md:flex -left-4 md:-left-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30" />
-            <CarouselNext className="hidden md:flex -right-4 md:-right-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30" />
+            {/* Elegant Side Navigation Buttons - Adjusted top position to 40% for a higher, more elegant look */}
+            <CarouselPrevious className="hidden md:flex -left-4 md:-left-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30 top-[40%]" />
+            <CarouselNext className="hidden md:flex -right-4 md:-right-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30 top-[40%]" />
           </Carousel>
         </div>
       </div>
