@@ -136,7 +136,7 @@ export function About({ isHomePage = false }: AboutProps) {
         </div>
 
         {/* NEW HEADER SECTION: SISTEM GDP */}
-        <div className="text-center max-w-3xl mx-auto mb-12 mt-16 space-y-6 flex flex-col items-center animate-fade-in">
+        <div className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
           <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em] shadow-sm">
             <span>{t.about.systemBadge}</span>
           </div>
