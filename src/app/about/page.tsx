@@ -64,7 +64,7 @@ export default function AboutPage() {
             <div className="space-y-8 animate-fade-in">
               <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
               <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line font-light italic">
-                {t.about.visionText}
+                {t.about.rfidText}
               </p>
               <div className="grid grid-cols-2 gap-8 pt-8">
                 <div className="space-y-2">
