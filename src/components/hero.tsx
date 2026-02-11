@@ -40,13 +40,13 @@ export function Hero() {
           <div className="absolute inset-0 border-y border-white/10 pointer-events-none" />
         </div>
         
-        {/* Floating Mission Badge - Repositioned and responsive */}
-        <div className="absolute -bottom-10 left-6 md:left-12 z-20 animate-fade-in [animation-delay:1000ms]">
+        {/* Floating Mission Badge - Desktop/Tablet Only */}
+        <div className="absolute -bottom-10 left-12 z-20 animate-fade-in [animation-delay:1000ms] hidden md:block">
           <div className="animate-float">
-            <div className="bg-white/95 backdrop-blur-md p-3 md:p-4 rounded-2xl shadow-2xl border border-secondary/20 w-[260px] md:w-fit">
+            <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-2xl border border-secondary/20 w-fit">
               <div className="flex flex-col space-y-1">
-                <p className="text-secondary font-bold text-[8px] md:text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
-                <p className="text-primary/80 text-[9px] md:text-[10px] leading-tight italic whitespace-pre-line font-light">
+                <p className="text-secondary font-bold text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
+                <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
                   {t.hero.missionText}
                 </p>
               </div>
@@ -58,6 +58,19 @@ export function Hero() {
       <div className="container mx-auto px-6 relative z-10 flex flex-col items-center">
         {/* Text Content Below */}
         <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl pt-8 md:pt-0">
+          
+          {/* Mobile Mission Badge - Shown only on small screens */}
+          <div className="md:hidden w-full max-w-[300px] mb-4">
+            <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-secondary/20">
+              <div className="flex flex-col space-y-1 text-left">
+                <p className="text-secondary font-bold text-[8px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
+                <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
+                  {t.hero.missionText}
+                </p>
+              </div>
+            </div>
+          </div>
+
           <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em]">
             <span>{t.hero.badge}</span>
           </div>
