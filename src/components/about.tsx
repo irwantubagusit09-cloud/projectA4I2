@@ -29,14 +29,14 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
-      href: "/news",
+      href: "/pearl-details",
       imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
       imageHint: "luxury jewelry"
     },
     {
       title: t.about.values.stability.title,
       desc: t.about.values.stability.desc,
-      href: "/news",
+      href: "/shop",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
       imageHint: "luxury emerald"
     },
