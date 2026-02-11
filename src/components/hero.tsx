@@ -75,8 +75,8 @@ export function Hero() {
             <div className="absolute inset-0 bg-black/5 pointer-events-none group-hover:bg-black/0 transition-colors duration-500" />
           </div>
           
-          {/* Floating Element - Ramping and Elongated version to not cover the image focal point */}
-          <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:-ml-8 bg-white/95 backdrop-blur-md p-4 md:p-5 rounded-2xl shadow-2xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:6s] max-w-lg z-20">
+          {/* Floating Element - Adjusted width to fit content (w-fit) */}
+          <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:-ml-8 bg-white/95 backdrop-blur-md p-4 md:p-5 rounded-2xl shadow-2xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:6s] w-fit z-20">
             <div className="flex flex-col space-y-1">
               <p className="text-secondary font-bold text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
               <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
