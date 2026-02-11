@@ -115,7 +115,7 @@ export const translations = {
           content: "Here is a deeper explanation of what defines a natural pearl:"
         },
         {
-          title: "Rarity and Value",
+          title: "Farmer",
           content: "A single natural South Sea pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
         }
       ],
@@ -380,7 +380,7 @@ export const translations = {
       readMore: "Baca Selanjutnya",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (eksport/import) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan jaman, PT. Geneesis Digital pearl bertransformasi menjadi ekosistem digital mutiara laut selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta mejadikan tata kelola Real World Aset yang kami miliki agar dapat di nikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melaui Museum Genesis Digital Pearl.",
-      description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi professional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh dan menyeluruh. Serta besar harapan PT. Genesis Digital pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan dan terpercaya.",
+      description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi professional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh and menyeluruh. Serta besar harapan PT. Genesis Digital pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan and terpercaya.",
       profileTitle: "Profil Perusahaan",
       profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kemewahan alam dengan teknologi tinggi.",
       historyTitle: "Sejarah Kami",
@@ -431,7 +431,7 @@ export const translations = {
           content: "Berikut penjelasan lebih mendalam tentang apa yang mendefinisikan mutiara alami:"
         },
         {
-          title: "Kelangkaan dan Nilai",
+          title: "Farmer",
           content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk and ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
         }
       ],
