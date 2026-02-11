@@ -146,7 +146,7 @@ export function About({ isHomePage = false }: AboutProps) {
         </div>
 
         {/* Values Carousel Section - Now positioned under Video & System Header */}
-        <div className="relative px-4 md:px-12 mb-24 mt-32">
+        <div className="relative px-4 md:px-12 mb-24 mt-48">
           <Carousel
             opts={{
               align: "start",
