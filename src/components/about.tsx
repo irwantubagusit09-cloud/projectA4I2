@@ -23,6 +23,7 @@ interface AboutProps {
 export function About({ isHomePage = false }: AboutProps) {
   const { t } = useLanguage();
   const officeImage = PlaceHolderImages.find(img => img.id === "about-office")!;
+  const teamImage = PlaceHolderImages.find(img => img.id === "team-meeting")!;
 
   const values = [
     {
@@ -117,8 +118,27 @@ export function About({ isHomePage = false }: AboutProps) {
           </h3>
         </div>
 
-        {/* Values Carousel Section - Now positioned under Video & System Header */}
-        <div className="relative px-4 md:px-12 mb-24 mt-48">
+        {/* SKEWED IMAGE FRAME SECTION - AS REQUESTED */}
+        <div className="max-w-5xl mx-auto mb-20 px-4 md:px-0 animate-fade-in [animation-delay:300ms]">
+          <div className="relative w-full aspect-[21/9] overflow-hidden rounded-[2.5rem] transform -skew-x-12 border-8 border-white shadow-2xl shadow-primary/10 group">
+            <div className="absolute inset-0 transform skew-x-12 scale-125 transition-transform duration-1000 group-hover:scale-110">
+              <Image
+                src={teamImage.imageUrl}
+                alt={teamImage.description}
+                fill
+                className="object-cover"
+                data-ai-hint={teamImage.imageHint}
+              />
+              {/* Overlay inside frame */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent mix-blend-overlay" />
+            </div>
+            {/* Glossy line effect */}
+            <div className="absolute top-0 left-0 w-full h-1 bg-white/20 blur-sm" />
+          </div>
+        </div>
+
+        {/* Values Carousel Section */}
+        <div className="relative px-4 md:px-12 mb-24 mt-20">
           <Carousel
             opts={{
               align: "start",
