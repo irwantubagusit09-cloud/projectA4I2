@@ -33,13 +33,13 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto">
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 h-auto text-lg group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-5 h-auto text-base group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
               <Link href="/about">
                 {t.hero.ctaPrimary}
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-10 py-7 h-auto text-lg w-full sm:w-auto transition-all duration-300 active:scale-95 font-light">
+            <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-5 h-auto text-base w-full sm:w-auto transition-all duration-300 active:scale-95 font-light">
               <Link href="/projects">
                 {t.hero.ctaSecondary}
               </Link>
