@@ -55,7 +55,7 @@ export function Contact() {
             </div>
           </div>
 
-          <div className="bg-white rounded-3xl p-8 md:p-12 shadow-2xl text-primary">
+          <div className="bg-white rounded-3xl p-6 md:p-10 shadow-2xl text-primary max-w-lg mx-auto lg:mx-0 w-full">
             {submitted ? (
               <div className="h-full flex flex-col items-center justify-center space-y-6 py-12 text-center animate-in zoom-in-95">
                 <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center">
@@ -70,40 +70,40 @@ export function Contact() {
                 </Button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="space-y-2">
-                  <Label htmlFor="name" className="text-sm font-light">{t.contact.form.nameLabel}</Label>
+              <form onSubmit={handleSubmit} className="space-y-4">
+                <div className="space-y-1">
+                  <Label htmlFor="name" className="text-xs font-light">{t.contact.form.nameLabel}</Label>
                   <Input 
                     id="name" 
                     placeholder={t.contact.form.namePlaceholder} 
                     required 
-                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-6 font-light"
+                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-5 font-light h-11"
                   />
                 </div>
-                <div className="space-y-2">
-                  <Label htmlFor="email" className="text-sm font-light">{t.contact.form.emailLabel}</Label>
+                <div className="space-y-1">
+                  <Label htmlFor="email" className="text-xs font-light">{t.contact.form.emailLabel}</Label>
                   <Input 
                     id="email" 
                     type="email" 
                     placeholder={t.contact.form.emailPlaceholder} 
                     required 
-                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-6 font-light"
+                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-5 font-light h-11"
                   />
                 </div>
-                <div className="space-y-2">
-                  <Label htmlFor="message" className="text-sm font-light">{t.contact.form.projectLabel}</Label>
+                <div className="space-y-1">
+                  <Label htmlFor="message" className="text-xs font-light">{t.contact.form.projectLabel}</Label>
                   <Textarea 
                     id="message" 
                     placeholder={t.contact.form.projectPlaceholder} 
                     required 
-                    className="min-h-[150px] border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl p-4 font-light"
+                    className="min-h-[100px] border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl p-3 font-light text-sm"
                   />
                 </div>
-                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-6 h-auto text-lg group font-light">
+                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-5 h-11 text-base group font-light mt-2">
                   {t.contact.form.submit}
-                  <Send className="ml-2 w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                  <Send className="ml-2 w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </Button>
-                <p className="text-center text-xs text-muted-foreground mt-4 font-light">
+                <p className="text-center text-[10px] text-muted-foreground mt-2 font-light">
                   {t.contact.form.terms}
                 </p>
               </form>
