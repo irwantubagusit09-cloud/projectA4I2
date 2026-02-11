@@ -92,13 +92,6 @@ export function About({ isHomePage = false }: AboutProps) {
           <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm">
             <span>{t.about.legacy}</span>
           </div>
-          
-          <div className="space-y-4">
-            <h3 className="text-2xl md:text-3xl font-light text-primary animate-fade-in [animation-delay:200ms] tracking-widest uppercase">{t.about.title}</h3>
-            <p className="text-muted-foreground text-sm md:text-base text-justify animate-fade-in [animation-delay:400ms] font-light italic tracking-wide">
-              {t.about.description}
-            </p>
-          </div>
         </div>
 
         {/* Video Section 1 (Top) */}
