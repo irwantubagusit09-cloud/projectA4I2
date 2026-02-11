@@ -104,7 +104,7 @@ export const translations = {
       subtitle: "A Journey Through Nature's Finest Gem",
       backToHome: "Back to Home",
       karakteristikHeader: "Key Characteristics of Natural Pearls",
-      intro: "Most of the world's South Sea pearls are born in Indonesian waters — from Lombok, Sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
+      intro: "Most of the world's South Sea pearls are born in Indonesian waters — from Lombok, sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
       sections: [
         {
           title: "Who We Are",
@@ -117,6 +117,10 @@ export const translations = {
         {
           title: "Farmer",
           content: "A single natural South Sea pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
+        },
+        {
+          title: "OUR PRODUCTS",
+          content: "We provide solid foundations for digital growth that withstand the test of time, offering authentic, transparent, and world-class pearl assets through our secure digital ecosystem."
         }
       ],
       characteristicsList: [
@@ -398,9 +402,9 @@ export const translations = {
           title: "Apa Itu Mutiara", 
           desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, and sangat berharga." 
         },
-        excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
-        stability: { title: "PRODUK KAMI", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
-        businessPartner: { title: "MITRA BISNIS", desc: "Aliansi strategis dengan penyelam tradisional and rumah mode mewah global untuk memastikan sumber yang etis." },
+        excellence: { title: "Farmer", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
+        stability: { title: "OUR PRODUCTS", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
+        businessPartner: { title: "BUSINESS PARTNERS", desc: "Aliansi strategis dengan penyelam tradisional and rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah and teknologi digital yang murni." },
         ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan and infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
         digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutlak and keaslian untuk setiap mutiara alami dalam ekosistem kami." },
@@ -422,7 +426,7 @@ export const translations = {
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
       backToHome: "Beranda",
       karakteristikHeader: "Karakteristik Utama Mutiara Alami",
-      intro: "Sebagian besar mutiara laut selatan dunia lahir dari perairan Indonesia — dari Lombok, Sumbawa, Maluku hingga Papua Namun selama ini, dominasi volume tidak berbanding lurus dengan kendali nilai. Inilah celah strategis yang ingin kami tutup: mengubah penguasaan sumber daya menjadi penguasaan standar. Faktanya pinctada maxima terbaik di dunia berasal dari perairan Indonesia yang berarti salah satu kualitas mutiara memenuhi kriteria kilau, ukuran, bentuk, permukaan dan warna terbaik berada di kedalaman laut Nusantara.",
+      intro: "Sebagian besar mutiara laut selatan dunia lahir dari perairan Indonesia — dari Lombok, sumbawa, Maluku hingga Papua Namun selama ini, dominasi volume tidak berbanding lurus dengan kendali nilai. Inilah celah strategis yang ingin kami tutup: mengubah penguasaan sumber daya menjadi penguasaan standar. Faktanya pinctada maxima terbaik di dunia berasal dari perairan Indonesia yang berarti salah satu kualitas mutiara memenuhi kriteria kilau, ukuran, bentuk, permukaan dan warna terbaik berada di kedalaman laut Nusantara.",
       sections: [
         {
           title: "Siapa Kami",
@@ -433,8 +437,12 @@ export const translations = {
           content: "Berikut penjelasan lebih mendalam tentang apa yang mendefinisikan mutiara alami:"
         },
         {
-          title: "Pembudidaya",
+          title: "Farmer",
           content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk and ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
+        },
+        {
+          title: "PRODUK KAMI",
+          content: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama, menawarkan aset mutiara yang autentik, transparan, dan berkelas dunia melalui ekosistem digital kami yang aman."
         }
       ],
       characteristicsList: [
