@@ -43,7 +43,7 @@ export default function PearlDetailsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-48 h-48 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
+                  <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
                     <Image 
                       src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                       alt="GDP Logo" 
@@ -77,13 +77,12 @@ export default function PearlDetailsPage() {
                     {t.pearlDetails.intro}
                   </p>
                   
-                  <div className="grid md:grid-cols-2 gap-12 mt-16">
+                  <div className="flex flex-col gap-12 mt-16">
                     {t.pearlDetails.sections.map((section: any, i: number) => {
-                      const Icon = i === 0 ? Users : ShieldCheck;
                       return (
-                        <div key={i} className="space-y-4 p-8 bg-primary/5 rounded-3xl border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
+                        <div key={i} className="space-y-4 p-8 md:p-12 bg-primary/5 rounded-[2.5rem] border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
                           <div className={cn(
-                            "w-12 h-12 bg-white flex items-center justify-center shadow-sm overflow-hidden relative border border-primary/10",
+                            "w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative border border-primary/10",
                             "rounded-full"
                           )}>
                             <Image 
@@ -93,25 +92,25 @@ export default function PearlDetailsPage() {
                               className="object-cover"
                             />
                           </div>
-                          <h3 className="text-xl font-bold text-primary tracking-wide">{section.title}</h3>
+                          <h3 className="text-2xl font-bold text-primary tracking-wide">{section.title}</h3>
                           <div className="space-y-4">
-                            <p className="leading-relaxed font-light">
+                            <p className="leading-relaxed font-light text-justify">
                               {section.content}
                             </p>
                             {i === 1 && (
-                              <div className="mt-6 space-y-6">
-                                <p className="font-light text-primary border-b border-primary/10 pb-2 uppercase tracking-widest text-sm">
+                              <div className="mt-8 space-y-6">
+                                <p className="font-bold text-primary border-b border-primary/10 pb-2 uppercase tracking-widest text-sm">
                                   {t.pearlDetails.karakteristikHeader}
                                 </p>
-                                <ul className="space-y-4">
+                                <ul className="space-y-6">
                                   {t.pearlDetails.characteristicsList.map((char: any, j: number) => (
                                     <li key={j} className="flex items-start gap-4 group/item">
-                                      <div className="mt-1.5 w-5 h-5 rounded-full bg-emerald-400/20 flex items-center justify-center shrink-0 group-hover/item:bg-emerald-400/40 transition-colors">
-                                        <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                                      <div className="mt-1.5 w-6 h-6 rounded-full bg-emerald-400/20 flex items-center justify-center shrink-0 group-hover/item:bg-emerald-400/40 transition-colors">
+                                        <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
                                       </div>
                                       <div>
-                                        <span className="font-light text-primary block mb-1 tracking-wide">{char.title}</span>
-                                        <span className="text-sm text-muted-foreground leading-relaxed font-light italic">{char.desc}</span>
+                                        <span className="font-bold text-primary block mb-1 tracking-wide">{char.title}</span>
+                                        <span className="text-base text-muted-foreground leading-relaxed font-light italic">{char.desc}</span>
                                       </div>
                                     </li>
                                   ))}
