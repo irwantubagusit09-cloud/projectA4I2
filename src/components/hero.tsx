@@ -19,11 +19,11 @@ export function Hero() {
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
 
       <div className="container mx-auto px-6 relative z-10 flex flex-col items-center">
-        {/* Main Image First */}
-        <div className="relative group animate-scale-in [animation-delay:200ms] mb-16 w-full max-w-3xl">
+        {/* Main Image First - Enlarged for Full Width Impact */}
+        <div className="relative group animate-scale-in [animation-delay:200ms] mb-16 w-full max-w-6xl">
           {/* Luxury Frame Decoration */}
           <div className="absolute -inset-6 bg-secondary/10 rounded-2xl blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-          <div className="relative aspect-video rounded-[3rem] overflow-hidden border-4 border-white shadow-2xl bg-muted">
+          <div className="relative aspect-video md:aspect-[21/9] rounded-[3rem] overflow-hidden border-4 border-white shadow-2xl bg-muted">
             <Image
               src={heroImageData.imageUrl}
               alt={heroImageData.description}
