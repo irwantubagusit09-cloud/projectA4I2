@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 import {
@@ -171,13 +171,13 @@ export function About({ isHomePage = false }: AboutProps) {
         )}
 
         {/* Values Carousel Section */}
-        <div className="relative px-12">
+        <div className="relative px-4 md:px-12">
           <Carousel
             opts={{
               align: "start",
               loop: true,
             }}
-            className="w-full"
+            className="w-full relative group/carousel"
           >
             <CarouselContent className="-ml-4">
               {values.map((value, i) => (
@@ -219,11 +219,9 @@ export function About({ isHomePage = false }: AboutProps) {
               ))}
             </CarouselContent>
             
-            {/* Custom Manual Navigation Buttons */}
-            <div className="flex justify-center gap-6 mt-16">
-              <CarouselPrevious className="static translate-y-0 h-14 w-14 border-primary/10 bg-white hover:bg-primary hover:text-white transition-all duration-300 shadow-lg rounded-full" />
-              <CarouselNext className="static translate-y-0 h-14 w-14 border-primary/10 bg-white hover:bg-primary hover:text-white transition-all duration-300 shadow-lg rounded-full" />
-            </div>
+            {/* Elegant Side Navigation Buttons */}
+            <CarouselPrevious className="hidden md:flex -left-4 md:-left-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30" />
+            <CarouselNext className="hidden md:flex -right-4 md:-right-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30" />
           </Carousel>
         </div>
       </div>
