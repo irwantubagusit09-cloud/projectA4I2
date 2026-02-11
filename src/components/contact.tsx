@@ -1,34 +1,13 @@
+
 "use client";
 
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
-import { Send, CheckCircle2, X } from "lucide-react";
+import Image from "next/image";
 import { useLanguage } from "@/context/language-context";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export function Contact() {
   const { t } = useLanguage();
-  const [submitted, setSubmitted] = useState(false);
-  const [photo, setPhoto] = useState<string | null>(null);
-
-  const handlePhotoChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      const reader = new FileReader();
-      reader.onloadend = () => {
-        setPhoto(reader.result as string);
-      };
-      reader.readAsDataURL(file);
-    }
-  };
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 5000);
-  };
+  const showcaseImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
 
   return (
     <section id="contact" className="py-24 bg-primary text-white relative">
@@ -67,85 +46,41 @@ export function Contact() {
             </div>
           </div>
 
-          <div className="bg-white rounded-3xl p-6 md:p-10 shadow-2xl text-primary max-w-lg mx-auto lg:mx-0 w-full">
-            {submitted ? (
-              <div className="h-full flex flex-col items-center justify-center space-y-6 py-12 text-center animate-in zoom-in-95">
-                <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center">
-                  <CheckCircle2 className="w-12 h-12 text-green-600" />
-                </div>
-                <div className="space-y-2">
-                  <h4 className="text-2xl font-light">{t.contact.form.successTitle}</h4>
-                  <p className="text-muted-foreground font-light">{t.contact.form.successDesc}</p>
-                </div>
-                <Button onClick={() => setSubmitted(false)} variant="outline" className="rounded-full font-light">
-                  {t.contact.form.another}
-                </Button>
-              </div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div className="space-y-1">
-                  <Label htmlFor="name" className="text-xs font-light">{t.contact.form.nameLabel}</Label>
-                  <Input 
-                    id="name" 
-                    placeholder={t.contact.form.namePlaceholder} 
-                    required 
-                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-5 font-light h-11"
-                  />
-                </div>
-                <div className="space-y-1">
-                  <Label htmlFor="email" className="text-xs font-light">{t.contact.form.emailLabel}</Label>
-                  <Input 
-                    id="email" 
-                    type="email" 
-                    placeholder={t.contact.form.emailPlaceholder} 
-                    required 
-                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-5 font-light h-11"
-                  />
-                </div>
+          {/* Photo Frame Container */}
+          <div className="relative max-w-lg mx-auto lg:mx-0 w-full animate-fade-in">
+            {/* Outer Decorative Glow */}
+            <div className="absolute -inset-4 bg-secondary/10 rounded-[2.5rem] blur-2xl opacity-50" />
+            
+            {/* The Luxury Frame */}
+            <div className="relative bg-white p-3 rounded-[2.5rem] shadow-2xl border border-white/20 transform rotate-1 hover:rotate-0 transition-transform duration-700">
+              <div className="relative aspect-[3/4] rounded-[2rem] overflow-hidden bg-muted">
+                <Image
+                  src={showcaseImage.imageUrl}
+                  alt={showcaseImage.description}
+                  fill
+                  className="object-cover transition-transform duration-1000 hover:scale-110"
+                  data-ai-hint={showcaseImage.imageHint}
+                />
                 
-                <div className="space-y-1">
-                  <Label htmlFor="photo" className="text-xs font-light">{t.contact.form.photoLabel}</Label>
-                  <div className="flex flex-col gap-3">
-                    <Input 
-                      id="photo" 
-                      type="file" 
-                      accept="image/*"
-                      onChange={handlePhotoChange}
-                      className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-2 font-light h-11 text-xs cursor-pointer file:mr-4 file:py-1 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-light file:bg-primary/10 file:text-primary hover:file:bg-primary/20"
-                    />
-                    {photo && (
-                      <div className="relative w-full aspect-video max-h-40 rounded-xl overflow-hidden border border-primary/10 shadow-sm group">
-                        <img src={photo} alt="Preview" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-                        <button 
-                          type="button"
-                          onClick={() => setPhoto(null)}
-                          className="absolute top-2 right-2 bg-black/50 text-white p-1.5 rounded-full hover:bg-black/70 transition-colors shadow-lg"
-                        >
-                          <X size={14} />
-                        </button>
-                      </div>
-                    )}
+                {/* Frame Overlays */}
+                <div className="absolute inset-0 shadow-[inset_0_0_100px_rgba(0,0,0,0.2)] pointer-events-none" />
+                <div className="absolute inset-6 border border-secondary/20 rounded-[1.5rem] pointer-events-none" />
+                
+                {/* Brand Seal */}
+                <div className="absolute bottom-8 right-8 w-16 h-16 rounded-full bg-white/10 backdrop-blur-md border border-white/30 flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-full border border-secondary/40 flex items-center justify-center animate-pulse">
+                    <span className="text-[10px] text-secondary font-light tracking-widest">GDP</span>
                   </div>
                 </div>
+              </div>
+            </div>
 
-                <div className="space-y-1">
-                  <Label htmlFor="message" className="text-xs font-light">{t.contact.form.projectLabel}</Label>
-                  <Textarea 
-                    id="message" 
-                    placeholder={t.contact.form.projectPlaceholder} 
-                    required 
-                    className="min-h-[100px] border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl p-3 font-light text-sm"
-                  />
-                </div>
-                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-5 h-11 text-base group font-light mt-2">
-                  {t.contact.form.submit}
-                  <Send className="ml-2 w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                </Button>
-                <p className="text-center text-[10px] text-muted-foreground mt-2 font-light">
-                  {t.contact.form.terms}
-                </p>
-              </form>
-            )}
+            {/* Floating Label */}
+            <div className="absolute -bottom-6 -left-6 bg-white py-3 px-6 rounded-2xl shadow-xl border border-primary/5 hidden md:block">
+              <p className="text-primary font-light text-xs uppercase tracking-widest">
+                {t.hero.badge}
+              </p>
+            </div>
           </div>
         </div>
       </div>
