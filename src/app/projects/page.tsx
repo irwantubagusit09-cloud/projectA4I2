@@ -38,7 +38,7 @@ export default function ProjectsPage() {
               {t.projects.title}
             </h1>
             
-            <p className="text-xl text-muted-foreground leading-relaxed font-light">
+            <p className="text-xl text-muted-foreground leading-relaxed font-light italic">
               {t.projects.description}
             </p>
           </div>

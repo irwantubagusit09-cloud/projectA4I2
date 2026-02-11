@@ -41,7 +41,7 @@ export default function AboutPage() {
             <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
               {t.about.title}
             </h1>
-            <h2 className="text-xl text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide">
+            <h2 className="text-xl text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic">
               {t.about.description}
             </h2>
           </div>

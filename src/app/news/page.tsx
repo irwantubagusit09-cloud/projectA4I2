@@ -44,7 +44,7 @@ export default function NewsPage() {
             <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms]">
               {t.news.title}
             </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto animate-fade-in [animation-delay:400ms] font-light">
+            <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto animate-fade-in [animation-delay:400ms] font-light italic">
               {t.news.description}
             </p>
           </div>

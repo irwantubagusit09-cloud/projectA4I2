@@ -66,7 +66,7 @@ export default function InvestorPage() {
               {t.investor.title}
             </h1>
             
-            <p className="text-xl text-muted-foreground leading-relaxed font-light">
+            <p className="text-xl text-muted-foreground leading-relaxed font-light italic">
               {t.investor.description}
             </p>
             
@@ -128,7 +128,7 @@ export default function InvestorPage() {
       <section className="py-24">
         <div className="container mx-auto px-6 text-center max-w-3xl">
           <h2 className="text-2xl font-light text-primary mb-6">{t.investor.transparency.title}</h2>
-          <p className="text-lg text-muted-foreground mb-10 leading-relaxed font-light">
+          <p className="text-lg text-muted-foreground mb-10 leading-relaxed font-light italic">
             {t.investor.transparency.description}
           </p>
           <div className="p-12 bg-primary rounded-[3rem] text-white shadow-2xl relative overflow-hidden group">
