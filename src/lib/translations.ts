@@ -81,7 +81,7 @@ export const translations = {
           desc: "Natural pearls are extremely rare organic gems, formed entirely in the wild without human intervention when a mollusk (such as an oyster) coats an accidental irritant—like a parasite or shell fragment—with layers of nacre. Unlike cultured pearls, these have no nucleus, are 100% nacre, and are highly valuable." 
         },
         excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea pearls." },
-        stability: { title: "OUR PRODUCTS", desc: "We provide solid foundations for digital growth that withstand the test of time." },
+        stability: { title: "PRODUCTS", desc: "We provide solid foundations for digital growth that withstand the test of time." },
         businessPartner: { title: "BUSINESS PARTNERS", desc: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
         ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." },
@@ -119,7 +119,7 @@ export const translations = {
           content: "A single natural South Sea pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
         },
         {
-          title: "OUR PRODUCTS",
+          title: "PRODUCTS",
           content: "We provide solid foundations for digital growth that withstand the test of time, offering authentic, transparent, and world-class pearl assets through our secure digital ecosystem."
         },
         {
@@ -407,7 +407,7 @@ export const translations = {
           desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, and sangat berharga." 
         },
         excellence: { title: "Farmer", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
-        stability: { title: "OUR PRODUCTS", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
+        stability: { title: "PRODUCTS", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
         businessPartner: { title: "BUSINESS PARTNERS", desc: "Aliansi strategis dengan penyelam tradisional and rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah and teknologi digital yang murni." },
         ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan and infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
@@ -445,7 +445,7 @@ export const translations = {
           content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk and ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
         },
         {
-          title: "PRODUK KAMI",
+          title: "PRODUCTS",
           content: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama, menawarkan aset mutiara yang autentik, transparan, dan berkelas dunia melalui ekosistem digital kami yang aman."
         },
         {
