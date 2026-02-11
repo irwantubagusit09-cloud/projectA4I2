@@ -81,7 +81,7 @@ export function About({ isHomePage = false }: AboutProps) {
         </div>
 
         {/* Video Section 1 (Top) */}
-        <div className="max-w-5xl mx-auto mb-12 animate-scale-in">
+        <div className="max-w-3xl mx-auto mb-12 animate-scale-in">
           <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
             <video 
               key={isHomePage ? "home-video" : "about-video"}
@@ -101,7 +101,7 @@ export function About({ isHomePage = false }: AboutProps) {
 
         {/* Video Section 2 (Bottom) - Hidden on Home Page */}
         {!isHomePage && (
-          <div className="max-w-5xl mx-auto mb-24 animate-scale-in">
+          <div className="max-w-3xl mx-auto mb-24 animate-scale-in">
             <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
               <video 
                 className="w-full h-full object-cover"
