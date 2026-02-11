@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -47,9 +46,10 @@ export default function AboutPage() {
             <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
               {t.about.title}
             </h1>
-            <h2 className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify">
-              {t.about.description}
-            </h2>
+            <div className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6">
+              <p>{t.about.description}</p>
+              <p className="indent-12">{t.about.description2}</p>
+            </div>
           </div>
         </div>
       </section>

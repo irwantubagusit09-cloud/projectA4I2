@@ -1,4 +1,3 @@
-
 export const translations = {
   EN: {
     nav: {
@@ -65,6 +64,7 @@ export const translations = {
       readMore: "Read More",
       title: "Rooted in Luxury, Built for the Future",
       description: "PT. Genesis Digital Pearl in 2010 was intended for marine agriculture, wholesale pearl trade (export/import) and pearl jewelry retail located on the island of Lombok, West Nusa Tenggara. Over time, PT. Genesis Digital Pearl transformed into a South Sea pearl digital ecosystem, certificate services, NFT digital authentic certificates specifically for natural pearls and making the governance of the Real World Assets we own so that they can be enjoyed by all ages as a forum for exploring natural wealth and education through the Genesis Digital Pearl Museum.",
+      description2: "We have become a member of the Pearl Traders Association in West Nusa Tenggara, employing professional gemology experts to achieve optimal work results. PT. Genesis Digital Pearl in carrying out its work has collaborated with other national and international consultants, either as a Lead Firm or Associate. As a partner or associate to both government and private sectors, PT. Genesis Digital Pearl in handling a job will always comply with applicable national and international laws and regulations. With various information presented in this section, it is expected to provide a full and comprehensive overview of PT. Genesis Digital Pearl. And it is the great hope of PT. Genesis Digital Pearl to ultimately bridge the creation of mutual understanding to establish mutually beneficial partnerships between PT. Genesis Digital Pearl as a Pioneer of a safe, transparent, and trusted Digital Ecosystem.",
       profileTitle: "Company Profile",
       profileText: "PT. Genesis Digital Pearl is a leading digital architecture firm that bridges the gap between raw natural luxury and refined technology.",
       historyTitle: "Our History",
@@ -378,6 +378,7 @@ export const translations = {
       readMore: "Baca Selanjutnya",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (eksport/import) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan jaman, PT. Geneesis Digital pearl bertransformasi menjadi ekosistem digital mutiara laut selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta mejadikan tata kelola Real World Aset yang kami miliki agar dapat di nikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melaui Museum Genesis Digital Pearl.",
+      description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi professional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh dan menyeluruh. Serta besar harapan PT. Genesis Digital pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan dan terpercaya.",
       profileTitle: "Profil Perusahaan",
       profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kemewahan alam dengan teknologi tinggi.",
       historyTitle: "Sejarah Kami",
