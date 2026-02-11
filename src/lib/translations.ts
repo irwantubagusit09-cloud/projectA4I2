@@ -58,7 +58,7 @@ export const translations = {
       ]
     },
     about: {
-      legacy: "Our Legacy",
+      legacy: "Company overview",
       readMore: "Read More",
       title: "Rooted in Luxury, Built for the Future",
       description: "Since our inception, Genesis Digital Pearl has been the silent architect behind the most sophisticated digital ecosystems.",
@@ -369,7 +369,7 @@ export const translations = {
       ]
     },
     about: {
-      legacy: "Warisan Kami",
+      legacy: "Ikhtisar Perusahaan",
       readMore: "Baca Selanjutnya",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       description: "Sejak awal kami berdiri, Genesis Digital Pearl telah menjadi arsitek di balik ekosistem digital yang paling canggih.",
