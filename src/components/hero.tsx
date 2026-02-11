@@ -28,7 +28,7 @@ export function Hero() {
             {t.hero.title1} {t.hero.title2}
           </h1>
           
-          <p className="text-sm md:text-base text-muted-foreground max-w-2xl leading-relaxed font-light italic">
+          <p className="text-xs md:text-sm text-muted-foreground max-w-2xl leading-relaxed font-light">
             {t.hero.description}
           </p>
           
