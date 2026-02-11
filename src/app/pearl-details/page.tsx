@@ -42,7 +42,7 @@ export default function PearlDetailsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-28 h-28 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border border-secondary/20 shadow-xl overflow-hidden relative">
+                  <div className="w-32 h-32 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
                     <Image 
                       src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                       alt="GDP Logo" 
@@ -72,7 +72,7 @@ export default function PearlDetailsPage() {
                 </div>
 
                 <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
-                  <p className="text-center text-xl italic mb-12 animate-fade-in [animation-delay:600ms] font-light">
+                  <p className="text-justify text-xl italic mb-12 animate-fade-in [animation-delay:600ms] font-light">
                     {t.pearlDetails.intro}
                   </p>
                   
