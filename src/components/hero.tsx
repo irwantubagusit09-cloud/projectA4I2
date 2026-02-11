@@ -13,40 +13,45 @@ export function Hero() {
   const heroImageData = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden bg-background">
+    <section id="home" className="relative min-h-screen flex flex-col pt-20 overflow-hidden bg-background">
       {/* Background Decor */}
       <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 -skew-x-12 transform translate-x-20 hidden lg:block" />
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
 
-      <div className="container mx-auto px-6 relative z-10 flex flex-col items-center">
-        {/* Main Image First - Enlarged for Full Width Impact */}
-        <div className="relative group animate-scale-in [animation-delay:200ms] mb-16 w-full max-w-6xl">
-          {/* Luxury Frame Decoration */}
-          <div className="absolute -inset-6 bg-secondary/10 rounded-2xl blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-          <div className="relative aspect-video md:aspect-[21/9] rounded-[3rem] overflow-hidden border-4 border-white shadow-2xl bg-muted">
-            <Image
-              src={heroImageData.imageUrl}
-              alt={heroImageData.description}
-              fill
-              unoptimized
-              className="object-cover object-center scale-105 group-hover:scale-110 transition-transform duration-1000"
-              priority
-              data-ai-hint={heroImageData.imageHint}
-            />
-            <div className="absolute inset-0 bg-black/5 pointer-events-none group-hover:bg-black/0 transition-colors duration-500" />
-          </div>
+      {/* Full Width Image Container */}
+      <div className="w-full relative group animate-scale-in [animation-delay:200ms] mb-16">
+        {/* Luxury Frame Decoration - subtle glow */}
+        <div className="absolute -inset-2 bg-secondary/5 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
+        
+        <div className="relative w-full aspect-[21/9] md:aspect-[24/9] overflow-hidden bg-muted shadow-2xl">
+          <Image
+            src={heroImageData.imageUrl}
+            alt={heroImageData.description}
+            fill
+            unoptimized
+            className="object-cover object-center scale-100 group-hover:scale-105 transition-transform duration-[2000ms] ease-out"
+            priority
+            data-ai-hint={heroImageData.imageHint}
+          />
+          {/* Subtle Overlay for better blending */}
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background/20 pointer-events-none" />
           
-          {/* Floating Element */}
-          <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:-ml-8 bg-white/95 backdrop-blur-md p-4 md:p-5 rounded-2xl shadow-2xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:6s] w-fit z-20">
-            <div className="flex flex-col space-y-1">
-              <p className="text-secondary font-bold text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
-              <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
-                {t.hero.missionText}
-              </p>
-            </div>
+          {/* Luxury Border Lines */}
+          <div className="absolute inset-0 border-y border-white/10 pointer-events-none" />
+        </div>
+        
+        {/* Floating Mission Badge - Repositioned for full width layout */}
+        <div className="absolute bottom-8 left-8 md:left-12 bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-2xl border border-secondary/20 hidden md:block animate-fade-in [animation-delay:1000ms] w-fit z-20">
+          <div className="flex flex-col space-y-1">
+            <p className="text-secondary font-bold text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
+            <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
+              {t.hero.missionText}
+            </p>
           </div>
         </div>
+      </div>
 
+      <div className="container mx-auto px-6 relative z-10 flex flex-col items-center">
         {/* Text Content Below */}
         <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl">
           <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em]">
