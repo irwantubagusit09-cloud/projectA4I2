@@ -41,7 +41,6 @@ export function Hero() {
         </div>
         
         {/* Floating Mission Badge - Desktop/Tablet Only */}
-        {/* Adjusted from -bottom-10 to -bottom-6 to move it slightly up */}
         <div className="absolute -bottom-6 left-12 z-20 animate-fade-in [animation-delay:1000ms] hidden md:block">
           <div className="animate-float">
             <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-2xl border border-secondary/20 w-fit">
@@ -82,7 +81,7 @@ export function Hero() {
             {t.hero.title1} {t.hero.title2}
           </h1>
           
-          <p className="text-xs md:text-sm text-muted-foreground max-w-2xl leading-relaxed font-light text-justify">
+          <p className="text-sm md:text-base text-muted-foreground max-w-2xl leading-relaxed font-light text-justify">
             {t.hero.description}
           </p>
           
