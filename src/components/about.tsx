@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -141,7 +140,7 @@ export function About({ isHomePage = false }: AboutProps) {
             <span>{t.about.systemBadge}</span>
           </div>
           <h3 className="text-2xl md:text-3xl font-light text-primary tracking-widest uppercase">
-            {t.nav.projects}
+            {t.about.systemTitle}
           </h3>
         </div>
 

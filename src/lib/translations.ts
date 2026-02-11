@@ -60,6 +60,7 @@ export const translations = {
     about: {
       legacy: "Company overview",
       systemBadge: "BENEFIT",
+      systemTitle: "PIONEER OF THE SOUTH SEA PEARL DIGITAL ECOSYSTEM",
       readMore: "Read More",
       title: "Rooted in Luxury, Built for the Future",
       description: "Our company operates in the development, processing, and trade of premium quality pearls that combine Indonesia's natural marine wealth with digital technology innovation. With extensive experience in the marine and jewelry industry, our company is committed to delivering original pearls with strict selection standards, verified authenticity, and high aesthetic value for both national and international markets. Supported by an integrated digital system, supply chain transparency, and a vision of sustainability, PT. Genesis Digital Pearl stands as a trusted partner for investors, distributors, and jewelry enthusiasts who prioritize luxury, authenticity, and the future of the Indonesian pearl industry.",
@@ -372,6 +373,7 @@ export const translations = {
     about: {
       legacy: "Ikhtisar Perusahaan",
       systemBadge: "MANFAAT",
+      systemTitle: "PELOPOR EKOSISTEM DIGITAL MUTIARA LAUT SELATAN",
       readMore: "Baca Selanjutnya",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       description: "Perusahaan kami bergerak di bidang pengembangan, pengolahan, dan perdagangan mutiara berkualitas premium yang memadukan kekayaan alam perairan Indonesia dengan inovasi teknologi digital. Berbekal pengalaman panjang di industri kelautan dan perhiasan, perusahaan kami berkomitmen menghadirkan mutiara original dengan standar seleksi ketat, keaslian terverifikasi, serta nilai estetika tinggi untuk pasar nasional maupun internasional. Didukung sistem digital terintegrasi, transparansi rantai pasok, dan visi keberlanjutan, PT. Genesis Digital Pearl hadir sebagai mitra terpercaya bagi investor, distributor, dan pecinta perhiasan yang mengutamakan kemewahan, autentisitas, dan masa depan industri mutiara Indonesia.",
@@ -442,6 +444,16 @@ export const translations = {
       backToHome: "Beranda",
       readMore: "Baca Selengkapnya",
       items: [
+        {
+          date: "24 Okt 2023",
+          title: "Kemitraan Strategis Baru di Singapura",
+          desc: "Genesis Digital Pearl mengumumkan kemitraan jangka panjang dengan pengecer mewah terkemuka untuk mendigitalisasi asal-usul mutiara."
+        },
+        {
+          date: "12 Nov 2023",
+          title: "Pencapaian Optimalisasi AI",
+          desc: "Sustainable Farm AI kami telah mencapai peningkatan presisi panen sebesar 15% melalui pembaruan deep learning."
+        },
         {
           date: "24 Okt 2023",
           title: "Kemitraan Strategis Baru di Singapura",
