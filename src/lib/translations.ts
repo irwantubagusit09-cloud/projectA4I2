@@ -278,7 +278,7 @@ export const translations = {
         phone: "Our Phone",
         visit: "Address",
       },
-      emailContent: "concierge@genesispearl.com",
+      emailContent: "ptgenesisdigitalpearl@gmail.com",
       phoneContent: "081977637368\n085158633877",
       visitContent: "Jalan Banda Seraya Nomor 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, Provinsi Nusa Tenggara Barat.",
       form: {
@@ -584,7 +584,7 @@ export const translations = {
         phone: "Telepon Kami",
         visit: "Alamat",
       },
-      emailContent: "concierge@genesispearl.com",
+      emailContent: "ptgenesisdigitalpearl@gmail.com",
       phoneContent: "081977637368\n085158633877",
       visitContent: "Jalan Banda Seraya Nomor 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, Provinsi Nusa Tenggara Barat.",
       form: {
