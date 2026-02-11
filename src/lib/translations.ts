@@ -58,7 +58,7 @@ export const translations = {
       ]
     },
     about: {
-      legacy: "Company overview",
+      legacy: "Company Profile",
       systemBadge: "BENEFIT",
       systemTitle: "PIONEER OF THE SOUTH SEA PEARL DIGITAL ECOSYSTEM",
       readMore: "Read More",
@@ -71,7 +71,7 @@ export const translations = {
       teamTitle: "The Elite Team",
       teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
       visionTitle: "Our Vision & Mission",
-      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. Establishing new technology-driven and good governance standards in the pearl industry to enhance market trust and international competitiveness.\n5. Driving sustainable and ethical pearl industry growth by prioritizing innovation, regulatory compliance, and positive environmental and social impact.",
+      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. Menetapkan standar baru industri mutiara berbasis teknologi and tata kelola yang baik, guna meningkatkan kepercayaan pasar and daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan and beretika, dengan mengedepankan inovasi, kepatuhan regulasi, and dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
           title: "What Is a Pearl", 
@@ -371,7 +371,7 @@ export const translations = {
       ]
     },
     about: {
-      legacy: "Ikhtisar Perusahaan",
+      legacy: "Company Profile",
       systemBadge: "MANFAAT",
       systemTitle: "PELOPOR EKOSISTEM DIGITAL MUTIARA LAUT SELATAN",
       readMore: "Baca Selanjutnya",
