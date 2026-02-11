@@ -142,6 +142,10 @@ export const translations = {
         }
       ]
     },
+    newsDetail: {
+      backToNews: "Back to News",
+      share: "Share Story"
+    },
     governance: {
       badge: "Governance",
       title: "Corporate Governance",
@@ -272,7 +276,7 @@ export const translations = {
       labels: {
         email: "Our Email",
         phone: "Our Phone",
-        visit: "Our Office",
+        visit: "Address",
       },
       visitContent: "Jalan Banda Seraya Nomor 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, Provinsi Nusa Tenggara Barat.",
       form: {
@@ -442,6 +446,10 @@ export const translations = {
         }
       ]
     },
+    newsDetail: {
+      backToNews: "Kembali ke Berita",
+      share: "Bagikan Berita"
+    },
     governance: {
       badge: "Tata Kelola",
       title: "Tata Kelola Perusahaan",
@@ -508,7 +516,7 @@ export const translations = {
       backToHome: "Kembali ke Beranda",
       transparency: {
         title: "Transparansi & Kepercayaan",
-        description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, dan akses langsung ke tim kepemimpinan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan dan integritas absolut.",
+        description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, and akses langsung ke tim kepemimpinan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan dan integritas absolut.",
         interestTitle: "Tertarik dengan detail lebih lanjut?",
         interestDesc: "Unduh ringkasan Hubungan Investor terbaru kami untuk melihat peta jalan keuangan kami yang komprehensif.",
         downloadCta: "IR Deck",
@@ -572,7 +580,7 @@ export const translations = {
       labels: {
         email: "Email Kami",
         phone: "Telepon Kami",
-        visit: "Kunjungi Kami",
+        visit: "Alamat",
       },
       visitContent: "Jalan Banda Seraya Nomor 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, Provinsi Nusa Tenggara Barat.",
       form: {
