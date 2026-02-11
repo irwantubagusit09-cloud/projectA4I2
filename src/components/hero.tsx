@@ -19,7 +19,7 @@ export function Hero() {
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
 
       {/* Full Width Image Container */}
-      <div className="w-full relative group animate-scale-in [animation-delay:200ms] mb-16">
+      <div className="w-full relative group animate-scale-in [animation-delay:200ms] mb-24 md:mb-16">
         {/* Luxury Frame Decoration - subtle glow */}
         <div className="absolute -inset-2 bg-secondary/5 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
         
@@ -40,13 +40,13 @@ export function Hero() {
           <div className="absolute inset-0 border-y border-white/10 pointer-events-none" />
         </div>
         
-        {/* Floating Mission Badge - Repositioned for full width layout */}
-        <div className="absolute bottom-2 left-4 md:left-6 hidden md:block z-20 animate-fade-in [animation-delay:1000ms]">
+        {/* Floating Mission Badge - Repositioned and responsive */}
+        <div className="absolute -bottom-10 left-6 md:left-12 z-20 animate-fade-in [animation-delay:1000ms]">
           <div className="animate-float">
-            <div className="bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-2xl border border-secondary/20 w-fit">
+            <div className="bg-white/95 backdrop-blur-md p-3 md:p-4 rounded-2xl shadow-2xl border border-secondary/20 w-[260px] md:w-fit">
               <div className="flex flex-col space-y-1">
-                <p className="text-secondary font-bold text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
-                <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
+                <p className="text-secondary font-bold text-[8px] md:text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
+                <p className="text-primary/80 text-[9px] md:text-[10px] leading-tight italic whitespace-pre-line font-light">
                   {t.hero.missionText}
                 </p>
               </div>
@@ -57,7 +57,7 @@ export function Hero() {
 
       <div className="container mx-auto px-6 relative z-10 flex flex-col items-center">
         {/* Text Content Below */}
-        <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl">
+        <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl pt-8 md:pt-0">
           <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em]">
             <span>{t.hero.badge}</span>
           </div>
