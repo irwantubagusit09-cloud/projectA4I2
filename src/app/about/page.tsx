@@ -38,7 +38,7 @@ export default function AboutPage() {
               </div>
             </div>
 
-            {/* Lencana Company Overview */}
+            {/* Lencana Company Profile */}
             <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
               <span>{t.about.legacy}</span>
             </div>
@@ -62,7 +62,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="space-y-8 animate-fade-in">
-              <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.visionTitle}</h2>
+              <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
               <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line font-light italic">
                 {t.about.visionText}
               </p>

@@ -72,6 +72,7 @@ export const translations = {
       teamTitle: "The Elite Team",
       teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
       visionTitle: "Vision & Mission",
+      integrationTitle: "RFID and Blockchain Integration",
       visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. Menetapkan standar baru industri mutiara berbasis teknologi and tata kelola yang baik, guna meningkatkan kepercayaan pasar and daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan and beretika, dengan mengedepankan inovasi, kepatuhan regulasi, and dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
@@ -386,6 +387,7 @@ export const translations = {
       teamTitle: "Tim Elit",
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, and pemikir strategis yang berbagi gairah umum untuk keunggulan.",
       visionTitle: "Visi Dan Misi",
+      integrationTitle: "Integrasi RFID dan Blockchain",
       visionText: "Visi:\nMenjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, and tepercaya bagi dunia.\n\nMisi:\n1. Membangun ekosistem digital mutiara laut selatan yang transparan and terintegrasi, dengan menjamin ketertelusuran, keaslian, and integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, and aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, and pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil and berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, and konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi and tata kelola yang baik, guna meningkatkan kepercayaan pasar and daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan and beretika, dengan mengedepankan inovasi, kepatuhan regulasi, and dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
