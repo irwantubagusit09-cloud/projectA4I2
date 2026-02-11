@@ -45,10 +45,10 @@ export default function PearlDetailsPage() {
                   <div className="w-20 h-20 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto animate-fade-in">
                     <Gem className="w-10 h-10 text-secondary" />
                   </div>
-                  <h1 className="text-4xl md:text-5xl font-bold text-primary leading-tight animate-fade-in [animation-delay:200ms]">
+                  <h1 className="text-3xl md:text-4xl font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
                     {t.pearlDetails.title}
                   </h1>
-                  <p className="text-xl text-secondary font-medium tracking-wide uppercase animate-fade-in [animation-delay:400ms]">
+                  <p className="text-xl text-secondary font-light tracking-[0.2em] uppercase animate-fade-in [animation-delay:400ms]">
                     {t.pearlDetails.subtitle}
                   </p>
                 </div>
@@ -67,7 +67,7 @@ export default function PearlDetailsPage() {
                 </div>
 
                 <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
-                  <p className="text-center text-xl italic mb-12 animate-fade-in [animation-delay:600ms]">
+                  <p className="text-center text-xl italic mb-12 animate-fade-in [animation-delay:600ms] font-light">
                     {t.pearlDetails.intro}
                   </p>
                   
@@ -79,14 +79,14 @@ export default function PearlDetailsPage() {
                           <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
                             <Icon className="w-6 h-6 text-secondary" />
                           </div>
-                          <h3 className="text-2xl font-bold text-primary">{section.title}</h3>
+                          <h3 className="text-xl font-light text-primary tracking-wide">{section.title}</h3>
                           <div className="space-y-4">
-                            <p className="leading-relaxed">
+                            <p className="leading-relaxed font-light">
                               {section.content}
                             </p>
                             {i === 1 && (
                               <div className="mt-6 space-y-6">
-                                <p className="font-bold text-primary border-b border-primary/10 pb-2">
+                                <p className="font-light text-primary border-b border-primary/10 pb-2 uppercase tracking-widest text-sm">
                                   {t.pearlDetails.karakteristikHeader}
                                 </p>
                                 <ul className="space-y-4">
@@ -96,8 +96,8 @@ export default function PearlDetailsPage() {
                                         <div className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
                                       </div>
                                       <div>
-                                        <span className="font-bold text-primary block mb-1">{char.title}</span>
-                                        <span className="text-sm text-muted-foreground leading-relaxed">{char.desc}</span>
+                                        <span className="font-light text-primary block mb-1 tracking-wide">{char.title}</span>
+                                        <span className="text-sm text-muted-foreground leading-relaxed font-light italic">{char.desc}</span>
                                       </div>
                                     </li>
                                   ))}

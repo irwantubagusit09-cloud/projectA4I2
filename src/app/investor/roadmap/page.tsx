@@ -56,7 +56,7 @@ export default function RoadmapPage() {
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
-            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6">
+            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
               <Link href="/investor/ir-deck">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                 {t.governance.backToIRDeck}
@@ -64,14 +64,14 @@ export default function RoadmapPage() {
             </Button>
             
             <div className="text-center space-y-8 mb-20">
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-bold uppercase tracking-widest">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-light uppercase tracking-[0.2em]">
                 <Milestone className="w-4 h-4" />
                 <span>{t.roadmap?.badge || "Strategic Roadmap"}</span>
               </div>
-              <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary">
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary tracking-widest uppercase">
                 {t.roadmap?.title || "Navigating the Future"}
               </h1>
-              <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto">
+              <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto font-light italic">
                 {t.roadmap?.description || "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust."}
               </p>
             </div>
@@ -91,14 +91,14 @@ export default function RoadmapPage() {
                   <div className="w-full md:w-[45%]">
                     <Card className="border-none shadow-xl bg-white rounded-[2rem] overflow-hidden group hover:-translate-y-2 transition-transform duration-300">
                       <CardContent className="p-8 space-y-4">
-                        <div className="flex items-center gap-2 text-secondary font-bold text-sm tracking-widest uppercase">
+                        <div className="flex items-center gap-2 text-secondary font-light text-xs tracking-widest uppercase">
                           <Calendar className="w-4 h-4" />
                           {item.year}
                         </div>
-                        <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors">
+                        <h3 className="text-xl font-light text-primary group-hover:text-secondary transition-colors tracking-wide">
                           {item.title}
                         </h3>
-                        <p className="text-muted-foreground leading-relaxed">
+                        <p className="text-muted-foreground leading-relaxed font-light italic">
                           {item.desc}
                         </p>
                       </CardContent>
