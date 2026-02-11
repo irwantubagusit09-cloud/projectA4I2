@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -188,14 +187,13 @@ export function About({ isHomePage = false }: AboutProps) {
               </div>
 
               <div className="pt-4">
-                <div className="inline-flex items-center px-8 py-3 rounded-full bg-secondary text-primary text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105">
+                <div className="inline-flex items-center px-6 md:px-8 py-3 rounded-full bg-secondary text-primary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105 text-center">
                   {t.about.visionTitle}
                 </div>
                 <div className="text-muted-foreground leading-relaxed font-light italic space-y-4">
                   {t.about.visionText.split('\n\n').map((paragraph, pIdx) => (
                     <p key={pIdx} className="whitespace-pre-line">
                       {paragraph.split('\n').map((line, lIdx) => {
-                        // Memeriksa apakah baris dimulai dengan Vision:, Mission:, Visi:, atau Misi:
                         const isHeader = /^(Vision|Mission|Visi|Misi):/.test(line);
                         if (isHeader) {
                           return (
