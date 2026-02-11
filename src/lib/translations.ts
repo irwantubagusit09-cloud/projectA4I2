@@ -20,7 +20,7 @@ export const translations = {
       title2: "DIGITAL PEARL",
       description: "PT. Genesis Digital Pearl was born from a 17-year journey exploring the Indonesian archipelago, starting from a small voyage discovering invaluable marine treasures such as natural pearls, ancient pearls, and other rare artifacts obtained from local traditional divers. From that passion, in 2010 we established pearl cultivation in Lombok waters and built trust-based strategic partnership networks. Tempered by various industry challenges, we are committed to creating authentic, transparent, and world-class pearl trade, transforming into a digital ecosystem that brings Indonesia's natural luxury to global markets and investors.",
       ctaPrimary: "Explore",
-      ctaSecondary: "Our Projects",
+      ctaSecondary: "Projects",
       stats: {
         stability: "Partners",
         performance: "Performance",
@@ -332,7 +332,7 @@ export const translations = {
       title2: "DIGITAL PEARL",
       description: "PT. Genesis Digital Pearl lahir dari perjalanan 17 tahun lalu menelusuri perairan nusantara, bermula dari pelayaran kecil menemukan harta laut tak ternilai yaitu mutiara alam, mutiara purba, dan banyak benda Langka lainnya diperoleh dari penyelam tradisoinal masyarakat setempat. Dari ketertarikan itu, 2010 kami membangun budidaya mutiara di perairan Lombok serta jaringan kemitraan strategis berbasis kepercayaan. Ditempa oleh berbagai tantangan industri, kami berkomitmen menciptakan perdagangan mutiara yang autentik, transparan, dan berkelas dunia bertransformasi ke dalam ekosistem digital menghadirkan kemewahan alami Indonesia bagi pasar dan investor global.",
       ctaPrimary: "Jelajahi",
-      ctaSecondary: "Project Kami",
+      ctaSecondary: "Projects",
       stats: {
         stability: "Mitra",
         performance: "Performa",
