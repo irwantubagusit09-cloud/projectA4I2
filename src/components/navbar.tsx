@@ -1,8 +1,10 @@
+
 "use client";
 
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Languages, ChevronDown, Clock } from "lucide-react";
@@ -87,6 +89,7 @@ export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
   const [currentTime, setCurrentTime] = React.useState<Date | null>(null);
   const { language, setLanguage, t } = useLanguage();
+  const pathname = usePathname();
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -156,16 +159,25 @@ export function Navbar() {
 
         <div className="hidden lg:flex items-center space-x-6 text-primary">
           <div className="flex items-center space-x-8 mr-4">
-            {navLinks.map((link) => (
-              <Link
-                key={link.name}
-                href={link.href}
-                className="text-sm font-light hover:text-secondary transition-colors uppercase tracking-widest relative group"
-              >
-                {link.name}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all group-hover:w-full" />
-              </Link>
-            ))}
+            {navLinks.map((link) => {
+              const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
+              return (
+                <Link
+                  key={link.name}
+                  href={link.href}
+                  className={cn(
+                    "text-sm font-light hover:text-secondary transition-colors uppercase tracking-widest relative group",
+                    isActive ? "text-secondary" : "text-primary"
+                  )}
+                >
+                  {link.name}
+                  <span className={cn(
+                    "absolute -bottom-1 left-0 h-0.5 bg-secondary transition-all",
+                    isActive ? "w-full" : "w-0 group-hover:w-full"
+                  )} />
+                </Link>
+              );
+            })}
           </div>
           <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
             <LanguageSwitcher 
@@ -211,16 +223,22 @@ export function Navbar() {
               />
             </div>
           </div>
-          {navLinks.map((link) => (
-            <Link
-              key={link.name}
-              href={link.href}
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="text-lg font-light py-3 px-4 rounded-2xl hover:bg-primary/5 hover:text-secondary transition-all text-primary uppercase tracking-widest"
-            >
-              {link.name}
-            </Link>
-          ))}
+          {navLinks.map((link) => {
+            const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
+            return (
+              <Link
+                key={link.name}
+                href={link.href}
+                onClick={() => setIsMobileMenuOpen(false)}
+                className={cn(
+                  "text-lg font-light py-3 px-4 rounded-2xl hover:bg-primary/5 transition-all uppercase tracking-widest",
+                  isActive ? "text-secondary bg-primary/5" : "text-primary"
+                )}
+              >
+                {link.name}
+              </Link>
+            );
+          })}
           <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl py-6 h-auto text-lg font-light shadow-lg">
             <Link href="/shop" onClick={() => setIsMobileMenuOpen(false)}>
               {t.nav.getStarted}
