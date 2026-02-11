@@ -179,13 +179,6 @@ export function About({ isHomePage = false }: AboutProps) {
           <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
               <div>
-                <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.profileTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed font-light italic">
-                  {t.about.profileText}
-                </p>
-              </div>
-
-              <div>
                 <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.historyTitle}</h4>
                 <p className="text-muted-foreground leading-relaxed font-light italic">
                   {t.about.historyText}
