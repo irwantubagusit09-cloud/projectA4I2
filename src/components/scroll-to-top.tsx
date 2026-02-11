@@ -39,7 +39,7 @@ export function ScrollToTop() {
     >
       <Button
         onClick={scrollToTop}
-        className="flex flex-col items-center justify-center gap-1 w-16 h-16 rounded-full bg-primary hover:bg-primary/90 text-white shadow-2xl border border-secondary/30 transition-transform active:scale-90 group"
+        className="flex flex-col items-center justify-center gap-1 w-16 h-16 rounded-full bg-secondary hover:bg-secondary/90 text-primary shadow-2xl border border-primary/20 transition-transform active:scale-90 group"
         aria-label="Scroll to top"
       >
         <ChevronUp className="w-5 h-5 group-hover:-translate-y-1 transition-transform" />
