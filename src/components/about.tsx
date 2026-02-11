@@ -86,14 +86,6 @@ export function About({ isHomePage = false }: AboutProps) {
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
-        {/* Main Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-6 flex flex-col items-center">
-          {/* Lencana Company Overview */}
-          <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm">
-            <span>{t.about.legacy}</span>
-          </div>
-        </div>
-
         {/* Video Section 1 (Top) */}
         <div className="max-w-3xl mx-auto mb-12 animate-scale-in">
           <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">

@@ -38,6 +38,12 @@ export default function AboutPage() {
                 />
               </div>
             </div>
+
+            {/* Lencana Company Overview */}
+            <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
+              <span>{t.about.legacy}</span>
+            </div>
+
             <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
               {t.about.title}
             </h1>
