@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -109,7 +110,7 @@ export function About({ isHomePage = false }: AboutProps) {
           
           <div className="space-y-4">
             <h3 className="text-2xl md:text-3xl font-light text-primary animate-fade-in [animation-delay:200ms] tracking-widest uppercase">{t.about.title}</h3>
-            <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms] font-light italic tracking-wide">
+            <p className="text-muted-foreground text-sm md:text-base text-justify animate-fade-in [animation-delay:400ms] font-light italic tracking-wide">
               {t.about.description}
             </p>
           </div>
