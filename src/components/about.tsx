@@ -8,13 +8,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
+import { cn } from "@/lib/utils";
 
 interface AboutProps {
   isHomePage?: boolean;
@@ -53,34 +47,6 @@ export function About({ isHomePage = false }: AboutProps) {
       href: "/investor",
       imageUrl: PlaceHolderImages.find(img => img.id === "team-meeting")?.imageUrl,
       imageHint: "professional collaboration"
-    },
-    {
-      title: t.about.values.whoWeAre.title,
-      desc: t.about.values.whoWeAre.desc,
-      href: "/pearl-details",
-      imageUrl: PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
-      imageHint: "luxury pearl"
-    },
-    {
-      title: t.about.values.ourAuthority.title,
-      desc: t.about.values.ourAuthority.desc,
-      href: "/governance",
-      imageUrl: officeImage.imageUrl,
-      imageHint: "luxury office"
-    },
-    {
-      title: t.about.values.digitalCertificate.title,
-      desc: t.about.values.digitalCertificate.desc,
-      href: "/projects",
-      imageUrl: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
-      imageHint: "digital certificate"
-    },
-    {
-      title: t.about.values.museumHeritage.title,
-      desc: t.about.values.museumHeritage.desc,
-      href: "/pearl-details",
-      imageUrl: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
-      imageHint: "pearl history"
     }
   ];
 
@@ -106,7 +72,7 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         </div>
 
-        {/* NEW HEADER SECTION: SISTEM GDP */}
+        {/* HEADER SECTION: SISTEM GDP */}
         <div className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
           {!isHomePage && (
             <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em] shadow-sm">
@@ -118,75 +84,78 @@ export function About({ isHomePage = false }: AboutProps) {
           </h3>
         </div>
 
-        {/* SKEWED IMAGE FRAME SECTION - AS REQUESTED */}
-        <div className="max-w-5xl mx-auto mb-20 px-4 md:px-0 animate-fade-in [animation-delay:300ms]">
-          <div className="relative w-full aspect-[21/9] overflow-hidden rounded-[2.5rem] transform -skew-x-12 border-8 border-white shadow-2xl shadow-primary/10 group">
-            <div className="absolute inset-0 transform skew-x-12 scale-125 transition-transform duration-1000 group-hover:scale-110">
-              <Image
-                src={teamImage.imageUrl}
-                alt={teamImage.description}
-                fill
-                className="object-cover"
-                data-ai-hint={teamImage.imageHint}
-              />
-              {/* Overlay inside frame */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent mix-blend-overlay" />
-            </div>
-            {/* Glossy line effect */}
-            <div className="absolute top-0 left-0 w-full h-1 bg-white/20 blur-sm" />
-          </div>
-        </div>
-
-        {/* Values Carousel Section */}
-        <div className="relative px-4 md:px-12 mb-24 mt-20">
-          <Carousel
-            opts={{
-              align: "start",
-              loop: true,
-            }}
-            className="w-full relative group/carousel"
-          >
-            <CarouselContent className="-ml-4">
-              {values.map((value, i) => (
-                <CarouselItem key={i} className="pl-4 md:basis-1/2 lg:basis-1/3">
-                  <Card className="bg-background/50 border-none shadow-sm hover:shadow-xl transition-all group animate-fade-in overflow-hidden h-full flex flex-col">
-                    {value.imageUrl && (
-                      <Link href={value.href} className="block relative aspect-[4/3] overflow-hidden p-4">
-                        {/* Skewed Frame for Small Images */}
-                        <div className="relative w-full h-full transform -skew-x-6 rounded-[1.5rem] border-4 border-white shadow-lg overflow-hidden transition-all duration-500 group-hover:skew-x-0">
-                          <div className="absolute inset-0 transform skew-x-6 scale-125 transition-transform duration-700 group-hover:skew-x-0 group-hover:scale-110">
-                            <Image 
-                              src={value.imageUrl}
-                              alt={value.title}
-                              fill
-                              className="object-cover"
-                              data-ai-hint={value.imageHint}
-                            />
-                            <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                          </div>
-                        </div>
-                      </Link>
-                    )}
-                    <CardContent className="p-8 flex flex-col flex-1">
-                      <div className="space-y-4 flex-1">
-                        <Link href={value.href} className="block">
-                          <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest uppercase">
-                            {value.title}
-                          </h4>
-                        </Link>
-                        {!isHomePage && (
-                          <p className="text-muted-foreground text-sm leading-relaxed font-light italic tracking-wide">{value.desc}</p>
+        {/* SKEWED GRID LAYOUT - MATCHING REFERENCE IMAGE */}
+        <div className="max-w-6xl mx-auto space-y-24 md:space-y-32 mb-32 px-4">
+          {values.map((value, i) => {
+            const isEven = i % 2 === 0;
+            return (
+              <div 
+                key={i} 
+                className={cn(
+                  "flex flex-col md:flex-row items-center gap-12 md:gap-20",
+                  !isEven && "md:flex-row-reverse"
+                )}
+              >
+                {/* Image Section with Parallelogram Frame */}
+                <div className="w-full md:w-1/2 group animate-fade-in">
+                  <Link href={value.href} className="block relative">
+                    <div className={cn(
+                      "relative aspect-[4/3] overflow-hidden transition-all duration-700",
+                      isEven ? "-skew-x-12 rounded-[2rem]" : "skew-x-12 rounded-[2rem]",
+                      "border-4 border-white shadow-2xl group-hover:skew-x-0"
+                    )}>
+                      <div className={cn(
+                        "absolute inset-0 scale-125 transition-transform duration-700 group-hover:scale-110",
+                        isEven ? "skew-x-12" : "-skew-x-12",
+                        "group-hover:skew-x-0"
+                      )}>
+                        {value.imageUrl && (
+                          <Image 
+                            src={value.imageUrl}
+                            alt={value.title}
+                            fill
+                            className="object-cover"
+                            data-ai-hint={value.imageHint}
+                          />
                         )}
+                        <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                       </div>
-                    </CardContent>
-                  </Card>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-            
-            <CarouselPrevious className="hidden md:flex -left-4 md:-left-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30 top-[40%]" />
-            <CarouselNext className="hidden md:flex -right-4 md:-right-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30 top-[40%]" />
-          </Carousel>
+                    </div>
+                    {/* Decorative Shadow for the frame */}
+                    <div className={cn(
+                      "absolute -z-10 inset-0 translate-y-4 blur-3xl opacity-20 bg-primary",
+                      isEven ? "-skew-x-12" : "skew-x-12"
+                    )} />
+                  </Link>
+                </div>
+
+                {/* Text Section */}
+                <div className={cn(
+                  "w-full md:w-1/2 space-y-6 animate-fade-in",
+                  isEven ? "text-left" : "text-left md:text-right"
+                )}>
+                  <div className="space-y-2">
+                    <Link href={value.href}>
+                      <h4 className="text-2xl md:text-3xl font-light italic text-primary hover:text-secondary transition-colors tracking-tight">
+                        {value.title}
+                      </h4>
+                    </Link>
+                    <Link href={value.href} className="inline-flex items-center group/link">
+                      <span className="text-secondary/40 mr-2 text-xl font-light">|</span>
+                      <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground group-hover/link:text-secondary transition-colors">
+                        {t.about.readMore}
+                      </span>
+                    </Link>
+                  </div>
+                  {!isHomePage && (
+                    <p className="text-muted-foreground leading-relaxed font-light italic max-w-md">
+                      {value.desc}
+                    </p>
+                  )}
+                </div>
+              </div>
+            );
+          })}
         </div>
 
         {/* Video Section 2 (Bottom) - Hidden on Home Page */}
