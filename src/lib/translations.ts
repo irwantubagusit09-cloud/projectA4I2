@@ -121,6 +121,10 @@ export const translations = {
         {
           title: "OUR PRODUCTS",
           content: "We provide solid foundations for digital growth that withstand the test of time, offering authentic, transparent, and world-class pearl assets through our secure digital ecosystem."
+        },
+        {
+          title: "BUSINESS PARTNERS",
+          content: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing and authentic supply chain integrity."
         }
       ],
       characteristicsList: [
@@ -443,6 +447,10 @@ export const translations = {
         {
           title: "PRODUK KAMI",
           content: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama, menawarkan aset mutiara yang autentik, transparan, dan berkelas dunia melalui ekosistem digital kami yang aman."
+        },
+        {
+          title: "MITRA BISNIS",
+          content: "Aliansi strategis dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis dan integritas rantai pasokan yang autentik."
         }
       ],
       characteristicsList: [
