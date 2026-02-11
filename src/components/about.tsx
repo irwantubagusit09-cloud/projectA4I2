@@ -27,7 +27,7 @@ export function About({ isHomePage = false }: AboutProps) {
       imageHint: "natural pearl"
     },
     {
-      title: t.about.values.excellence.title,
+      title: !isHomePage ? "Legal Company" : t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
