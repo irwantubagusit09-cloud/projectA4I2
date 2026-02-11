@@ -81,7 +81,7 @@ export function About({ isHomePage = false }: AboutProps) {
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <h2 className="text-secondary font-bold uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
-          <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary animate-fade-in [animation-delay:200ms]">{t.about.title}</h3>
+          <h3 className="text-4xl md:text-5xl font-headline font-light text-primary animate-fade-in [animation-delay:200ms]">{t.about.title}</h3>
           <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms]">
             {t.about.description}
           </p>
