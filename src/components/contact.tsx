@@ -41,14 +41,14 @@ export function Contact() {
 
             <div className="space-y-6">
               {[
-                { title: t.contact.labels.email, content: "concierge@genesispearl.com" },
-                { title: t.contact.labels.phone, content: "+1 (888) PEARL-DIGITAL" },
+                { title: t.contact.labels.email, content: t.contact.emailContent },
+                { title: t.contact.labels.phone, content: t.contact.phoneContent },
                 { title: t.contact.labels.visit, content: t.contact.visitContent },
               ].map((item, i) => (
                 <div key={i} className="flex items-center space-x-4">
                   <div>
                     <p className="text-secondary text-sm font-light uppercase tracking-tighter">{item.title}</p>
-                    <p className="text-white text-lg font-light">{item.content}</p>
+                    <p className="text-white text-lg font-light whitespace-pre-line">{item.content}</p>
                   </div>
                 </div>
               ))}
