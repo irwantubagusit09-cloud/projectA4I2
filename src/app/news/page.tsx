@@ -3,12 +3,14 @@
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
-import { Newspaper, Calendar, ArrowRight, ArrowLeft } from "lucide-react";
+import { Newspaper, Calendar, ArrowRight, ArrowLeft, ShieldCheck, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { cn } from "@/lib/utils";
 
 export default function NewsPage() {
   const { t } = useLanguage();
@@ -20,27 +22,139 @@ export default function NewsPage() {
 
   if (!mounted) return null;
 
+  const luxuryShowcaseImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
+
   return (
     <main className="min-h-screen bg-background">
       <Navbar />
       
-      <section className="pt-40 pb-24 relative overflow-hidden">
-        {/* Background Decor */}
+      {/* Educational Section (formerly Pearl Details) */}
+      <section className="pt-40 pb-24 relative overflow-hidden bg-white">
+        <div className="absolute top-0 right-0 w-1/4 h-full bg-primary/5 -skew-x-12 transform translate-x-10" />
+        
+        <div className="container mx-auto px-6 relative z-10">
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
+              <div className="p-12 md:p-16 space-y-12">
+                <div className="text-center space-y-6">
+                  <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
+                    <Image 
+                      src="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.18.41.jpeg" 
+                      alt="GDP Logo" 
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <h1 className="text-3xl md:text-4xl font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
+                    {t.pearlDetails.title}
+                  </h1>
+                  <p className="text-xl text-secondary font-light tracking-[0.2em] uppercase animate-fade-in [animation-delay:400ms]">
+                    {t.pearlDetails.subtitle}
+                  </p>
+                </div>
+
+                {/* Top Video Section */}
+                <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-black mt-8 animate-fade-in [animation-delay:500ms]">
+                  <video 
+                    className="w-full h-full object-cover"
+                    controls
+                    playsInline
+                    poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
+                  >
+                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+
+                <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
+                  <p className="text-justify text-xl italic mb-12 animate-fade-in [animation-delay:600ms] font-light">
+                    {t.pearlDetails.intro}
+                  </p>
+                  
+                  <div className="flex flex-col gap-12 mt-16">
+                    {t.pearlDetails.sections.map((section: any, i: number) => {
+                      return (
+                        <div key={i} className="space-y-4 p-8 md:p-12 bg-primary/5 rounded-[2.5rem] border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
+                          <div className={cn(
+                            "w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative border border-primary/10 rounded-full"
+                          )}>
+                            <Image 
+                              src="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.18.41.jpeg" 
+                              alt="GDP Logo" 
+                              fill
+                              className="object-cover"
+                            />
+                          </div>
+                          <h3 className="text-2xl font-bold text-primary tracking-wide">{section.title}</h3>
+                          <div className="space-y-4">
+                            <p className="leading-relaxed font-light text-justify">
+                              {section.content}
+                            </p>
+                            {i === 1 && (
+                              <div className="mt-8 space-y-6">
+                                <p className="font-bold text-primary border-b border-primary/10 pb-2 uppercase tracking-widest text-sm">
+                                  {t.pearlDetails.karakteristikHeader}
+                                </p>
+                                <ul className="space-y-6">
+                                  {t.pearlDetails.characteristicsList.map((char: any, j: number) => (
+                                    <li key={j} className="flex items-start gap-4 group/item">
+                                      <div className="mt-1.5 w-6 h-6 rounded-full bg-emerald-400/20 flex items-center justify-center shrink-0 group-hover/item:bg-emerald-400/40 transition-colors">
+                                        <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
+                                      </div>
+                                      <div>
+                                        <span className="font-bold text-primary block mb-1 tracking-wide">{char.title}</span>
+                                        <span className="text-base text-muted-foreground leading-relaxed font-light italic">{char.desc}</span>
+                                      </div>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </div>
+                            )}
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                {/* Bottom Video Section */}
+                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-black mt-12 animate-fade-in [animation-delay:1000ms]">
+                  <video 
+                    className="w-full h-full object-cover"
+                    controls
+                    playsInline
+                    poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
+                  >
+                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2018.01.20.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-8 mt-8">
+                  <div className="hidden md:block" />
+                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in [animation-delay:1200ms]">
+                    <Image 
+                      src={luxuryShowcaseImage.imageUrl} 
+                      alt={luxuryShowcaseImage.description} 
+                      fill 
+                      className="object-cover transition-transform duration-700 group-hover:scale-110"
+                      data-ai-hint={luxuryShowcaseImage.imageHint}
+                    />
+                    <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* News Items Section */}
+      <section className="py-24 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20" />
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8 mb-20">
-            <div className="flex justify-center animate-scale-in">
-              <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
-                <Image 
-                  src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
-                  alt="Genesis Digital Pearl Logo" 
-                  fill
-                  className="object-cover"
-                  priority
-                />
-              </div>
-            </div>
             <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms]">
               {t.news.title}
             </h1>
