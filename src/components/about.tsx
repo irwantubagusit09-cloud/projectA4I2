@@ -53,22 +53,32 @@ export function About({ isHomePage = false }: AboutProps) {
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
-        {/* Video Section 1 (Top) */}
+        {/* Video Section 1 (Top) - Replaced with Image on About Page */}
         <div className="max-w-3xl mx-auto mb-12 animate-scale-in">
           <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
-            <video 
-              key={isHomePage ? "home-video" : "about-video"}
-              className="w-full h-full object-cover"
-              controls
-              playsInline
-              poster={isHomePage ? "/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2018.14.16.jpeg" : "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"}
-            >
-              <source 
-                src={isHomePage ? "/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2019.03.24.mp4" : "/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4"} 
-                type="video/mp4" 
+            {isHomePage ? (
+              <video 
+                key="home-video"
+                className="w-full h-full object-cover"
+                controls
+                playsInline
+                poster="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2018.14.16.jpeg"
+              >
+                <source 
+                  src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2019.03.24.mp4" 
+                  type="video/mp4" 
+                />
+                Your browser does not support the video tag.
+              </video>
+            ) : (
+              <Image
+                src="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.01.19.jpeg"
+                alt="About Genesis Digital Pearl"
+                fill
+                className="object-cover"
+                priority
               />
-              Your browser does not support the video tag.
-            </video>
+            )}
           </div>
         </div>
 
@@ -153,22 +163,7 @@ export function About({ isHomePage = false }: AboutProps) {
           })}
         </div>
 
-        {/* Video Section 2 (Bottom) - Hidden on Home Page */}
-        {!isHomePage && (
-          <div className="max-w-3xl mx-auto mb-24 animate-scale-in">
-            <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
-              <video 
-                className="w-full h-full object-cover"
-                controls
-                playsInline
-                poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
-              >
-                <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2018.01.20.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
-          </div>
-        )}
+        {/* Removed Video Section 2 (Bottom) as per user request */}
 
         {!isHomePage && (
           <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
