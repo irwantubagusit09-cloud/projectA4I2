@@ -108,7 +108,7 @@ export const translations = {
       sections: [
         {
           title: "Who We Are",
-          content: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology, ensuring the legacy of the South Sea continues in the digital age."
+          content: "Genesis Digital Pearl is a digital company that bridges the gap between natural beauty and pure digital technology, ensuring the legacy of the South Sea continues in the era of a global digital ecosystem."
         },
         {
           title: "What Is a Pearl",
@@ -424,7 +424,7 @@ export const translations = {
       sections: [
         {
           title: "Siapa Kami",
-          content: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah and teknologi digital yang murni, memastikan warisan Laut Selatan terus berlanjut di era digital."
+          content: "Genesis Digital Pearl adalah perusahaan digital yang menjembatani kesenjangan antara keindahan alam and teknologi digital yang murni, memastikan warisan Laut Selatan terus berlanjut di era ekosistem digital global."
         },
         {
           title: "Apa Itu Mutiara",
