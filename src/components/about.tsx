@@ -81,7 +81,7 @@ export function About({ isHomePage = false }: AboutProps) {
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <h2 className="text-secondary font-light uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
           <h3 className="text-2xl md:text-3xl font-light text-primary animate-fade-in [animation-delay:200ms] tracking-widest uppercase">{t.about.title}</h3>
-          <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms] font-light italic">
+          <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms] font-light italic tracking-wide">
             {t.about.description}
           </p>
         </div>
@@ -130,7 +130,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   <Building2 className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-light text-primary mb-2 tracking-wide">{t.about.profileTitle}</h4>
+                  <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.profileTitle}</h4>
                   <p className="text-muted-foreground leading-relaxed font-light italic">
                     {t.about.profileText}
                   </p>
@@ -142,7 +142,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   <History className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-light text-primary mb-2 tracking-wide">{t.about.historyTitle}</h4>
+                  <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.historyTitle}</h4>
                   <p className="text-muted-foreground leading-relaxed font-light italic">
                     {t.about.historyText}
                   </p>
@@ -154,7 +154,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   <Users className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-light text-primary mb-2 tracking-wide">{t.about.teamTitle}</h4>
+                  <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.teamTitle}</h4>
                   <p className="text-muted-foreground leading-relaxed font-light italic">
                     {t.about.teamText}
                   </p>
@@ -166,7 +166,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   <Target className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-light text-secondary mb-2 tracking-wide">{t.about.visionTitle}</h4>
+                  <h4 className="text-xl font-light text-secondary mb-2 tracking-widest uppercase">{t.about.visionTitle}</h4>
                   <p className="text-muted-foreground leading-relaxed whitespace-pre-line font-light italic">
                     {t.about.visionText}
                   </p>
@@ -210,12 +210,12 @@ export function About({ isHomePage = false }: AboutProps) {
                     <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
                   )}
                   <Link href={value.href} className="block">
-                    <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest">
+                    <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest uppercase">
                       {value.title}
                     </h4>
                   </Link>
                   {!isHomePage && (
-                    <p className="text-muted-foreground text-sm leading-relaxed font-light italic">{value.desc}</p>
+                    <p className="text-muted-foreground text-sm leading-relaxed font-light italic tracking-wide">{value.desc}</p>
                   )}
                 </div>
                 <div className="pt-6">

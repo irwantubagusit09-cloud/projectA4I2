@@ -38,10 +38,10 @@ export default function AboutPage() {
                 />
               </div>
             </div>
-            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms]">
+            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
               {t.about.title}
             </h1>
-            <h2 className="text-xl text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms]">
+            <h2 className="text-xl text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide">
               {t.about.description}
             </h2>
           </div>
@@ -56,8 +56,8 @@ export default function AboutPage() {
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="space-y-8 animate-fade-in">
-              <h2 className="text-2xl md:text-3xl font-light text-secondary">{t.about.visionTitle}</h2>
-              <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line font-light">
+              <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.visionTitle}</h2>
+              <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line font-light italic">
                 {t.about.visionText}
               </p>
               <div className="grid grid-cols-2 gap-8 pt-8">
@@ -83,8 +83,8 @@ export default function AboutPage() {
                       <item.icon className="w-6 h-6 text-secondary" />
                     </div>
                     <div>
-                      <h3 className="text-xl font-light mb-2 text-secondary">{item.title}</h3>
-                      <p className="text-primary-foreground/60 leading-relaxed font-light">{item.desc}</p>
+                      <h3 className="text-xl font-light mb-2 text-secondary tracking-wider uppercase">{item.title}</h3>
+                      <p className="text-primary-foreground/60 leading-relaxed font-light italic">{item.desc}</p>
                     </div>
                   </CardContent>
                 </Card>
