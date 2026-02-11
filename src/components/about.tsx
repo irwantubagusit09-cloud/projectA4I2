@@ -151,15 +151,20 @@ export function About({ isHomePage = false }: AboutProps) {
                 <CarouselItem key={i} className="pl-4 md:basis-1/2 lg:basis-1/3">
                   <Card className="bg-background/50 border-none shadow-sm hover:shadow-xl transition-all group animate-fade-in overflow-hidden h-full flex flex-col">
                     {value.imageUrl && (
-                      <Link href={value.href} className="block relative aspect-[4/3] overflow-hidden">
-                        <Image 
-                          src={value.imageUrl}
-                          alt={value.title}
-                          fill
-                          className="object-cover transition-transform duration-700 group-hover:scale-110"
-                          data-ai-hint={value.imageHint}
-                        />
-                        <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                      <Link href={value.href} className="block relative aspect-[4/3] overflow-hidden p-4">
+                        {/* Skewed Frame for Small Images */}
+                        <div className="relative w-full h-full transform -skew-x-6 rounded-[1.5rem] border-4 border-white shadow-lg overflow-hidden transition-all duration-500 group-hover:skew-x-0">
+                          <div className="absolute inset-0 transform skew-x-6 scale-125 transition-transform duration-700 group-hover:skew-x-0 group-hover:scale-110">
+                            <Image 
+                              src={value.imageUrl}
+                              alt={value.title}
+                              fill
+                              className="object-cover"
+                              data-ai-hint={value.imageHint}
+                            />
+                            <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                          </div>
+                        </div>
                       </Link>
                     )}
                     <CardContent className="p-8 flex flex-col flex-1">
