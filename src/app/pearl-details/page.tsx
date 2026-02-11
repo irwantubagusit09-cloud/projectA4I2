@@ -43,7 +43,7 @@ export default function PearlDetailsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-32 h-32 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
+                  <div className="w-48 h-48 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
                     <Image 
                       src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                       alt="GDP Logo" 
@@ -83,21 +83,17 @@ export default function PearlDetailsPage() {
                       return (
                         <div key={i} className="space-y-4 p-8 bg-primary/5 rounded-3xl border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
                           <div className={cn(
-                            "w-12 h-12 bg-white flex items-center justify-center shadow-sm overflow-hidden relative",
-                            i === 1 ? "rounded-full" : "rounded-xl"
+                            "w-12 h-12 bg-white flex items-center justify-center shadow-sm overflow-hidden relative border border-primary/10",
+                            "rounded-full"
                           )}>
-                            {i === 1 ? (
-                              <Image 
-                                src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
-                                alt="GDP Logo" 
-                                fill
-                                className="object-cover"
-                              />
-                            ) : (
-                              <Icon className="w-6 h-6 text-secondary" />
-                            )}
+                            <Image 
+                              src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                              alt="GDP Logo" 
+                              fill
+                              className="object-cover"
+                            />
                           </div>
-                          <h3 className="text-xl font-light text-primary tracking-wide">{section.title}</h3>
+                          <h3 className="text-xl font-bold text-primary tracking-wide">{section.title}</h3>
                           <div className="space-y-4">
                             <p className="leading-relaxed font-light">
                               {section.content}
