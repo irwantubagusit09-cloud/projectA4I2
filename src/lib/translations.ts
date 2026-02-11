@@ -11,6 +11,9 @@ export const translations = {
       getStarted: "Get Started",
       shop: "Shop",
     },
+    common: {
+      backToTop: "TOP",
+    },
     hero: {
       badge: "Redefining Digital Elegance",
       title1: "GENESIS",
@@ -48,7 +51,7 @@ export const translations = {
           category: "Marketplace"
         },
         {
-          title: "Digital Certificate",
+          title: "Sertifikat Digital",
           desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network. Every pearl we certify is inspected, recorded, and presented with full responsibility to the buyer, to history, and to future generations.",
           category: "Security"
         }
@@ -317,6 +320,9 @@ export const translations = {
       governance: "Tata Kelola",
       getStarted: "Mulai Sekarang",
       shop: "Toko",
+    },
+    common: {
+      backToTop: "KE ATAS",
     },
     hero: {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
