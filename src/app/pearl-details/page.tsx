@@ -4,11 +4,12 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Sparkles, ShieldCheck, Users } from "lucide-react";
+import { ArrowLeft, ShieldCheck, Users } from "lucide-react";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { cn } from "@/lib/utils";
 
 export default function PearlDetailsPage() {
   const { t } = useLanguage();
@@ -78,11 +79,23 @@ export default function PearlDetailsPage() {
                   
                   <div className="grid md:grid-cols-2 gap-12 mt-16">
                     {t.pearlDetails.sections.map((section: any, i: number) => {
-                      const Icon = i === 0 ? Users : i === 1 ? Sparkles : ShieldCheck;
+                      const Icon = i === 0 ? Users : ShieldCheck;
                       return (
                         <div key={i} className="space-y-4 p-8 bg-primary/5 rounded-3xl border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
-                          <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
-                            <Icon className="w-6 h-6 text-secondary" />
+                          <div className={cn(
+                            "w-12 h-12 bg-white flex items-center justify-center shadow-sm overflow-hidden relative",
+                            i === 1 ? "rounded-full" : "rounded-xl"
+                          )}>
+                            {i === 1 ? (
+                              <Image 
+                                src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                                alt="GDP Logo" 
+                                fill
+                                className="object-cover"
+                              />
+                            ) : (
+                              <Icon className="w-6 h-6 text-secondary" />
+                            )}
                           </div>
                           <h3 className="text-xl font-light text-primary tracking-wide">{section.title}</h3>
                           <div className="space-y-4">
