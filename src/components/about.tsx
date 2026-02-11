@@ -82,15 +82,17 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         </div>
 
-        {/* HEADER SECTION: SISTEM GDP */}
-        <div id="services" className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
-          <h3 className="text-2xl md:text-3xl font-light text-primary tracking-widest uppercase">
-            {t.about.systemTitle}
-          </h3>
-        </div>
+        {/* HEADER SECTION: SISTEM GDP - Hanya ditampilkan di Halaman Utama */}
+        {isHomePage && (
+          <div id="services" className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
+            <h3 className="text-2xl md:text-3xl font-light text-primary tracking-widest uppercase">
+              {t.about.systemTitle}
+            </h3>
+          </div>
+        )}
 
         {/* SKEWED GRID LAYOUT - MATCHING REFERENCE IMAGE */}
-        <div className="max-w-6xl mx-auto space-y-24 md:space-y-32 mb-32 px-4">
+        <div className={cn("max-w-6xl mx-auto space-y-24 md:space-y-32 mb-32 px-4", !isHomePage && "mt-16 md:mt-24")}>
           {values.map((value, i) => {
             const isEven = i % 2 === 0;
             return (
