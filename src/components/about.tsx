@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -85,12 +86,17 @@ export function About({ isHomePage = false }: AboutProps) {
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <h2 className="text-secondary font-light uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
-          <h3 className="text-2xl md:text-3xl font-light text-primary animate-fade-in [animation-delay:200ms] tracking-widest uppercase">{t.about.title}</h3>
-          <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms] font-light italic tracking-wide">
-            {t.about.description}
-          </p>
+        <div className="text-center max-w-3xl mx-auto mb-16 space-y-6 flex flex-col items-center">
+          <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm">
+            <span>{t.about.legacy}</span>
+          </div>
+          
+          <div className="space-y-4">
+            <h3 className="text-2xl md:text-3xl font-light text-primary animate-fade-in [animation-delay:200ms] tracking-widest uppercase">{t.about.title}</h3>
+            <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms] font-light italic tracking-wide">
+              {t.about.description}
+            </p>
+          </div>
         </div>
 
         {/* Video Section 1 (Top) */}
