@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -80,9 +79,9 @@ export function About({ isHomePage = false }: AboutProps) {
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <h2 className="text-secondary font-bold uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
-          <h3 className="text-4xl md:text-5xl font-headline font-light text-primary animate-fade-in [animation-delay:200ms]">{t.about.title}</h3>
-          <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms]">
+          <h2 className="text-secondary font-light uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
+          <h3 className="text-3xl md:text-4xl font-headline font-light text-primary animate-fade-in [animation-delay:200ms]">{t.about.title}</h3>
+          <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms] font-light">
             {t.about.description}
           </p>
         </div>
@@ -131,8 +130,8 @@ export function About({ isHomePage = false }: AboutProps) {
                   <Building2 className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-bold text-primary mb-2">{t.about.profileTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed">
+                  <h4 className="text-xl font-light text-primary mb-2">{t.about.profileTitle}</h4>
+                  <p className="text-muted-foreground leading-relaxed font-light">
                     {t.about.profileText}
                   </p>
                 </div>
@@ -143,8 +142,8 @@ export function About({ isHomePage = false }: AboutProps) {
                   <History className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-bold text-primary mb-2">{t.about.historyTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed">
+                  <h4 className="text-xl font-light text-primary mb-2">{t.about.historyTitle}</h4>
+                  <p className="text-muted-foreground leading-relaxed font-light">
                     {t.about.historyText}
                   </p>
                 </div>
@@ -155,8 +154,8 @@ export function About({ isHomePage = false }: AboutProps) {
                   <Users className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-bold text-primary mb-2">{t.about.teamTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed">
+                  <h4 className="text-xl font-light text-primary mb-2">{t.about.teamTitle}</h4>
+                  <p className="text-muted-foreground leading-relaxed font-light">
                     {t.about.teamText}
                   </p>
                 </div>
@@ -167,8 +166,8 @@ export function About({ isHomePage = false }: AboutProps) {
                   <Target className="text-primary w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-bold text-secondary mb-2">{t.about.visionTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed whitespace-pre-line">
+                  <h4 className="text-xl font-light text-secondary mb-2">{t.about.visionTitle}</h4>
+                  <p className="text-muted-foreground leading-relaxed whitespace-pre-line font-light">
                     {t.about.visionText}
                   </p>
                 </div>
@@ -211,16 +210,16 @@ export function About({ isHomePage = false }: AboutProps) {
                     <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
                   )}
                   <Link href={value.href} className="block">
-                    <h4 className="text-xl font-bold text-primary hover:text-secondary transition-colors cursor-pointer">
+                    <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer">
                       {value.title}
                     </h4>
                   </Link>
                   {!isHomePage && (
-                    <p className="text-muted-foreground text-sm leading-relaxed">{value.desc}</p>
+                    <p className="text-muted-foreground text-sm leading-relaxed font-light">{value.desc}</p>
                   )}
                 </div>
                 <div className="pt-6">
-                  <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary hover:bg-transparent group/btn font-bold gap-2">
+                  <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary hover:bg-transparent group/btn font-light gap-2">
                     <Link href={value.href}>
                       {t.about.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                     </Link>

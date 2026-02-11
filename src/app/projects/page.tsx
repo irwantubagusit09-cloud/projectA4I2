@@ -23,21 +23,22 @@ export default function ProjectsPage() {
     <main className="min-h-screen bg-background">
       <Navbar />
       
+      {/* Page Hero */}
       <section className="pt-40 pb-24 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20" />
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-light uppercase tracking-widest">
               <Briefcase className="w-4 h-4 text-secondary" />
               <span>{t.projects.badge}</span>
             </div>
             
-            <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight">
+            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight">
               {t.projects.title}
             </h1>
             
-            <p className="text-xl text-muted-foreground leading-relaxed">
+            <p className="text-xl text-muted-foreground leading-relaxed font-light">
               {t.projects.description}
             </p>
           </div>
@@ -52,22 +53,22 @@ export default function ProjectsPage() {
                        i === 1 ? <Zap className="text-secondary w-7 h-7" /> : 
                        <Globe className="text-secondary w-7 h-7" />}
                     </div>
-                    <span className="text-[10px] font-bold uppercase tracking-widest text-secondary bg-secondary/10 px-3 py-1 rounded-full">
+                    <span className="text-[10px] font-light uppercase tracking-widest text-secondary bg-secondary/10 px-3 py-1 rounded-full">
                       {project.category}
                     </span>
                   </div>
                   
                   <div className="space-y-4">
-                    <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors">
+                    <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors">
                       {project.title}
                     </h3>
-                    <p className="text-muted-foreground leading-relaxed">
+                    <p className="text-muted-foreground leading-relaxed font-light">
                       {project.desc}
                     </p>
                   </div>
 
                   <div className="pt-4">
-                    <Button variant="ghost" className="p-0 text-primary hover:text-secondary hover:bg-transparent group/btn font-bold gap-2">
+                    <Button variant="ghost" className="p-0 text-primary hover:text-secondary hover:bg-transparent group/btn font-light gap-2">
                       {t.projects.viewDetails} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                     </Button>
                   </div>
@@ -77,7 +78,7 @@ export default function ProjectsPage() {
           </div>
 
           <div className="mt-20 text-center">
-            <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-md hover:shadow-lg active:scale-95">
+            <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-md hover:shadow-lg active:scale-95 font-light">
               <Link href="/">
                 <ArrowLeft className="w-5 h-5" />
                 {t.investor.backToHome}

@@ -32,9 +32,9 @@ export function Contact() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="space-y-8">
             <div className="space-y-4">
-              <h2 className="text-white font-bold uppercase tracking-widest text-sm">{t.contact.badge}</h2>
-              <h3 className="text-4xl md:text-5xl font-headline font-bold text-secondary">{t.contact.title}</h3>
-              <p className="text-white text-lg leading-relaxed max-w-lg">
+              <h2 className="text-white font-light uppercase tracking-widest text-sm">{t.contact.badge}</h2>
+              <h3 className="text-3xl md:text-4xl font-headline font-light text-secondary">{t.contact.title}</h3>
+              <p className="text-white text-lg leading-relaxed max-w-lg font-light">
                 {t.contact.description}
               </p>
             </div>
@@ -47,8 +47,8 @@ export function Contact() {
               ].map((item, i) => (
                 <div key={i} className="flex items-center space-x-4">
                   <div>
-                    <p className="text-secondary text-sm font-bold uppercase tracking-tighter">{item.title}</p>
-                    <p className="text-white text-lg">{item.content}</p>
+                    <p className="text-secondary text-sm font-light uppercase tracking-tighter">{item.title}</p>
+                    <p className="text-white text-lg font-light">{item.content}</p>
                   </div>
                 </div>
               ))}
@@ -62,48 +62,48 @@ export function Contact() {
                   <CheckCircle2 className="w-12 h-12 text-green-600" />
                 </div>
                 <div className="space-y-2">
-                  <h4 className="text-2xl font-bold">{t.contact.form.successTitle}</h4>
-                  <p className="text-muted-foreground">{t.contact.form.successDesc}</p>
+                  <h4 className="text-2xl font-light">{t.contact.form.successTitle}</h4>
+                  <p className="text-muted-foreground font-light">{t.contact.form.successDesc}</p>
                 </div>
-                <Button onClick={() => setSubmitted(false)} variant="outline" className="rounded-full">
+                <Button onClick={() => setSubmitted(false)} variant="outline" className="rounded-full font-light">
                   {t.contact.form.another}
                 </Button>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="space-y-2">
-                  <Label htmlFor="name" className="text-sm font-bold">{t.contact.form.nameLabel}</Label>
+                  <Label htmlFor="name" className="text-sm font-light">{t.contact.form.nameLabel}</Label>
                   <Input 
                     id="name" 
                     placeholder={t.contact.form.namePlaceholder} 
                     required 
-                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-6"
+                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-6 font-light"
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="email" className="text-sm font-bold">{t.contact.form.emailLabel}</Label>
+                  <Label htmlFor="email" className="text-sm font-light">{t.contact.form.emailLabel}</Label>
                   <Input 
                     id="email" 
                     type="email" 
                     placeholder={t.contact.form.emailPlaceholder} 
                     required 
-                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-6"
+                    className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-6 font-light"
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="message" className="text-sm font-bold">{t.contact.form.projectLabel}</Label>
+                  <Label htmlFor="message" className="text-sm font-light">{t.contact.form.projectLabel}</Label>
                   <Textarea 
                     id="message" 
                     placeholder={t.contact.form.projectPlaceholder} 
                     required 
-                    className="min-h-[150px] border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl p-4"
+                    className="min-h-[150px] border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl p-4 font-light"
                   />
                 </div>
-                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-6 h-auto text-lg group">
+                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-6 h-auto text-lg group font-light">
                   {t.contact.form.submit}
                   <Send className="ml-2 w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </Button>
-                <p className="text-center text-xs text-muted-foreground mt-4">
+                <p className="text-center text-xs text-muted-foreground mt-4 font-light">
                   {t.contact.form.terms}
                 </p>
               </form>

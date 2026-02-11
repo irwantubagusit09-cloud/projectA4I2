@@ -38,7 +38,7 @@ export default function AboutPage() {
                 />
               </div>
             </div>
-            <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight animate-fade-in [animation-delay:200ms]">
+            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms]">
               {t.about.title}
             </h1>
             <h2 className="text-xl text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms]">
@@ -56,18 +56,18 @@ export default function AboutPage() {
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="space-y-8 animate-fade-in">
-              <h2 className="text-3xl md:text-4xl font-bold text-secondary">{t.about.visionTitle}</h2>
-              <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line">
+              <h2 className="text-2xl md:text-3xl font-light text-secondary">{t.about.visionTitle}</h2>
+              <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line font-light">
                 {t.about.visionText}
               </p>
               <div className="grid grid-cols-2 gap-8 pt-8">
                 <div className="space-y-2">
-                  <p className="text-4xl font-bold text-secondary">2018</p>
-                  <p className="text-sm uppercase tracking-widest text-primary-foreground/60">{t.about.historyTitle}</p>
+                  <p className="text-3xl font-light text-secondary">2018</p>
+                  <p className="text-sm uppercase tracking-widest text-primary-foreground/60 font-light">{t.about.historyTitle}</p>
                 </div>
                 <div className="space-y-2">
-                  <p className="text-4xl font-bold text-secondary">Elite</p>
-                  <p className="text-sm uppercase tracking-widest text-primary-foreground/60">{t.about.teamTitle}</p>
+                  <p className="text-3xl font-light text-secondary">Elite</p>
+                  <p className="text-sm uppercase tracking-widest text-primary-foreground/60 font-light">{t.about.teamTitle}</p>
                 </div>
               </div>
             </div>
@@ -83,8 +83,8 @@ export default function AboutPage() {
                       <item.icon className="w-6 h-6 text-secondary" />
                     </div>
                     <div>
-                      <h3 className="text-xl font-bold mb-2 text-secondary">{item.title}</h3>
-                      <p className="text-primary-foreground/60 leading-relaxed">{item.desc}</p>
+                      <h3 className="text-xl font-light mb-2 text-secondary">{item.title}</h3>
+                      <p className="text-primary-foreground/60 leading-relaxed font-light">{item.desc}</p>
                     </div>
                   </CardContent>
                 </Card>

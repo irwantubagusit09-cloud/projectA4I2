@@ -57,24 +57,24 @@ export default function InvestorPage() {
               </div>
             </div>
 
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-light uppercase tracking-widest">
               <TrendingUp className="w-4 h-4 text-secondary" />
               <span>{t.investor.badge}</span>
             </div>
             
-            <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight">
+            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight">
               {t.investor.title}
             </h1>
             
-            <p className="text-xl text-muted-foreground leading-relaxed">
+            <p className="text-xl text-muted-foreground leading-relaxed font-light">
               {t.investor.description}
             </p>
             
             <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 h-auto text-lg">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 h-auto text-lg font-light">
                 {t.investor.cta}
               </Button>
-              <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300">
+              <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300 font-light">
                 <Link href="/">
                   <ArrowLeft className="w-5 h-5" />
                   {t.investor.backToHome}
@@ -114,9 +114,9 @@ export default function InvestorPage() {
                   <div className="w-16 h-16 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto transition-colors group-hover:bg-primary/10">
                     <stat.icon className="w-8 h-8 text-secondary" />
                   </div>
-                  <h3 className="text-sm font-bold uppercase tracking-widest text-muted-foreground">{stat.label}</h3>
-                  <p className="text-4xl font-bold text-primary">{stat.value}</p>
-                  <p className="text-muted-foreground">{stat.desc}</p>
+                  <h3 className="text-sm font-light uppercase tracking-widest text-muted-foreground">{stat.label}</h3>
+                  <p className="text-3xl font-light text-primary">{stat.value}</p>
+                  <p className="text-muted-foreground font-light">{stat.desc}</p>
                 </CardContent>
               </Card>
             ))}
@@ -127,15 +127,15 @@ export default function InvestorPage() {
       {/* Detailed Info / CTA */}
       <section className="py-24">
         <div className="container mx-auto px-6 text-center max-w-3xl">
-          <h2 className="text-3xl font-bold text-primary mb-6">{t.investor.transparency.title}</h2>
-          <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
+          <h2 className="text-2xl font-light text-primary mb-6">{t.investor.transparency.title}</h2>
+          <p className="text-lg text-muted-foreground mb-10 leading-relaxed font-light">
             {t.investor.transparency.description}
           </p>
           <div className="p-12 bg-primary rounded-[3rem] text-white shadow-2xl relative overflow-hidden group">
             <div className="absolute inset-0 bg-gold-gradient opacity-0 group-hover:opacity-5 transition-opacity duration-700 pointer-events-none" />
-            <h3 className="text-2xl font-bold mb-4">{t.investor.transparency.interestTitle}</h3>
-            <p className="text-primary-foreground/70 mb-8">{t.investor.transparency.interestDesc}</p>
-            <Button asChild size="lg" variant="secondary" className="rounded-full px-8 gap-2 font-bold relative z-10">
+            <h3 className="text-2xl font-light mb-4 text-secondary">{t.investor.transparency.interestTitle}</h3>
+            <p className="text-primary-foreground/70 mb-8 font-light">{t.investor.transparency.interestDesc}</p>
+            <Button asChild size="lg" variant="secondary" className="rounded-full px-8 gap-2 font-light relative z-10">
               <Link href="/investor/ir-deck">
                 {t.investor.transparency.downloadCta} <ArrowRight className="w-4 h-4" />
               </Link>

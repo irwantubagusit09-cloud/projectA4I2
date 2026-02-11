@@ -60,7 +60,7 @@ export default function FinancialsPage() {
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
-            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6">
+            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
               <Link href="/investor/ir-deck">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                 {t.financials.backToIRDeck}
@@ -68,14 +68,14 @@ export default function FinancialsPage() {
             </Button>
             
             <div className="text-center space-y-8 mb-20">
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-bold uppercase tracking-widest">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-light uppercase tracking-widest">
                 <PieChart className="w-4 h-4" />
                 <span>{t.financials.badge}</span>
               </div>
-              <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight">
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight">
                 {t.financials.title}
               </h1>
-              <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto">
+              <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto font-light">
                 {t.financials.description}
               </p>
             </div>
@@ -88,13 +88,13 @@ export default function FinancialsPage() {
                       <div className="w-14 h-14 bg-primary/5 rounded-2xl flex items-center justify-center group-hover:bg-primary/10 transition-colors">
                         <metric.icon className={`w-7 h-7 ${metric.color}`} />
                       </div>
-                      <span className="text-3xl font-bold text-primary tracking-tighter">
+                      <span className="text-3xl font-light text-primary tracking-tighter">
                         {metric.value}
                       </span>
                     </div>
                     <div className="space-y-2">
-                      <h3 className="text-xl font-bold text-primary">{metric.title}</h3>
-                      <p className="text-muted-foreground leading-relaxed">
+                      <h3 className="text-xl font-light text-primary">{metric.title}</h3>
+                      <p className="text-muted-foreground leading-relaxed font-light">
                         {metric.desc}
                       </p>
                     </div>
@@ -107,20 +107,20 @@ export default function FinancialsPage() {
             <Card className="bg-primary text-white border-none rounded-[3rem] overflow-hidden shadow-2xl relative">
               <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
               <CardHeader className="p-12 pb-0">
-                <CardTitle className="text-3xl text-secondary">Strategic Investment Outlook</CardTitle>
+                <CardTitle className="text-2xl text-secondary font-light">Strategic Investment Outlook</CardTitle>
               </CardHeader>
               <CardContent className="p-12 space-y-6">
-                <p className="text-lg text-primary-foreground/80 leading-relaxed">
+                <p className="text-lg text-primary-foreground/80 leading-relaxed font-light">
                   Our capital allocation strategy prioritizes the expansion of AI-driven cultivation centers and the global scaling of our digital trade infrastructure. We maintain a conservative leverage ratio to ensure long-term stability while pursuing high-growth market opportunities in Asia and Europe.
                 </p>
                 <div className="flex flex-wrap gap-4 pt-4">
-                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-bold uppercase tracking-widest">
+                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-light uppercase tracking-widest">
                     Low Leverage
                   </div>
-                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-bold uppercase tracking-widest">
+                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-light uppercase tracking-widest">
                     High ROI
                   </div>
-                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-bold uppercase tracking-widest">
+                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-light uppercase tracking-widest">
                     Sustainable Growth
                   </div>
                 </div>

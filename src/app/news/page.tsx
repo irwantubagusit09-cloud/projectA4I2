@@ -41,10 +41,10 @@ export default function NewsPage() {
                 />
               </div>
             </div>
-            <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary leading-tight animate-fade-in [animation-delay:200ms]">
+            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms]">
               {t.news.title}
             </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto animate-fade-in [animation-delay:400ms]">
+            <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto animate-fade-in [animation-delay:400ms] font-light">
               {t.news.description}
             </p>
           </div>
@@ -58,19 +58,19 @@ export default function NewsPage() {
                       <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
                         <Calendar className="w-6 h-6 text-secondary" />
                       </div>
-                      <p className="font-bold text-primary uppercase tracking-widest text-xs">
+                      <p className="font-light text-primary uppercase tracking-widest text-xs">
                         {news.date}
                       </p>
                     </div>
                     <div className="p-10 space-y-4">
-                      <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors">
+                      <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors">
                         {news.title}
                       </h3>
-                      <p className="text-muted-foreground text-lg leading-relaxed">
+                      <p className="text-muted-foreground text-lg leading-relaxed font-light">
                         {news.desc}
                       </p>
                       <div className="pt-4">
-                        <Button variant="ghost" className="p-0 text-primary hover:text-secondary hover:bg-transparent group/btn font-bold gap-2">
+                        <Button variant="ghost" className="p-0 text-primary hover:text-secondary hover:bg-transparent group/btn font-light gap-2">
                           {t.news.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                         </Button>
                       </div>
@@ -82,7 +82,7 @@ export default function NewsPage() {
           </div>
 
           <div className="mt-20 text-center">
-            <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-md hover:shadow-lg active:scale-95">
+            <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-md hover:shadow-lg active:scale-95 font-light">
               <Link href="/">
                 <ArrowLeft className="w-5 h-5" />
                 {t.news.backToHome}

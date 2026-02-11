@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -62,16 +61,16 @@ export default function ShopPage() {
               </div>
             </div>
 
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-bold uppercase tracking-widest">
+            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-light uppercase tracking-widest">
               <ShoppingBag className="w-4 h-4" />
               <span>{t.shop.badge}</span>
             </div>
             
-            <h1 className="text-4xl md:text-7xl font-headline font-bold text-primary leading-tight">
+            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight">
               {t.shop.title}
             </h1>
             
-            <p className="text-xl md:text-2xl text-foreground font-medium leading-relaxed max-w-2xl mx-auto italic">
+            <p className="text-xl md:text-2xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">
               {t.shop.description}
             </p>
           </div>
@@ -97,22 +96,22 @@ export default function ShopPage() {
                   </div>
                   <CardContent className="p-16 space-y-8">
                     <div className="space-y-4">
-                      <h3 className="text-4xl font-bold text-primary group-hover:text-secondary transition-colors leading-tight">
+                      <h3 className="text-3xl font-light text-primary group-hover:text-secondary transition-colors leading-tight">
                         {product.name}
                       </h3>
                       <div className="h-1 w-20 bg-secondary/30 rounded-full group-hover:w-32 transition-all duration-500" />
                     </div>
-                    <p className="text-5xl font-bold text-secondary tracking-tighter">{product.price}</p>
+                    <p className="text-4xl font-light text-secondary tracking-tighter">{product.price}</p>
                     <p className="text-xl text-foreground/80 leading-relaxed font-light">
                       {product.desc}
                     </p>
                   </CardContent>
                   <CardFooter className="px-16 pb-16 pt-0 flex flex-col space-y-6">
-                    <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-[2rem] py-10 h-auto text-2xl group font-bold shadow-xl shadow-primary/10 transition-all hover:shadow-2xl">
+                    <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-[2rem] py-10 h-auto text-2xl group font-light shadow-xl shadow-primary/10 transition-all hover:shadow-2xl">
                       {t.shop.buyNow}
                       <ArrowRight className="ml-3 w-8 h-8 group-hover:translate-x-2 transition-transform" />
                     </Button>
-                    <Button variant="ghost" className="w-full text-foreground/40 hover:text-primary text-lg tracking-widest uppercase font-bold">
+                    <Button variant="ghost" className="w-full text-foreground/40 hover:text-primary text-lg tracking-widest uppercase font-light">
                       {t.shop.viewDetails}
                     </Button>
                   </CardFooter>
@@ -127,8 +126,8 @@ export default function ShopPage() {
               <div className="grid lg:grid-cols-2">
                 <div className="p-16 bg-primary text-white flex flex-col justify-center space-y-8 relative overflow-hidden">
                   <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                  <h2 className="text-4xl md:text-5xl font-bold font-headline leading-tight">{t.shop.inquiry.title}</h2>
-                  <p className="text-white/80 text-xl leading-relaxed">
+                  <h2 className="text-3xl md:text-4xl font-light font-headline leading-tight text-secondary">{t.shop.inquiry.title}</h2>
+                  <p className="text-white/80 text-xl leading-relaxed font-light">
                     {t.shop.inquiry.subtitle}
                   </p>
                   <div className="pt-12 flex items-center space-x-6">
@@ -136,7 +135,7 @@ export default function ShopPage() {
                       <Gem className="w-8 h-8 text-secondary" />
                     </div>
                     <div>
-                      <p className="text-sm font-bold uppercase tracking-[0.2em] text-secondary">{t.shop.inquiry.conciergeLabel}</p>
+                      <p className="text-sm font-light uppercase tracking-[0.2em] text-secondary">{t.shop.inquiry.conciergeLabel}</p>
                       <p className="text-white/40 text-xs">Exclusively for Private Collectors</p>
                     </div>
                   </div>
@@ -149,47 +148,47 @@ export default function ShopPage() {
                         <CheckCircle2 className="w-14 h-14 text-green-600" />
                       </div>
                       <div className="space-y-4">
-                        <p className="text-primary font-bold text-2xl">{t.shop.inquiry.success}</p>
-                        <p className="text-muted-foreground">Our private concierge will contact you shortly.</p>
+                        <p className="text-primary font-light text-2xl">{t.shop.inquiry.success}</p>
+                        <p className="text-muted-foreground font-light">Our private concierge will contact you shortly.</p>
                       </div>
                     </div>
                   ) : (
                     <form onSubmit={handleInquirySubmit} className="space-y-8">
                       <div className="grid md:grid-cols-2 gap-8">
                         <div className="space-y-3">
-                          <Label htmlFor="shop-name" className="text-xs font-bold uppercase tracking-[0.2em] text-foreground/40">{t.shop.inquiry.name}</Label>
+                          <Label htmlFor="shop-name" className="text-xs font-light uppercase tracking-[0.2em] text-foreground/40">{t.shop.inquiry.name}</Label>
                           <Input 
                             id="shop-name" 
                             required 
-                            className="rounded-2xl border-primary/10 bg-background/50 focus:border-secondary h-14 px-6 text-lg"
+                            className="rounded-2xl border-primary/10 bg-background/50 focus:border-secondary h-14 px-6 text-lg font-light"
                           />
                         </div>
                         <div className="space-y-3">
-                          <Label htmlFor="shop-email" className="text-xs font-bold uppercase tracking-[0.2em] text-foreground/40">{t.shop.inquiry.email}</Label>
+                          <Label htmlFor="shop-email" className="text-xs font-light uppercase tracking-[0.2em] text-foreground/40">{t.shop.inquiry.email}</Label>
                           <Input 
                             id="shop-email" 
                             type="email" 
                             required 
-                            className="rounded-2xl border-primary/10 bg-background/50 focus:border-secondary h-14 px-6 text-lg"
+                            className="rounded-2xl border-primary/10 bg-background/50 focus:border-secondary h-14 px-6 text-lg font-light"
                           />
                         </div>
                       </div>
                       <div className="space-y-3">
-                        <Label htmlFor="shop-product" className="text-xs font-bold uppercase tracking-[0.2em] text-foreground/40">{t.shop.inquiry.product}</Label>
+                        <Label htmlFor="shop-product" className="text-xs font-light uppercase tracking-[0.2em] text-foreground/40">{t.shop.inquiry.product}</Label>
                         <Input 
                           id="shop-product" 
-                          className="rounded-2xl border-primary/10 bg-background/50 focus:border-secondary h-14 px-6 text-lg"
+                          className="rounded-2xl border-primary/10 bg-background/50 focus:border-secondary h-14 px-6 text-lg font-light"
                         />
                       </div>
                       <div className="space-y-3">
-                        <Label htmlFor="shop-message" className="text-xs font-bold uppercase tracking-[0.2em] text-foreground/40">{t.shop.inquiry.message}</Label>
+                        <Label htmlFor="shop-message" className="text-xs font-light uppercase tracking-[0.2em] text-foreground/40">{t.shop.inquiry.message}</Label>
                         <Textarea 
                           id="shop-message" 
                           required 
-                          className="rounded-2xl border-primary/10 bg-background/50 focus:border-secondary min-h-[150px] p-6 text-lg"
+                          className="rounded-2xl border-primary/10 bg-background/50 focus:border-secondary min-h-[150px] p-6 text-lg font-light"
                         />
                       </div>
-                      <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl py-8 h-auto font-bold text-xl group shadow-lg">
+                      <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl py-8 h-auto font-light text-xl group shadow-lg">
                         {t.shop.inquiry.submit}
                         <Send className="ml-3 w-6 h-6 group-hover:translate-x-2 group-hover:-translate-y-1 transition-transform" />
                       </Button>
@@ -201,7 +200,7 @@ export default function ShopPage() {
           </div>
 
           <div className="mt-32 text-center">
-            <Button asChild size="lg" variant="outline" className="rounded-full px-12 py-8 h-auto text-xl gap-3 border-primary/20 hover:bg-primary/5 group">
+            <Button asChild size="lg" variant="outline" className="rounded-full px-12 py-8 h-auto text-xl gap-3 border-primary/20 hover:bg-primary/5 group font-light">
               <Link href="/">
                 <ArrowLeft className="w-6 h-6 group-hover:-translate-x-2 transition-transform" />
                 {t.investor.backToHome}
