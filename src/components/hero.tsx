@@ -33,30 +33,17 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto">
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-5 h-auto text-base group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-4 h-auto text-sm group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
               <Link href="/about">
                 {t.hero.ctaPrimary}
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-5 h-auto text-base w-full sm:w-auto transition-all duration-300 active:scale-95 font-light">
+            <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-4 h-auto text-sm w-full sm:w-auto transition-all duration-300 active:scale-95 font-light">
               <Link href="/projects">
                 {t.hero.ctaSecondary}
               </Link>
             </Button>
-          </div>
-
-          <div className="grid grid-cols-3 gap-8 pt-10 border-t border-border w-full max-w-md">
-            {[
-              { label: t.hero.stats.stability, value: "99.9%" },
-              { label: t.hero.stats.performance, value: "Ultra" },
-              { label: t.hero.stats.quality, value: "Premium" },
-            ].map((stat, i) => (
-              <div key={i} className="space-y-1">
-                <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-light">{stat.label}</p>
-                <p className="text-lg font-light text-primary">{stat.value}</p>
-              </div>
-            ))}
           </div>
         </div>
 
@@ -76,7 +63,7 @@ export function Hero() {
             <div className="absolute inset-0 bg-black/5 pointer-events-none group-hover:bg-black/0 transition-colors duration-500" />
           </div>
           
-          {/* Floating Element - Adjusted width to fit content (w-fit) */}
+          {/* Floating Element */}
           <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:-ml-8 bg-white/95 backdrop-blur-md p-4 md:p-5 rounded-2xl shadow-2xl border border-secondary/20 hidden md:block animate-bounce [animation-duration:6s] w-fit z-20">
             <div className="flex flex-col space-y-1">
               <p className="text-secondary font-bold text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
