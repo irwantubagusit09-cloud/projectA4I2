@@ -92,8 +92,8 @@ export default function PearlDetailsPage() {
                                 <ul className="space-y-4">
                                   {t.pearlDetails.characteristicsList.map((char: any, j: number) => (
                                     <li key={j} className="flex items-start gap-4 group/item">
-                                      <div className="mt-1.5 w-5 h-5 rounded-full bg-secondary/20 flex items-center justify-center shrink-0 group-hover/item:bg-secondary/40 transition-colors">
-                                        <div className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
+                                      <div className="mt-1.5 w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center shrink-0 group-hover/item:bg-primary/40 transition-colors">
+                                        <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
                                       </div>
                                       <div>
                                         <span className="font-light text-primary block mb-1 tracking-wide">{char.title}</span>
