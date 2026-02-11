@@ -104,7 +104,7 @@ export const translations = {
       subtitle: "A Journey Through Nature's Finest Gem",
       backToHome: "Back to Home",
       karakteristikHeader: "Key Characteristics of Natural Pearls",
-      intro: "South Sea pearls are renowned for their exceptional size, thick nacre, and satiny luster. They are the 'Queen of Pearls,' harvested from the Pinctada maxima oyster.",
+      intro: "Most of the world's South Sea pearls are born in Indonesian waters — from Lombok, Sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
       sections: [
         {
           title: "Who We Are",
@@ -420,7 +420,7 @@ export const translations = {
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
       backToHome: "Kembali ke Beranda",
       karakteristikHeader: "Karakteristik Utama Mutiara Alami",
-      intro: "Mutiara Laut Selatan terkenal karena ukurannya yang luar biasa, nacre yang tebal, and kilau seperti satin. Mereka adalah 'Ratu Mutiara', dipanen dari tiram Pinctada maxima.",
+      intro: "Sebagian besar mutiara laut selatan dunia lahir dari perairan Indonesia — dari Lombok, Sumbawa, Maluku hingga Papua Namun selama ini, dominasi volume tidak berbanding lurus dengan kendali nilai. Inilah celah strategis yang ingin kami tutup: mengubah penguasaan sumber daya menjadi penguasaan standar. Faktanya pinctada maxima terbaik di dunia berasal dari perairan Indonesia yang berarti salah satu kualitas mutiara memenuhi kriteria kilau, ukuran, bentuk, permukaan dan warna terbaik berada di kedalaman laut Nusantara.",
       sections: [
         {
           title: "Siapa Kami",
