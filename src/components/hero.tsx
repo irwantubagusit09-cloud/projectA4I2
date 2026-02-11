@@ -19,35 +19,8 @@ export function Hero() {
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
 
       <div className="container mx-auto px-6 relative z-10 flex flex-col items-center">
-        <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl">
-          <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em]">
-            <span>{t.hero.badge}</span>
-          </div>
-          
-          <h1 className="font-headline font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-primary leading-tight tracking-tight uppercase">
-            {t.hero.title1} {t.hero.title2}
-          </h1>
-          
-          <p className="text-xs md:text-sm text-muted-foreground max-w-2xl leading-relaxed font-light text-justify">
-            {t.hero.description}
-          </p>
-          
-          <div className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto">
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-4 h-auto text-sm group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
-              <Link href="/about">
-                {t.hero.ctaPrimary}
-                <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
-              </Link>
-            </Button>
-            <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-4 h-auto text-sm w-full sm:w-auto transition-all duration-300 active:scale-95 font-light">
-              <Link href="/projects">
-                {t.hero.ctaSecondary}
-              </Link>
-            </Button>
-          </div>
-        </div>
-
-        <div className="relative group animate-scale-in [animation-delay:200ms] mt-16 w-full max-w-3xl">
+        {/* Main Image First */}
+        <div className="relative group animate-scale-in [animation-delay:200ms] mb-16 w-full max-w-3xl">
           {/* Luxury Frame Decoration */}
           <div className="absolute -inset-6 bg-secondary/10 rounded-2xl blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
           <div className="relative aspect-video rounded-[3rem] overflow-hidden border-4 border-white shadow-2xl bg-muted">
@@ -71,6 +44,35 @@ export function Hero() {
                 {t.hero.missionText}
               </p>
             </div>
+          </div>
+        </div>
+
+        {/* Text Content Below */}
+        <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl">
+          <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em]">
+            <span>{t.hero.badge}</span>
+          </div>
+          
+          <h1 className="font-headline font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-primary leading-tight tracking-tight uppercase">
+            {t.hero.title1} {t.hero.title2}
+          </h1>
+          
+          <p className="text-xs md:text-sm text-muted-foreground max-w-2xl leading-relaxed font-light text-justify">
+            {t.hero.description}
+          </p>
+          
+          <div className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto pb-10">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-4 h-auto text-sm group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
+              <Link href="/about">
+                {t.hero.ctaPrimary}
+                <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-4 h-auto text-sm w-full sm:w-auto transition-all duration-300 active:scale-95 font-light">
+              <Link href="/projects">
+                {t.hero.ctaSecondary}
+              </Link>
+            </Button>
           </div>
         </div>
       </div>
