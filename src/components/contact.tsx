@@ -46,14 +46,14 @@ export function Contact() {
             </div>
           </div>
 
-          {/* Photo Frame Container */}
-          <div className="relative max-w-lg mx-auto lg:mx-0 w-full animate-fade-in">
+          {/* Photo Frame Container - Adjusted for better height and responsiveness */}
+          <div className="relative max-w-2xl mx-auto lg:mx-0 w-full animate-fade-in">
             {/* Outer Decorative Glow */}
             <div className="absolute -inset-4 bg-secondary/10 rounded-[2.5rem] blur-2xl opacity-50" />
             
             {/* The Luxury Frame */}
             <div className="relative bg-white p-3 rounded-[2.5rem] shadow-2xl border border-white/20 transform rotate-1 hover:rotate-0 transition-transform duration-700">
-              <div className="relative aspect-[3/4] rounded-[2rem] overflow-hidden bg-muted">
+              <div className="relative aspect-video rounded-[2rem] overflow-hidden bg-muted">
                 <Image
                   src={showcaseImage.imageUrl}
                   alt={showcaseImage.description}
@@ -64,12 +64,12 @@ export function Contact() {
                 
                 {/* Frame Overlays */}
                 <div className="absolute inset-0 shadow-[inset_0_0_100px_rgba(0,0,0,0.2)] pointer-events-none" />
-                <div className="absolute inset-6 border border-secondary/20 rounded-[1.5rem] pointer-events-none" />
+                <div className="absolute inset-4 border border-secondary/20 rounded-[1.5rem] pointer-events-none" />
                 
                 {/* Brand Seal */}
-                <div className="absolute bottom-8 right-8 w-16 h-16 rounded-full bg-white/10 backdrop-blur-md border border-white/30 flex items-center justify-center">
-                  <div className="w-12 h-12 rounded-full border border-secondary/40 flex items-center justify-center animate-pulse">
-                    <span className="text-[10px] text-secondary font-light tracking-widest">GDP</span>
+                <div className="absolute bottom-6 right-6 w-12 h-12 md:w-16 md:h-16 rounded-full bg-white/10 backdrop-blur-md border border-white/30 flex items-center justify-center">
+                  <div className="w-8 h-8 md:w-12 md:h-12 rounded-full border border-secondary/40 flex items-center justify-center animate-pulse">
+                    <span className="text-[8px] md:text-[10px] text-secondary font-light tracking-widest">GDP</span>
                   </div>
                 </div>
               </div>
