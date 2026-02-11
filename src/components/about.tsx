@@ -5,9 +5,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 interface AboutProps {
   isHomePage?: boolean;
@@ -163,42 +170,61 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         )}
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {values.map((value, i) => (
-            <Card key={i} className="bg-background/50 border-none shadow-sm hover:shadow-md transition-all group animate-fade-in overflow-hidden" style={{ animationDelay: `${700 + (i * 100)}ms` }}>
-              {value.imageUrl && (
-                <Link href={value.href} className="block relative aspect-video overflow-hidden">
-                  <Image 
-                    src={value.imageUrl}
-                    alt={value.title}
-                    fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-110"
-                    data-ai-hint={value.imageHint}
-                  />
-                  <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                </Link>
-              )}
-              <CardContent className="p-8 flex flex-col h-full">
-                <div className="space-y-4 flex-1">
-                  <Link href={value.href} className="block">
-                    <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest uppercase">
-                      {value.title}
-                    </h4>
-                  </Link>
-                  {!isHomePage && (
-                    <p className="text-muted-foreground text-sm leading-relaxed font-light italic tracking-wide">{value.desc}</p>
-                  )}
-                </div>
-                <div className="pt-6">
-                  <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary hover:bg-transparent group/btn font-light gap-2">
-                    <Link href={value.href}>
-                      {t.about.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-                    </Link>
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-          ))}
+        {/* Values Carousel Section */}
+        <div className="relative px-12">
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full"
+          >
+            <CarouselContent className="-ml-4">
+              {values.map((value, i) => (
+                <CarouselItem key={i} className="pl-4 md:basis-1/2 lg:basis-1/3">
+                  <Card className="bg-background/50 border-none shadow-sm hover:shadow-xl transition-all group animate-fade-in overflow-hidden h-full flex flex-col">
+                    {value.imageUrl && (
+                      <Link href={value.href} className="block relative aspect-[4/3] overflow-hidden">
+                        <Image 
+                          src={value.imageUrl}
+                          alt={value.title}
+                          fill
+                          className="object-cover transition-transform duration-700 group-hover:scale-110"
+                          data-ai-hint={value.imageHint}
+                        />
+                        <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                      </Link>
+                    )}
+                    <CardContent className="p-8 flex flex-col flex-1">
+                      <div className="space-y-4 flex-1">
+                        <Link href={value.href} className="block">
+                          <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest uppercase">
+                            {value.title}
+                          </h4>
+                        </Link>
+                        {!isHomePage && (
+                          <p className="text-muted-foreground text-sm leading-relaxed font-light italic tracking-wide">{value.desc}</p>
+                        )}
+                      </div>
+                      <div className="pt-6">
+                        <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary hover:bg-transparent group/btn font-light gap-2">
+                          <Link href={value.href}>
+                            {t.about.readMore} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                          </Link>
+                        </Button>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            
+            {/* Custom Manual Navigation Buttons */}
+            <div className="flex justify-center gap-6 mt-16">
+              <CarouselPrevious className="static translate-y-0 h-14 w-14 border-primary/10 bg-white hover:bg-primary hover:text-white transition-all duration-300 shadow-lg rounded-full" />
+              <CarouselNext className="static translate-y-0 h-14 w-14 border-primary/10 bg-white hover:bg-primary hover:text-white transition-all duration-300 shadow-lg rounded-full" />
+            </div>
+          </Carousel>
         </div>
       </div>
     </section>
