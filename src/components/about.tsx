@@ -1,10 +1,11 @@
+
 "use client";
 
 import Image from "next/image";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Users, History, Gem, Star, Target, ArrowRight, Award, FileCheck, Library, Building2 } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
@@ -20,7 +21,6 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.integrity.title,
       desc: t.about.values.integrity.desc,
-      icon: Gem,
       href: "/pearl-details",
       imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
       imageHint: "natural pearl"
@@ -28,7 +28,6 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
-      icon: Star,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
       imageHint: "luxury jewelry"
@@ -36,7 +35,6 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.stability.title,
       desc: t.about.values.stability.desc,
-      icon: Target,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
       imageHint: "luxury emerald"
@@ -44,7 +42,6 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.whoWeAre.title,
       desc: t.about.values.whoWeAre.desc,
-      icon: Users,
       href: "/pearl-details",
       imageUrl: PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
       imageHint: "luxury pearl"
@@ -52,7 +49,6 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.ourAuthority.title,
       desc: t.about.values.ourAuthority.desc,
-      icon: Award,
       href: "/governance",
       imageUrl: officeImage.imageUrl,
       imageHint: "luxury office"
@@ -60,7 +56,6 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.digitalCertificate.title,
       desc: t.about.values.digitalCertificate.desc,
-      icon: FileCheck,
       href: "/projects",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
       imageHint: "digital certificate"
@@ -68,7 +63,6 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.museumHeritage.title,
       desc: t.about.values.museumHeritage.desc,
-      icon: Library,
       href: "/pearl-details",
       imageUrl: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
       imageHint: "pearl history"
@@ -125,52 +119,32 @@ export function About({ isHomePage = false }: AboutProps) {
         {!isHomePage && (
           <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                  <Building2 className="text-primary w-6 h-6" />
-                </div>
-                <div>
-                  <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.profileTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed font-light italic">
-                    {t.about.profileText}
-                  </p>
-                </div>
+              <div>
+                <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.profileTitle}</h4>
+                <p className="text-muted-foreground leading-relaxed font-light italic">
+                  {t.about.profileText}
+                </p>
               </div>
 
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                  <History className="text-primary w-6 h-6" />
-                </div>
-                <div>
-                  <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.historyTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed font-light italic">
-                    {t.about.historyText}
-                  </p>
-                </div>
+              <div>
+                <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.historyTitle}</h4>
+                <p className="text-muted-foreground leading-relaxed font-light italic">
+                  {t.about.historyText}
+                </p>
               </div>
 
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                  <Users className="text-primary w-6 h-6" />
-                </div>
-                <div>
-                  <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.teamTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed font-light italic">
-                    {t.about.teamText}
-                  </p>
-                </div>
+              <div>
+                <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.teamTitle}</h4>
+                <p className="text-muted-foreground leading-relaxed font-light italic">
+                  {t.about.teamText}
+                </p>
               </div>
 
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                  <Target className="text-primary w-6 h-6" />
-                </div>
-                <div>
-                  <h4 className="text-xl font-light text-secondary mb-2 tracking-widest uppercase">{t.about.visionTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed whitespace-pre-line font-light italic">
-                    {t.about.visionText}
-                  </p>
-                </div>
+              <div>
+                <h4 className="text-xl font-light text-secondary mb-2 tracking-widest uppercase">{t.about.visionTitle}</h4>
+                <p className="text-muted-foreground leading-relaxed whitespace-pre-line font-light italic">
+                  {t.about.visionText}
+                </p>
               </div>
             </div>
 
@@ -206,9 +180,6 @@ export function About({ isHomePage = false }: AboutProps) {
               )}
               <CardContent className="p-8 flex flex-col h-full">
                 <div className="space-y-4 flex-1">
-                  {!isHomePage && (
-                    <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
-                  )}
                   <Link href={value.href} className="block">
                     <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest uppercase">
                       {value.title}

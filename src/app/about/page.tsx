@@ -1,10 +1,10 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { About } from "@/components/about";
 import { useLanguage } from "@/context/language-context";
-import { Shield, Target, History, Users, Star } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { useState, useEffect } from "react";
 import Image from "next/image";
@@ -74,14 +74,11 @@ export default function AboutPage() {
             
             <div className="grid gap-6">
               {[
-                { icon: Shield, title: t.about.features.security.title, desc: t.about.features.security.desc },
-                { icon: Target, title: t.about.features.precision.title, desc: t.about.features.precision.desc }
+                { title: t.about.features.security.title, desc: t.about.features.security.desc },
+                { title: t.about.features.precision.title, desc: t.about.features.precision.desc }
               ].map((item, i) => (
                 <Card key={i} className="bg-white/5 border-white/10 text-white hover:bg-white/10 transition-colors animate-fade-in" style={{ animationDelay: `${(i + 1) * 200}ms` }}>
-                  <CardContent className="p-8 flex items-start space-x-6">
-                    <div className="w-12 h-12 bg-secondary/20 rounded-xl flex items-center justify-center shrink-0">
-                      <item.icon className="w-6 h-6 text-secondary" />
-                    </div>
+                  <CardContent className="p-8">
                     <div>
                       <h3 className="text-xl font-light mb-2 text-secondary tracking-wider uppercase">{item.title}</h3>
                       <p className="text-primary-foreground/60 leading-relaxed font-light italic">{item.desc}</p>
