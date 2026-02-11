@@ -59,7 +59,7 @@ export const translations = {
     },
     about: {
       legacy: "Company overview",
-      systemBadge: "GDP SYSTEM",
+      systemBadge: "BENEFIT",
       readMore: "Read More",
       title: "Rooted in Luxury, Built for the Future",
       description: "Our company operates in the development, processing, and trade of premium quality pearls that combine Indonesia's natural marine wealth with digital technology innovation. With extensive experience in the marine and jewelry industry, our company is committed to delivering original pearls with strict selection standards, verified authenticity, and high aesthetic value for both national and international markets. Supported by an integrated digital system, supply chain transparency, and a vision of sustainability, PT. Genesis Digital Pearl stands as a trusted partner for investors, distributors, and jewelry enthusiasts who prioritize luxury, authenticity, and the future of the Indonesian pearl industry.",
@@ -371,7 +371,7 @@ export const translations = {
     },
     about: {
       legacy: "Ikhtisar Perusahaan",
-      systemBadge: "SISTEM GDP",
+      systemBadge: "MANFAAT",
       readMore: "Baca Selanjutnya",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       description: "Perusahaan kami bergerak di bidang pengembangan, pengolahan, dan perdagangan mutiara berkualitas premium yang memadukan kekayaan alam perairan Indonesia dengan inovasi teknologi digital. Berbekal pengalaman panjang di industri kelautan dan perhiasan, perusahaan kami berkomitmen menghadirkan mutiara original dengan standar seleksi ketat, keaslian terverifikasi, serta nilai estetika tinggi untuk pasar nasional maupun internasional. Didukung sistem digital terintegrasi, transparansi rantai pasok, dan visi keberlanjutan, PT. Genesis Digital Pearl hadir sebagai mitra terpercaya bagi investor, distributor, dan pecinta perhiasan yang mengutamakan kemewahan, autentisitas, dan masa depan industri mutiara Indonesia.",
@@ -610,7 +610,7 @@ export const translations = {
         successTitle: "Pesan Berhasil Terkirim!",
         successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
         another: "Pesan Lain",
-        terms: "Dengan mengirimkan formulir ini, Anda menyetujui kebijakan privasi and ketentuan data kami.",
+        terms: "By submitting this form, you agree to our privacy policy and data terms.",
       }
     },
     footer: {
