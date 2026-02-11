@@ -88,21 +88,6 @@ export function About({ isHomePage = false }: AboutProps) {
       <div className="container mx-auto px-6">
         {/* Main Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-6 flex flex-col items-center">
-          {/* Logo Perusahaan di paling atas - Hidden on Home Page */}
-          {!isHomePage && (
-            <div className="mb-4 animate-scale-in">
-              <div className="w-44 h-44 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-xl overflow-hidden transition-transform hover:scale-105 relative">
-                <Image 
-                  src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
-                  alt="Genesis Digital Pearl Logo" 
-                  fill
-                  className="object-cover"
-                  priority
-                />
-              </div>
-            </div>
-          )}
-
           {/* Lencana Company Overview */}
           <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm">
             <span>{t.about.legacy}</span>
