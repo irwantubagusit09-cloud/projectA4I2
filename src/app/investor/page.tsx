@@ -18,7 +18,6 @@ export default function InvestorPage() {
     setMounted(true);
   }, []);
 
-  // Prevent hydration mismatch by only rendering content that depends on translations after mount
   if (!mounted) {
     return (
       <main className="min-h-screen bg-background">
@@ -46,7 +45,7 @@ export default function InvestorPage() {
           <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
             {/* Corporate Logo Header */}
             <div className="flex justify-center mb-4 animate-scale-in">
-              <div className="w-44 h-44 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-xl overflow-hidden transition-transform hover:scale-105 relative">
+              <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
                 <Image 
                   src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                   alt="Genesis Digital Pearl Logo" 

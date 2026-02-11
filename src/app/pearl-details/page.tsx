@@ -42,12 +42,11 @@ export default function PearlDetailsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-20 h-20 bg-white rounded-2xl flex items-center justify-center mx-auto animate-fade-in border border-secondary/20 shadow-sm overflow-hidden">
+                  <div className="w-28 h-28 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border border-secondary/20 shadow-xl overflow-hidden relative">
                     <Image 
                       src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                       alt="GDP Logo" 
-                      width={64} 
-                      height={64} 
+                      fill
                       className="object-cover"
                     />
                   </div>
