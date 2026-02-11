@@ -196,9 +196,29 @@ export function About({ isHomePage = false }: AboutProps) {
                 <div className="inline-flex items-center px-8 py-3 rounded-full bg-secondary text-primary text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105">
                   {t.about.visionTitle}
                 </div>
-                <p className="text-muted-foreground leading-relaxed whitespace-pre-line font-light italic">
-                  {t.about.visionText}
-                </p>
+                <div className="text-muted-foreground leading-relaxed font-light italic space-y-4">
+                  {t.about.visionText.split('\n\n').map((paragraph, pIdx) => (
+                    <p key={pIdx} className="whitespace-pre-line">
+                      {paragraph.split('\n').map((line, lIdx) => {
+                        // Memeriksa apakah baris dimulai dengan Vision:, Mission:, Visi:, atau Misi:
+                        const isHeader = /^(Vision|Mission|Visi|Misi):/.test(line);
+                        if (isHeader) {
+                          return (
+                            <span key={lIdx} className="font-bold text-primary not-italic block mb-1 mt-2">
+                              {line}
+                            </span>
+                          );
+                        }
+                        return (
+                          <span key={lIdx}>
+                            {line}
+                            {lIdx < paragraph.split('\n').length - 1 && '\n'}
+                          </span>
+                        );
+                      })}
+                    </p>
+                  ))}
+                </div>
               </div>
             </div>
 
