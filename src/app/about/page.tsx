@@ -19,15 +19,15 @@ export default function AboutPage() {
   if (!mounted) return null;
 
   const renderRfidText = (text: string) => {
-    const parts = text.split('. ');
-    if (parts.length === 0) return text;
-    
-    return (
-      <>
-        <strong className="font-bold not-italic">{parts[0]}. </strong>
-        {parts.slice(1).join('. ')}
-      </>
-    );
+    return text.split('\n\n').map((para, idx) => {
+      const parts = para.split('. ');
+      return (
+        <span key={idx} className={idx > 0 ? "block mt-6 indent-12" : "block"}>
+          <strong className="font-bold not-italic">{parts[0]}. </strong>
+          {parts.slice(1).join('. ')}
+        </span>
+      );
+    });
   };
 
   return (
@@ -75,9 +75,9 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="space-y-8 animate-fade-in">
               <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
-              <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line font-light italic">
+              <div className="text-primary-foreground/80 text-lg leading-relaxed font-light italic">
                 {renderRfidText(t.about.rfidText)}
-              </p>
+              </div>
               <div className="grid grid-cols-2 gap-8 pt-8">
                 <div className="space-y-2">
                   <p className="text-3xl font-light text-secondary">2018</p>
