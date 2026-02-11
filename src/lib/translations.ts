@@ -10,6 +10,7 @@ export const translations = {
       governance: "Governance",
       getStarted: "Get Started",
       shop: "Shop",
+      services: "Services",
     },
     common: {
       backToTop: "TOP",
@@ -336,6 +337,7 @@ export const translations = {
       governance: "Tata Kelola",
       getStarted: "Mulai Sekarang",
       shop: "Toko",
+      services: "Layanan Kami",
     },
     common: {
       backToTop: "KE ATAS",
