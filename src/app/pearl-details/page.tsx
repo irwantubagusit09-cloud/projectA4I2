@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -60,7 +59,7 @@ export default function PearlDetailsPage() {
                     className="w-full h-full object-cover"
                     controls
                     playsInline
-                    poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.17.03.jpeg"
+                    poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
                   >
                     <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
                     Your browser does not support the video tag.
