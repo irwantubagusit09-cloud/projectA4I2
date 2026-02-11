@@ -73,7 +73,7 @@ export const translations = {
           desc: "Natural pearls are extremely rare organic gems, formed entirely in the wild without human intervention when a mollusk (such as an oyster) coats an accidental irritant—like a parasite or shell fragment—with layers of nacre. Unlike cultured pearls, these have no nucleus, are 100% nacre, and are highly valuable." 
         },
         excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea pearls." },
-        stability: { title: "PRODUK KAMI", desc: "We provide solid foundations for digital growth that withstand the test of time." },
+        stability: { title: "OUR PRODUCTS", desc: "We provide solid foundations for digital growth that withstand the test of time." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
         ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." },
         digitalCertificate: { title: "Digital Certificate", desc: "Immutable blockchain-backed certification ensuring absolute provenance and authenticity for every natural pearl in our ecosystem." },
