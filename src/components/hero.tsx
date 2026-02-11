@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -40,7 +41,7 @@ export function Hero() {
         </div>
         
         {/* Floating Mission Badge - Repositioned for full width layout */}
-        <div className="absolute bottom-4 left-4 md:left-6 hidden md:block z-20 animate-fade-in [animation-delay:1000ms]">
+        <div className="absolute bottom-2 left-4 md:left-6 hidden md:block z-20 animate-fade-in [animation-delay:1000ms]">
           <div className="animate-float">
             <div className="bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-2xl border border-secondary/20 w-fit">
               <div className="flex flex-col space-y-1">
