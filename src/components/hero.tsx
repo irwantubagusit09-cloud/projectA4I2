@@ -23,7 +23,7 @@ export function Hero() {
         {/* Luxury Frame Decoration - subtle glow */}
         <div className="absolute -inset-2 bg-secondary/5 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
         
-        <div className="relative w-full aspect-[21/9] md:aspect-[24/9] overflow-hidden bg-muted shadow-2xl">
+        <div className="relative w-full aspect-[16/9] md:aspect-[21/10] overflow-hidden bg-muted shadow-2xl">
           <Image
             src={heroImageData.imageUrl}
             alt={heroImageData.description}
