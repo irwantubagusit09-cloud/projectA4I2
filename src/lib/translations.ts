@@ -278,7 +278,7 @@ export const translations = {
       title: "Ready to Grow Your Digital Legacy?",
       description: "Whether you have a specific project or just want to explore possibilities, our team of experts is ready to help.",
       labels: {
-        email: "Our Email",
+        email: "EMAIL",
         phone: "Our Phone",
         visit: "Address",
       },
@@ -588,7 +588,7 @@ export const translations = {
       title: "Siap Menumbuhkan Warisan Digital Anda?",
       description: "Apakah Anda memiliki proyek khusus atau hanya ingin menjelajahi berbagai kemungkinan, tim ahli kami siap membantu Anda.",
       labels: {
-        email: "Email Kami",
+        email: "EMAIL",
         phone: "Telepon Kami",
         visit: "Alamat",
       },
