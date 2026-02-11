@@ -18,6 +18,18 @@ export default function AboutPage() {
 
   if (!mounted) return null;
 
+  const renderRfidText = (text: string) => {
+    const parts = text.split('. ');
+    if (parts.length === 0) return text;
+    
+    return (
+      <>
+        <strong className="font-bold not-italic">{parts[0]}. </strong>
+        {parts.slice(1).join('. ')}
+      </>
+    );
+  };
+
   return (
     <main className="min-h-screen bg-background">
       <Navbar />
@@ -64,7 +76,7 @@ export default function AboutPage() {
             <div className="space-y-8 animate-fade-in">
               <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
               <p className="text-primary-foreground/80 text-lg leading-relaxed whitespace-pre-line font-light italic">
-                {t.about.rfidText}
+                {renderRfidText(t.about.rfidText)}
               </p>
               <div className="grid grid-cols-2 gap-8 pt-8">
                 <div className="space-y-2">
