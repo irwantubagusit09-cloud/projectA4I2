@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -86,6 +85,7 @@ export function About({ isHomePage = false }: AboutProps) {
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
+        {/* Main Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-6 flex flex-col items-center">
           {/* Logo Perusahaan di paling atas - Hidden on Home Page */}
           {!isHomePage && (
@@ -102,7 +102,7 @@ export function About({ isHomePage = false }: AboutProps) {
             </div>
           )}
 
-          {/* Lencana Company Overview dengan warna baru */}
+          {/* Lencana Company Overview */}
           <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm">
             <span>{t.about.legacy}</span>
           </div>
@@ -132,6 +132,63 @@ export function About({ isHomePage = false }: AboutProps) {
               Your browser does not support the video tag.
             </video>
           </div>
+        </div>
+
+        {/* NEW HEADER SECTION: SISTEM GDP */}
+        <div className="text-center max-w-3xl mx-auto mb-12 mt-16 space-y-6 flex flex-col items-center animate-fade-in">
+          <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-[0.3em] shadow-sm">
+            <span>{t.about.systemBadge}</span>
+          </div>
+          <h3 className="text-2xl md:text-3xl font-light text-primary tracking-widest uppercase">
+            {t.nav.projects}
+          </h3>
+        </div>
+
+        {/* Values Carousel Section - Now positioned under Video & System Header */}
+        <div className="relative px-4 md:px-12 mb-24">
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full relative group/carousel"
+          >
+            <CarouselContent className="-ml-4">
+              {values.map((value, i) => (
+                <CarouselItem key={i} className="pl-4 md:basis-1/2 lg:basis-1/3">
+                  <Card className="bg-background/50 border-none shadow-sm hover:shadow-xl transition-all group animate-fade-in overflow-hidden h-full flex flex-col">
+                    {value.imageUrl && (
+                      <Link href={value.href} className="block relative aspect-[4/3] overflow-hidden">
+                        <Image 
+                          src={value.imageUrl}
+                          alt={value.title}
+                          fill
+                          className="object-cover transition-transform duration-700 group-hover:scale-110"
+                          data-ai-hint={value.imageHint}
+                        />
+                        <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                      </Link>
+                    )}
+                    <CardContent className="p-8 flex flex-col flex-1">
+                      <div className="space-y-4 flex-1">
+                        <Link href={value.href} className="block">
+                          <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest uppercase">
+                            {value.title}
+                          </h4>
+                        </Link>
+                        {!isHomePage && (
+                          <p className="text-muted-foreground text-sm leading-relaxed font-light italic tracking-wide">{value.desc}</p>
+                        )}
+                      </div>
+                    </CardContent>
+                  </Card>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            
+            <CarouselPrevious className="hidden md:flex -left-4 md:-left-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30 top-[40%]" />
+            <CarouselNext className="hidden md:flex -right-4 md:-right-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30 top-[40%]" />
+          </Carousel>
         </div>
 
         {/* Video Section 2 (Bottom) - Hidden on Home Page */}
@@ -197,53 +254,6 @@ export function About({ isHomePage = false }: AboutProps) {
             </div>
           </div>
         )}
-
-        {/* Values Carousel Section */}
-        <div className="relative px-4 md:px-12">
-          <Carousel
-            opts={{
-              align: "start",
-              loop: true,
-            }}
-            className="w-full relative group/carousel"
-          >
-            <CarouselContent className="-ml-4">
-              {values.map((value, i) => (
-                <CarouselItem key={i} className="pl-4 md:basis-1/2 lg:basis-1/3">
-                  <Card className="bg-background/50 border-none shadow-sm hover:shadow-xl transition-all group animate-fade-in overflow-hidden h-full flex flex-col">
-                    {value.imageUrl && (
-                      <Link href={value.href} className="block relative aspect-[4/3] overflow-hidden">
-                        <Image 
-                          src={value.imageUrl}
-                          alt={value.title}
-                          fill
-                          className="object-cover transition-transform duration-700 group-hover:scale-110"
-                          data-ai-hint={value.imageHint}
-                        />
-                        <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                      </Link>
-                    )}
-                    <CardContent className="p-8 flex flex-col flex-1">
-                      <div className="space-y-4 flex-1">
-                        <Link href={value.href} className="block">
-                          <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest uppercase">
-                            {value.title}
-                          </h4>
-                        </Link>
-                        {!isHomePage && (
-                          <p className="text-muted-foreground text-sm leading-relaxed font-light italic tracking-wide">{value.desc}</p>
-                        )}
-                      </div>
-                    </CardContent>
-                  </Card>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-            
-            <CarouselPrevious className="hidden md:flex -left-4 md:-left-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30 top-[40%]" />
-            <CarouselNext className="hidden md:flex -right-4 md:-right-12 h-14 w-14 border-primary/10 bg-white/90 backdrop-blur-sm hover:bg-primary hover:text-white transition-all duration-300 shadow-xl rounded-full z-30 top-[40%]" />
-          </Carousel>
-        </div>
       </div>
     </section>
   );
