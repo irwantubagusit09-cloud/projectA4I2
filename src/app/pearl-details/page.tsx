@@ -4,7 +4,7 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Gem, Sparkles, ShieldCheck, Users } from "lucide-react";
+import { ArrowLeft, Sparkles, ShieldCheck, Users } from "lucide-react";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
@@ -42,8 +42,14 @@ export default function PearlDetailsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-20 h-20 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto animate-fade-in">
-                    <Gem className="w-10 h-10 text-secondary" />
+                  <div className="w-20 h-20 bg-white rounded-2xl flex items-center justify-center mx-auto animate-fade-in border border-secondary/20 shadow-sm overflow-hidden">
+                    <Image 
+                      src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                      alt="GDP Logo" 
+                      width={64} 
+                      height={64} 
+                      className="object-cover"
+                    />
                   </div>
                   <h1 className="text-3xl md:text-4xl font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
                     {t.pearlDetails.title}
