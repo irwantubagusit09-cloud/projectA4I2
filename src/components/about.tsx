@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -15,34 +14,34 @@ interface AboutProps {
 }
 
 export function About({ isHomePage = false }: AboutProps) {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const officeImage = PlaceHolderImages.find(img => img.id === "about-office")!;
   const teamImage = PlaceHolderImages.find(img => img.id === "team-meeting")!;
 
   const values = [
     {
-      title: t.about.values.integrity.title, // "What Is a Pearl"
+      title: !isHomePage ? (language === 'ID' ? 'Akta Perusahaan' : 'Company Deed') : t.about.values.integrity.title,
       desc: t.about.values.integrity.desc,
-      href: "/news",
+      href: !isHomePage ? "/legal" : "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
       imageHint: "natural pearl"
     },
     {
-      title: t.about.values.excellence.title, // "Farmer"
+      title: t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
       imageHint: "luxury jewelry"
     },
     {
-      title: t.about.values.stability.title, // "PRODUCTS"
+      title: t.about.values.stability.title,
       desc: t.about.values.stability.desc,
       href: "/shop",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
       imageHint: "luxury emerald"
     },
     {
-      title: t.about.values.businessPartner.title, // "BUSINESS PARTNERS"
+      title: t.about.values.businessPartner.title,
       desc: t.about.values.businessPartner.desc,
       href: "/investor",
       imageUrl: PlaceHolderImages.find(img => img.id === "team-meeting")?.imageUrl,
@@ -53,7 +52,6 @@ export function About({ isHomePage = false }: AboutProps) {
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
-        {/* Video Section 1 (Top) - Replaced with Image on About Page */}
         <div className="max-w-3xl mx-auto mb-12 animate-scale-in">
           <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
             {isHomePage ? (
@@ -82,7 +80,6 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         </div>
 
-        {/* HEADER SECTION: SISTEM GDP - Hanya ditampilkan di Halaman Utama */}
         {isHomePage && (
           <div id="services" className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
             <h3 className="text-2xl md:text-3xl font-light text-primary tracking-widest uppercase">
@@ -91,7 +88,6 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         )}
 
-        {/* SKEWED GRID LAYOUT - MATCHING REFERENCE IMAGE */}
         <div className={cn("max-w-6xl mx-auto space-y-24 md:space-y-32 mb-32 px-4", !isHomePage && "mt-16 md:mt-24")}>
           {values.map((value, i) => {
             const isEven = i % 2 === 0;
@@ -103,7 +99,6 @@ export function About({ isHomePage = false }: AboutProps) {
                   !isEven && "md:flex-row-reverse"
                 )}
               >
-                {/* Image Section with Parallelogram Frame */}
                 <div className="w-full md:w-1/2 group animate-fade-in">
                   <Link href={value.href} className="block relative">
                     <div className={cn(
@@ -128,7 +123,6 @@ export function About({ isHomePage = false }: AboutProps) {
                         <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                       </div>
                     </div>
-                    {/* Decorative Shadow for the frame */}
                     <div className={cn(
                       "absolute -z-10 inset-0 translate-y-4 blur-3xl opacity-20 bg-primary",
                       isEven ? "-skew-x-12" : "skew-x-12"
@@ -136,7 +130,6 @@ export function About({ isHomePage = false }: AboutProps) {
                   </Link>
                 </div>
 
-                {/* Text Section */}
                 <div className={cn(
                   "w-full md:w-1/2 space-y-6 animate-fade-in",
                   isEven ? "text-left" : "text-left md:text-right"
@@ -164,8 +157,6 @@ export function About({ isHomePage = false }: AboutProps) {
             );
           })}
         </div>
-
-        {/* Removed Video Section 2 (Bottom) as per user request */}
 
         {!isHomePage && (
           <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
