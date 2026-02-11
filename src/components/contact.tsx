@@ -5,12 +5,24 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { Send, CheckCircle2 } from "lucide-react";
+import { Send, CheckCircle2, X } from "lucide-react";
 import { useLanguage } from "@/context/language-context";
 
 export function Contact() {
   const { t } = useLanguage();
   const [submitted, setSubmitted] = useState(false);
+  const [photo, setPhoto] = useState<string | null>(null);
+
+  const handlePhotoChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        setPhoto(reader.result as string);
+      };
+      reader.readAsDataURL(file);
+    }
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -90,6 +102,32 @@ export function Contact() {
                     className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-5 font-light h-11"
                   />
                 </div>
+                
+                <div className="space-y-1">
+                  <Label htmlFor="photo" className="text-xs font-light">{t.contact.form.photoLabel}</Label>
+                  <div className="flex flex-col gap-3">
+                    <Input 
+                      id="photo" 
+                      type="file" 
+                      accept="image/*"
+                      onChange={handlePhotoChange}
+                      className="border-primary/20 bg-background/50 focus:border-secondary focus:ring-secondary rounded-xl py-2 font-light h-11 text-xs cursor-pointer file:mr-4 file:py-1 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-light file:bg-primary/10 file:text-primary hover:file:bg-primary/20"
+                    />
+                    {photo && (
+                      <div className="relative w-full aspect-video max-h-40 rounded-xl overflow-hidden border border-primary/10 shadow-sm group">
+                        <img src={photo} alt="Preview" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                        <button 
+                          type="button"
+                          onClick={() => setPhoto(null)}
+                          className="absolute top-2 right-2 bg-black/50 text-white p-1.5 rounded-full hover:bg-black/70 transition-colors shadow-lg"
+                        >
+                          <X size={14} />
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
                 <div className="space-y-1">
                   <Label htmlFor="message" className="text-xs font-light">{t.contact.form.projectLabel}</Label>
                   <Textarea 

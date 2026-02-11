@@ -290,6 +290,7 @@ export const translations = {
         namePlaceholder: "e.g. Alexander Sterling",
         emailLabel: "Work Email",
         emailPlaceholder: "alexander@company.com",
+        photoLabel: "Attach Photo",
         projectLabel: "Project Details",
         projectPlaceholder: "Tell us about your digital goals...",
         submit: "Send Inquiry",
@@ -563,7 +564,7 @@ export const translations = {
         {
           name: "Sertifikat NFT Provenans",
           price: "$2,800",
-          desc: "Otentikasi berbasis blockchain untuk hasil mutiara Laut Selatan yang langka."
+          desc: "Otentikasi berbasis blockchain for rare South Sea pearl yields."
         },
         {
           name: "Dompet Aman Obsidian Node",
@@ -600,6 +601,7 @@ export const translations = {
         namePlaceholder: "Contoh: Alexander Sterling",
         emailLabel: "Email Kerja",
         emailPlaceholder: "alexander@perusahaan.com",
+        photoLabel: "Lampirkan Foto",
         projectLabel: "Detail Proyek",
         projectPlaceholder: "Ceritakan tentang tujuan digital Anda...",
         submit: "Kirim Pertanyaan",
