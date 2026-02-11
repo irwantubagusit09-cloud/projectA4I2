@@ -21,7 +21,7 @@ export default function IRDeckPage() {
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
-            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300">
+            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 font-light">
               <Link href="/investor">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                 {t.irDeck.backToInvestor}
@@ -31,21 +31,21 @@ export default function IRDeckPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="flex flex-col md:flex-row items-start justify-between gap-8">
-                  <div className="space-y-6 max-w-2xl">
-                    <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-bold uppercase tracking-widest">
+                  <div className="space-y-6 max-w-2xl text-center md:text-left">
+                    <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-light uppercase tracking-widest mx-auto md:mx-0">
                       <FileText className="w-4 h-4" />
                       <span>{t.irDeck.documentHub}</span>
                     </div>
-                    <h1 className="text-4xl md:text-5xl font-bold text-primary leading-tight">
+                    <h1 className="text-3xl md:text-4xl font-light text-primary leading-tight tracking-wider">
                       {t.irDeck.title}
                     </h1>
-                    <p className="text-xl text-muted-foreground leading-relaxed">
+                    <p className="text-lg text-muted-foreground leading-relaxed font-light">
                       {t.irDeck.description}
                     </p>
                   </div>
                   
                   <div className="w-full md:w-auto">
-                    <Button size="lg" className="w-full md:w-auto bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-8 h-auto text-lg gap-3 shadow-lg shadow-primary/20 group">
+                    <Button size="lg" className="w-full md:w-auto bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-8 h-auto text-lg gap-3 shadow-lg shadow-primary/20 group font-light">
                       <Download className="w-6 h-6 group-hover:translate-y-1 transition-transform" />
                       {t.investor.transparency.downloadCta}
                     </Button>
@@ -64,12 +64,12 @@ export default function IRDeckPage() {
                           <CheckCircle2 className="w-6 h-6 text-secondary" />
                         </div>
                         <h3 className={cn(
-                          "text-xl font-bold text-primary transition-colors",
+                          "text-xl font-light text-primary transition-colors tracking-wide",
                           item.href && "group-hover:text-secondary underline-offset-4 group-hover:underline"
                         )}>
                           {item.title}
                         </h3>
-                        <p className="text-muted-foreground leading-relaxed">
+                        <p className="text-muted-foreground leading-relaxed font-light">
                           {item.desc}
                         </p>
                       </div>
@@ -86,7 +86,7 @@ export default function IRDeckPage() {
                 </div>
 
                 <div className="bg-primary/5 rounded-2xl p-8 text-center border border-primary/10">
-                  <p className="text-primary font-medium italic">
+                  <p className="text-primary font-light italic">
                     {t.irDeck.downloadNotice}
                   </p>
                 </div>

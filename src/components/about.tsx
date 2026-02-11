@@ -80,7 +80,7 @@ export function About({ isHomePage = false }: AboutProps) {
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <h2 className="text-secondary font-light uppercase tracking-widest text-sm animate-fade-in">{t.about.legacy}</h2>
-          <h3 className="text-2xl md:text-4xl font-headline font-light text-primary animate-fade-in [animation-delay:200ms] tracking-wider uppercase">{t.about.title}</h3>
+          <h3 className="text-2xl md:text-3xl font-light text-primary animate-fade-in [animation-delay:200ms] tracking-widest uppercase">{t.about.title}</h3>
           <p className="text-muted-foreground text-lg animate-fade-in [animation-delay:400ms] font-light italic">
             {t.about.description}
           </p>
@@ -131,7 +131,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 </div>
                 <div>
                   <h4 className="text-xl font-light text-primary mb-2 tracking-wide">{t.about.profileTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed font-light">
+                  <p className="text-muted-foreground leading-relaxed font-light italic">
                     {t.about.profileText}
                   </p>
                 </div>
@@ -143,7 +143,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 </div>
                 <div>
                   <h4 className="text-xl font-light text-primary mb-2 tracking-wide">{t.about.historyTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed font-light">
+                  <p className="text-muted-foreground leading-relaxed font-light italic">
                     {t.about.historyText}
                   </p>
                 </div>
@@ -155,7 +155,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 </div>
                 <div>
                   <h4 className="text-xl font-light text-primary mb-2 tracking-wide">{t.about.teamTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed font-light">
+                  <p className="text-muted-foreground leading-relaxed font-light italic">
                     {t.about.teamText}
                   </p>
                 </div>
@@ -167,7 +167,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 </div>
                 <div>
                   <h4 className="text-xl font-light text-secondary mb-2 tracking-wide">{t.about.visionTitle}</h4>
-                  <p className="text-muted-foreground leading-relaxed whitespace-pre-line font-light">
+                  <p className="text-muted-foreground leading-relaxed whitespace-pre-line font-light italic">
                     {t.about.visionText}
                   </p>
                 </div>
@@ -210,7 +210,7 @@ export function About({ isHomePage = false }: AboutProps) {
                     <value.icon className="w-10 h-10 text-secondary transition-transform group-hover:scale-110" />
                   )}
                   <Link href={value.href} className="block">
-                    <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-wide">
+                    <h4 className="text-xl font-light text-primary hover:text-secondary transition-colors cursor-pointer tracking-widest">
                       {value.title}
                     </h4>
                   </Link>
