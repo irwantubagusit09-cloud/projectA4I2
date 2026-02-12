@@ -9,7 +9,6 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { cn } from "@/lib/utils";
 
 export default function NewsPage() {
@@ -22,7 +21,8 @@ export default function NewsPage() {
 
   if (!mounted) return null;
 
-  const luxuryShowcaseImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
+  // Specific logo image requested for this page
+  const newsLogoImage = "/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.18.41.jpeg";
 
   return (
     <main className="min-h-screen bg-background">
@@ -37,12 +37,14 @@ export default function NewsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
+                  {/* Adjusted size to w-64 h-64 for better prominence */}
+                  <div className="w-64 h-64 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
                     <Image 
-                      src="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.18.41.jpeg" 
+                      src={newsLogoImage} 
                       alt="GDP Logo" 
                       fill
                       className="object-cover"
+                      priority
                     />
                   </div>
                   <h1 className="text-3xl md:text-4xl font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
@@ -79,7 +81,7 @@ export default function NewsPage() {
                             "w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative border border-primary/10 rounded-full"
                           )}>
                             <Image 
-                              src="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.18.41.jpeg" 
+                              src={newsLogoImage} 
                               alt="GDP Logo" 
                               fill
                               className="object-cover"
@@ -130,17 +132,17 @@ export default function NewsPage() {
                   </video>
                 </div>
 
+                {/* Bottom Showcase - Now using the requested GDP Logo image */}
                 <div className="grid md:grid-cols-2 gap-8 mt-8">
                   <div className="hidden md:block" />
-                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in [animation-delay:1200ms]">
+                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in [animation-delay:1200ms] bg-white p-8">
                     <Image 
-                      src={luxuryShowcaseImage.imageUrl} 
-                      alt={luxuryShowcaseImage.description} 
+                      src={newsLogoImage} 
+                      alt="GDP Logo Showcase" 
                       fill 
-                      className="object-cover transition-transform duration-700 group-hover:scale-110"
-                      data-ai-hint={luxuryShowcaseImage.imageHint}
+                      className="object-contain transition-transform duration-700 group-hover:scale-110"
                     />
-                    <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                    <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                   </div>
                 </div>
               </div>
