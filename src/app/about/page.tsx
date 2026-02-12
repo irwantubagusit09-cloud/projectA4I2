@@ -37,7 +37,7 @@ export default function AboutPage() {
     <main className="min-h-screen bg-background relative">
       <Navbar />
       
-      {/* Background Image Layer for the entire page - Opacity set to 100% for maximum visibility as requested */}
+      {/* Background Image Layer for the entire page - Opacity set to 100% for maximum visibility */}
       <div className="fixed inset-0 z-0 pointer-events-none">
         <Image 
           src={backgroundImage}
@@ -46,13 +46,13 @@ export default function AboutPage() {
           className="object-cover opacity-100"
           priority
         />
-        {/* Lightened gradient overlay for better image visibility while maintaining minimum text contrast */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/20 via-transparent to-white/20" />
+        {/* Very lightened gradient overlay to ensure text visibility while keeping image details */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-white/10" />
       </div>
 
       <div className="relative z-10">
-        {/* Page Hero with Semi-transparent background for readability against full opacity background */}
-        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white/40 backdrop-blur-[4px]">
+        {/* Page Hero with transparent background to let the image through */}
+        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-transparent">
           <div className="container mx-auto px-6 relative z-10">
             <div className="max-w-4xl mx-auto text-center space-y-8">
               <div className="flex justify-center animate-scale-in">
@@ -67,15 +67,15 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              {/* Lencana Company Profile */}
-              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/90 backdrop-blur-sm border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
+              {/* Lencana Company Profile - Kept with slight background for badge definition */}
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/80 border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
                 <span>{t.about.legacy}</span>
               </div>
 
-              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase bg-white/20 backdrop-blur-[2px] rounded-lg py-2 inline-block px-6">
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase py-2 inline-block px-6">
                 {t.about.title}
               </h1>
-              <div className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6 bg-white/30 backdrop-blur-[4px] p-8 rounded-[2rem] shadow-sm">
+              <div className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6 p-8 rounded-[2rem]">
                 <p>{t.about.description}</p>
                 <p className="indent-12">{t.about.description2}</p>
               </div>
@@ -89,7 +89,7 @@ export default function AboutPage() {
         </div>
 
         {/* Additional Values/Vision Section */}
-        <section className="py-24 bg-primary/90 text-white backdrop-blur-md">
+        <section className="py-24 bg-primary/80 text-white backdrop-blur-md">
           <div className="container mx-auto px-6">
             <div className="grid md:grid-cols-2 gap-16 items-center">
               <div className="space-y-8 animate-fade-in">
