@@ -42,6 +42,14 @@ export function About({ isHomePage = false }: AboutProps) {
       imageHint: "digital innovation"
     },
     {
+      title: !isHomePage ? (language === 'ID' ? 'Tata Kelola' : 'Governance') : "",
+      desc: t.governance.description,
+      href: "/governance",
+      imageUrl: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
+      imageHint: "pearl history",
+      isAboutOnly: true
+    },
+    {
       title: t.about.values.stability.title,
       desc: t.about.values.stability.desc,
       href: "/shop",
@@ -59,9 +67,9 @@ export function About({ isHomePage = false }: AboutProps) {
     }
   ];
 
-  // Filter out PRODUCTS and FUTURE only on the About page (!isHomePage)
+  // Filter values based on context
   const values = isHomePage 
-    ? allValues 
+    ? allValues.filter(v => !v.hasOwnProperty('isProduct') && !v.hasOwnProperty('isFuture') && !v.hasOwnProperty('isAboutOnly'))
     : allValues.filter(v => !v.hasOwnProperty('isProduct') && !v.hasOwnProperty('isFuture'));
 
   return (
