@@ -157,19 +157,25 @@ export function About({ isHomePage = false }: AboutProps) {
                 )}>
                   <div className={cn("space-y-2", !isHomePage && "flex flex-col items-center")}>
                     <Link href={value.href}>
-                      <h4 className="text-2xl md:text-3xl font-light italic text-primary hover:text-secondary transition-colors tracking-tight leading-tight">
+                      <h4 className={cn(
+                        "text-2xl md:text-3xl font-light italic transition-colors tracking-tight leading-tight",
+                        isHomePage ? "text-primary hover:text-secondary" : "text-white hover:text-secondary"
+                      )}>
                         {value.title}
                       </h4>
                     </Link>
                     <Link href={value.href} className="inline-flex items-center group/link">
                       <span className="text-secondary/40 mr-2 text-xl font-light">|</span>
-                      <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground group-hover/link:text-secondary transition-colors">
+                      <span className={cn(
+                        "text-[10px] font-bold uppercase tracking-[0.2em] transition-colors",
+                        isHomePage ? "text-muted-foreground group-hover/link:text-secondary" : "text-white group-hover/link:text-secondary"
+                      )}>
                         {t.about.readMore}
                       </span>
                     </Link>
                   </div>
                   {!isHomePage && (
-                    <p className="text-muted-foreground leading-relaxed font-light italic max-w-none text-justify">
+                    <p className="text-white/90 hover:text-secondary transition-colors leading-relaxed font-light italic max-w-none text-justify">
                       {value.desc}
                     </p>
                   )}
@@ -186,14 +192,14 @@ export function About({ isHomePage = false }: AboutProps) {
                 <div className="inline-flex items-center px-6 md:px-8 py-3 rounded-full bg-secondary text-primary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105 mx-auto">
                   {t.about.visionTitle}
                 </div>
-                <div className="text-muted-foreground leading-relaxed font-light italic space-y-4">
+                <div className="text-white/80 leading-relaxed font-light italic space-y-4">
                   {t.about.visionText.split('\n\n').map((paragraph, pIdx) => (
-                    <p key={pIdx} className="whitespace-pre-line text-justify">
+                    <p key={pIdx} className="whitespace-pre-line text-justify hover:text-secondary transition-colors">
                       {paragraph.split('\n').map((line, lIdx) => {
                         const isHeader = /^(Vision|Mission|Visi|Misi):/.test(line);
                         if (isHeader) {
                           return (
-                            <span key={lIdx} className="font-bold text-primary not-italic block mb-1 mt-2 text-center">
+                            <span key={lIdx} className="font-bold text-white not-italic block mb-1 mt-2 text-center">
                               {line}
                             </span>
                           );
