@@ -104,7 +104,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 key={i} 
                 className={cn(
                   "flex flex-col items-center gap-12 md:gap-20",
-                  isHomePage ? (isEven ? "md:flex-row" : "md:flex-row-reverse") : "md:flex-row"
+                  isHomePage ? (isEven ? "md:flex-row" : "md:flex-row-reverse") : "flex flex-col"
                 )}
               >
                 {/* Image Column - Only shown on Home Page */}
@@ -144,7 +144,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 <div className={cn(
                   "w-full space-y-6 animate-fade-in",
                   isHomePage ? "md:w-1/2" : "max-w-3xl mx-auto",
-                  isHomePage && !isEven ? "text-left md:text-right" : "text-left"
+                  isHomePage ? (isEven ? "text-left" : "text-left md:text-right") : "text-center"
                 )}>
                   <div className="space-y-2">
                     <Link href={value.href}>
@@ -160,7 +160,7 @@ export function About({ isHomePage = false }: AboutProps) {
                     </Link>
                   </div>
                   {!isHomePage && (
-                    <p className="text-muted-foreground leading-relaxed font-light italic max-w-none">
+                    <p className="text-muted-foreground leading-relaxed font-light italic max-w-none text-justify">
                       {value.desc}
                     </p>
                   )}
@@ -173,22 +173,22 @@ export function About({ isHomePage = false }: AboutProps) {
         {!isHomePage && (
           <div className="max-w-4xl mx-auto mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
-              <div>
+              <div className="text-center">
                 <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.historyTitle}</h4>
                 <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
                   {t.about.historyText}
                 </p>
               </div>
 
-              <div>
+              <div className="text-center">
                 <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.teamTitle}</h4>
                 <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
                   {t.about.teamText}
                 </p>
               </div>
 
-              <div className="pt-4">
-                <div className="inline-flex items-center px-6 md:px-8 py-3 rounded-full bg-secondary text-primary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105 text-center">
+              <div className="pt-4 text-center">
+                <div className="inline-flex items-center px-6 md:px-8 py-3 rounded-full bg-secondary text-primary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105 mx-auto">
                   {t.about.visionTitle}
                 </div>
                 <div className="text-muted-foreground leading-relaxed font-light italic space-y-4">
@@ -198,7 +198,7 @@ export function About({ isHomePage = false }: AboutProps) {
                         const isHeader = /^(Vision|Mission|Visi|Misi):/.test(line);
                         if (isHeader) {
                           return (
-                            <span key={lIdx} className="font-bold text-primary not-italic block mb-1 mt-2">
+                            <span key={lIdx} className="font-bold text-primary not-italic block mb-1 mt-2 text-center">
                               {line}
                             </span>
                           );
