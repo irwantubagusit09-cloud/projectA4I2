@@ -19,7 +19,7 @@ export function About({ isHomePage = false }: AboutProps) {
   const officeImage = PlaceHolderImages.find(img => img.id === "about-office")!;
   const teamImage = PlaceHolderImages.find(img => img.id === "team-meeting")!;
 
-  const values = [
+  const allValues = [
     {
       title: !isHomePage ? (language === 'ID' ? 'Akta Perusahaan' : 'Company Deed') : t.about.values.integrity.title,
       desc: t.about.values.integrity.desc,
@@ -46,7 +46,8 @@ export function About({ isHomePage = false }: AboutProps) {
       desc: t.about.values.stability.desc,
       href: "/shop",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
-      imageHint: "luxury emerald"
+      imageHint: "luxury emerald",
+      isProduct: true
     },
     {
       title: t.about.values.businessPartner.title,
@@ -56,6 +57,11 @@ export function About({ isHomePage = false }: AboutProps) {
       imageHint: "future innovation"
     }
   ];
+
+  // Filter out PRODUCTS (stability) only on the About page (!isHomePage)
+  const values = isHomePage 
+    ? allValues 
+    : allValues.filter(v => !v.isProduct);
 
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
