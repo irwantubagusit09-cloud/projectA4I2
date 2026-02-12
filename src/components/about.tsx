@@ -103,44 +103,48 @@ export function About({ isHomePage = false }: AboutProps) {
               <div 
                 key={i} 
                 className={cn(
-                  "flex flex-col md:flex-row items-center gap-12 md:gap-20",
-                  !isEven && "md:flex-row-reverse"
+                  "flex flex-col items-center gap-12 md:gap-20",
+                  isHomePage ? (isEven ? "md:flex-row" : "md:flex-row-reverse") : "md:flex-row"
                 )}
               >
-                <div className="w-full md:w-1/2 group animate-fade-in">
-                  <Link href={value.href} className="block relative">
-                    <div className={cn(
-                      "relative aspect-[4/3] overflow-hidden transition-all duration-700",
-                      isEven ? "-skew-x-12 rounded-[2rem]" : "skew-x-12 rounded-[2rem]",
-                      "border-4 border-white shadow-2xl group-hover:skew-x-0"
-                    )}>
+                {/* Image Column - Only shown on Home Page */}
+                {isHomePage && (
+                  <div className="w-full md:w-1/2 group animate-fade-in">
+                    <Link href={value.href} className="block relative">
                       <div className={cn(
-                        "absolute inset-0 scale-125 transition-transform duration-700 group-hover:scale-110",
-                        isEven ? "skew-x-12" : "-skew-x-12",
-                        "group-hover:skew-x-0"
+                        "relative aspect-[4/3] overflow-hidden transition-all duration-700",
+                        isEven ? "-skew-x-12 rounded-[2rem]" : "skew-x-12 rounded-[2rem]",
+                        "border-4 border-white shadow-2xl group-hover:skew-x-0"
                       )}>
-                        {value.imageUrl && (
-                          <Image 
-                            src={value.imageUrl}
-                            alt={value.title}
-                            fill
-                            className="object-cover"
-                            data-ai-hint={value.imageHint}
-                          />
-                        )}
-                        <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                        <div className={cn(
+                          "absolute inset-0 scale-125 transition-transform duration-700 group-hover:scale-110",
+                          isEven ? "skew-x-12" : "-skew-x-12",
+                          "group-hover:skew-x-0"
+                        )}>
+                          {value.imageUrl && (
+                            <Image 
+                              src={value.imageUrl}
+                              alt={value.title}
+                              fill
+                              className="object-cover"
+                              data-ai-hint={value.imageHint}
+                            />
+                          )}
+                          <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                        </div>
                       </div>
-                    </div>
-                    <div className={cn(
-                      "absolute -z-10 inset-0 translate-y-4 blur-3xl opacity-20 bg-primary",
-                      isEven ? "-skew-x-12" : "skew-x-12"
-                    )} />
-                  </Link>
-                </div>
+                      <div className={cn(
+                        "absolute -z-10 inset-0 translate-y-4 blur-3xl opacity-20 bg-primary",
+                        isEven ? "-skew-x-12" : "skew-x-12"
+                      )} />
+                    </Link>
+                  </div>
+                )}
 
                 <div className={cn(
-                  "w-full md:w-1/2 space-y-6 animate-fade-in",
-                  isEven ? "text-left" : "text-left md:text-right"
+                  "w-full space-y-6 animate-fade-in",
+                  isHomePage ? "md:w-1/2" : "max-w-3xl mx-auto",
+                  isHomePage && !isEven ? "text-left md:text-right" : "text-left"
                 )}>
                   <div className="space-y-2">
                     <Link href={value.href}>
@@ -156,7 +160,7 @@ export function About({ isHomePage = false }: AboutProps) {
                     </Link>
                   </div>
                   {!isHomePage && (
-                    <p className="text-muted-foreground leading-relaxed font-light italic max-w-md">
+                    <p className="text-muted-foreground leading-relaxed font-light italic max-w-none">
                       {value.desc}
                     </p>
                   )}
@@ -167,7 +171,7 @@ export function About({ isHomePage = false }: AboutProps) {
         </div>
 
         {!isHomePage && (
-          <div className="grid lg:grid-cols-2 gap-16 items-center mb-24">
+          <div className="max-w-4xl mx-auto mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
               <div>
                 <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.historyTitle}</h4>
@@ -209,19 +213,6 @@ export function About({ isHomePage = false }: AboutProps) {
                     </p>
                   ))}
                 </div>
-              </div>
-            </div>
-
-            <div className="relative animate-scale-in">
-              <div className="absolute -top-6 -right-6 w-3/4 h-3/4 border-2 border-secondary/30 rounded-2xl z-0" />
-              <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl z-10 border-4 border-white group">
-                <Image
-                  src={officeImage.imageUrl}
-                  alt={officeImage.description}
-                  fill
-                  className="object-cover transition-transform duration-1000 group-hover:scale-110"
-                  data-ai-hint={officeImage.imageHint}
-                />
               </div>
             </div>
           </div>
