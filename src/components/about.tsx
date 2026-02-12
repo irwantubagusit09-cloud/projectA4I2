@@ -146,7 +146,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   isHomePage ? "md:w-1/2" : "max-w-3xl mx-auto",
                   isHomePage ? (isEven ? "text-left" : "text-left md:text-right") : "text-center"
                 )}>
-                  <div className="space-y-2">
+                  <div className={cn("space-y-2", !isHomePage && "flex flex-col items-center")}>
                     <Link href={value.href}>
                       <h4 className="text-2xl md:text-3xl font-light italic text-primary hover:text-secondary transition-colors tracking-tight">
                         {value.title}
@@ -173,13 +173,6 @@ export function About({ isHomePage = false }: AboutProps) {
         {!isHomePage && (
           <div className="max-w-4xl mx-auto mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
-              <div className="text-center">
-                <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.historyTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
-                  {t.about.historyText}
-                </p>
-              </div>
-
               <div className="text-center">
                 <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.teamTitle}</h4>
                 <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
