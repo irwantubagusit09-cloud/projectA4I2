@@ -82,6 +82,7 @@ export default function NewsPage() {
                   
                   <div className="flex flex-col gap-12 mt-16">
                     {t.pearlDetails.sections.map((section: any, i: number) => {
+                      const isIntegration = section.title.includes("RFID") || section.title.includes("Integrasi");
                       return (
                         <div key={i} className="space-y-4 p-8 md:p-12 bg-primary/5 rounded-[2.5rem] border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
                           <div className={cn(
@@ -94,9 +95,14 @@ export default function NewsPage() {
                               className="object-cover"
                             />
                           </div>
-                          <h3 className="text-2xl font-bold text-primary tracking-wide">{section.title}</h3>
+                          <h3 className={cn(
+                            "text-2xl text-primary tracking-wide",
+                            isIntegration ? "font-light" : "font-bold"
+                          )}>
+                            {section.title}
+                          </h3>
                           <div className="space-y-4">
-                            <p className="leading-relaxed font-light text-justify">
+                            <p className="leading-relaxed font-light text-justify whitespace-pre-line">
                               {section.content}
                             </p>
                             {i === 1 && (
