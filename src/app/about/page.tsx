@@ -23,7 +23,7 @@ export default function AboutPage() {
     return text.split('\n\n').map((para, idx) => {
       const parts = para.split('. ');
       return (
-        <span key={idx} className={idx > 0 ? "block mt-6 indent-12 text-justify" : "block text-justify"}>
+        <span key={idx} className={idx > 0 ? "block mt-6 text-justify" : "block text-justify"}>
           <strong className="font-bold not-italic">{parts[0]}. </strong>
           {parts.slice(1).join('. ')}
         </span>
