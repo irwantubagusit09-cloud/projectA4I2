@@ -82,6 +82,7 @@ export const translations = {
           desc: "Natural pearls are extremely rare organic gems, formed entirely in the wild without human intervention when a mollusk (such as an oyster) coats an accidental irritant—like a parasite or shell fragment—with layers of nacre. Unlike cultured pearls, these have no nucleus, are 100% nacre, and are highly valuable." 
         },
         excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea pearls." },
+        digitalTransformation: { title: "Digital Transformation", desc: "Pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain." },
         stability: { title: "PRODUCTS", desc: "We provide solid foundations for digital growth that withstand the test of time." },
         businessPartner: { title: "BUSINESS PARTNERS", desc: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
@@ -409,6 +410,7 @@ export const translations = {
           desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, and sangat berharga." 
         },
         excellence: { title: "Farmer", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
+        digitalTransformation: { title: "Transformasi Digital", desc: "Merintis pergeseran dari perdagangan tradisional ke ekosistem digital yang transparan berbasis blockchain." },
         stability: { title: "PRODUCTS", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
         businessPartner: { title: "BUSINESS PARTNERS", desc: "Aliansi strategis dengan penyelam tradisional and rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah and teknologi digital yang murni." },

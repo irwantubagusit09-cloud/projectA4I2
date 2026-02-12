@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -33,6 +32,13 @@ export function About({ isHomePage = false }: AboutProps) {
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
       imageHint: "luxury jewelry"
+    },
+    {
+      title: t.about.values.digitalTransformation.title,
+      desc: t.about.values.digitalTransformation.desc,
+      href: "/news",
+      imageUrl: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
+      imageHint: "digital innovation"
     },
     {
       title: t.about.values.stability.title,
