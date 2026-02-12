@@ -51,7 +51,7 @@ export function Hero() {
         </div>
         
         {/* Floating Mission Badge - Desktop/Tablet Only */}
-        <div className="absolute -bottom-6 left-12 z-20 animate-fade-in [animation-delay:1000ms] hidden md:block">
+        <div className="absolute md:-bottom-10 lg:-bottom-6 left-12 z-20 animate-fade-in [animation-delay:1000ms] hidden md:block">
           <div className="animate-float">
             <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-2xl border border-secondary/20 w-fit">
               <div className="flex flex-col space-y-1">
