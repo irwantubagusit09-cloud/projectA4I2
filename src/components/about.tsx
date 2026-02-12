@@ -35,7 +35,7 @@ export function About({ isHomePage = false }: AboutProps) {
       imageHint: isHomePage ? "pearl farmer" : "luxury jewelry"
     },
     {
-      title: t.about.values.digitalTransformation.title,
+      title: !isHomePage ? (language === 'ID' ? 'Direksi' : 'Board of Directors') : t.about.values.digitalTransformation.title,
       desc: t.about.values.digitalTransformation.desc,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
