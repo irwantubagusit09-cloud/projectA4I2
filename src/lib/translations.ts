@@ -19,7 +19,7 @@ export const translations = {
       badge: "Redefining Digital Elegance",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From simple voyages on small boats to interactions with traditional divers and local communities, we discovered natural pearls, ancient pearls, and rare artifacts that became the foundation of our grand vision.",
+      description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From simple voyages on small boats to interactions with traditional divers and local communities, we discovered natural pearls, ancient pearls, and rare artifacts that became the foundation of our grand vision.\n\nIn mid-2010, we established pearl cultivation partnerships in Lombok waters and expanded our strategic network to become part of the largest pearl trade association in Indonesia. Since then, we have continued to be tempered by industry challenges, strengthening our commitment to providing authentic, transparent, and world-class pearl trade.",
       ctaPrimary: "Explore",
       ctaSecondary: "Projects",
       stats: {
@@ -346,7 +346,7 @@ export const translations = {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, serta benda langka yang menjadi fondasi lahirnya visi besar kami.",
+      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, serta benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sejak itu, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.",
       ctaPrimary: "Jelajahi",
       ctaSecondary: "Projects",
       stats: {
