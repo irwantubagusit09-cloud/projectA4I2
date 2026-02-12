@@ -67,7 +67,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                       <div key={idx} className="flex items-center gap-4 bg-white/5 border border-white/10 px-6 py-3.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm min-w-full sm:min-w-[280px] lg:min-w-0">
                         <div className="flex items-center gap-2">
                           <MessageCircle className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
-                          <span className="text-secondary text-xs font-bold uppercase tracking-widest">WhatsApp</span>
+                          <span className="text-secondary text-xs font-bold uppercase tracking-widest">WhatsApp {idx + 1}</span>
                         </div>
                         <div className="w-px h-5 bg-white/20" />
                         <p className="text-white text-base md:text-lg font-light whitespace-nowrap tracking-wide">
