@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -21,28 +20,28 @@ export function About({ isHomePage = false }: AboutProps) {
 
   const allValues = [
     {
-      title: !isHomePage ? (language === 'ID' ? 'Akta Perusahaan' : 'Company Deed') : t.about.values.integrity.title,
+      title: !isHomePage ? t.about.companyDeed : t.about.values.integrity.title,
       desc: t.about.values.integrity.desc,
       href: !isHomePage ? "/legal" : "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
       imageHint: "natural pearl"
     },
     {
-      title: !isHomePage ? (language === 'ID' ? 'Legalitas Perusahaan' : 'Legal Company') : t.about.values.excellence.title,
+      title: !isHomePage ? t.about.legalCompany : t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === (isHomePage ? "farmer-main" : "digital-pearl"))?.imageUrl,
       imageHint: isHomePage ? "pearl farmer" : "luxury jewelry"
     },
     {
-      title: !isHomePage ? (language === 'ID' ? 'Direksi' : 'Board of Directors') : t.about.values.digitalTransformation.title,
+      title: !isHomePage ? t.about.boardOfDirectors : t.about.values.digitalTransformation.title,
       desc: t.about.values.digitalTransformation.desc,
       href: "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
       imageHint: "digital innovation"
     },
     {
-      title: !isHomePage ? (language === 'ID' ? 'Tata Kelola' : 'Governance') : "",
+      title: !isHomePage ? t.about.governanceTitle : "",
       desc: t.governance.description,
       href: "/governance",
       imageUrl: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
@@ -156,7 +155,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 )}>
                   <div className={cn("space-y-2", !isHomePage && "flex flex-col items-center")}>
                     <Link href={value.href}>
-                      <h4 className="text-2xl md:text-3xl font-light italic text-primary hover:text-secondary transition-colors tracking-tight">
+                      <h4 className="text-2xl md:text-3xl font-light italic text-primary hover:text-secondary transition-colors tracking-tight leading-tight">
                         {value.title}
                       </h4>
                     </Link>
