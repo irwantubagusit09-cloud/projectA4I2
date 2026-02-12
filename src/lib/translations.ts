@@ -132,7 +132,7 @@ export const translations = {
         },
         {
           title: "BUSINESS PARTNERS",
-          content: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing and authentic supply chain integrity."
+          content: "Since the beginning of the journey, Genesis Digital Pearl has built a strategic partnership network with traditional divers, local communities, and pearl industry players in various regions of the archipelago. This collaboration has become a strong foundation in maintaining the authenticity and sustainability of every product we produce.\n\nIn mid-2010, we expanded our cooperation with pearl cultivation partners in Lombok waters. This partnership developed into an integrated business ecosystem, involving craftsmen, designers, and the largest pearl trade association in Indonesia. This synergy ensures premium quality while strengthening our position in the international market.\n\nNow, our business partners not only play a role in production, but also in digital transformation. Together with them, we present a trade system based on RFID-blockchain technology that guarantees transparency, authenticity, and investment value. With the support of solid partners, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl trade network."
         }
       ],
       characteristicsList: [
@@ -464,7 +464,7 @@ export const translations = {
         },
         {
           title: "MITRA BISNIS",
-          content: "Aliansi strategis dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis dan integritas rantai pasokan yang autentik."
+          content: "Sejak awal perjalanan, Genesis Digital Pearl membangun jaringan kemitraan strategis dengan penyelam tradisional, komunitas lokal, serta pelaku industri mutiara di berbagai wilayah Nusantara. Kolaborasi ini menjadi fondasi kuat dalam menjaga autentisitas dan keberlanjutan setiap produk yang kami hasilkan.\n\nPada pertengahan 2010, kami memperluas kerja sama dengan mitra budidaya mutiara di perairan Lombok. Kemitraan ini berkembang menjadi ekosistem bisnis yang terintegrasi, melibatkan pengrajin, desainer, dan asosiasi perdagangan mutiara terbesar di Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\n\nKini, mitra bisnis kami tidak hanya berperan dalam produksi, tetapi juga dalam transformasi digital. Bersama mereka, kami menghadirkan sistem perdagangan berbasis teknologi RFID-blockchain yang menjamin transparansi, keaslian, dan nilai investasi. Dengan dukungan mitra yang solid, Genesis Digital Pearl membuka peluang bagi investor global untuk bergabung dalam jaringan perdagangan mutiara yang visioner dan berkelas dunia."
         }
       ],
       characteristicsList: [
