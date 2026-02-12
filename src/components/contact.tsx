@@ -53,14 +53,15 @@ export function Contact({ hideImage = false }: ContactProps) {
                       {t.contact.emailContent}
                     </p>
                     <span className="hidden lg:inline text-secondary/30">|</span>
-                    <div className="flex flex-col md:flex-row items-center gap-6 md:gap-8">
+                    <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6">
                       {t.contact.phoneContent.split('\n').map((num, idx) => (
-                        <div key={idx} className="flex items-center gap-3">
-                          <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg">
-                            <MessageCircle className="w-3.5 h-3.5 text-secondary" />
-                            <span className="text-secondary text-[8px] font-bold uppercase tracking-widest">WhatsApp</span>
+                        <div key={idx} className="flex items-center gap-4 bg-white/5 border border-white/10 px-5 py-2.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm">
+                          <div className="flex items-center gap-2">
+                            <MessageCircle className="w-4 h-4 text-secondary group-hover:scale-110 transition-transform" />
+                            <span className="text-secondary text-[10px] font-bold uppercase tracking-widest">WhatsApp</span>
                           </div>
-                          <p className="text-white text-lg font-light whitespace-nowrap">
+                          <div className="w-px h-4 bg-white/20" />
+                          <p className="text-white text-lg font-light whitespace-nowrap tracking-wide">
                             {num.trim()}
                           </p>
                         </div>
