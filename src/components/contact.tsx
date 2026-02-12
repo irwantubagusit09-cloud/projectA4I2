@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useLanguage } from "@/context/language-context";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { cn } from "@/lib/utils";
-import { MessageCircle } from "lucide-react";
+import { MessageCircle, Mail } from "lucide-react";
 
 interface ContactProps {
   hideImage?: boolean;
@@ -34,7 +34,7 @@ export function Contact({ hideImage = false }: ContactProps) {
               <h2 className="text-white font-light uppercase tracking-widest text-sm">{t.contact.badge}</h2>
               <h3 className="text-3xl md:text-4xl font-headline font-light text-secondary">{t.contact.title}</h3>
               <p className={cn(
-                "text-white text-lg leading-relaxed font-light",
+                "text-white text-lg font-light leading-relaxed",
                 !hideImage ? "max-w-lg" : "max-w-2xl mx-auto"
               )}>
                 {t.contact.description}
@@ -49,9 +49,17 @@ export function Contact({ hideImage = false }: ContactProps) {
                 /* Home Page Layout: Horizontal Email & Phone with WhatsApp */
                 <>
                   <div className="flex flex-col lg:flex-row items-center justify-center gap-6 lg:gap-10">
-                    <p className="text-white text-lg font-light">
-                      {t.contact.emailContent}
-                    </p>
+                    <div className="flex items-center gap-4 bg-white/5 border border-white/10 px-5 py-2.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm">
+                      <div className="flex items-center gap-2">
+                        <Mail className="w-4 h-4 text-secondary group-hover:scale-110 transition-transform" />
+                        <span className="text-secondary text-[10px] font-bold uppercase tracking-widest">Email</span>
+                      </div>
+                      <div className="w-px h-4 bg-white/20" />
+                      <p className="text-white text-lg font-light whitespace-nowrap tracking-wide">
+                        {t.contact.emailContent}
+                      </p>
+                    </div>
+                    
                     <span className="hidden lg:inline text-secondary/30">|</span>
                     <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6">
                       {t.contact.phoneContent.split('\n').map((num, idx) => (
