@@ -19,7 +19,6 @@ export default function PearlDetailsPage() {
     setMounted(true);
   }, []);
 
-  const formationImage = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
   const luxuryShowcaseImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
 
   if (!mounted) return null;
@@ -97,6 +96,19 @@ export default function PearlDetailsPage() {
                             <p className="leading-relaxed font-light text-justify">
                               {section.content}
                             </p>
+
+                            {/* Nested Sub-Section for RFID if combined */}
+                            {section.subTitle && (
+                              <div className="mt-8 space-y-4">
+                                <h3 className="text-2xl font-light text-primary tracking-wide">
+                                  {section.subTitle}
+                                </h3>
+                                <p className="leading-relaxed font-light text-justify whitespace-pre-line">
+                                  {section.subContent}
+                                </p>
+                              </div>
+                            )}
+
                             {i === 1 && (
                               <div className="mt-8 space-y-6">
                                 <p className="font-bold text-primary border-b border-primary/10 pb-2 uppercase tracking-widest text-sm">

@@ -38,7 +38,7 @@ export default function NewsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-64 h-64 rounded-[2rem] bg-white flex items-center justify-center mx-auto animate-fade-in shadow-2xl overflow-hidden relative">
+                  <div className="w-64 h-64 rounded-[2rem] bg-white flex items-center justify-center mx-auto animate-fade-in shadow-2xl overflow-hidden relative border-none">
                     <Image 
                       src={newsLogoImage} 
                       alt="GDP Logo" 
@@ -57,7 +57,7 @@ export default function NewsPage() {
 
                 {/* Top Image Section - Replaces Video as requested */}
                 <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
-                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl bg-muted">
+                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl bg-muted border-none">
                     <Image 
                       src={visitImage} 
                       alt="Kunjungan Kerjasama BPPMHKP" 
@@ -82,11 +82,10 @@ export default function NewsPage() {
                   
                   <div className="flex flex-col gap-12 mt-16">
                     {t.pearlDetails.sections.map((section: any, i: number) => {
-                      const isIntegration = section.title.includes("RFID") || section.title.includes("Integrasi");
                       return (
                         <div key={i} className="space-y-4 p-8 md:p-12 bg-primary/5 rounded-[2.5rem] border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
                           <div className={cn(
-                            "w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative rounded-2xl"
+                            "w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative rounded-2xl border-none"
                           )}>
                             <Image 
                               src={newsLogoImage} 
@@ -95,16 +94,26 @@ export default function NewsPage() {
                               className="object-cover"
                             />
                           </div>
-                          <h3 className={cn(
-                            "text-2xl text-primary tracking-wide",
-                            isIntegration ? "font-light" : "font-bold"
-                          )}>
+                          <h3 className="text-2xl font-bold text-primary tracking-wide">
                             {section.title}
                           </h3>
                           <div className="space-y-4">
                             <p className="leading-relaxed font-light text-justify whitespace-pre-line">
                               {section.content}
                             </p>
+                            
+                            {/* Nested Sub-Section for RFID if combined */}
+                            {section.subTitle && (
+                              <div className="mt-8 space-y-4">
+                                <h3 className="text-2xl font-light text-primary tracking-wide">
+                                  {section.subTitle}
+                                </h3>
+                                <p className="leading-relaxed font-light text-justify whitespace-pre-line">
+                                  {section.subContent}
+                                </p>
+                              </div>
+                            )}
+
                             {i === 1 && (
                               <div className="mt-8 space-y-6">
                                 <p className="font-bold text-primary border-b border-primary/10 pb-2 uppercase tracking-widest text-sm">
@@ -133,7 +142,7 @@ export default function NewsPage() {
                 </div>
 
                 {/* Bottom Video Section */}
-                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl bg-black mt-12 animate-fade-in [animation-delay:1000ms]">
+                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl bg-black mt-12 animate-fade-in [animation-delay:1000ms] border-none">
                   <video 
                     className="w-full h-full object-cover"
                     controls
@@ -148,7 +157,7 @@ export default function NewsPage() {
                 {/* Bottom Showcase */}
                 <div className="grid md:grid-cols-2 gap-8 mt-8">
                   <div className="hidden md:block" />
-                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl group animate-fade-in [animation-delay:1200ms] bg-white p-8">
+                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl group animate-fade-in [animation-delay:1200ms] bg-white p-8 border-none">
                     <Image 
                       src={newsLogoImage} 
                       alt="GDP Logo Showcase" 
