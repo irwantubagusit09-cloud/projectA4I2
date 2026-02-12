@@ -52,7 +52,9 @@ export function Contact({ hideImage = false }: ContactProps) {
               ].map((item, i) => (
                 <div key={i} className={cn("flex items-center space-x-4", hideImage && "justify-center")}>
                   <div className={cn(hideImage && "text-center")}>
-                    <p className="text-secondary text-sm font-light uppercase tracking-tighter">{item.title}</p>
+                    {!hideImage && (
+                      <p className="text-secondary text-sm font-light uppercase tracking-tighter">{item.title}</p>
+                    )}
                     <p className="text-white text-lg font-light whitespace-pre-line">{item.content}</p>
                   </div>
                 </div>
