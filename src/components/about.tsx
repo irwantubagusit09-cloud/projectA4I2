@@ -181,13 +181,6 @@ export function About({ isHomePage = false }: AboutProps) {
         {!isHomePage && (
           <div className="max-w-4xl mx-auto mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
-              <div className="text-center">
-                <h4 className="text-xl font-light text-primary mb-2 tracking-widest uppercase">{t.about.teamTitle}</h4>
-                <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
-                  {t.about.teamText}
-                </p>
-              </div>
-
               <div className="pt-4 text-center">
                 <div className="inline-flex items-center px-6 md:px-8 py-3 rounded-full bg-secondary text-primary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105 mx-auto">
                   {t.about.visionTitle}
