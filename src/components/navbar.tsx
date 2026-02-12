@@ -149,12 +149,14 @@ export function Navbar() {
           </div>
         </Link>
 
-        <div className="flex items-center space-x-2 md:space-x-3 text-[9px] md:text-[10px] font-light uppercase tracking-tight md:tracking-[0.2em] text-primary-foreground bg-primary px-3 md:px-4 py-1.5 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
-          <Clock className="w-3 h-3 text-secondary shrink-0" />
-          <div className="flex items-center space-x-1.5 md:space-x-2 whitespace-nowrap">
-            <span className="text-primary-foreground/90">{formattedDate}</span>
-            <span className="text-secondary/50">|</span>
-            <span className="text-secondary font-mono font-light tracking-normal">{formattedTime}</span>
+        <div className="flex items-center space-x-2 md:space-x-4 text-[10px] sm:text-xs md:text-sm font-light uppercase tracking-tight md:tracking-[0.15em] text-primary-foreground bg-primary px-3 sm:px-4 md:px-6 py-2 md:py-2.5 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
+          <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-secondary shrink-0" />
+          <div className="flex items-center space-x-2 md:space-x-3 whitespace-nowrap">
+            <span className="text-primary-foreground/90 font-medium">{formattedDate}</span>
+            <span className="text-secondary/50 font-thin">|</span>
+            <span className="text-secondary font-mono font-medium text-xs sm:text-sm md:text-base tracking-normal">
+              {formattedTime}
+            </span>
           </div>
         </div>
 
