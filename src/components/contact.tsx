@@ -42,33 +42,49 @@ export function Contact({ hideImage = false }: ContactProps) {
             </div>
 
             <div className={cn(
-              "space-y-6 w-full",
-              hideImage ? "flex flex-col items-center" : ""
+              "w-full",
+              hideImage ? "flex flex-col items-center space-y-6" : "space-y-6"
             )}>
-              {[
-                { title: t.contact.labels.email, content: t.contact.emailContent },
-                { title: t.contact.labels.phone, content: t.contact.phoneContent },
-                { title: t.contact.labels.visit, content: t.contact.visitContent },
-              ].map((item, i) => (
-                <div key={i} className={cn("flex items-center space-x-4", hideImage && "justify-center")}>
-                  <div className={cn(hideImage && "text-center")}>
-                    {!hideImage && (
-                      <p className="text-secondary text-sm font-light uppercase tracking-tighter">{item.title}</p>
-                    )}
-                    <p className="text-white text-lg font-light whitespace-pre-line">{item.content}</p>
+              {hideImage ? (
+                /* Home Page Layout: Horizontal Email & Phone */
+                <>
+                  <div className="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-6">
+                    <p className="text-white text-lg font-light">
+                      {t.contact.emailContent}
+                    </p>
+                    <span className="hidden md:inline text-secondary/30">|</span>
+                    <p className="text-white text-lg font-light">
+                      {t.contact.phoneContent.split('\n').join(' | ')}
+                    </p>
                   </div>
-                </div>
-              ))}
+                  <div className="text-center">
+                    <p className="text-white text-lg font-light whitespace-pre-line max-w-2xl mx-auto">
+                      {t.contact.visitContent}
+                    </p>
+                  </div>
+                </>
+              ) : (
+                /* Default Page Layout: Vertical with Labels */
+                [
+                  { title: t.contact.labels.email, content: t.contact.emailContent },
+                  { title: t.contact.labels.phone, content: t.contact.phoneContent },
+                  { title: t.contact.labels.visit, content: t.contact.visitContent },
+                ].map((item, i) => (
+                  <div key={i} className="flex items-center space-x-4">
+                    <div>
+                      <p className="text-secondary text-sm font-light uppercase tracking-tighter">{item.title}</p>
+                      <p className="text-white text-lg font-light whitespace-pre-line">{item.content}</p>
+                    </div>
+                  </div>
+                ))
+              )}
             </div>
           </div>
 
           {!hideImage && (
-            /* Photo Frame Container - Adjusted for better height and responsiveness */
+            /* Photo Frame Container */
             <div className="relative max-w-2xl mx-auto lg:mx-0 w-full animate-fade-in">
-              {/* Outer Decorative Glow */}
               <div className="absolute -inset-4 bg-secondary/10 rounded-[2.5rem] blur-2xl opacity-50" />
-              
-              {/* The Luxury Frame */}
               <div className="relative bg-white p-3 rounded-[2.5rem] shadow-2xl border border-white/20 transform rotate-1 hover:rotate-0 transition-transform duration-700">
                 <div className="relative aspect-video rounded-[2rem] overflow-hidden bg-muted">
                   <Image
@@ -78,12 +94,8 @@ export function Contact({ hideImage = false }: ContactProps) {
                     className="object-cover transition-transform duration-1000 hover:scale-110"
                     data-ai-hint={showcaseImage.imageHint}
                   />
-                  
-                  {/* Frame Overlays */}
                   <div className="absolute inset-0 shadow-[inset_0_0_100px_rgba(0,0,0,0.2)] pointer-events-none" />
                   <div className="absolute inset-4 border border-secondary/20 rounded-[1.5rem] pointer-events-none" />
-                  
-                  {/* Brand Seal */}
                   <div className="absolute bottom-6 right-6 w-12 h-12 md:w-16 md:h-16 rounded-full bg-white/10 backdrop-blur-md border border-white/30 flex items-center justify-center">
                     <div className="w-8 h-8 md:w-12 md:h-12 rounded-full border border-secondary/40 flex items-center justify-center animate-pulse">
                       <span className="text-[8px] md:text-[10px] text-secondary font-light tracking-widest">GDP</span>
@@ -91,8 +103,6 @@ export function Contact({ hideImage = false }: ContactProps) {
                   </div>
                 </div>
               </div>
-
-              {/* Floating Label */}
               <div className="absolute -bottom-6 -left-6 bg-white py-3 px-6 rounded-2xl shadow-xl border border-primary/5 hidden md:block">
                 <p className="text-primary font-light text-xs uppercase tracking-widest">
                   {t.hero.badge}
