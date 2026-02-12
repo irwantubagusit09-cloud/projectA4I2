@@ -37,22 +37,22 @@ export default function AboutPage() {
     <main className="min-h-screen bg-background relative">
       <Navbar />
       
-      {/* Background Image Layer for the entire page - Opacity increased for better visibility */}
+      {/* Background Image Layer for the entire page - Opacity set to 100% for maximum visibility as requested */}
       <div className="fixed inset-0 z-0 pointer-events-none">
         <Image 
           src={backgroundImage}
           alt="About Background"
           fill
-          className="object-cover opacity-50"
+          className="object-cover opacity-100"
           priority
         />
-        {/* Adjusted gradient for better image visibility while maintaining text contrast */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/60 via-transparent to-white/60" />
+        {/* Lightened gradient overlay for better image visibility while maintaining minimum text contrast */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/20 via-transparent to-white/20" />
       </div>
 
       <div className="relative z-10">
-        {/* Page Hero with Semi-transparent background */}
-        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white/30 backdrop-blur-[2px]">
+        {/* Page Hero with Semi-transparent background for readability against full opacity background */}
+        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white/40 backdrop-blur-[4px]">
           <div className="container mx-auto px-6 relative z-10">
             <div className="max-w-4xl mx-auto text-center space-y-8">
               <div className="flex justify-center animate-scale-in">
@@ -68,14 +68,14 @@ export default function AboutPage() {
               </div>
 
               {/* Lencana Company Profile */}
-              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/80 backdrop-blur-sm border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/90 backdrop-blur-sm border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
                 <span>{t.about.legacy}</span>
               </div>
 
-              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase bg-white/20 backdrop-blur-[2px] rounded-lg py-2 inline-block px-6">
                 {t.about.title}
               </h1>
-              <div className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6">
+              <div className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6 bg-white/30 backdrop-blur-[4px] p-8 rounded-[2rem] shadow-sm">
                 <p>{t.about.description}</p>
                 <p className="indent-12">{t.about.description2}</p>
               </div>
@@ -89,22 +89,22 @@ export default function AboutPage() {
         </div>
 
         {/* Additional Values/Vision Section */}
-        <section className="py-24 bg-primary/80 text-white backdrop-blur-md">
+        <section className="py-24 bg-primary/90 text-white backdrop-blur-md">
           <div className="container mx-auto px-6">
             <div className="grid md:grid-cols-2 gap-16 items-center">
               <div className="space-y-8 animate-fade-in">
                 <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
-                <div className="text-primary-foreground/80 text-lg leading-relaxed font-light italic">
+                <div className="text-primary-foreground/90 text-lg leading-relaxed font-light italic">
                   {renderRfidText(t.about.rfidText)}
                 </div>
                 <div className="grid grid-cols-2 gap-8 pt-8">
                   <div className="space-y-2">
                     <p className="text-3xl font-light text-secondary">2018</p>
-                    <p className="text-sm uppercase tracking-widest text-primary-foreground/60 font-light">{t.about.historyTitle}</p>
+                    <p className="text-sm uppercase tracking-widest text-primary-foreground/70 font-light">{t.about.historyTitle}</p>
                   </div>
                   <div className="space-y-2">
                     <p className="text-3xl font-light text-secondary">Elite</p>
-                    <p className="text-sm uppercase tracking-widest text-primary-foreground/60 font-light">{t.about.teamTitle}</p>
+                    <p className="text-sm uppercase tracking-widest text-primary-foreground/70 font-light">{t.about.teamTitle}</p>
                   </div>
                 </div>
               </div>
@@ -114,11 +114,11 @@ export default function AboutPage() {
                   { title: t.about.features.security.title, desc: t.about.features.security.desc },
                   { title: t.about.features.precision.title, desc: t.about.features.precision.desc }
                 ].map((item, i) => (
-                  <Card key={i} className="bg-white/5 border-white/10 text-white hover:bg-white/10 transition-colors animate-fade-in" style={{ animationDelay: `${(i + 1) * 200}ms` }}>
+                  <Card key={i} className="bg-white/10 border-white/20 text-white hover:bg-white/20 transition-colors animate-fade-in backdrop-blur-sm" style={{ animationDelay: `${(i + 1) * 200}ms` }}>
                     <CardContent className="p-8">
                       <div>
                         <h3 className="text-xl font-light mb-2 text-secondary tracking-wider uppercase">{item.title}</h3>
-                        <p className="text-primary-foreground/60 leading-relaxed font-light italic">{item.desc}</p>
+                        <p className="text-primary-foreground/80 leading-relaxed font-light italic">{item.desc}</p>
                       </div>
                     </CardContent>
                   </Card>
