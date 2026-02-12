@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -52,7 +53,7 @@ export function About({ isHomePage = false }: AboutProps) {
       desc: t.about.values.businessPartner.desc,
       href: "/investor",
       imageUrl: PlaceHolderImages.find(img => img.id === "team-meeting")?.imageUrl,
-      imageHint: "professional collaboration"
+      imageHint: "future innovation"
     }
   ];
 
