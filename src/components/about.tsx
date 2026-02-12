@@ -67,9 +67,10 @@ export function About({ isHomePage = false }: AboutProps) {
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-6">
-        <div className="max-w-3xl mx-auto mb-12 animate-scale-in">
-          <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
-            {isHomePage ? (
+        {/* Only show the media container on the home page */}
+        {isHomePage && (
+          <div className="max-w-3xl mx-auto mb-12 animate-scale-in">
+            <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
               <video 
                 key="home-video"
                 className="w-full h-full object-cover"
@@ -83,17 +84,9 @@ export function About({ isHomePage = false }: AboutProps) {
                 />
                 Your browser does not support the video tag.
               </video>
-            ) : (
-              <Image
-                src="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.01.19.jpeg"
-                alt="About Genesis Digital Pearl"
-                fill
-                className="object-cover"
-                priority
-              />
-            )}
+            </div>
           </div>
-        </div>
+        )}
 
         {isHomePage && (
           <div id="services" className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
