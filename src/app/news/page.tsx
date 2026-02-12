@@ -37,8 +37,8 @@ export default function NewsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  {/* Adjusted size to w-64 h-64 for better prominence */}
-                  <div className="w-64 h-64 rounded-full bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
+                  {/* Changed rounded-full to rounded-[2rem] to remove the circle */}
+                  <div className="w-64 h-64 rounded-[2rem] bg-white flex items-center justify-center mx-auto animate-fade-in border-2 border-secondary shadow-2xl overflow-hidden relative">
                     <Image 
                       src={newsLogoImage} 
                       alt="GDP Logo" 
@@ -77,8 +77,9 @@ export default function NewsPage() {
                     {t.pearlDetails.sections.map((section: any, i: number) => {
                       return (
                         <div key={i} className="space-y-4 p-8 md:p-12 bg-primary/5 rounded-[2.5rem] border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
+                          {/* Changed rounded-full to rounded-2xl to remove the circle */}
                           <div className={cn(
-                            "w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative border border-primary/10 rounded-full"
+                            "w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative border border-primary/10 rounded-2xl"
                           )}>
                             <Image 
                               src={newsLogoImage} 
@@ -132,7 +133,7 @@ export default function NewsPage() {
                   </video>
                 </div>
 
-                {/* Bottom Showcase - Now using the requested GDP Logo image */}
+                {/* Bottom Showcase */}
                 <div className="grid md:grid-cols-2 gap-8 mt-8">
                   <div className="hidden md:block" />
                   <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in [animation-delay:1200ms] bg-white p-8">
