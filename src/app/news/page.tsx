@@ -12,7 +12,7 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 export default function NewsPage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -23,6 +23,7 @@ export default function NewsPage() {
 
   // Specific logo image requested for this page
   const newsLogoImage = "/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.18.41.jpeg";
+  const visitImage = "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2018.25.31.jpeg";
 
   return (
     <main className="min-h-screen bg-background">
@@ -37,7 +38,6 @@ export default function NewsPage() {
             <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
               <div className="p-12 md:p-16 space-y-12">
                 <div className="text-center space-y-6">
-                  {/* Removed border-2 border-secondary */}
                   <div className="w-64 h-64 rounded-[2rem] bg-white flex items-center justify-center mx-auto animate-fade-in shadow-2xl overflow-hidden relative">
                     <Image 
                       src={newsLogoImage} 
@@ -55,17 +55,24 @@ export default function NewsPage() {
                   </p>
                 </div>
 
-                {/* Top Video Section - Removed border-4 border-white */}
-                <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl bg-black mt-8 animate-fade-in [animation-delay:500ms]">
-                  <video 
-                    className="w-full h-full object-cover"
-                    controls
-                    playsInline
-                    poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
-                  >
-                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
-                    Your browser does not support the video tag.
-                  </video>
+                {/* Top Image Section - Replaces Video as requested */}
+                <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
+                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl bg-muted">
+                    <Image 
+                      src={visitImage} 
+                      alt="Kunjungan Kerjasama BPPMHKP" 
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  {/* Elegant Caption Box */}
+                  <div className="bg-primary/5 p-8 rounded-[2rem] border-l-4 border-secondary shadow-sm">
+                    <p className="text-primary text-lg md:text-xl font-light italic leading-relaxed text-center">
+                      {language === 'ID' 
+                        ? '"Kunjungan Kerjasama Dengan Badan Pengendalian Dan Pengawasan Mutu Hasil Kelautan Dan Perikanan (BPPMHKP)"'
+                        : '"Visit Cooperation with the Marine and Fisheries Product Quality Control and Supervision Agency (BPPMHKP)"'}
+                    </p>
+                  </div>
                 </div>
 
                 <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
@@ -77,7 +84,6 @@ export default function NewsPage() {
                     {t.pearlDetails.sections.map((section: any, i: number) => {
                       return (
                         <div key={i} className="space-y-4 p-8 md:p-12 bg-primary/5 rounded-[2.5rem] border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
-                          {/* Removed border border-primary/10 */}
                           <div className={cn(
                             "w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative rounded-2xl"
                           )}>
@@ -120,7 +126,7 @@ export default function NewsPage() {
                   </div>
                 </div>
 
-                {/* Bottom Video Section - Removed border-4 border-white */}
+                {/* Bottom Video Section */}
                 <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl bg-black mt-12 animate-fade-in [animation-delay:1000ms]">
                   <video 
                     className="w-full h-full object-cover"
@@ -133,7 +139,7 @@ export default function NewsPage() {
                   </video>
                 </div>
 
-                {/* Bottom Showcase - Removed border-4 border-white */}
+                {/* Bottom Showcase */}
                 <div className="grid md:grid-cols-2 gap-8 mt-8">
                   <div className="hidden md:block" />
                   <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl group animate-fade-in [animation-delay:1200ms] bg-white p-8">
