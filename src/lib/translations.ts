@@ -308,7 +308,7 @@ export const translations = {
         visit: "Address",
       },
       emailContent: "ptgenesisdigitalpearl@gmail.com",
-      phoneContent: "081977637368\n085158633877",
+      phoneContent: "081977637368\n081342100690",
       visitContent: "Jalan Banda Seraya Nomor 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, Provinsi Nusa Tenggara Barat.",
       form: {
         nameLabel: "Full Name",
@@ -355,7 +355,7 @@ export const translations = {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, serta benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sejak itu, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, and berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
+      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, serta benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sering dengan perkembangan jaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, and berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
       ctaPrimary: "Jelajahi",
       ctaSecondary: "Projects",
       stats: {
@@ -644,7 +644,7 @@ export const translations = {
         visit: "Alamat",
       },
       emailContent: "ptgenesisdigitalpearl@gmail.com",
-      phoneContent: "081977637368\n085158633877",
+      phoneContent: "081977637368\n081342100690",
       visitContent: "Jalan Banda Seraya Nomor 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, Provinsi Nusa Tenggara Barat.",
       form: {
         nameLabel: "Nama Lengkap",
