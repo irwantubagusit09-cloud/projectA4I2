@@ -27,8 +27,8 @@ export function Hero() {
       <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 -skew-x-12 transform translate-x-20 hidden lg:block" />
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
 
-      {/* Full Width Image Container */}
-      <div className="w-full relative group animate-scale-in [animation-delay:200ms] mb-24 md:mb-16">
+      {/* Full Width Image Container - Reduced margin bottom on mobile */}
+      <div className="w-full relative group animate-scale-in [animation-delay:200ms] mb-12 md:mb-16">
         {/* Luxury Frame Decoration - subtle glow */}
         <div className="absolute -inset-2 bg-secondary/5 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
         
@@ -68,8 +68,8 @@ export function Hero() {
         {/* Text Content Below */}
         <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl pt-8 md:pt-0">
           
-          {/* Mobile Mission Badge - Shown only on small screens */}
-          <div className="md:hidden w-full max-w-[300px] mb-4">
+          {/* Mobile Mission Badge - Pulled up with negative margin to be closer to image */}
+          <div className="md:hidden w-full max-w-[300px] mb-4 -mt-12 relative z-20">
             <div className="animate-float">
               <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-secondary/20">
                 <div className="flex flex-col space-y-1 text-left">
