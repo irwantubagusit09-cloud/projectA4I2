@@ -37,22 +37,22 @@ export default function AboutPage() {
     <main className="min-h-screen bg-background relative">
       <Navbar />
       
-      {/* Background Image Layer for the entire page */}
+      {/* Background Image Layer for the entire page - Opacity increased for better visibility */}
       <div className="fixed inset-0 z-0 pointer-events-none">
         <Image 
           src={backgroundImage}
           alt="About Background"
           fill
-          className="object-cover opacity-25"
+          className="object-cover opacity-50"
           priority
         />
-        {/* Gradien pelindung agar teks tetap kontras */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/70 via-white/10 to-white/70" />
+        {/* Adjusted gradient for better image visibility while maintaining text contrast */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/60 via-transparent to-white/60" />
       </div>
 
       <div className="relative z-10">
         {/* Page Hero with Semi-transparent background */}
-        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white/40 backdrop-blur-sm">
+        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white/30 backdrop-blur-[2px]">
           <div className="container mx-auto px-6 relative z-10">
             <div className="max-w-4xl mx-auto text-center space-y-8">
               <div className="flex justify-center animate-scale-in">
@@ -68,7 +68,7 @@ export default function AboutPage() {
               </div>
 
               {/* Lencana Company Profile */}
-              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted/80 backdrop-blur-sm border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/80 backdrop-blur-sm border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
                 <span>{t.about.legacy}</span>
               </div>
 
@@ -89,7 +89,7 @@ export default function AboutPage() {
         </div>
 
         {/* Additional Values/Vision Section */}
-        <section className="py-24 bg-primary/90 text-white backdrop-blur-sm">
+        <section className="py-24 bg-primary/80 text-white backdrop-blur-md">
           <div className="container mx-auto px-6">
             <div className="grid md:grid-cols-2 gap-16 items-center">
               <div className="space-y-8 animate-fade-in">
