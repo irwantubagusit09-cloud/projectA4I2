@@ -47,14 +47,14 @@ export default function AboutPage() {
           priority
         />
         {/* Very lightened gradient overlay to ensure text visibility while keeping image details */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-white/10" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/20" />
       </div>
 
       <div className="relative z-10">
         {/* Page Hero with transparent background to let the image through */}
         <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-transparent">
           <div className="container mx-auto px-6 relative z-10">
-            <div className="max-w-4xl mx-auto text-center space-y-8">
+            <div className="max-w-4xl mx-auto text-center space-y-4">
               <div className="flex justify-center animate-scale-in">
                 <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
                   <Image 
@@ -72,10 +72,10 @@ export default function AboutPage() {
                 <span>{t.about.legacy}</span>
               </div>
 
-              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase py-2 inline-block px-6">
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-white leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase py-1 inline-block px-6">
                 {t.about.title}
               </h1>
-              <div className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6 p-8 rounded-[2rem]">
+              <div className="text-lg text-white leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6 p-8 rounded-[2rem]">
                 <p>{t.about.description}</p>
                 <p className="indent-12">{t.about.description2}</p>
               </div>
