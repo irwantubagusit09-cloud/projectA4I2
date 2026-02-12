@@ -185,7 +185,7 @@ export function Navbar() {
               setLanguage={setLanguage} 
             />
             <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-10 font-light">
-              <Link href="/shop">
+              <Link href="/investor">
                 {t.nav.getStarted}
               </Link>
             </Button>
@@ -240,7 +240,7 @@ export function Navbar() {
             );
           })}
           <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl py-6 h-auto text-lg font-light shadow-lg">
-            <Link href="/shop" onClick={() => setIsMobileMenuOpen(false)}>
+            <Link href="/investor" onClick={() => setIsMobileMenuOpen(false)}>
               {t.nav.getStarted}
             </Link>
           </Button>
