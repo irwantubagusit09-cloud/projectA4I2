@@ -54,7 +54,7 @@ export default function AboutPage() {
         {/* Page Hero with transparent background to let the image through */}
         <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-transparent">
           <div className="container mx-auto px-6 relative z-10">
-            <div className="max-w-4xl mx-auto text-center space-y-8">
+            <div className="max-w-4xl mx-auto text-center space-y-12">
               <div className="flex justify-center animate-scale-in">
                 <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
                   <Image 
