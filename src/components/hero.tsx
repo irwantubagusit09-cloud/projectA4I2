@@ -11,6 +11,16 @@ export function Hero() {
   const { t } = useLanguage();
   const heroImageData = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
 
+  const renderDescription = (text: string) => {
+    return text.split('\n\n').map((paragraph, i) => (
+      <p key={i} className="mb-4 text-justify">
+        {paragraph.split('**').map((part, j) => 
+          j % 2 === 1 ? <strong key={j} className="font-bold text-primary">{part}</strong> : part
+        )}
+      </p>
+    ));
+  };
+
   return (
     <section id="home" className="relative min-h-screen flex flex-col pt-20 overflow-hidden bg-background">
       {/* Background Decor */}
@@ -80,9 +90,9 @@ export function Hero() {
             {t.hero.title1} {t.hero.title2}
           </h1>
           
-          <p className="text-sm md:text-base text-muted-foreground max-w-4xl leading-relaxed font-light text-justify whitespace-pre-line">
-            {t.hero.description}
-          </p>
+          <div className="text-sm md:text-base text-muted-foreground max-w-4xl leading-relaxed font-light whitespace-pre-line">
+            {renderDescription(t.hero.description)}
+          </div>
           
           <div className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto pb-10">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-4 h-auto text-sm group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
