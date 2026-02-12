@@ -57,14 +57,15 @@ export default function NewsPage() {
                   </p>
                 </div>
 
-                {/* Top Image Section - Replaces Video as requested */}
+                {/* Top Image Section - Increased aspect ratio to show more image */}
                 <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
-                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl bg-muted border-none">
+                  <div className="relative aspect-[3/2] md:aspect-[16/10] rounded-[2.5rem] overflow-hidden shadow-2xl bg-muted border-none">
                     <Image 
                       src={visitImage} 
                       alt="Kunjungan Kerjasama BPPMHKP" 
                       fill
                       className="object-cover"
+                      priority
                     />
                   </div>
                   {/* Elegant Caption Box - Reduced padding and font size */}
@@ -107,9 +108,9 @@ export default function NewsPage() {
                             {/* Nested Sub-Section for RFID if combined */}
                             {section.subTitle && (
                               <div className="mt-8 space-y-4">
-                                <h3 className="text-2xl font-light text-primary tracking-wide">
+                                <h4 className="text-2xl font-light text-primary tracking-wide">
                                   {section.subTitle}
-                                </h3>
+                                </h4>
                                 <p className="leading-relaxed font-light text-justify whitespace-pre-line">
                                   {section.subContent}
                                 </p>
@@ -143,8 +144,8 @@ export default function NewsPage() {
                   </div>
                 </div>
 
-                {/* Bottom Image Section - Replaces Video as requested */}
-                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl bg-muted mt-12 animate-fade-in [animation-delay:1000ms] border-none">
+                {/* Bottom Image Section - Adjusted to aspect-video for better visibility */}
+                <div className="relative aspect-video rounded-[2.5rem] overflow-hidden shadow-2xl bg-muted mt-12 animate-fade-in [animation-delay:1000ms] border-none">
                   <Image 
                     src={bottomShowcase.imageUrl}
                     alt={bottomShowcase.description}
@@ -157,7 +158,7 @@ export default function NewsPage() {
                 {/* Bottom Showcase */}
                 <div className="grid md:grid-cols-2 gap-8 mt-8">
                   <div className="hidden md:block" />
-                  <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl group animate-fade-in [animation-delay:1200ms] bg-white p-8 border-none">
+                  <div className="relative aspect-video rounded-[2.5rem] overflow-hidden shadow-2xl group animate-fade-in [animation-delay:1200ms] bg-white p-8 border-none">
                     <Image 
                       src={newsLogoImage} 
                       alt="GDP Logo Showcase" 
