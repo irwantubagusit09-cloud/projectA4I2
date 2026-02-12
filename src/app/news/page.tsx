@@ -10,6 +10,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function NewsPage() {
   const { t, language } = useLanguage();
@@ -24,6 +25,7 @@ export default function NewsPage() {
   // Specific logo image requested for this page
   const newsLogoImage = "/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2022.18.41.jpeg";
   const visitImage = "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2018.25.31.jpeg";
+  const bottomShowcase = PlaceHolderImages.find(img => img.id === "news-bottom-showcase")!;
 
   return (
     <main className="min-h-screen bg-background">
@@ -141,17 +143,15 @@ export default function NewsPage() {
                   </div>
                 </div>
 
-                {/* Bottom Video Section */}
-                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl bg-black mt-12 animate-fade-in [animation-delay:1000ms] border-none">
-                  <video 
-                    className="w-full h-full object-cover"
-                    controls
-                    playsInline
-                    poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
-                  >
-                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2018.01.20.mp4" type="video/mp4" />
-                    Your browser does not support the video tag.
-                  </video>
+                {/* Bottom Image Section - Replaces Video as requested */}
+                <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl bg-muted mt-12 animate-fade-in [animation-delay:1000ms] border-none">
+                  <Image 
+                    src={bottomShowcase.imageUrl}
+                    alt={bottomShowcase.description}
+                    fill
+                    className="object-cover"
+                    data-ai-hint={bottomShowcase.imageHint}
+                  />
                 </div>
 
                 {/* Bottom Showcase */}
