@@ -70,7 +70,7 @@ export function Hero() {
         <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl pt-8 md:pt-0">
           
           {/* Mobile Mission Badge - Pulled up with negative margin to be closer to image */}
-          <div className="md:hidden w-full max-w-[300px] mb-4 -mt-32 relative z-20">
+          <div className="md:hidden w-full max-w-[300px] mb-4 -mt-24 relative z-20">
             <div className="animate-float">
               <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-secondary/20">
                 <div className="flex flex-col space-y-1 text-left">
