@@ -30,13 +30,28 @@ export default function AboutPage() {
     });
   };
 
+  const backgroundImage = "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2016.05.24.jpeg";
+
   return (
     <main className="min-h-screen bg-background">
       <Navbar />
       
-      {/* Page Hero */}
-      <section className="pt-40 pb-20 bg-white border-b border-border">
-        <div className="container mx-auto px-6">
+      {/* Page Hero with Background Image Overlay */}
+      <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white">
+        {/* Background Image Layer */}
+        <div className="absolute inset-0 z-0">
+          <Image 
+            src={backgroundImage}
+            alt="About Background"
+            fill
+            className="object-cover opacity-20"
+            priority
+          />
+          {/* Subtle Gradient Overlays for Readability */}
+          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/40 to-white/90" />
+        </div>
+
+        <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8">
             <div className="flex justify-center animate-scale-in">
               <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
