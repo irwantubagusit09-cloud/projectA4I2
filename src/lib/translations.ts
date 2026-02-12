@@ -87,7 +87,7 @@ export const translations = {
         },
         excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea pearls." },
         digitalTransformation: { title: "Digital Transformation", desc: "Pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain." },
-        stability: { title: "PRODUCTS", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
+        stability: { title: "Products", desc: "We provide a solid foundation for long-lasting digital growth and exceptional quality." },
         businessPartner: { title: "Future", desc: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
         ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." },
@@ -423,7 +423,7 @@ export const translations = {
         },
         excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
         digitalTransformation: { title: "Transformasi Digital", desc: "Merintis pergeseran dari perdagangan tradisional ke ekosistem digital yang transparan berbasis blockchain." },
-        stability: { title: "PRODUCTS", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
+        stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
         businessPartner: { title: "Masa Depan", desc: "Aliansi strategis dengan penyelam tradisional and rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah and teknologi digital yang murni." },
         ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan and infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
@@ -462,7 +462,7 @@ export const translations = {
         },
         {
           title: "Transformasi Digital",
-          content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutlak untuk setiap harta karun alami.",
+          content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutiara mutlak untuk setiap harta karun alami.",
           subTitle: "Integrasi RFID dan Blockchain",
           subContent: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, dan tidak bisa dimanipulasi."
         },
