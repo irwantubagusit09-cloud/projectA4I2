@@ -67,8 +67,6 @@ export function About({ isHomePage = false }: AboutProps) {
     }
   ];
 
-  // Filter values based on context
-  // Includes Products and Future on home page as requested
   const values = isHomePage 
     ? allValues.filter(v => !v.hasOwnProperty('isAboutOnly'))
     : allValues.filter(v => !v.hasOwnProperty('isProduct') && !v.hasOwnProperty('isFuture'));
@@ -76,7 +74,6 @@ export function About({ isHomePage = false }: AboutProps) {
   return (
     <section id="about" className={cn("py-24 relative overflow-hidden", isHomePage ? "bg-white" : "bg-transparent")}>
       <div className="container mx-auto px-6">
-        {/* Only show the media container on the home page */}
         {isHomePage && (
           <div className="max-w-3xl mx-auto mb-12 animate-scale-in">
             <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
@@ -105,20 +102,19 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         )}
 
-        <div className={cn("max-w-6xl mx-auto space-y-24 md:space-y-32 mb-32 px-4", !isHomePage && "mt-16 md:mt-24")}>
+        <div className={cn("max-w-6xl mx-auto px-4 mb-32", isHomePage ? "space-y-24 md:space-y-32" : "space-y-12 md:space-y-16 mt-4 md:mt-6")}>
           {values.map((value, i) => {
             const isEven = i % 2 === 0;
             return (
               <div 
                 key={i} 
                 className={cn(
-                  "flex flex-col items-center gap-12 md:gap-20",
-                  isHomePage ? (isEven ? "md:flex-row" : "md:flex-row-reverse") : "flex flex-col"
+                  "flex flex-col items-center animate-fade-in",
+                  isHomePage ? (isEven ? "md:flex-row md:gap-20" : "md:flex-row-reverse md:gap-20") : "gap-6"
                 )}
               >
-                {/* Image Column - Only shown on Home Page */}
                 {isHomePage && (
-                  <div className="w-full md:w-1/2 group animate-fade-in">
+                  <div className="w-full md:w-1/2 group">
                     <Link href={value.href} className="block relative">
                       <div className={cn(
                         "relative aspect-[4/3] overflow-hidden transition-all duration-700",
@@ -151,14 +147,14 @@ export function About({ isHomePage = false }: AboutProps) {
                 )}
 
                 <div className={cn(
-                  "w-full space-y-6 animate-fade-in",
+                  "w-full space-y-4",
                   isHomePage ? "md:w-1/2" : "max-w-3xl mx-auto",
                   isHomePage ? (isEven ? "text-left" : "text-left md:text-right") : "text-center"
                 )}>
-                  <div className={cn("space-y-2", !isHomePage && "flex flex-col items-center")}>
+                  <div className={cn("space-y-1", !isHomePage && "flex flex-col items-center")}>
                     <Link href={value.href}>
                       <h4 className={cn(
-                        "text-2xl md:text-3xl font-light italic transition-colors tracking-tight leading-tight",
+                        "text-xl md:text-2xl font-light italic transition-colors tracking-tight leading-tight",
                         isHomePage ? "text-primary hover:text-secondary" : "text-white hover:text-secondary"
                       )}>
                         {value.title}
@@ -167,7 +163,7 @@ export function About({ isHomePage = false }: AboutProps) {
                     <Link href={value.href} className="inline-flex items-center group/link">
                       <span className="text-secondary/40 mr-2 text-xl font-light">|</span>
                       <span className={cn(
-                        "text-[10px] font-bold uppercase tracking-[0.2em] transition-colors",
+                        "text-[9px] font-bold uppercase tracking-[0.2em] transition-colors",
                         isHomePage ? "text-muted-foreground group-hover/link:text-secondary" : "text-white group-hover/link:text-secondary"
                       )}>
                         {t.about.readMore}
