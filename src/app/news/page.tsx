@@ -65,9 +65,9 @@ export default function NewsPage() {
                       className="object-cover"
                     />
                   </div>
-                  {/* Elegant Caption Box */}
-                  <div className="bg-primary/5 p-8 rounded-[2rem] border-l-4 border-secondary shadow-sm">
-                    <p className="text-primary text-lg md:text-xl font-light italic leading-relaxed text-center">
+                  {/* Elegant Caption Box - Reduced padding and font size */}
+                  <div className="bg-primary/5 p-4 rounded-xl border-l-2 border-secondary shadow-sm max-w-3xl mx-auto">
+                    <p className="text-primary text-xs md:text-sm font-light italic leading-relaxed text-center">
                       {language === 'ID' 
                         ? '"Kunjungan Kerjasama Dengan Badan Pengendalian Dan Pengawasan Mutu Hasil Kelautan Dan Perikanan (BPPMHKP)"'
                         : '"Visit Cooperation with the Marine and Fisheries Product Quality Control and Supervision Agency (BPPMHKP)"'}
