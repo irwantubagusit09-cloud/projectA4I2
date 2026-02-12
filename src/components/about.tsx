@@ -67,9 +67,9 @@ export function About({ isHomePage = false }: AboutProps) {
   ];
 
   // Filter values based on context
-  // includes isProduct on home page as requested
+  // Includes Products and Future on home page as requested
   const values = isHomePage 
-    ? allValues.filter(v => !v.hasOwnProperty('isFuture') && !v.hasOwnProperty('isAboutOnly'))
+    ? allValues.filter(v => !v.hasOwnProperty('isAboutOnly'))
     : allValues.filter(v => !v.hasOwnProperty('isProduct') && !v.hasOwnProperty('isFuture'));
 
   return (
