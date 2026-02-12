@@ -31,8 +31,8 @@ export function About({ isHomePage = false }: AboutProps) {
       title: !isHomePage ? (language === 'ID' ? 'Legalitas Perusahaan' : 'Legal Company') : t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
       href: "/news",
-      imageUrl: PlaceHolderImages.find(img => img.id === "digital-pearl")?.imageUrl,
-      imageHint: "luxury jewelry"
+      imageUrl: PlaceHolderImages.find(img => img.id === (isHomePage ? "farmer-main" : "digital-pearl"))?.imageUrl,
+      imageHint: isHomePage ? "pearl farmer" : "luxury jewelry"
     },
     {
       title: t.about.values.digitalTransformation.title,
