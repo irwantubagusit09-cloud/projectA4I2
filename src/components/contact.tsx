@@ -52,7 +52,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                     <div className="flex items-center gap-4 bg-white/5 border border-white/10 px-5 py-2.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm">
                       <div className="flex items-center gap-2">
                         <Mail className="w-4 h-4 text-secondary group-hover:scale-110 transition-transform" />
-                        <span className="text-secondary text-[10px] font-bold uppercase tracking-widest">Email</span>
+                        <span className="text-secondary text-xs font-bold uppercase tracking-widest">Email</span>
                       </div>
                       <div className="w-px h-4 bg-white/20" />
                       <p className="text-white text-lg font-light whitespace-nowrap tracking-wide">
@@ -66,7 +66,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                         <div key={idx} className="flex items-center gap-4 bg-white/5 border border-white/10 px-5 py-2.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm">
                           <div className="flex items-center gap-2">
                             <MessageCircle className="w-4 h-4 text-secondary group-hover:scale-110 transition-transform" />
-                            <span className="text-secondary text-[10px] font-bold uppercase tracking-widest">WhatsApp</span>
+                            <span className="text-secondary text-xs font-bold uppercase tracking-widest">WhatsApp</span>
                           </div>
                           <div className="w-px h-4 bg-white/20" />
                           <p className="text-white text-lg font-light whitespace-nowrap tracking-wide">
