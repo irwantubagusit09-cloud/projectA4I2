@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -27,15 +28,15 @@ export function Contact({ hideImage = false }: ContactProps) {
       <div className="container mx-auto px-6 relative z-10">
         <div className={cn(
           "grid gap-16 items-center",
-          hideImage ? "max-w-4xl mx-auto text-center" : "lg:grid-cols-2"
+          hideImage ? "max-w-5xl mx-auto text-center" : "lg:grid-cols-2"
         )}>
-          <div className={cn("space-y-8", hideImage && "flex flex-col items-center")}>
+          <div className={cn("space-y-12", hideImage && "flex flex-col items-center")}>
             <div className="space-y-4">
               <h2 className="text-white font-light uppercase tracking-widest text-sm">{t.contact.badge}</h2>
-              <h3 className="text-3xl md:text-4xl font-headline font-light text-secondary">{t.contact.title}</h3>
+              <h3 className="text-3xl md:text-5xl font-headline font-light text-secondary">{t.contact.title}</h3>
               <p className={cn(
-                "text-white text-lg font-light leading-relaxed",
-                !hideImage ? "max-w-lg" : "max-w-2xl mx-auto"
+                "text-white/80 text-lg font-light leading-relaxed",
+                !hideImage ? "max-w-lg" : "max-w-3xl mx-auto"
               )}>
                 {t.contact.description}
               </p>
@@ -43,45 +44,47 @@ export function Contact({ hideImage = false }: ContactProps) {
 
             <div className={cn(
               "w-full",
-              hideImage ? "flex flex-col items-center space-y-6" : "space-y-6"
+              hideImage ? "flex flex-col items-center space-y-10" : "space-y-6"
             )}>
               {hideImage ? (
-                /* Home Page Layout: Horizontal Email & Phone with WhatsApp */
-                <>
-                  <div className="flex flex-col lg:flex-row items-center justify-center gap-6 lg:gap-10">
-                    <div className="flex items-center gap-4 bg-white/5 border border-white/10 px-5 py-2.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm">
+                /* Home Page Layout: Responsive Horizontal/Vertical Hybrid */
+                <div className="flex flex-col items-center space-y-10 w-full">
+                  <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6 lg:gap-8 w-full">
+                    {/* Email Button */}
+                    <div className="flex items-center gap-4 bg-white/5 border border-white/10 px-6 py-3.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm min-w-full sm:min-w-[280px] lg:min-w-0">
                       <div className="flex items-center gap-2">
-                        <Mail className="w-4 h-4 text-secondary group-hover:scale-110 transition-transform" />
+                        <Mail className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
                         <span className="text-secondary text-xs font-bold uppercase tracking-widest">Email</span>
                       </div>
-                      <div className="w-px h-4 bg-white/20" />
-                      <p className="text-white text-lg font-light whitespace-nowrap tracking-wide">
+                      <div className="w-px h-5 bg-white/20" />
+                      <p className="text-white text-base md:text-lg font-light whitespace-nowrap tracking-wide">
                         {t.contact.emailContent}
                       </p>
                     </div>
                     
-                    <span className="hidden lg:inline text-secondary/30">|</span>
-                    <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6">
-                      {t.contact.phoneContent.split('\n').map((num, idx) => (
-                        <div key={idx} className="flex items-center gap-4 bg-white/5 border border-white/10 px-5 py-2.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm">
-                          <div className="flex items-center gap-2">
-                            <MessageCircle className="w-4 h-4 text-secondary group-hover:scale-110 transition-transform" />
-                            <span className="text-secondary text-xs font-bold uppercase tracking-widest">WhatsApp</span>
-                          </div>
-                          <div className="w-px h-4 bg-white/20" />
-                          <p className="text-white text-lg font-light whitespace-nowrap tracking-wide">
-                            {num.trim()}
-                          </p>
+                    {/* WhatsApp Buttons */}
+                    {t.contact.phoneContent.split('\n').map((num, idx) => (
+                      <div key={idx} className="flex items-center gap-4 bg-white/5 border border-white/10 px-6 py-3.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm min-w-full sm:min-w-[280px] lg:min-w-0">
+                        <div className="flex items-center gap-2">
+                          <MessageCircle className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
+                          <span className="text-secondary text-xs font-bold uppercase tracking-widest">WhatsApp</span>
                         </div>
-                      ))}
-                    </div>
+                        <div className="w-px h-5 bg-white/20" />
+                        <p className="text-white text-base md:text-lg font-light whitespace-nowrap tracking-wide">
+                          {num.trim()}
+                        </p>
+                      </div>
+                    ))}
                   </div>
-                  <div className="text-center">
-                    <p className="text-white text-lg font-light whitespace-pre-line max-w-2xl mx-auto">
+                  
+                  {/* Centered Address */}
+                  <div className="text-center max-w-2xl mx-auto space-y-3 px-4">
+                    <div className="w-12 h-px bg-secondary/30 mx-auto mb-4" />
+                    <p className="text-white text-base md:text-lg font-light whitespace-pre-line leading-relaxed italic">
                       {t.contact.visitContent}
                     </p>
                   </div>
-                </>
+                </div>
               ) : (
                 /* Default Page Layout: Vertical with Labels */
                 [
