@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -33,98 +34,102 @@ export default function AboutPage() {
   const backgroundImage = "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2016.05.24.jpeg";
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background relative">
       <Navbar />
       
-      {/* Page Hero with Background Image Overlay */}
-      <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white">
-        {/* Background Image Layer */}
-        <div className="absolute inset-0 z-0">
-          <Image 
-            src={backgroundImage}
-            alt="About Background"
-            fill
-            className="object-cover opacity-20"
-            priority
-          />
-          {/* Subtle Gradient Overlays for Readability */}
-          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/40 to-white/90" />
-        </div>
+      {/* Background Image Layer for the entire page */}
+      <div className="fixed inset-0 z-0 pointer-events-none">
+        <Image 
+          src={backgroundImage}
+          alt="About Background"
+          fill
+          className="object-cover opacity-15"
+          priority
+        />
+        {/* Gradien pelindung agar teks tetap kontras */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/20 to-white/80" />
+      </div>
 
-        <div className="container mx-auto px-6 relative z-10">
-          <div className="max-w-4xl mx-auto text-center space-y-8">
-            <div className="flex justify-center animate-scale-in">
-              <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
-                <Image 
-                  src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
-                  alt="Genesis Digital Pearl Logo" 
-                  fill
-                  className="object-cover"
-                  priority
-                />
-              </div>
-            </div>
-
-            {/* Lencana Company Profile */}
-            <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
-              <span>{t.about.legacy}</span>
-            </div>
-
-            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
-              {t.about.title}
-            </h1>
-            <div className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6">
-              <p>{t.about.description}</p>
-              <p className="indent-12">{t.about.description2}</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Main Content Component Section */}
-      <About />
-
-      {/* Additional Values/Vision Section */}
-      <section className="py-24 bg-primary text-white">
-        <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-2 gap-16 items-center">
-            <div className="space-y-8 animate-fade-in">
-              <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
-              <div className="text-primary-foreground/80 text-lg leading-relaxed font-light italic">
-                {renderRfidText(t.about.rfidText)}
-              </div>
-              <div className="grid grid-cols-2 gap-8 pt-8">
-                <div className="space-y-2">
-                  <p className="text-3xl font-light text-secondary">2018</p>
-                  <p className="text-sm uppercase tracking-widest text-primary-foreground/60 font-light">{t.about.historyTitle}</p>
-                </div>
-                <div className="space-y-2">
-                  <p className="text-3xl font-light text-secondary">Elite</p>
-                  <p className="text-sm uppercase tracking-widest text-primary-foreground/60 font-light">{t.about.teamTitle}</p>
+      <div className="relative z-10">
+        {/* Page Hero with Semi-transparent background */}
+        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white/60 backdrop-blur-sm">
+          <div className="container mx-auto px-6 relative z-10">
+            <div className="max-w-4xl mx-auto text-center space-y-8">
+              <div className="flex justify-center animate-scale-in">
+                <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
+                  <Image 
+                    src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                    alt="Genesis Digital Pearl Logo" 
+                    fill
+                    className="object-cover"
+                    priority
+                  />
                 </div>
               </div>
-            </div>
-            
-            <div className="grid gap-6">
-              {[
-                { title: t.about.features.security.title, desc: t.about.features.security.desc },
-                { title: t.about.features.precision.title, desc: t.about.features.precision.desc }
-              ].map((item, i) => (
-                <Card key={i} className="bg-white/5 border-white/10 text-white hover:bg-white/10 transition-colors animate-fade-in" style={{ animationDelay: `${(i + 1) * 200}ms` }}>
-                  <CardContent className="p-8">
-                    <div>
-                      <h3 className="text-xl font-light mb-2 text-secondary tracking-wider uppercase">{item.title}</h3>
-                      <p className="text-primary-foreground/60 leading-relaxed font-light italic">{item.desc}</p>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
+
+              {/* Lencana Company Profile */}
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
+                <span>{t.about.legacy}</span>
+              </div>
+
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
+                {t.about.title}
+              </h1>
+              <div className="text-lg text-muted-foreground leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6">
+                <p>{t.about.description}</p>
+                <p className="indent-12">{t.about.description2}</p>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <Footer />
+        {/* Main Content Component Section */}
+        <div className="bg-transparent">
+          <About />
+        </div>
+
+        {/* Additional Values/Vision Section */}
+        <section className="py-24 bg-primary/90 text-white backdrop-blur-sm">
+          <div className="container mx-auto px-6">
+            <div className="grid md:grid-cols-2 gap-16 items-center">
+              <div className="space-y-8 animate-fade-in">
+                <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
+                <div className="text-primary-foreground/80 text-lg leading-relaxed font-light italic">
+                  {renderRfidText(t.about.rfidText)}
+                </div>
+                <div className="grid grid-cols-2 gap-8 pt-8">
+                  <div className="space-y-2">
+                    <p className="text-3xl font-light text-secondary">2018</p>
+                    <p className="text-sm uppercase tracking-widest text-primary-foreground/60 font-light">{t.about.historyTitle}</p>
+                  </div>
+                  <div className="space-y-2">
+                    <p className="text-3xl font-light text-secondary">Elite</p>
+                    <p className="text-sm uppercase tracking-widest text-primary-foreground/60 font-light">{t.about.teamTitle}</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="grid gap-6">
+                {[
+                  { title: t.about.features.security.title, desc: t.about.features.security.desc },
+                  { title: t.about.features.precision.title, desc: t.about.features.precision.desc }
+                ].map((item, i) => (
+                  <Card key={i} className="bg-white/5 border-white/10 text-white hover:bg-white/10 transition-colors animate-fade-in" style={{ animationDelay: `${(i + 1) * 200}ms` }}>
+                    <CardContent className="p-8">
+                      <div>
+                        <h3 className="text-xl font-light mb-2 text-secondary tracking-wider uppercase">{item.title}</h3>
+                        <p className="text-primary-foreground/60 leading-relaxed font-light italic">{item.desc}</p>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <Footer />
+      </div>
     </main>
   );
 }
