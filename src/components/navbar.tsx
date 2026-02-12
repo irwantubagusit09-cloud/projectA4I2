@@ -1,3 +1,4 @@
+
 "use client";
 
 import * as React from "react";
@@ -108,7 +109,7 @@ export function Navbar() {
   const navLinks = [
     { name: t.nav.home, href: "/#home" },
     { name: t.nav.about, href: "/about" },
-    { name: t.nav.services, href: "/#services" },
+    { name: t.nav.services, href: "/services" },
     { name: t.nav.news, href: "/news" },
     { name: t.nav.investor, href: "/investor" },
   ];
