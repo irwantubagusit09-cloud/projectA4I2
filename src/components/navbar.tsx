@@ -214,9 +214,9 @@ export function Navbar() {
       </div>
 
       {isMobileMenuOpen && (
-        <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 lg:hidden p-6 flex flex-col space-y-4 shadow-xl rounded-b-3xl">
-          <div className="sm:hidden pb-2 border-b">
-            <p className="text-[10px] font-light uppercase tracking-widest text-muted-foreground mb-3 px-4">Select Language</p>
+        <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 lg:hidden p-4 flex flex-col space-y-2 shadow-xl rounded-b-3xl">
+          <div className="sm:hidden pb-1 border-b mb-1">
+            <p className="text-[9px] font-light uppercase tracking-widest text-muted-foreground mb-1 px-4">Select Language</p>
             <div className="flex gap-2 px-4">
               <LanguageSwitcher 
                 language={language} 
@@ -234,7 +234,7 @@ export function Navbar() {
                 href={link.href}
                 onClick={() => setIsMobileMenuOpen(false)}
                 className={cn(
-                  "text-lg font-light py-3 px-4 rounded-2xl hover:bg-primary/5 transition-all uppercase tracking-widest",
+                  "text-sm font-light py-2 px-4 rounded-xl hover:bg-primary/5 transition-all uppercase tracking-widest",
                   isActive ? "text-secondary bg-primary/5" : "text-primary"
                 )}
               >
@@ -242,7 +242,7 @@ export function Navbar() {
               </Link>
             );
           })}
-          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl py-6 h-auto text-lg font-light shadow-lg">
+          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-light shadow-lg">
             <Link href="/investor" onClick={() => setIsMobileMenuOpen(false)}>
               {t.nav.getStarted}
             </Link>
