@@ -54,14 +54,15 @@ export function About({ isHomePage = false }: AboutProps) {
       desc: t.about.values.businessPartner.desc,
       href: "/investor",
       imageUrl: PlaceHolderImages.find(img => img.id === "team-meeting")?.imageUrl,
-      imageHint: "future innovation"
+      imageHint: "future innovation",
+      isFuture: true
     }
   ];
 
-  // Filter out PRODUCTS (stability) only on the About page (!isHomePage)
+  // Filter out PRODUCTS and FUTURE only on the About page (!isHomePage)
   const values = isHomePage 
     ? allValues 
-    : allValues.filter(v => !v.isProduct);
+    : allValues.filter(v => !v.hasOwnProperty('isProduct') && !v.hasOwnProperty('isFuture'));
 
   return (
     <section id="about" className="py-24 bg-white relative overflow-hidden">
