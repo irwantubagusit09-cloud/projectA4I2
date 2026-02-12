@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -73,7 +74,7 @@ export function About({ isHomePage = false }: AboutProps) {
     : allValues.filter(v => !v.hasOwnProperty('isProduct') && !v.hasOwnProperty('isFuture'));
 
   return (
-    <section id="about" className="py-24 bg-white relative overflow-hidden">
+    <section id="about" className={cn("py-24 relative overflow-hidden", isHomePage ? "bg-white" : "bg-transparent")}>
       <div className="container mx-auto px-6">
         {/* Only show the media container on the home page */}
         {isHomePage && (

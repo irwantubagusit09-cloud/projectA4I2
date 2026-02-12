@@ -43,16 +43,16 @@ export default function AboutPage() {
           src={backgroundImage}
           alt="About Background"
           fill
-          className="object-cover opacity-15"
+          className="object-cover opacity-25"
           priority
         />
         {/* Gradien pelindung agar teks tetap kontras */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/20 to-white/80" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/70 via-white/10 to-white/70" />
       </div>
 
       <div className="relative z-10">
         {/* Page Hero with Semi-transparent background */}
-        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white/60 backdrop-blur-sm">
+        <section className="relative pt-40 pb-20 overflow-hidden border-b border-border bg-white/40 backdrop-blur-sm">
           <div className="container mx-auto px-6 relative z-10">
             <div className="max-w-4xl mx-auto text-center space-y-8">
               <div className="flex justify-center animate-scale-in">
@@ -68,7 +68,7 @@ export default function AboutPage() {
               </div>
 
               {/* Lencana Company Profile */}
-              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-muted/80 backdrop-blur-sm border border-border text-primary text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm mx-auto">
                 <span>{t.about.legacy}</span>
               </div>
 
@@ -85,7 +85,7 @@ export default function AboutPage() {
 
         {/* Main Content Component Section */}
         <div className="bg-transparent">
-          <About />
+          <About isHomePage={false} />
         </div>
 
         {/* Additional Values/Vision Section */}
