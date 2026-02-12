@@ -185,7 +185,7 @@ export function About({ isHomePage = false }: AboutProps) {
           <div className="max-w-4xl mx-auto mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
               <div className="pt-4 text-center">
-                <div className="inline-flex items-center px-6 md:px-8 py-3 rounded-full bg-secondary text-primary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] shadow-lg border border-secondary/20 mb-6 transition-transform hover:scale-105 mx-auto">
+                <div className="inline-flex items-center px-6 md:px-8 py-3 rounded-full bg-white/10 text-white border border-white/20 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] shadow-lg mb-6 transition-all duration-300 hover:bg-secondary hover:text-primary hover:border-secondary hover:scale-105 mx-auto cursor-default">
                   {t.about.visionTitle}
                 </div>
                 <div className="text-white/80 leading-relaxed font-light italic space-y-4">
@@ -218,3 +218,4 @@ export function About({ isHomePage = false }: AboutProps) {
     </section>
   );
 }
+
