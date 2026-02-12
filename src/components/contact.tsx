@@ -1,10 +1,10 @@
-
 "use client";
 
 import Image from "next/image";
 import { useLanguage } from "@/context/language-context";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { cn } from "@/lib/utils";
+import { MessageCircle } from "lucide-react";
 
 interface ContactProps {
   hideImage?: boolean;
@@ -46,16 +46,26 @@ export function Contact({ hideImage = false }: ContactProps) {
               hideImage ? "flex flex-col items-center space-y-6" : "space-y-6"
             )}>
               {hideImage ? (
-                /* Home Page Layout: Horizontal Email & Phone */
+                /* Home Page Layout: Horizontal Email & Phone with WhatsApp */
                 <>
-                  <div className="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-6">
+                  <div className="flex flex-col lg:flex-row items-center justify-center gap-6 lg:gap-10">
                     <p className="text-white text-lg font-light">
                       {t.contact.emailContent}
                     </p>
-                    <span className="hidden md:inline text-secondary/30">|</span>
-                    <p className="text-white text-lg font-light">
-                      {t.contact.phoneContent.split('\n').join(' | ')}
-                    </p>
+                    <span className="hidden lg:inline text-secondary/30">|</span>
+                    <div className="flex flex-col md:flex-row items-center gap-6 md:gap-8">
+                      {t.contact.phoneContent.split('\n').map((num, idx) => (
+                        <div key={idx} className="flex items-center gap-3">
+                          <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg">
+                            <MessageCircle className="w-3.5 h-3.5 text-secondary" />
+                            <span className="text-secondary text-[8px] font-bold uppercase tracking-widest">WhatsApp</span>
+                          </div>
+                          <p className="text-white text-lg font-light whitespace-nowrap">
+                            {num.trim()}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                   <div className="text-center">
                     <p className="text-white text-lg font-light whitespace-pre-line max-w-2xl mx-auto">
