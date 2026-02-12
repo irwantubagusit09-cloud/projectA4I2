@@ -83,7 +83,7 @@ export const translations = {
         },
         excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea pearls." },
         digitalTransformation: { title: "Digital Transformation", desc: "Pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain." },
-        stability: { title: "PRODUCTS", desc: "We provide solid foundations for digital growth that withstand the test of time." },
+        stability: { title: "PRODUCTS", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama." },
         businessPartner: { title: "Future", desc: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
         ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." },
@@ -119,6 +119,10 @@ export const translations = {
         {
           title: "Farmer",
           content: "A single natural South Sea pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
+        },
+        {
+          title: "Digital Transformation",
+          content: "Genesis Digital Pearl is pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain, ensuring absolute provenance for every natural treasure."
         },
         {
           title: "PRODUCTS",
@@ -447,6 +451,10 @@ export const translations = {
         {
           title: "Farmer",
           content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk and ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
+        },
+        {
+          title: "Transformasi Digital",
+          content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutlak untuk setiap harta karun alami."
         },
         {
           title: "PRODUCTS",
