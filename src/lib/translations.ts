@@ -38,7 +38,7 @@ export const translations = {
       viewDetails: "View Details",
       items: [
         {
-          title: "Digital Provenance Registry",
+          title: "Custom Pearl Jewelry Products",
           desc: "A blockchain-powered certification system ensuring the absolute authenticity and ethical origin of every pearl in our ecosystem.",
           category: "Technology"
         },
@@ -374,7 +374,7 @@ export const translations = {
       viewDetails: "Lihat Detail",
       items: [
         {
-          title: "Registri Digital Provenance",
+          title: "Custom Produk Perhiasan Mutiara",
           desc: "Sistem sertifikasi bertenaga blockchain yang memastikan keaslian absolut and asal etis dari setiap mutiara dalam ekosistem kami.",
           category: "Teknologi"
         },

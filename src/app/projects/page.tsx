@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -47,19 +48,14 @@ export default function ProjectsPage() {
             {t.projects.items.map((project: any, i: number) => (
               <Card key={i} className="border-none shadow-xl bg-white rounded-[2rem] overflow-hidden group hover:-translate-y-2 transition-all duration-500">
                 <CardContent className="p-10 space-y-6">
-                  <div className="flex justify-between items-start">
-                    <div className="w-14 h-14 bg-primary/5 rounded-2xl flex items-center justify-center group-hover:bg-primary/10 transition-colors">
-                      {i === 0 ? <Layers className="text-secondary w-7 h-7" /> : 
-                       i === 1 ? <Zap className="text-secondary w-7 h-7" /> : 
-                       <Globe className="text-secondary w-7 h-7" />}
-                    </div>
+                  <div className="flex justify-end items-start">
                     <span className="text-[10px] font-light uppercase tracking-widest text-secondary bg-secondary/10 px-3 py-1 rounded-full">
                       {project.category}
                     </span>
                   </div>
                   
                   <div className="space-y-4">
-                    <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors">
+                    <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors tracking-wide">
                       {project.title}
                     </h3>
                     <p className="text-muted-foreground leading-relaxed font-light">
