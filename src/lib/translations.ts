@@ -42,7 +42,7 @@ export const translations = {
           category: "Technology"
         },
         {
-          title: "AI Budidaya Mutiara Berkelanjutan",
+          title: "Sustainable Pearl Farm AI",
           desc: "Advanced sensor arrays and AI models monitoring ocean health and optimize cultivation conditions with zero environmental impact.",
           category: "Sustainability"
         },
@@ -69,7 +69,7 @@ export const translations = {
       boardOfDirectors: "Board of Directors",
       governanceTitle: "Governance",
       description: "PT. Genesis Digital Pearl in 2010 was intended for marine agriculture, wholesale pearl trade (export/import) and pearl jewelry retail located on the island of Lombok, West Nusa Tenggara. Over time, PT. Genesis Digital Pearl transformed into a South Sea Pearl digital ecosystem, certificate services, NFT digital authentic certificates specifically for natural pearls and making the governance of the Real World Assets we own so that they can be enjoyed by all ages as a forum for exploring natural wealth and education through the Genesis Digital Pearl Museum.",
-      description2: "We have become a member of the Pearl Traders Association in West Nusa Tenggara, employing professional gemology experts to achieve optimal work results. PT. Genesis Digital Pearl in carrying out its work has collaborated with other national and international consultants, either as a Lead Firm or Associate. As a partner or associate to both government and private sectors, PT. Genesis Digital Pearl in handling a job will always comply with applicable national and international laws and regulations. With various information presented in this section, it is expected to provide a full and comprehensive overview of PT. Genesis Digital Pearl. And it is the great hope of PT. Genesis Digital Pearl to ultimately bridge the creation of mutual understanding to establish mutually beneficial partnerships between PT. Genesis Digital Pearl as a Pioneer of a safe, transparent, and trusted Digital Ecosystem.",
+      description2: "We have become a part of the Pearl Traders Association in West Nusa Tenggara, employing professional gemology experts to achieve optimal work results. PT. Genesis Digital Pearl in carrying out its work has collaborated with other national and international consultants, either as a Lead Firm or Associate. As a partner or associate to both government and private sectors, PT. Genesis Digital Pearl in handling a job will always comply with applicable national and international laws and regulations. With various information presented in this section, it is expected to provide a full and comprehensive overview of PT. Genesis Digital Pearl. And it is the great hope of PT. Genesis Digital Pearl to ultimately bridge the creation of mutual understanding to establish mutually beneficial partnerships between PT. Genesis Digital Pearl as a Pioneer of a safe, transparent, and trusted Digital Ecosystem.",
       profileTitle: "Company Profile",
       profileText: "PT. Genesis Digital Pearl is a leading digital architecture firm that bridges the gap between raw natural luxury and refined technology.",
       historyTitle: "Our History",
@@ -79,7 +79,7 @@ export const translations = {
       visionTitle: "Vision & Mission",
       integrationTitle: "RFID and Blockchain Integration",
       rfidText: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated.",
-      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea Pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea Pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. Menetapkan standar baru industri mutiara berbasis teknologi and tata kelola yang baik, guna meningkatkan kepercayaan pasar and daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan and beretika, dengan mengedepankan inovasi, kepatuhan regulasi, and dampak positif bagi lingkungan serta masyarakat.",
+      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea Pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea Pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
           title: "What Is a Pearl", 
@@ -121,11 +121,11 @@ export const translations = {
           content: "Here is a deeper explanation of what defines a natural pearl:"
         },
         {
-          title: "Pembudidaya",
+          title: "Farmer",
           content: "A single natural South Sea Pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
         },
         {
-          title: "Transformasi Digital",
+          title: "Digital Transformation",
           content: "Genesis Digital Pearl is pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain, ensuring absolute provenance for every natural treasure.",
           subTitle: "RFID and Blockchain Integration",
           subContent: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated."
@@ -527,7 +527,7 @@ export const translations = {
         {
           date: "05 Des 2023",
           title: "Memperluas ke Pasar Eropa",
-          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris and Milan."
+          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris dan Milan."
         }
       ]
     },
