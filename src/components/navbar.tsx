@@ -149,17 +149,30 @@ export function Navbar() {
           </div>
         </Link>
 
-        <div className="flex items-center space-x-2 md:space-x-4 text-[9px] sm:text-[10px] md:text-xs font-light uppercase tracking-tight md:tracking-[0.15em] text-primary-foreground bg-primary px-3 sm:px-4 md:px-5 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
-          <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
-          <div className="flex items-center space-x-2 md:space-x-3 whitespace-nowrap">
-            <span className="text-primary-foreground/90 font-medium">{formattedDate}</span>
-            <span className="text-secondary/50 font-thin">|</span>
-            <span className="text-secondary font-mono font-medium text-[11px] sm:text-xs md:text-sm tracking-normal">
-              {formattedTime}
-            </span>
+        {/* Clock and Mobile Language Switcher Section */}
+        <div className="flex items-center gap-2">
+          <div className="flex items-center space-x-2 md:space-x-4 text-[9px] sm:text-[10px] md:text-xs font-light uppercase tracking-tight md:tracking-[0.15em] text-primary-foreground bg-primary px-3 sm:px-4 md:px-5 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
+            <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
+            <div className="flex items-center space-x-2 md:space-x-3 whitespace-nowrap">
+              <span className="text-primary-foreground/90 font-medium">{formattedDate}</span>
+              <span className="text-secondary/50 font-thin">|</span>
+              <span className="text-secondary font-mono font-medium text-[11px] sm:text-xs md:text-sm tracking-normal">
+                {formattedTime}
+              </span>
+            </div>
+          </div>
+          
+          {/* Mobile-only switcher next to Clock */}
+          <div className="lg:hidden">
+            <LanguageSwitcher 
+              language={language} 
+              setLanguage={setLanguage}
+              className="h-8 md:h-9 px-2.5 md:px-3 text-[10px]"
+            />
           </div>
         </div>
 
+        {/* Desktop Menu */}
         <div className="hidden lg:flex items-center space-x-6 text-primary">
           <div className="flex items-center space-x-8 mr-4">
             {navLinks.map((link) => {
@@ -195,14 +208,8 @@ export function Navbar() {
           </div>
         </div>
 
-        <div className="flex items-center space-x-2 lg:hidden">
-          <div className="hidden sm:block">
-            <LanguageSwitcher 
-              language={language} 
-              setLanguage={setLanguage} 
-              setIsMobileMenuOpen={setIsMobileMenuOpen}
-            />
-          </div>
+        {/* Mobile Menu Trigger */}
+        <div className="flex items-center lg:hidden">
           <button
             className="text-primary p-2 transition-transform active:scale-90 hover:text-secondary"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -215,17 +222,6 @@ export function Navbar() {
 
       {isMobileMenuOpen && (
         <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 lg:hidden p-4 flex flex-col space-y-2 shadow-xl rounded-b-3xl">
-          <div className="sm:hidden pb-1 border-b mb-1">
-            <p className="text-[9px] font-light uppercase tracking-widest text-muted-foreground mb-1 px-4">Select Language</p>
-            <div className="flex gap-2 px-4">
-              <LanguageSwitcher 
-                language={language} 
-                setLanguage={setLanguage} 
-                setIsMobileMenuOpen={setIsMobileMenuOpen}
-                className="w-full justify-between"
-              />
-            </div>
-          </div>
           {navLinks.map((link) => {
             const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
             return (
@@ -242,7 +238,7 @@ export function Navbar() {
               </Link>
             );
           })}
-          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-light shadow-lg">
+          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-light shadow-lg mt-2">
             <Link href="/investor" onClick={() => setIsMobileMenuOpen(false)}>
               {t.nav.getStarted}
             </Link>
