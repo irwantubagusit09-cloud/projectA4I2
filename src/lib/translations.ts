@@ -52,7 +52,7 @@ export const translations = {
           category: "Marketplace"
         },
         {
-          title: "Sertifikat Digital",
+          title: "Certificate Service",
           desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network. Every pearl we certify is inspected, recorded, and presented with full responsibility to the buyer, to history, and to future generations.",
           category: "Security"
         }
@@ -388,7 +388,7 @@ export const translations = {
           category: "Pasar"
         },
         {
-          title: "Sertifikat Digital",
+          title: "jasa Sertifikat",
           desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik and asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, and disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, and kepada generasi mendatang.",
           category: "Keamanan"
         }
