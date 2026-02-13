@@ -42,7 +42,7 @@ export const translations = {
           category: "Technology"
         },
         {
-          title: "Sustainable Pearl Farm AI",
+          title: "AI Budidaya Mutiara Berkelanjutan",
           desc: "Advanced sensor arrays and AI models monitoring ocean health and optimize cultivation conditions with zero environmental impact.",
           category: "Sustainability"
         },
@@ -491,7 +491,7 @@ export const translations = {
         },
         {
           title: "PRODUK",
-          content: "Produk Kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, dan nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
+          content: "Produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, dan nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
         },
         {
           title: "MITRA BISNIS",
@@ -565,7 +565,7 @@ export const translations = {
           desc: "Protokol keamanan berlapis untuk melindungi aset fisik dan digital dalam ekosistem Mutiara Laut Selatan." 
         },
         { 
-          title: "Standar Kualitas", 
+          title: "Tata Kelola", 
           desc: "Kami komitmen terhadap keunggulan diukur melalui audit berkala dan sertifikasi industri tingkat atas." 
         }
       ]
