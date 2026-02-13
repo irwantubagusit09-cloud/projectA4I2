@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Instagram } from "lucide-react";
+import { Instagram, Facebook } from "lucide-react";
 import { useLanguage } from "@/context/language-context";
 
 const XIcon = ({ size = 18 }: { size?: number }) => (
@@ -34,6 +34,7 @@ export function Footer() {
     { icon: XIcon, href: "#" },
     { icon: TiktokIcon, href: "#" },
     { icon: Instagram, href: "#" },
+    { icon: Facebook, href: "#" },
   ];
 
   return (
