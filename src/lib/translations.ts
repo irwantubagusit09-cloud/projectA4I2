@@ -48,13 +48,13 @@ export const translations = {
           category: "Sustainability"
         },
         {
-          title: "Pearl Trade",
+          title: "Pearl Buying and Selling",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
         },
         {
           title: "Certificate Service",
-          desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network. Every pearl we certify is inspected, recorded, and presented with full responsibility to the buyer, to history, and to future generations.",
+          desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network.",
           category: "Security"
         }
       ]
@@ -154,6 +154,7 @@ export const translations = {
       description: "Stay informed about Genesis Digital Pearl's global milestones, technological breakthroughs, and luxury ecosystem developments.",
       backToHome: "Back to Home",
       readMore: "Read More",
+      visitCaption: '"Visit Cooperation with the Marine and Fisheries Product Quality Control and Supervision Agency (BPPMHKP)"',
       items: [
         {
           date: "Oct 24, 2023",
@@ -172,9 +173,20 @@ export const translations = {
         }
       ]
     },
-    newsDetail: {
-      backToNews: "Back to News",
-      share: "Share Story"
+    legal: {
+      backToAbout: "Back to About Us",
+      title: "Company Deed",
+      subtitle: "Legal Identity & Compliance",
+      legalInfo: "Legal Information",
+      compliance: "Compliance",
+      complianceDesc: "Operating in full compliance with national and international laws in pearl trade and digital assets.",
+      content: "PT. Genesis Digital Pearl was established with a vision to bring transparency and security to the traditional pearl industry through digital innovation. As a legitimate legal entity, we ensure every operational step, from cultivation to digital certification, is conducted with high integrity and legal responsibility in accordance with the company deed.",
+      details: {
+        entity: "Entity: PT. Genesis Digital Pearl",
+        year: "Registration Year: 2010",
+        location: "Location: Mataram, West Nusa Tenggara",
+        association: "Association: Member of Pearl Traders Association NTB"
+      }
     },
     governance: {
       badge: "Governance",
@@ -217,9 +229,18 @@ export const translations = {
       description: "Our financial architecture is designed for stability and high-yield returns, mirroring the perfection of our natural assets.",
       metrics: {
         revenue: "Revenue Growth",
+        revenueDesc: "Year-over-year revenue growth in the luxury digital asset sector.",
         ebitda: "EBITDA Margin",
+        ebitdaDesc: "Robust profitability sustained through operational excellence.",
         assets: "Assets Under Management",
-        efficiency: "Operational Efficiency"
+        assetsDesc: "Total value of physical and digital assets under management.",
+        efficiency: "Operational Efficiency",
+        efficiencyDesc: "Cost-to-revenue efficiency across global operations."
+      },
+      strategy: {
+        title: "Strategic Investment Outlook",
+        content: "Our capital allocation strategy prioritizes the expansion of AI-driven cultivation centers and the global scaling of our digital trade infrastructure. We maintain a conservative leverage ratio to ensure long-term stability while pursuing high-growth market opportunities in Asia and Europe.",
+        tags: ["Low Leverage", "High ROI", "Sustainable Growth"]
       },
       backToIRDeck: "Back to IR Deck"
     },
@@ -229,7 +250,7 @@ export const translations = {
       description: "Genesis Digital Pearl is scaling its vision to integrate physical excellence with digital trust. We invite strategic partners to join our global journey.",
       stats: {
         growth: "Global Reach",
-        security: "Keamanan Aset",
+        security: "Asset Security",
         returns: "Projected ROI",
         growthVal: "12+ Nations",
         growthDesc: "Strategic presence in key global luxury markets.",
@@ -291,12 +312,14 @@ export const translations = {
         title: "Exclusive Inquiry",
         subtitle: "Apply for Private Certification",
         conciergeLabel: "Elite Concierge Service",
+        conciergeSub: "Exclusively for Private Collectors",
         name: "Full Name",
         email: "Private Email",
         product: "Interested Asset",
         message: "Special Requirements",
         submit: "Send Request",
-        success: "Your request has been received by our concierge team."
+        success: "Your request has been received by our concierge team.",
+        successSub: "Our private concierge will contact you shortly."
       }
     },
     contact: {
@@ -490,6 +513,7 @@ export const translations = {
       description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, and pengembangan ekosistem mewah kami.",
       backToHome: "Beranda",
       readMore: "Baca Selengkapnya",
+      visitCaption: '"Kunjungan Kerjasama Dengan Badan Pengendalian Dan Pengawasan Mutu Hasil Kelautan Dan Perikanan (BPPMHKP)"',
       items: [
         {
           date: "24 Okt 2023",
@@ -508,9 +532,20 @@ export const translations = {
         }
       ]
     },
-    newsDetail: {
-      backToNews: "Kembali ke Berita",
-      share: "Bagikan Berita"
+    legal: {
+      backToAbout: "Kembali ke Tentang Kami",
+      title: "Akta Perusahaan",
+      subtitle: "Identitas Legal & Kepatuhan",
+      legalInfo: "Informasi Legal",
+      compliance: "Kepatuhan",
+      complianceDesc: "Beroperasi dengan kepatuhan penuh terhadap hukum nasional dan internasional dalam perdagangan mutiara dan aset digital.",
+      content: "PT. Genesis Digital Pearl didirikan dengan visi untuk membawa transparansi dan keamanan ke dalam industri mutiara tradisional melalui inovasi digital. Sebagai entitas hukum yang sah, kami memastikan setiap langkah operasional kami, mulai dari budidaya hingga sertifikasi digital, dilakukan dengan integritas tinggi dan tanggung jawab hukum sesuai dengan akta pendirian perusahaan.",
+      details: {
+        entity: "Entitas: PT. Genesis Digital Pearl",
+        year: "Tahun Registrasi: 2010",
+        location: "Lokasi: Mataram, Nusa Tenggara Barat",
+        association: "Asosiasi: Anggota Himpunan Pedagang Mutiara NTB"
+      }
     },
     governance: {
       badge: "Tata Kelola",
@@ -553,9 +588,18 @@ export const translations = {
       description: "Arsitektur keuangan kami dirancang untuk stabilitas and imbal hasil tinggi, mencerminkan kesempurnaan aset alami kami.",
       metrics: {
         revenue: "Pertumbuhan Pendapatan",
+        revenueDesc: "Pertumbuhan pendapatan tahun-ke-tahun di sektor aset digital mewah.",
         ebitda: "Margin EBITDA",
+        ebitdaDesc: "Profitabilitas yang kuat didukung oleh keunggulan operasional.",
         assets: "Aset dalam Kelolaan",
-        efficiency: "Efisiensi Operasional"
+        assetsDesc: "Total nilai aset fisik dan digital yang dikelola.",
+        efficiency: "Efisiensi Operasional",
+        efficiencyDesc: "Efisiensi biaya terhadap pendapatan di seluruh operasi global."
+      },
+      strategy: {
+        title: "Outlook Investasi Strategis",
+        content: "Strategi alokasi modal kami memprioritaskan perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas jangka panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
+        tags: ["Leverage Rendah", "ROI Tinggi", "Pertumbuhan Berkelanjutan"]
       },
       backToIRDeck: "Kembali ke IR Deck"
     },
@@ -615,7 +659,7 @@ export const translations = {
         {
           name: "Sertifikat NFT Provenans",
           price: "$2,800",
-          desc: "Otentikasi berbasis blockchain for rare South Sea pearl yields."
+          desc: "Otentikasi berbasis blockchain untuk hasil mutiara Laut Selatan yang langka."
         },
         {
           name: "Dompet Aman Obsidian Node",
@@ -627,12 +671,14 @@ export const translations = {
         title: "Pertanyaan Eksklusif",
         subtitle: "Ajukan Sertifikat Pribadi",
         conciergeLabel: "Layanan Concierge Elit",
+        conciergeSub: "Eksklusif untuk Kolektor Pribadi",
         name: "Nama Lengkap",
         email: "Email Pribadi",
         product: "Aset yang Diminati",
         message: "Persyaratan Khusus",
         submit: "Kirim Permintaan",
-        success: "Permintaan Anda telah diterima oleh tim concierge kami."
+        success: "Permintaan Anda telah diterima oleh tim concierge kami.",
+        successSub: "Layanan concierge pribadi kami akan segera menghubungi Anda."
       }
     },
     contact: {
@@ -659,7 +705,7 @@ export const translations = {
         successTitle: "Pesan Berhasil Terkirim!",
         successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
         another: "Pesan Lain",
-        terms: "By submitting this form, you agree to our privacy policy and data terms.",
+        terms: "Dengan mengirimkan formulir ini, Anda menyetujui kebijakan privasi dan ketentuan data kami.",
       }
     },
     footer: {

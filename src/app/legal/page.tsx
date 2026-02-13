@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -10,7 +11,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 
 export default function LegalPage() {
-  const { language } = useLanguage();
+  const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -31,7 +32,7 @@ export default function LegalPage() {
             <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
               <Link href="/about">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-                {language === 'ID' ? 'Kembali ke Tentang Kami' : 'Back to About Us'}
+                {t.legal.backToAbout}
               </Link>
             </Button>
             
@@ -42,10 +43,10 @@ export default function LegalPage() {
                     <FileText className="w-10 h-10 text-secondary" />
                   </div>
                   <h1 className="text-3xl md:text-5xl font-light text-primary tracking-widest uppercase">
-                    {language === 'ID' ? 'Akta Perusahaan' : 'Company Deed'}
+                    {t.legal.title}
                   </h1>
                   <p className="text-xl text-muted-foreground font-light italic">
-                    Legal Identity & Compliance
+                    {t.legal.subtitle}
                   </p>
                 </div>
 
@@ -53,35 +54,29 @@ export default function LegalPage() {
                   <Card className="border-none bg-primary/5 rounded-[2rem] p-8 space-y-4">
                     <div className="flex items-center gap-3 text-primary">
                       <Scale className="w-6 h-6 text-secondary" />
-                      <h3 className="text-xl font-bold uppercase tracking-wider">{language === 'ID' ? 'Informasi Legal' : 'Legal Information'}</h3>
+                      <h3 className="text-xl font-bold uppercase tracking-wider">{t.legal.legalInfo}</h3>
                     </div>
                     <ul className="space-y-4 text-muted-foreground font-light">
-                      <li><strong>Entity:</strong> PT. Genesis Digital Pearl</li>
-                      <li><strong>Registration Year:</strong> 2010</li>
-                      <li><strong>Location:</strong> Mataram, Nusa Tenggara Barat</li>
-                      <li><strong>Association:</strong> Member of Pearl Traders Association NTB</li>
+                      <li><strong>{t.legal.details.entity}</strong></li>
+                      <li><strong>{t.legal.details.year}</strong></li>
+                      <li><strong>{t.legal.details.location}</strong></li>
+                      <li><strong>{t.legal.details.association}</strong></li>
                     </ul>
                   </Card>
 
                   <Card className="border-none bg-primary/5 rounded-[2rem] p-8 space-y-4">
                     <div className="flex items-center gap-3 text-primary">
                       <ShieldCheck className="w-6 h-6 text-secondary" />
-                      <h3 className="text-xl font-bold uppercase tracking-wider">{language === 'ID' ? 'Kepatuhan' : 'Compliance'}</h3>
+                      <h3 className="text-xl font-bold uppercase tracking-wider">{t.legal.compliance}</h3>
                     </div>
                     <p className="text-muted-foreground leading-relaxed font-light italic">
-                      {language === 'ID' 
-                        ? 'Beroperasi dengan kepatuhan penuh terhadap hukum nasional dan internasional dalam perdagangan mutiara dan aset digital.' 
-                        : 'Operating in full compliance with national and international laws in pearl trade and digital assets.'}
+                      {t.legal.complianceDesc}
                     </p>
                   </Card>
                 </div>
 
                 <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed font-light text-justify">
-                  <p>
-                    {language === 'ID' 
-                      ? 'PT. Genesis Digital Pearl didirikan dengan visi untuk membawa transparansi dan keamanan ke dalam industri mutiara tradisional melalui inovasi digital. Sebagai entitas hukum yang sah, kami memastikan setiap langkah operasional kami, mulai dari budidaya hingga sertifikasi digital, dilakukan dengan integritas tinggi dan tanggung jawab hukum sesuai dengan akta pendirian perusahaan.'
-                      : 'PT. Genesis Digital Pearl was established with a vision to bring transparency and security to the traditional pearl industry through digital innovation. As a legitimate legal entity, we ensure every operational step, from cultivation to digital certification, is conducted with high integrity and legal responsibility in accordance with the company deed.'}
-                  </p>
+                  <p>{t.legal.content}</p>
                 </div>
               </div>
             </div>

@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -23,28 +24,28 @@ export default function FinancialsPage() {
     {
       title: t.financials.metrics.revenue,
       value: "+45%",
-      desc: "Year-over-year revenue growth in the luxury digital asset sector.",
+      desc: t.financials.metrics.revenueDesc,
       icon: TrendingUp,
       color: "text-green-600"
     },
     {
       title: t.financials.metrics.ebitda,
       value: "32%",
-      desc: "Robust profitability sustained through operational excellence.",
+      desc: t.financials.metrics.ebitdaDesc,
       icon: DollarSign,
       color: "text-secondary"
     },
     {
       title: t.financials.metrics.assets,
       value: "$250M+",
-      desc: "Total value of physical and digital assets under management.",
+      desc: t.financials.metrics.assetsDesc,
       icon: ShieldCheck,
       color: "text-primary"
     },
     {
       title: t.financials.metrics.efficiency,
       value: "94%",
-      desc: "Cost-to-revenue efficiency across global operations.",
+      desc: t.financials.metrics.efficiencyDesc,
       icon: BarChart3,
       color: "text-blue-600"
     }
@@ -55,7 +56,6 @@ export default function FinancialsPage() {
       <Navbar />
       
       <section className="pt-40 pb-24 relative overflow-hidden">
-        {/* Background Decor */}
         <div className="absolute top-0 left-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform -translate-x-20" />
         
         <div className="container mx-auto px-6 relative z-10">
@@ -103,26 +103,21 @@ export default function FinancialsPage() {
               ))}
             </div>
 
-            {/* Strategy Insight Card */}
             <Card className="bg-primary text-white border-none rounded-[3rem] overflow-hidden shadow-2xl relative">
               <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
               <CardHeader className="p-12 pb-0">
-                <CardTitle className="text-2xl text-secondary font-light">Strategic Investment Outlook</CardTitle>
+                <CardTitle className="text-2xl text-secondary font-light">{t.financials.strategy.title}</CardTitle>
               </CardHeader>
               <CardContent className="p-12 space-y-6">
                 <p className="text-lg text-primary-foreground/80 leading-relaxed font-light">
-                  Our capital allocation strategy prioritizes the expansion of AI-driven cultivation centers and the global scaling of our digital trade infrastructure. We maintain a conservative leverage ratio to ensure long-term stability while pursuing high-growth market opportunities in Asia and Europe.
+                  {t.financials.strategy.content}
                 </p>
                 <div className="flex flex-wrap gap-4 pt-4">
-                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-light uppercase tracking-widest">
-                    Low Leverage
-                  </div>
-                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-light uppercase tracking-widest">
-                    High ROI
-                  </div>
-                  <div className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-light uppercase tracking-widest">
-                    Sustainable Growth
-                  </div>
+                  {t.financials.strategy.tags.map((tag: string, idx: number) => (
+                    <div key={idx} className="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-sm font-light uppercase tracking-widest">
+                      {tag}
+                    </div>
+                  ))}
                 </div>
               </CardContent>
             </Card>
