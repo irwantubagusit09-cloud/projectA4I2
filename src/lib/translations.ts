@@ -379,7 +379,7 @@ export const translations = {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, serta benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sering dengan perkembangan jaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
+      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, dan benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Seiring dengan perkembangan zaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
       ctaPrimary: "Jelajahi",
       ctaSecondary: "Projects",
       stats: {
@@ -428,10 +428,10 @@ export const translations = {
       legalCompany: "Legalitas Perusahaan",
       boardOfDirectors: "Direksi",
       governanceTitle: "Tata Kelola",
-      description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (eksport/import) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan jaman, PT. Geneesis Digital pearl bertransformasi menjadi ekosistem digital mutiara laut selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta mejadikan tata kelola Real World Aset yang kami miliki agar dapat di nikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melaui Museum Genesis Digital Pearl.",
-      description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi professional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh dan menyeluruh. Serta besar harapan PT. Genesis Digital pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan dan terpercaya.",
+      description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital mutiara laut selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
+      description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi profesional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh dan menyeluruh. Serta besar harapan PT. Genesis Digital Pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan dan terpercaya.",
       profileTitle: "Profil Perusahaan",
-      profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemira yang menjembatani kemewahan alam dengan teknologi tinggi.",
+      profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kemewahan alam dengan teknologi tinggi.",
       historyTitle: "Sejarah Kami",
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
       teamTitle: "Sejarah Kami",
@@ -470,7 +470,7 @@ export const translations = {
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
       backToHome: "Beranda",
       karakteristikHeader: "Karakteristik Utama Mutiara Alami",
-      intro: "Sebagian besar mutiara laut selatan dunia lahir dari perairan Indonesia — dari Lombok, sumbawa, Maluku hingga Papua Namun selama ini, dominasi volume tidak berbanding lurus dengan kendali nilai. Inilah celah strategis yang ingin kami tutup: mengubah penguasaan sumber daya menjadi penguasaan standar. Faktanya pinctada maxima terbaik di dunia berasal dari perairan Indonesia yang berarti salah satu kualitas mutiara memenuhi kriteria kilau, ukuran, bentuk, permukaan dan warna terbaik berada di kedalaman laut Nusantara.",
+      intro: "Sebagian besar mutiara Laut Selatan dunia lahir dari perairan Indonesia — dari Lombok, Sumbawa, Maluku hingga Papua. Namun selama ini, dominasi volume tidak berbanding lurus dengan kendali nilai. Inilah celah strategis yang ingin kami tutup: mengubah penguasaan sumber daya menjadi penguasaan standar. Faktanya pinctada maxima terbaik di dunia berasal dari perairan Indonesia yang berarti salah satu kualitas mutiara memenuhi kriteria kilau, ukuran, bentuk, permukaan dan warna terbaik berada di kedalaman laut Nusantara.",
       sections: [
         {
           title: "Siapa Kami",
@@ -502,7 +502,7 @@ export const translations = {
       characteristicsList: [
         { title: "Pembentukan (Tanpa Campur Tangan Manusia)", desc: "Terbentuk secara alami ketika puing-puing asing masuk ke jaringan lunak moluska. Makhluk tersebut mempertahankan diri dengan melapisi benda tersebut dengan nacre (mutiara)." },
         { title: "Kelangkaan", desc: "Mutiara sangat langka; diperkirakan kurang dari 1 dari 10.000 tiram liar menghasilkan mutiara berkualitas permata." },
-        { title: "Komposisi", desc: "Karena tidak memiliki inti manik-emani buatan manusia, pada dasaksanya mutiara ini sepenuhnya padat." },
+        { title: "Komposisi", desc: "Karena tidak memiliki inti manik-manik buatan manusia, pada dasarnya mutiara ini sepenuhnya padat." },
         { title: "Penampilan", desc: "Bentuknya seringkali tidak beraturan (barok), meskipun ada juga yang berbentuk bulat sempurna." },
         { title: "Jenis", desc: "Mereka dapat hidup di air asin maupun air tawar, dan memiliki berbagai warna mulai dari putih dan merah muda hingga hitam." }
       ]
@@ -528,7 +528,7 @@ export const translations = {
         {
           date: "05 Des 2023",
           title: "Memperluas ke Pasar Eropa",
-          desc: "Kami dengan pride mengumumkan kehadiran konsultan digital kami yang akan datang di Paris dan Milan."
+          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris dan Milan."
         }
       ]
     },
