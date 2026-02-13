@@ -47,7 +47,7 @@ export const translations = {
           category: "Sustainability"
         },
         {
-          title: "Luxury Marketplace 2.0",
+          title: "Pearl Trade",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
         },
@@ -383,12 +383,12 @@ export const translations = {
           category: "Teknologi"
         },
         {
-          title: "Marketplace Mewah 2.0",
+          title: "Jual Beli Mutiara",
           desc: "Platform perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui transparansi harga.",
           category: "Pasar"
         },
         {
-          title: "jasa Sertifikat",
+          title: "Jasa Sertifikat",
           desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik and asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, and disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, and kepada generasi mendatang.",
           category: "Keamanan"
         }
