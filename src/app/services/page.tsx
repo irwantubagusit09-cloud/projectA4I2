@@ -97,9 +97,6 @@ export default function ServicesPage() {
                     />
                   )}
                   <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                  <div className="absolute top-6 left-6 px-4 py-2 bg-white/90 backdrop-blur-md rounded-full shadow-lg border border-primary/5">
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-primary">{service.category}</p>
-                  </div>
                 </div>
                 <CardContent className="p-10 space-y-6">
                   <div className="w-14 h-14 bg-primary/5 rounded-2xl flex items-center justify-center group-hover:bg-primary/10 transition-colors">
