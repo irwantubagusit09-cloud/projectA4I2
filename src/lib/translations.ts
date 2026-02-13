@@ -48,7 +48,7 @@ export const translations = {
           category: "Sustainability"
         },
         {
-          title: "Pearl Buying and Selling",
+          title: "Pearl Trading",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
         },
@@ -402,7 +402,7 @@ export const translations = {
           category: "Teknologi"
         },
         {
-          title: "Pearl Sustainable Farm AI",
+          title: "AI Budidaya Mutiara Berkelanjutan",
           desc: "Sensor canggih and model AI yang memantau kesehatan laut serta mengoptimalkan kondisi budidaya dengan dampak lingkungan nol.",
           category: "Teknologi"
         },
@@ -705,7 +705,7 @@ export const translations = {
         successTitle: "Pesan Berhasil Terkirim!",
         successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
         another: "Pesan Lain",
-        terms: "Dengan mengirimkan formulir ini, Anda menyetujui kebijakan privasi dan ketentuan data kami.",
+        terms: "By submitting this form, you agree to our privacy policy and data terms.",
       }
     },
     footer: {
