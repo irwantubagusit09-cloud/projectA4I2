@@ -393,7 +393,7 @@ export const translations = {
     projects: {
       badge: "Portofolio Kami",
       title: "Memelopori Keunggulan Digital",
-      description: "Jelajahi proyek-proyek unggulan kami di mana teknologi canggih bertemu dengan keanggunan abadi mutiara Laut Selatan.",
+      description: "Jelajahi proyek-proyek unggulan kami di mana teknologi canggih bertemu dengan keanggunan abadi Mutiara Laut Selatan.",
       viewDetails: "Lihat Detail",
       items: [
         {
@@ -428,7 +428,7 @@ export const translations = {
       legalCompany: "Legalitas Perusahaan",
       boardOfDirectors: "Direksi",
       governanceTitle: "Tata Kelola",
-      description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital mutiara laut selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
+      description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital Mutiara Laut Selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
       description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi profesional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh dan menyeluruh. Serta besar harapan PT. Genesis Digital Pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan dan terpercaya.",
       profileTitle: "Profil Perusahaan",
       profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kemewahan alam dengan teknologi tinggi.",
@@ -439,20 +439,20 @@ export const translations = {
       visionTitle: "Visi Dan Misi",
       integrationTitle: "Integrasi RFID dan Blockchain",
       rfidText: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, dan tidak bisa dimanipulasi.",
-      visionText: "Visi:\nMenjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMisi:\n1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
+      visionText: "Vision:\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMission:\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
           title: "Apa Itu Mutiara", 
           desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
         },
-        excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
+        excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen Mutiara Laut Selatan terbaik dunia." },
         digitalTransformation: { title: "Transformasi Digital", desc: "Merintis pergeseran dari perdagangan tradisional ke ekosistem digital yang transparan berbasis blockchain." },
         stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
         businessPartner: { title: "Masa Depan", desc: "Aliansi strategis dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
         ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
         digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
-        museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya mutiara Laut Selatan." }
+        museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya Mutiara Laut Selatan." }
       },
       features: {
         security: {
@@ -470,11 +470,11 @@ export const translations = {
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
       backToHome: "Beranda",
       karakteristikHeader: "Karakteristik Utama Mutiara Alami",
-      intro: "Sebagian besar mutiara Laut Selatan dunia lahir dari perairan Indonesia — dari Lombok, Sumbawa, Maluku hingga Papua. Namun selama ini, dominasi volume tidak berbanding lurus dengan kendali nilai. Inilah celah strategis yang ingin kami tutup: mengubah penguasaan sumber daya menjadi penguasaan standar. Faktanya pinctada maxima terbaik di dunia berasal dari perairan Indonesia yang berarti salah satu kualitas mutiara memenuhi kriteria kilau, ukuran, bentuk, permukaan dan warna terbaik berada di kedalaman laut Nusantara.",
+      intro: "Sebagian besar Mutiara Laut Selatan dunia lahir dari perairan Indonesia — dari Lombok, Sumbawa, Maluku hingga Papua. Namun selama ini, dominasi volume tidak berbanding lurus dengan kendali nilai. Inilah celah strategis yang ingin kami tutup: mengubah penguasaan sumber daya menjadi penguasaan standar. Faktanya pinctada maxima terbaik di dunia berasal dari perairan Indonesia yang berarti salah satu kualitas mutiara memenuhi kriteria kilau, ukuran, bentuk, permukaan dan warna terbaik berada di kedalaman laut Nusantara.",
       sections: [
         {
           title: "Siapa Kami",
-          content: "Genesis Digital Pearl adalah perusahaan digital yang menjembatani kesenjangan antara keindahan alam dan teknologi digital yang murni, memastikan warisan Laut Selatan terus berlanjut di era ekosistem digital global."
+          content: "Genesis Digital Pearl adalah perusahaan digital yang menjembatani kesenjangan antara keindahan alam dan teknologi digital yang murni, memastikan warisan Mutiara Laut Selatan terus berlanjut di era ekosistem digital global."
         },
         {
           title: "Apa Itu Mutiara",
@@ -482,7 +482,7 @@ export const translations = {
         },
         {
           title: "Pembudidaya",
-          content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk dan ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
+          content: "Satu Mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk dan ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
         },
         {
           title: "Transformasi Digital",
@@ -528,7 +528,7 @@ export const translations = {
         {
           date: "05 Des 2023",
           title: "Memperluas ke Pasar Eropa",
-          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris dan Milan."
+          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris and Milan."
         }
       ]
     },
@@ -563,7 +563,7 @@ export const translations = {
         },
         { 
           title: "Keamanan Aset", 
-          desc: "Protokol keamanan berlapis untuk melindungi aset fisik dan digital dalam ekosistem mutiara laut selatan." 
+          desc: "Protokol keamanan berlapis untuk melindungi aset fisik dan digital dalam ekosistem Mutiara Laut Selatan." 
         },
         { 
           title: "Standar Kualitas", 
@@ -659,7 +659,7 @@ export const translations = {
         {
           name: "Sertifikat NFT Provenans",
           price: "$2,800",
-          desc: "Otentikasi berbasis blockchain untuk hasil mutiara Laut Selatan yang langka."
+          desc: "Otentikasi berbasis blockchain untuk hasil Mutiara Laut Selatan yang langka."
         },
         {
           name: "Dompet Aman Obsidian Node",
