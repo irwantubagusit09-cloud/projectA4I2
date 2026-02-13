@@ -5,7 +5,7 @@ export const translations = {
       about: "About",
       news: "News",
       contact: "ROAD MAP",
-      investor: "BUSINESS PARTNERS",
+      investor: "Business Partners",
       projects: "Projects",
       governance: "Governance",
       getStarted: "INVESTOR",
@@ -132,10 +132,10 @@ export const translations = {
         },
         {
           title: "Products",
-          content: "Our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investors not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
+          content: "Our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investor not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
         },
         {
-          title: "BUSINESS PARTNERS",
+          title: "Business Partners",
           content: "Since the beginning of the journey, Genesis Digital Pearl has built a strategic partnership network with traditional divers, local communities, and pearl industry players in various regions of the archipelago. This collaboration has become a strong foundation in maintaining the authenticity and sustainability of every product we produce.\n\nIn mid-2010, we expanded our cooperation with pearl cultivation partners in Lombok waters. This partnership developed into an integrated business ecosystem, involving craftsmen, designers, and the largest pearl trade association in Indonesia. This synergy ensures premium quality while strengthening our position in the international market.\n\nNow, our business partners not only play a role in production, but also in digital transformation. Together with them, we present a trade system based on RFID-blockchain technology that guarantees transparency, authenticity, and investment value. With the support of solid partners, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl trade network."
         }
       ],
@@ -364,7 +364,7 @@ export const translations = {
       about: "Tentang Kami",
       news: "Berita",
       contact: "ROAD MAP",
-      investor: "MITRA BISNIS",
+      investor: "Mitra Bisnis",
       projects: "Proyek",
       governance: "Tata Kelola",
       getStarted: "INVESTOR",
@@ -494,7 +494,7 @@ export const translations = {
           content: "produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, dan nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
         },
         {
-          title: "MITRA BISNIS",
+          title: "Mitra Bisnis",
           content: "Sejak awal perjalanan, Genesis Digital Pearl membangun jaringan kemitraan strategis dengan penyelam tradisional, komunitas lokal, serta pelaku industri mutiara di berbagai wilayah Nusantara. Kolaborasi ini menjadi fondasi kuat dalam menjaga autentisitas dan keberlanjutan setiap produk yang kami hasilkan.\n\nPada pertengahan 2010, kami memperluas kerja sama dengan mitra budidaya mutiara di perairan Lombok. Kemitraan ini berkembang menjadi ekosistem bisnis yang terintegrasi, melibatkan pengrajin, desainer, dan asosiasi perdagangan mutiara terbesar di Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\n\nKini, mitra bisnis kami tidak hanya berperan dalam produksi, tetapi juga dalam transformasi digital. Bersama mereka, kami menghadirkan sistem perdagangan berbasis teknologi RFID-blockchain yang menjamin transparansi, keaslian, dan nilai investasi. Dengan dukungan mitra yang solid, Genesis Digital Pearl membuka peluang bagi investor global untuk bergabung dalam jaringan perdagangan mutiara yang visioner dan berkelas dunia."
         }
       ],
