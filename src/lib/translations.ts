@@ -34,11 +34,11 @@ export const translations = {
     projects: {
       badge: "Our Portfolio",
       title: "Pioneering Digital Excellence",
-      description: "Explore our signature projects where sophisticated technology meets the timeless elegance of the South Sea pearls.",
+      description: "Explore our signature projects where sophisticated technology meets the timeless elegance of the South Sea Pearls.",
       viewDetails: "View Details",
       items: [
         {
-          title: "Custom Pearl Jewelry Products",
+          title: "Custom Produk Perhiasan Mutiara",
           desc: "A blockchain-powered certification system ensuring the absolute authenticity and ethical origin of every pearl in our ecosystem.",
           category: "Technology"
         },
@@ -48,12 +48,12 @@ export const translations = {
           category: "Sustainability"
         },
         {
-          title: "Pearl Trading",
+          title: "Jual Beli Mutiara",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
         },
         {
-          title: "Certificate Service",
+          title: "Jasa Sertifikat",
           desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network.",
           category: "Security"
         }
@@ -69,7 +69,7 @@ export const translations = {
       legalCompany: "Legal Company",
       boardOfDirectors: "Board of Directors",
       governanceTitle: "Governance",
-      description: "PT. Genesis Digital Pearl in 2010 was intended for marine agriculture, wholesale pearl trade (export/import) and pearl jewelry retail located on the island of Lombok, West Nusa Tenggara. Over time, PT. Genesis Digital Pearl transformed into a South Sea pearl digital ecosystem, certificate services, NFT digital authentic certificates specifically for natural pearls and making the governance of the Real World Assets we own so that they can be enjoyed by all ages as a forum for exploring natural wealth and education through the Genesis Digital Pearl Museum.",
+      description: "PT. Genesis Digital Pearl in 2010 was intended for marine agriculture, wholesale pearl trade (export/import) and pearl jewelry retail located on the island of Lombok, West Nusa Tenggara. Over time, PT. Genesis Digital Pearl transformed into a South Sea Pearl digital ecosystem, certificate services, NFT digital authentic certificates specifically for natural pearls and making the governance of the Real World Assets we own so that they can be enjoyed by all ages as a forum for exploring natural wealth and education through the Genesis Digital Pearl Museum.",
       description2: "We have become a member of the Pearl Traders Association in West Nusa Tenggara, employing professional gemology experts to achieve optimal work results. PT. Genesis Digital Pearl in carrying out its work has collaborated with other national and international consultants, either as a Lead Firm or Associate. As a partner or associate to both government and private sectors, PT. Genesis Digital Pearl in handling a job will always comply with applicable national and international laws and regulations. With various information presented in this section, it is expected to provide a full and comprehensive overview of PT. Genesis Digital Pearl. And it is the great hope of PT. Genesis Digital Pearl to ultimately bridge the creation of mutual understanding to establish mutually beneficial partnerships between PT. Genesis Digital Pearl as a Pioneer of a safe, transparent, and trusted Digital Ecosystem.",
       profileTitle: "Company Profile",
       profileText: "PT. Genesis Digital Pearl is a leading digital architecture firm that bridges the gap between raw natural luxury and refined technology.",
@@ -80,20 +80,20 @@ export const translations = {
       visionTitle: "Vision & Mission",
       integrationTitle: "RFID and Blockchain Integration",
       rfidText: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated.",
-      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. Menetapkan standar baru industri mutiara berbasis teknologi and tata kelola yang baik, guna meningkatkan kepercayaan pasar and daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan and beretika, dengan mengedepankan inovasi, kepatuhan regulasi, and dampak positif bagi lingkungan serta masyarakat.",
+      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea Pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea Pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. Menetapkan standar baru industri mutiara berbasis teknologi and tata kelola yang baik, guna meningkatkan kepercayaan pasar and daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan and beretika, dengan mengedepankan inovasi, kepatuhan regulasi, and dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
           title: "What Is a Pearl", 
           desc: "Natural pearls are extremely rare organic gems, formed entirely in the wild without human intervention when a mollusk (such as an oyster) coats an accidental irritant—like a parasite or shell fragment—with layers of nacre. Unlike cultured pearls, these have no nucleus, are 100% nacre, and are highly valuable." 
         },
-        excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea pearls." },
+        excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea Pearls." },
         digitalTransformation: { title: "Digital Transformation", desc: "Pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain." },
         stability: { title: "Products", desc: "We provide a solid foundation for long-lasting digital growth and exceptional quality." },
         businessPartner: { title: "Future", desc: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
         ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." },
         digitalCertificate: { title: "Digital Certificate", desc: "Immutable blockchain-backed certification ensuring absolute provenance and authenticity for every natural pearl in our ecosystem." },
-        museumHeritage: { title: "Museum & Heritage", desc: "A curated digital journey through the centuries-old history and cultural significance of the South Sea pearl." }
+        museumHeritage: { title: "Museum & Heritage", desc: "A curated digital journey through the centuries-old history and cultural significance of the South Sea Pearl." }
       },
       features: {
         security: {
@@ -111,7 +111,7 @@ export const translations = {
       subtitle: "A Journey Through Nature's Finest Gem",
       backToHome: "Back to Home",
       karakteristikHeader: "Key Characteristics of Natural Pearls",
-      intro: "Most of the world's South Sea pearls are born in Indonesian waters — from Lombok, sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
+      intro: "Most of the world's South Sea Pearls are born in Indonesian waters — from Lombok, sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
       sections: [
         {
           title: "Who We Are",
@@ -123,7 +123,7 @@ export const translations = {
         },
         {
           title: "Farmer",
-          content: "A single natural South Sea pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
+          content: "A single natural South Sea Pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
         },
         {
           title: "Digital Transformation",
@@ -204,7 +204,7 @@ export const translations = {
         },
         { 
           title: "Asset Security", 
-          desc: "Multi-layered security protocols to protect physical and digital assets within the southern sea pearl ecosystem." 
+          desc: "Multi-layered security protocols to protect physical and digital assets within the South Sea Pearl ecosystem." 
         },
         { 
           title: "Quality Standards", 
@@ -300,7 +300,7 @@ export const translations = {
         {
           name: "NFT Provenance Certificate",
           price: "$2,800",
-          desc: "Blockchain-based authentication for rare South Sea pearl yields."
+          desc: "Blockchain-based authentication for rare South Sea Pearl yields."
         },
         {
           name: "Obsidian Node Secure Wallet",
