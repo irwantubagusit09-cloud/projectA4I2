@@ -131,7 +131,7 @@ export const translations = {
           subContent: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated."
         },
         {
-          title: "PRODUCTS",
+          title: "Products",
           content: "Our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investors not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
         },
         {
@@ -490,7 +490,7 @@ export const translations = {
           subContent: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, dan tidak bisa dimanipulasi."
         },
         {
-          title: "PRODUK",
+          title: "Produk",
           content: "produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, dan nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
         },
         {
