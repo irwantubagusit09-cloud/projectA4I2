@@ -198,15 +198,6 @@ export default function ShopPage() {
               </div>
             </Card>
           </div>
-
-          <div className="mt-32 text-center">
-            <Button asChild size="lg" variant="outline" className="rounded-full px-12 py-8 h-auto text-xl gap-3 border-primary/20 hover:bg-primary/5 group font-light">
-              <Link href="/">
-                <ArrowLeft className="w-6 h-6 group-hover:-translate-x-2 transition-transform" />
-                {t.investor.backToHome}
-              </Link>
-            </Button>
-          </div>
         </div>
       </section>
 
