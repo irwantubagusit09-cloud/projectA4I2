@@ -76,15 +76,6 @@ export default function ProjectsPage() {
               </Card>
             ))}
           </div>
-
-          <div className="mt-20 text-center">
-            <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-md hover:shadow-lg active:scale-95 font-light">
-              <Link href="/">
-                <ArrowLeft className="w-5 h-5" />
-                {t.investor.backToHome}
-              </Link>
-            </Button>
-          </div>
         </div>
       </section>
 
