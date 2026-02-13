@@ -10,8 +10,7 @@ import {
   Globe, 
   Layers, 
   Cpu, 
-  Gem,
-  ArrowLeft
+  Gem
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -71,13 +70,6 @@ export default function ServicesPage() {
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8 mb-20">
-            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
-              <Link href="/">
-                <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-                {t.nav.home}
-              </Link>
-            </Button>
-
             <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-light uppercase tracking-widest">
               <Zap className="w-4 h-4" />
               <span>{t.about.systemBadge}</span>
