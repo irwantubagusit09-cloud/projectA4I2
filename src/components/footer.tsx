@@ -2,11 +2,28 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Instagram, Linkedin, Twitter } from "lucide-react";
+import { Instagram, Linkedin } from "lucide-react";
 import { useLanguage } from "@/context/language-context";
+
+const XIcon = ({ size = 18 }: { size?: number }) => (
+  <svg
+    viewBox="0 0 24 24"
+    aria-hidden="true"
+    style={{ width: size, height: size }}
+    fill="currentColor"
+  >
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
 
 export function Footer() {
   const { t } = useLanguage();
+
+  const socialLinks = [
+    { icon: XIcon, href: "#" },
+    { icon: Linkedin, href: "#" },
+    { icon: Instagram, href: "#" },
+  ];
 
   return (
     <footer className="bg-background py-16 border-t border-border">
@@ -32,9 +49,9 @@ export function Footer() {
           </div>
 
           <div className="flex space-x-4">
-            {[Twitter, Linkedin, Instagram].map((Icon, i) => (
-              <Link key={i} href="#" className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-white transition-all">
-                <Icon size={18} />
+            {socialLinks.map((social, i) => (
+              <Link key={i} href={social.href} className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-white transition-all">
+                <social.icon size={18} />
               </Link>
             ))}
           </div>
