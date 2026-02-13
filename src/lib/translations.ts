@@ -379,7 +379,7 @@ export const translations = {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, serta benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sering dengan perkembangan jaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, and berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
+      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, serta benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sering dengan perkembangan jaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
       ctaPrimary: "Jelajahi",
       ctaSecondary: "Projects",
       stats: {
@@ -398,12 +398,12 @@ export const translations = {
       items: [
         {
           title: "Custom Produk Perhiasan Mutiara",
-          desc: "Sistem sertifikasi bertenaga blockchain yang memastikan keaslian absolut and asal etis dari setiap mutiara dalam ekosistem kami.",
+          desc: "Sistem sertifikasi bertenaga blockchain yang memastikan keaslian absolut dan asal etis dari setiap mutiara dalam ekosistem kami.",
           category: "Teknologi"
         },
         {
           title: "AI Budidaya Mutiara Berkelanjutan",
-          desc: "Sensor canggih and model AI yang memantau kesehatan laut serta mengoptimalkan kondisi budidaya dengan dampak lingkungan nol.",
+          desc: "Sensor canggih dan model AI yang memantau kesehatan laut serta mengoptimalkan kondisi budidaya dengan dampak lingkungan nol.",
           category: "Teknologi"
         },
         {
@@ -413,7 +413,7 @@ export const translations = {
         },
         {
           title: "Jasa Sertifikat",
-          desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik and asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, and disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, and kepada generasi mendatang.",
+          desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, dan disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, dan kepada generasi mendatang.",
           category: "Keamanan"
         }
       ]
@@ -429,30 +429,30 @@ export const translations = {
       boardOfDirectors: "Direksi",
       governanceTitle: "Tata Kelola",
       description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (eksport/import) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan jaman, PT. Geneesis Digital pearl bertransformasi menjadi ekosistem digital mutiara laut selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta mejadikan tata kelola Real World Aset yang kami miliki agar dapat di nikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melaui Museum Genesis Digital Pearl.",
-      description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi professional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh and menyeluruh. Serta besar harapan PT. Genesis Digital pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan and terpercaya.",
+      description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi professional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh dan menyeluruh. Serta besar harapan PT. Genesis Digital pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan dan terpercaya.",
       profileTitle: "Profil Perusahaan",
       profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemira yang menjembatani kemewahan alam dengan teknologi tinggi.",
       historyTitle: "Sejarah Kami",
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
       teamTitle: "Sejarah Kami",
-      teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, and pemikir strategis yang berbagi gairah umum untuk keunggulan.",
+      teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi gairah umum untuk keunggulan.",
       visionTitle: "Visi Dan Misi",
       integrationTitle: "Integrasi RFID dan Blockchain",
       rfidText: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, dan tidak bisa dimanipulasi.",
-      visionText: "Visi:\nMenjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, and tepercaya bagi dunia.\n\nMisi:\n1. Membangun ekosistem digital mutiara laut selatan yang transparan and terintegrasi, dengan menjamin ketertelusuran, keaslian, and integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, and aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, and pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil and berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, and konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi and tata kelola yang baik, guna meningkatkan kepercayaan pasar and daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan and beretika, dengan mengedepankan inovasi, kepatuhan regulasi, and dampak positif bagi lingkungan serta masyarakat.",
+      visionText: "Visi:\nMenjadi pelopor ekosistem digital mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMisi:\n1. Membangun ekosistem digital mutiara laut selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
           title: "Apa Itu Mutiara", 
-          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, and sangat berharga." 
+          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
         },
         excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen mutiara Laut Selatan terbaik dunia." },
         digitalTransformation: { title: "Transformasi Digital", desc: "Merintis pergeseran dari perdagangan tradisional ke ekosistem digital yang transparan berbasis blockchain." },
         stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
-        businessPartner: { title: "Masa Depan", desc: "Aliansi strategis dengan penyelam tradisional and rumah mode mewah global untuk memastikan sumber yang etis." },
-        whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah and teknologi digital yang murni." },
-        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan and infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
-        digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutlak and keaslian untuk setiap mutiara alami dalam ekosistem kami." },
-        museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad and signifikansi budaya mutiara Laut Selatan." }
+        businessPartner: { title: "Masa Depan", desc: "Aliansi strategis dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
+        whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
+        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
+        digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
+        museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya mutiara Laut Selatan." }
       },
       features: {
         security: {
@@ -474,7 +474,7 @@ export const translations = {
       sections: [
         {
           title: "Siapa Kami",
-          content: "Genesis Digital Pearl adalah perusahaan digital yang menjembatani kesenjangan antara keindahan alam and teknologi digital yang murni, memastikan warisan Laut Selatan terus berlanjut di era ekosistem digital global."
+          content: "Genesis Digital Pearl adalah perusahaan digital yang menjembatani kesenjangan antara keindahan alam dan teknologi digital yang murni, memastikan warisan Laut Selatan terus berlanjut di era ekosistem digital global."
         },
         {
           title: "Apa Itu Mutiara",
@@ -482,7 +482,7 @@ export const translations = {
         },
         {
           title: "Pembudidaya",
-          content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk and ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
+          content: "Satu mutiara Laut Selatan alami dapat membutuhkan waktu satu dekade untuk terbentuk dan ribuan kali lebih langka daripada mutiara budidaya, menjadikannya salah satu harta karun yang paling dicari di dunia."
         },
         {
           title: "Transformasi Digital",
@@ -502,15 +502,15 @@ export const translations = {
       characteristicsList: [
         { title: "Pembentukan (Tanpa Campur Tangan Manusia)", desc: "Terbentuk secara alami ketika puing-puing asing masuk ke jaringan lunak moluska. Makhluk tersebut mempertahankan diri dengan melapisi benda tersebut dengan nacre (mutiara)." },
         { title: "Kelangkaan", desc: "Mutiara sangat langka; diperkirakan kurang dari 1 dari 10.000 tiram liar menghasilkan mutiara berkualitas permata." },
-        { title: "Komposisi", desc: "Karena tidak memiliki inti manik-emani buatan manusia, pada dasarnya mutiara ini sepenuhnya padat." },
+        { title: "Komposisi", desc: "Karena tidak memiliki inti manik-emani buatan manusia, pada dasaksanya mutiara ini sepenuhnya padat." },
         { title: "Penampilan", desc: "Bentuknya seringkali tidak beraturan (barok), meskipun ada juga yang berbentuk bulat sempurna." },
-        { title: "Jenis", desc: "Mereka dapat hidup di air asin maupun air tawar, and memiliki berbagai warna mulai dari putih and merah muda hingga hitam." }
+        { title: "Jenis", desc: "Mereka dapat hidup di air asin maupun air tawar, dan memiliki berbagai warna mulai dari putih dan merah muda hingga hitam." }
       ]
     },
     news: {
       badge: "Berita Korporat",
       title: "Pembaruan Strategis Terbaru",
-      description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, and pengembangan ekosistem mewah kami.",
+      description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, dan pengembangan ekosistem mewah kami.",
       backToHome: "Beranda",
       readMore: "Baca Selengkapnya",
       visitCaption: '"Kunjungan Kerjasama Dengan Badan Pengendalian Dan Pengawasan Mutu Hasil Kelautan Dan Perikanan (BPPMHKP)"',
@@ -528,7 +528,7 @@ export const translations = {
         {
           date: "05 Des 2023",
           title: "Memperluas ke Pasar Eropa",
-          desc: "Kami dengan pride mengumumkan kehadiran konsultan digital kami yang akan datang di Paris and Milan."
+          desc: "Kami dengan pride mengumumkan kehadiran konsultan digital kami yang akan datang di Paris dan Milan."
         }
       ]
     },
@@ -550,7 +550,7 @@ export const translations = {
     governance: {
       badge: "Tata Kelola",
       title: "Tata Kelola Perusahaan",
-      description: "Prinsip-prinsip etika and standar operasional yang mendasari setiap keputusan di Genesis Digital Pearl.",
+      description: "Prinsip-prinsip etika dan standar operasional yang mendasari setiap keputusan di Genesis Digital Pearl.",
       backToIRDeck: "Kembali ke IR Deck",
       items: [
         { 
@@ -559,33 +559,33 @@ export const translations = {
         },
         { 
           title: "Kepatuhan Regulasi", 
-          desc: "Seluruh sistem digital kami dirancang untuk mematuhi standar hukum internasional and perlindungan data global." 
+          desc: "Seluruh sistem digital kami dirancang untuk mematuhi standar hukum internasional dan perlindungan data global." 
         },
         { 
           title: "Keamanan Aset", 
-          desc: "Protokol keamanan berlapis untuk melindungi aset fisik and digital dalam ekosistem mutiara laut selatan." 
+          desc: "Protokol keamanan berlapis untuk melindungi aset fisik dan digital dalam ekosistem mutiara laut selatan." 
         },
         { 
           title: "Standar Kualitas", 
-          desc: "Kami komitmen terhadap keunggulan diukur melalui audit berkala and sertifikasi industri tingkat atas." 
+          desc: "Kami komitmen terhadap keunggulan diukur melalui audit berkala dan sertifikasi industri tingkat atas." 
         }
       ]
     },
     roadmap: {
       badge: "Peta Jalan Strategis",
       title: "Mengarungi Masa Depan",
-      description: "Perjalanan kami dari warisan Indonesia menuju ekosistem digital global yang mewah and terpercaya.",
+      description: "Perjalanan kami dari warisan Indonesia menuju ekosistem digital global yang mewah dan terpercaya.",
       items: [
-        { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok and mengembangkan jaringan kemitraan inti di seluruh nusantara." },
-        { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT and pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
-        { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa and meluncurkan layanan concierge elit di Singapura." },
-        { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya and mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
+        { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
+        { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT dan pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
+        { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
+        { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
       ]
     },
     financials: {
       badge: "Kinerja Keuangan",
       title: "Fondasi Kokoh untuk Pertumbuhan Eksponensial",
-      description: "Arsitektur keuangan kami dirancang untuk stabilitas and imbal hasil tinggi, mencerminkan kesempurnaan aset alami kami.",
+      description: "Arsitektur keuangan kami dirancang untuk stabilitas dan imbal hasil tinggi, mencerminkan kesempurnaan aset alami kami.",
       metrics: {
         revenue: "Pertumbuhan Pendapatan",
         revenueDesc: "Pertumbuhan pendapatan tahun-ke-tahun di sektor aset digital mewah.",
@@ -616,13 +616,13 @@ export const translations = {
         securityVal: "Peringkat A+",
         securityDesc: "Komitmen teguh terhadap perlindungan aset digital.",
         returnsVal: "22% Tahunan",
-        returnsDesc: "Performa historis and proyeksi yang kuat.",
+        returnsDesc: "Performa historis dan proyeksi yang kuat.",
       },
       cta: "Minta Prospektus",
       backToHome: "Kembali ke Beranda",
       transparency: {
         title: "Transparansi & Kepercayaan",
-        description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, and akses langsung ke tim kemitraan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan and integritas absolut.",
+        description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, dan akses langsung ke tim kemitraan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan dan integritas absolut.",
         interestTitle: "Tertarik dengan detail lebih lanjut?",
         interestDesc: "Unduh ringkasan Hubungan Investor terbaru kami untuk melihat peta jalan keuangan kami yang komprehensif.",
         downloadCta: "IR Deck",
@@ -630,7 +630,7 @@ export const translations = {
     },
     irDeck: {
       title: "Dek Hubungan Investor",
-      description: "Tinjauan komprehensif mengenai kinerja keuangan, pencapaian strategis, and proyeksi masa depan kami.",
+      description: "Tinjauan komprehensif mengenai kinerja keuangan, pencapaian strategis, dan proyeksi masa depan kami.",
       backToInvestor: "Kembali ke Halaman Investor",
       documentHub: "Pusat Dokumen",
       sections: {
@@ -639,7 +639,7 @@ export const translations = {
         roadmap: "Peta Jalan Strategis",
         roadmapDesc: "Representasi visual dari inovasi teknologi kami yang akan datang.",
         governance: "Tata Kelola & Etika",
-        governanceDesc: "Komitmen kami terhadap bisnis yang etis and tanggung jawab perusahaan."
+        governanceDesc: "Komitmen kami terhadap bisnis yang etis dan tanggung jawab perusahaan."
       },
       downloadCta: "IR Deck",
       downloadNotice: "Klik tombol di bawah untuk mendapatkan salinan presentasi IR lengkap kami."
@@ -709,7 +709,7 @@ export const translations = {
       }
     },
     footer: {
-      rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi and keanggunan.",
+      rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi dan keanggunan.",
       links: {
         home: "Beranda",
         about: "Tentang Kami",
