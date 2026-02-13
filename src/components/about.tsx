@@ -185,7 +185,7 @@ export function About({ isHomePage = false }: AboutProps) {
           <div className="max-w-4xl mx-auto mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
               <div className="pt-4 text-center">
-                <div className="text-xl md:text-3xl font-bold text-white uppercase tracking-[0.3em] mb-10">
+                <div className="text-xl md:text-3xl font-bold text-white uppercase tracking-[0.3em] mb-10 transition-colors hover:text-secondary cursor-default">
                   {t.about.visionTitle}
                 </div>
                 <div className="text-white/80 leading-relaxed font-light italic space-y-4">
