@@ -185,7 +185,7 @@ export function About({ isHomePage = false }: AboutProps) {
           <div className="max-w-4xl mx-auto mb-24">
             <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
               <div className="pt-4 text-center">
-                <div className="inline-flex items-center px-6 md:px-8 py-2.5 rounded-full bg-white/10 text-white border border-white/20 text-xs md:text-sm font-bold uppercase tracking-[0.3em] shadow-lg mb-10 transition-all duration-300 hover:bg-secondary hover:text-primary hover:border-secondary hover:scale-105 mx-auto cursor-default">
+                <div className="inline-flex items-center px-10 md:px-14 py-4 md:py-6 rounded-full bg-white/10 text-white border border-white/20 text-xl md:text-3xl font-bold uppercase tracking-[0.3em] shadow-lg mb-10 transition-all duration-300 hover:bg-secondary hover:text-primary hover:border-secondary hover:scale-105 mx-auto cursor-default">
                   {t.about.visionTitle}
                 </div>
                 <div className="text-white/80 leading-relaxed font-light italic space-y-4">
