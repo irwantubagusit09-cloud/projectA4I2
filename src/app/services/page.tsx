@@ -99,9 +99,6 @@ export default function ServicesPage() {
                   <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
                 <CardContent className="p-10 space-y-6">
-                  <div className="w-14 h-14 bg-primary/5 rounded-2xl flex items-center justify-center group-hover:bg-primary/10 transition-colors">
-                    <service.icon className="text-secondary w-7 h-7" />
-                  </div>
                   <div className="space-y-4">
                     <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors tracking-wide">
                       {service.title}
