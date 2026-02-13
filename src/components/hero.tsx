@@ -97,7 +97,7 @@ export function Hero() {
           
           <div className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto pb-10">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-4 h-auto text-sm group w-full sm:w-auto transition-all duration-300 active:scale-95 shadow-xl shadow-primary/20 font-light">
-              <Link href="/about">
+              <Link href="/investor">
                 {t.hero.ctaPrimary}
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
