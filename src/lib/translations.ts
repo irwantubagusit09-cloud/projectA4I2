@@ -37,22 +37,22 @@ export const translations = {
       viewDetails: "View Details",
       items: [
         {
-          title: "Custom Produk Perhiasan Mutiara",
+          title: "Custom Pearl Jewelry Products",
           desc: "A blockchain-powered certification system ensuring the absolute authenticity and ethical origin of every pearl in our ecosystem.",
           category: "Technology"
         },
         {
-          title: "AI Budidaya Mutiara Berkelanjutan",
+          title: "AI Sustainable Pearl Cultivation",
           desc: "Advanced sensor arrays and AI models monitoring ocean health and optimize cultivation conditions with zero environmental impact.",
           category: "Sustainability"
         },
         {
-          title: "Jual Beli Mutiara",
+          title: "Pearl Trading",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
         },
         {
-          title: "Jasa Sertifikat",
+          title: "Certificate Services",
           desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network.",
           category: "Security"
         }
@@ -79,7 +79,7 @@ export const translations = {
       visionTitle: "Vision & Mission",
       integrationTitle: "RFID and Blockchain Integration",
       rfidText: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated.",
-      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea Pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea Pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
+      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea Pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea Pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. To set new industry standards for technology-based pearls and good governance, to increase market trust and international competitiveness.\n5. To encourage sustainable and ethical pearl industry growth, emphasizing innovation, regulatory compliance, and positive impact for the environment and society.",
       values: {
         integrity: { 
           title: "What Is a Pearl", 
@@ -114,7 +114,7 @@ export const translations = {
       sections: [
         {
           title: "Who We Are",
-          content: "Genesis Digital Pearl is a digital company that bridges the gap between natural beauty and pure digital technology, ensuring the legacy of the South Sea continues in the era of a global digital ecosystem."
+          content: "Genesis Digital Pearl is a digital company that bridges the gap between natural beauty and pure digital technology, ensuring the legacy of the South Sea Pearl continues in the era of a global digital ecosystem."
         },
         {
           title: "What Is a Pearl",
@@ -491,7 +491,7 @@ export const translations = {
         },
         {
           title: "PRODUK",
-          content: "Produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, dan nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
+          content: "produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, dan nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
         },
         {
           title: "MITRA BISNIS",
