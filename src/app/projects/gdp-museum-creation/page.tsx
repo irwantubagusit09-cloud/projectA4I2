@@ -74,7 +74,7 @@ export default function MuseumProjectDetail() {
               </div>
               <div className="space-y-8 animate-fade-in [animation-delay:200ms]">
                 <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed font-light italic text-justify">
-                  <p className="text-xl text-primary font-medium not-italic mb-6">Historical Narrative</p>
+                  <p className="text-xl text-primary font-medium not-italic mb-6">{museumData.narrativeHeader}</p>
                   <p>{museumData.narrative}</p>
                 </div>
                 <div className="flex gap-4 pt-6">
