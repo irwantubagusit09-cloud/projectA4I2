@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Instagram, Facebook } from "lucide-react";
 import { useLanguage } from "@/context/language-context";
+import { useState, useEffect } from "react";
 
 const XIcon = ({ size = 18 }: { size?: number }) => (
   <svg
@@ -29,6 +30,11 @@ const TiktokIcon = ({ size = 18 }: { size?: number }) => (
 
 export function Footer() {
   const { t } = useLanguage();
+  const [currentYear, setCurrentYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
 
   const socialLinks = [
     { icon: XIcon, href: "#" },
@@ -71,7 +77,7 @@ export function Footer() {
 
         <div className="text-center border-t border-border pt-8">
           <p className="text-sm text-muted-foreground font-light">
-            © {new Date().getFullYear()} Genesis Digital Pearl. {t.footer.rights}
+            © {currentYear || "..."} Genesis Digital Pearl. {t.footer.rights}
           </p>
         </div>
       </div>
