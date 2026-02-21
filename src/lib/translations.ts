@@ -78,7 +78,7 @@ export const translations = {
           desc: "- Exclusive Assistance",
           subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
-        { title: "- Innovation & Creativity", desc: "- Digital Integration" },
+        { title: "Innovation & Creativity", desc: "- Digital Integration" },
         { title: "Heritage & Culture", desc: "- Cultural Preservation" },
         { title: "Global Network", desc: "- Global Connectivity" },
         { title: "Asset Security", desc: "- Asset Protection" }
@@ -570,7 +570,7 @@ export const translations = {
           desc: "- Pendampingan Eksklusif",
           subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
         },
-        { title: "- Inovasi & Kreativitas", desc: "- Digital Integration" },
+        { title: "Inovasi & Kreativitas", desc: "- Digital Integration" },
         { title: "Warisan & Budaya", desc: "- Pelestarian Budaya" },
         { title: "Jaringan Global", desc: "- Konektivitas Global" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
@@ -601,7 +601,7 @@ export const translations = {
       crypto: {
         title: "Mata Uang Ekosistem Digital",
         subtitle: "Transaksi Global Tanpa Hambatan untuk Pasar Mewah",
-        narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, dan menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalihnya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, dan tidak dapat dibatalkan.",
+        narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, dan menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalihnya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, and tidak dapat dibatalkan.",
         budgetTitle: "Investasi Infrastruktur Kripto",
         budgetText: "Pengembangan dan integrasi global mata uang digital GDP memerlukan investasi strategis sebesar **$1,8 Juta USD**:",
         budgetList: [
