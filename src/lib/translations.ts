@@ -38,7 +38,7 @@ export const translations = {
       viewDetails: "View Details",
       items: [
         {
-          title: "Custom Pearl Jewelry Products",
+          title: "REAL WORLD ASSET",
           desc: "A blockchain-powered certification system ensuring the absolute authenticity and ethical origin of every pearl in our ecosystem.",
           category: "Technology"
         },
@@ -397,7 +397,7 @@ export const translations = {
       viewDetails: "Lihat Detail",
       items: [
         {
-          title: "Custom Produk Perhiasan Mutiara",
+          title: "REAL WORLD ASSET",
           desc: "Sistem sertifikasi bertenaga blockchain yang memastikan keaslian absolut dan asal etis dari setiap mutiara dalam ekosistem kami.",
           category: "Teknologi"
         },
