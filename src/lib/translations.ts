@@ -70,6 +70,9 @@ export const translations = {
         }
       ]
     },
+    services: {
+      description: "We are here to provide solutions that not only meet your needs, but also deliver a classy and meaningful experience. Every service we offer is designed with attention to detail, quality, and innovation, ensuring the best results for you.",
+    },
     projectDetails: {
       rwa: {
         title: "Real World Asset (RWA) Tokenization",
@@ -130,7 +133,7 @@ export const translations = {
         benefitsList: [
           { title: "Brand Authority", desc: "Solidifies Genesis Digital Pearl as the global thought leader and guardian of pearl heritage." },
           { title: "Educational Hub", desc: "Attracts researchers, students, and collectors, fostering a deeper appreciation for natural pearls." },
-          { title: "NFT Utility", desc: "Museum visitors and supporters receive exclusive 'Legacy NFTs' with real-world ecosystem perks." },
+          { title: "Utility NFT", desc: "Museum visitors and supporters receive exclusive 'Legacy NFTs' with real-world ecosystem perks." },
           { title: "Tourism & Prestige", desc: "Becomes a must-visit destination in NTB, driving local engagement and international visibility." }
         ]
       },
@@ -548,6 +551,9 @@ export const translations = {
         }
       ]
     },
+    services: {
+      description: "Kami hadir untuk memberikan solusi yang tidak hanya memenuhi kebutuhan Anda, tetapi juga menghadirkan pengalaman yang berkelas dan penuh makna. Setiap layanan yang kami tawarkan dirancang dengan perhatian pada detail, kualitas, dan inovasi, sehingga mampu memberikan hasil terbaik bagi Anda.",
+    },
     projectDetails: {
       rwa: {
         title: "Tokenisasi Real World Asset (RWA)",
@@ -573,7 +579,7 @@ export const translations = {
       crypto: {
         title: "Mata Uang Ekosistem Digital",
         subtitle: "Transaksi Global Tanpa Hambatan untuk Pasar Mewah",
-        narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, dan menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalanya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, dan tidak dapat dibatalkan.",
+        narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, dan menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalihnya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, dan tidak dapat dibatalkan.",
         budgetTitle: "Investasi Infrastruktur Kripto",
         budgetText: "Pengembangan dan integrasi global mata uang digital GDP memerlukan investasi strategis sebesar **$1,8 Juta USD**:",
         budgetList: [
@@ -651,7 +657,7 @@ export const translations = {
           { title: "Catatan Anti-Tanda Tangan", desc: "Setiap sertifikasi disimpan di buku besar terdesentralisasi, sehingga mustahil untuk diubah atau dipalsukan." },
           { title: "Kepercayaan Global", desc: "Metrik standar memungkinkan perdagangan lintas batas yang lebih mudah dan kepercayaan pasar yang lebih tinggi." },
           { title: "Apresiasi Nilai Aset", desc: "Mutiara bersertifikat secara konsisten mendapatkan harga yang lebih tinggi di pasar sekunder." },
-          { title: "Jaminan Etis", desc: "Ketertelusuran penuh memastikan bahwa setiap permata bersumber secara bertanggung jawab dan berkelanjutan." }
+          { title: "Jaminan Etis", desc: "Ketertelusuran penuh memastikan bahwa setiap gem adalah bersumber secara bertanggung jawab dan berkelanjutan." }
         ]
       }
     },

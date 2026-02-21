@@ -88,7 +88,7 @@ export default function ServicesPage() {
             </h1>
             
             <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto font-light italic">
-              {t.projects.description}
+              {t.services.description}
             </p>
           </div>
 
