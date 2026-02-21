@@ -48,7 +48,7 @@ export const translations = {
           category: "Technology"
         },
         {
-          title: "Pearl Trading",
+          title: "PEARL TRADING",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
         },
@@ -407,8 +407,8 @@ export const translations = {
           category: "Teknologi"
         },
         {
-          title: "Jual Beli Mutiara",
-          desc: "Platform perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui transparansi harga.",
+          title: "PERDAGANGAN MUTIARA",
+          desc: "Sistem perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui transparansi harga.",
           category: "Pasar"
         },
         {
