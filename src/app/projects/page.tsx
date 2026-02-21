@@ -25,8 +25,9 @@ export default function ProjectsPage() {
   // Placeholder images for projects
   const projectImages = [
     PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
-    PlaceHolderImages.find(img => img.id === "farmer-main")?.imageUrl,
-    PlaceHolderImages.find(img => img.id === "about-office")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "product-obsidian-wallet")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
   ];
 

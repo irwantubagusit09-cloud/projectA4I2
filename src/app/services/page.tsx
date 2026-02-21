@@ -10,7 +10,8 @@ import {
   Globe, 
   Layers, 
   Cpu, 
-  Gem
+  Gem,
+  Coins
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -40,20 +41,27 @@ export default function ServicesPage() {
     {
       title: t.projects.items[1].title,
       desc: t.projects.items[1].desc,
-      icon: Cpu,
-      image: PlaceHolderImages.find(img => img.id === "farmer-main")?.imageUrl,
-      category: "Innovation"
+      icon: Coins,
+      image: PlaceHolderImages.find(img => img.id === "product-obsidian-wallet")?.imageUrl,
+      category: "Finance"
     },
     {
       title: t.projects.items[2].title,
       desc: t.projects.items[2].desc,
-      icon: Globe,
-      image: PlaceHolderImages.find(img => img.id === "about-office")?.imageUrl,
-      category: "Global Trade"
+      icon: Cpu,
+      image: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
+      category: "Innovation"
     },
     {
       title: t.projects.items[3].title,
       desc: t.projects.items[3].desc,
+      icon: Globe,
+      image: PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
+      category: "Global Trade"
+    },
+    {
+      title: t.projects.items[4].title,
+      desc: t.projects.items[4].desc,
       icon: Layers,
       image: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
       category: "Digital Identity"

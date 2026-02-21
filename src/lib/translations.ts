@@ -34,7 +34,7 @@ export const translations = {
     projects: {
       badge: "Our Portfolio",
       title: "Pioneering Digital Excellence",
-      description: "Explore our signature projects where sophisticated technology meets the timeless elegance of the South Sea Pearls.",
+      description: "Explore our signature projects where sophisticated technology meets the timeless elegance of the South Sea Pearl.",
       viewDetails: "View Details",
       items: [
         {
@@ -43,8 +43,13 @@ export const translations = {
           category: "Technology"
         },
         {
+          title: "CRYPTOCURRENCY",
+          desc: "An exclusive digital currency integrated with our ecosystem, providing a secure and efficient medium for global pearl transactions.",
+          category: "Finance"
+        },
+        {
           title: "GDP MUSEUM CREATION",
-          desc: "Building digital and physical museums to educate the public about the history, heritage, and richness of the South Sea Pearls.",
+          desc: "Building digital and physical museums to educate the public about the history, heritage, and richness of the South Sea Pearl.",
           category: "Education"
         },
         {
@@ -86,7 +91,7 @@ export const translations = {
           title: "What Is a Pearl", 
           desc: "Natural pearls are extremely rare organic gems, formed entirely in the wild without human intervention when a mollusk (such as an oyster) coats an accidental irritant—like a parasite or shell fragment—with layers of nacre. Unlike cultured pearls, these have no nucleus, are 100% nacre, and are highly valuable." 
         },
-        excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea Pearls." },
+        excellence: { title: "Farmer", desc: "Our skilled cultivators blend traditional knowledge with modern technology to harvest the world's finest South Sea Pearl." },
         digitalTransformation: { title: "Digital Transformation", desc: "Pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain." },
         stability: { title: "Products", desc: "We provide a solid foundation for long-lasting digital growth and exceptional quality." },
         businessPartner: { title: "Future", desc: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing." },
@@ -107,11 +112,11 @@ export const translations = {
       }
     },
     pearlDetails: {
-      title: "The Essence of South Sea Pearls",
+      title: "The Essence of South Sea Pearl",
       subtitle: "A Journey Through Nature's Finest Gem",
       backToHome: "Back to Home",
       karakteristikHeader: "Key Characteristics of Natural Pearls",
-      intro: "Most of the world's South Sea Pearls are born in Indonesian waters — from Lombok, Sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
+      intro: "Most of the world's South Sea Pearl are born in Indonesian waters — from Lombok, Sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
       sections: [
         {
           title: "Who We Are",
@@ -133,7 +138,7 @@ export const translations = {
         },
         {
           title: "Products",
-          content: "Our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investor not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
+          content: "our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investor not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
         },
         {
           title: "Business Partners",
@@ -217,9 +222,9 @@ export const translations = {
       title: "Navigating the Future",
       description: "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust.",
       items: [
-        { title: "Foundation & Budidaya", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
+        { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
         { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
-        { title: "Global Ecosystem Expansion", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
+        { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
         { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
       ]
     },
@@ -400,6 +405,11 @@ export const translations = {
           title: "REAL WORLD ASSET",
           desc: "Sistem sertifikasi bertenaga blockchain yang memastikan keaslian absolut dan asal etis dari setiap mutiara dalam ekosistem kami.",
           category: "Teknologi"
+        },
+        {
+          title: "CRYPTOCURRENCY",
+          desc: "Mata uang digital eksklusif yang terintegrasi dengan ekosistem kami, menyediakan media yang aman dan efisien untuk transaksi mutiara global.",
+          category: "Keuangan"
         },
         {
           title: "PEMBUATAN MUSEUM GDP",
