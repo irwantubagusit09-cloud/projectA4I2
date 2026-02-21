@@ -66,6 +66,7 @@ export default function ServicesPage() {
     {
       title: t.services.items[4].title,
       desc: t.services.items[4].desc,
+      subDesc: t.services.items[4].subDesc,
       icon: Layers,
       image: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
       category: "Digital Identity"
@@ -125,7 +126,7 @@ export default function ServicesPage() {
                         {service.desc}
                       </p>
                       {service.subDesc && (
-                        <p className="text-muted-foreground leading-relaxed font-light italic whitespace-pre-line">
+                        <p className="text-muted-foreground leading-relaxed font-light italic whitespace-pre-line text-justify">
                           {service.subDesc}
                         </p>
                       )}
