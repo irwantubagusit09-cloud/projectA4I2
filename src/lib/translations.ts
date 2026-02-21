@@ -154,6 +154,27 @@ export const translations = {
           { title: "Secure Escrow", desc: "Safe and irreversible financial transactions powered by our digital infrastructure." },
           { title: "Scalable Ecosystem", desc: "A rapidly growing network of verified global buyers and premium producers." }
         ]
+      },
+      pearlCertification: {
+        title: "Pearl Certification & Standardization",
+        subtitle: "Global Benchmarks for Absolute Trust",
+        narrative: "The Certification and Standardization project by Genesis Digital Pearl establishes a world-class framework for the valuation and authentication of South Sea Pearls. By integrating traditional gemological expertise with blockchain-based digital identity (NFTs), we create an immutable record for every gem. This project aims to set the 'Gold Standard' for the industry, ensuring that every buyer—from private collectors to international luxury houses—can verify the size, luster, color, and ethical origin of their assets with 100% certainty. This system eliminates counterfeit risks and provides a solid foundation for the global pearl trade.",
+        budgetTitle: "Certification Infrastructure Budget",
+        budgetText: "The development of this global standard requires a strategic investment of **$1.2M USD**:",
+        budgetList: [
+          { item: "Digital Identity & NFT Lab Development", cost: "$450,000", desc: "Building the core blockchain layer for immutable pearl passports." },
+          { item: "Gemological Expert Recruitment & Training", cost: "$350,000", desc: "Hiring top-tier professionals to oversee physical grading processes." },
+          { item: "Global Registry & API Integration", cost: "$250,000", desc: "Connecting our database with international luxury trade platforms." },
+          { item: "Quality Assurance & Standardization", cost: "$150,000", desc: "Ensuring compliance with international jewelry and trade regulations." }
+        ],
+        benefitsTitle: "Ecosystem Benefits",
+        benefitsText: "Standardization is the cornerstone of a healthy and growing market:",
+        benefitsList: [
+          { title: "Tamper-Proof Records", desc: "Every certification is stored on a decentralized ledger, making it impossible to alter or forge." },
+          { title: "Global Trust", desc: "Standardized metrics allow for easier cross-border trading and higher market confidence." },
+          { title: "Asset Value Appreciation", desc: "Certified pearls consistently command higher prices in the secondary market." },
+          { title: "Ethical Assurance", desc: "Full traceability ensures that every gem is sourced responsibly and sustainably." }
+        ]
       }
     },
     about: {
@@ -532,7 +553,7 @@ export const translations = {
         title: "Tokenisasi Real World Asset (RWA)",
         subtitle: "Menjembatani Kemewahan Fisik dengan Likuiditas Digital",
         narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemilikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
-        budgetTitle: "Alokasi Anggaran Strategis",
+        budgetTitle: "Anggaran Strategis",
         budgetText: "Untuk memastikan keberhasilan peluncuran dan skalabilitas ekosistem RWA, kami telah menguraikan anggaran strategis sekitar **$2,5 Juta USD** untuk fase awal:",
         budgetList: [
           { item: "Pengembangan Infrastruktur Blockchain", cost: "$850.000", desc: "Membangun smart contract yang aman dan pasar kustom." },
@@ -610,6 +631,27 @@ export const translations = {
           { title: "Transparansi Harga", desc: "Penilaian pasar global secara real-time berdasarkan metrik kualitas mutiara standar." },
           { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
           { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
+        ]
+      },
+      pearlCertification: {
+        title: "Sertifikasi & Standarisasi Mutiara",
+        subtitle: "Tolok Ukur Global untuk Kepercayaan Mutlak",
+        narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat memverifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
+        budgetTitle: "Anggaran Infrastruktur Sertifikasi",
+        budgetText: "Pengembangan standar global ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
+        budgetList: [
+          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450.000", desc: "Membangun lapisan inti blockchain untuk paspor mutiara yang tidak dapat diubah." },
+          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350.000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
+          { item: "Registri Global & Integrasi API", cost: "$250.000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
+          { item: "Jaminan Kualitas & Standarisasi", cost: "$150.000", desc: "Memastikan kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
+        ],
+        benefitsTitle: "Manfaat Ekosistem",
+        benefitsText: "Standarisasi adalah landasan pasar yang sehat dan berkembang:",
+        benefitsList: [
+          { title: "Catatan Anti-Tanda Tangan", desc: "Setiap sertifikasi disimpan di buku besar terdesentralisasi, sehingga mustahil untuk diubah atau dipalsukan." },
+          { title: "Kepercayaan Global", desc: "Metrik standar memungkinkan perdagangan lintas batas yang lebih mudah dan kepercayaan pasar yang lebih tinggi." },
+          { title: "Apresiasi Nilai Aset", desc: "Mutiara bersertifikat secara konsisten mendapatkan harga yang lebih tinggi di pasar sekunder." },
+          { title: "Jaminan Etis", desc: "Ketertelusuran penuh memastikan bahwa setiap permata bersumber secara bertanggung jawab dan berkelanjutan." }
         ]
       }
     },
@@ -773,9 +815,9 @@ export const translations = {
       description: "Perjalanan kami dari warisan Indonesia menuju ekosistem digital global yang mewah dan terpercaya.",
       items: [
         { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
-        { title: "Fondasi & Budidaya", desc: "Meluncurkan sistem asal-usul berbasis NFT dan pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
-        { title: "Fondasi & Budidaya", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
-        { title: "Fondasi & Budidaya", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
+        { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT dan pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
+        { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
+        { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
       ]
     },
     financials: {
