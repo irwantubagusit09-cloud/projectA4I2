@@ -78,7 +78,7 @@ export const translations = {
           desc: "- Exclusive Assistance",
           subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
-        { title: "Digital Innovation", desc: "- Digital Integration" },
+        { title: "- Innovation & Creativity", desc: "- Digital Integration" },
         { title: "Heritage & Culture", desc: "- Cultural Preservation" },
         { title: "Global Network", desc: "- Global Connectivity" },
         { title: "Asset Security", desc: "- Asset Protection" }
@@ -570,7 +570,7 @@ export const translations = {
           desc: "- Pendampingan Eksklusif",
           subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
         },
-        { title: "Inovasi Digital", desc: "- Integrasi Digital" },
+        { title: "- Inovasi & Kreativitas", desc: "- Digital Integration" },
         { title: "Warisan & Budaya", desc: "- Pelestarian Budaya" },
         { title: "Jaringan Global", desc: "- Konektivitas Global" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
@@ -794,7 +794,7 @@ export const translations = {
         {
           date: "05 Des 2023",
           title: "Memperluas ke Pasar Eropa",
-          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris dan Milan."
+          desc: "Kami dengan bangga mengumumkan kehadiran konsultan digital kami yang akan datang di Paris and Milan."
         }
       ]
     },
