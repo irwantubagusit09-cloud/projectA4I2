@@ -75,11 +75,6 @@ export default function ProjectsPage() {
                     />
                   )}
                   <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                  <div className="absolute top-6 right-6">
-                    <span className="text-[10px] font-bold uppercase tracking-widest text-secondary bg-primary/90 backdrop-blur-md px-4 py-2 rounded-full border border-secondary/30">
-                      {project.category}
-                    </span>
-                  </div>
                 </div>
                 <CardContent className="p-10 space-y-6">
                   <div className="space-y-4">
@@ -89,12 +84,6 @@ export default function ProjectsPage() {
                     <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
                       {project.desc}
                     </p>
-                  </div>
-
-                  <div className="pt-4 flex justify-between items-center border-t border-border/50">
-                    <Button variant="ghost" className="p-0 text-primary hover:text-secondary hover:bg-transparent group/btn font-light gap-2">
-                      {t.projects.viewDetails} <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-                    </Button>
                   </div>
                 </CardContent>
               </Card>
