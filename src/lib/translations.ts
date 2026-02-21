@@ -133,6 +133,27 @@ export const translations = {
           { title: "NFT Utility", desc: "Museum visitors and supporters receive exclusive 'Legacy NFTs' with real-world ecosystem perks." },
           { title: "Tourism & Prestige", desc: "Becomes a must-visit destination in NTB, driving local engagement and international visibility." }
         ]
+      },
+      pearlTrading: {
+        title: "Pearl Trading Ecosystem",
+        subtitle: "Global Access to Indonesia's Finest South Sea Pearls",
+        narrative: "The Pearl Trading project by Genesis Digital Pearl is a sophisticated digital B2B and B2C marketplace designed to connect elite Indonesian pearl cultivators directly with international luxury houses and private collectors. By leveraging a transparent auction and direct-sale platform, we remove non-transparent middlemen, ensuring that farmers receive fair value and buyers receive authentic, high-quality gems. The platform features real-time price tracking, secure escrow services, and direct integration with our blockchain-based provenance system.",
+        budgetTitle: "Trading Platform Investment",
+        budgetText: "To scale our global trade footprint, we have allocated a strategic budget of **$1.5M USD**:",
+        budgetList: [
+          { item: "Platform Development & Security", cost: "$600,000", desc: "Building a high-frequency trading engine with multi-signature security." },
+          { item: "Global Logistics & Warehousing", cost: "$450,000", desc: "Establishing secure distribution hubs in key international markets." },
+          { item: "Marketing & Business Development", cost: "$300,000", desc: "Strategic outreach to global luxury retailers and elite collectors." },
+          { item: "Legal & Trade Compliance", cost: "$150,000", desc: "Ensuring smooth cross-border trade operations and regulatory compliance." }
+        ],
+        benefitsTitle: "Market Advantages",
+        benefitsText: "Our trading ecosystem offers significant benefits for our global partners:",
+        benefitsList: [
+          { title: "Direct Market Access", desc: "Eliminate intermediaries for better margins and direct relationships with producers." },
+          { title: "Price Transparency", desc: "Real-time global market valuation based on standardized pearl quality metrics." },
+          { title: "Secure Escrow", desc: "Safe and irreversible financial transactions powered by our digital infrastructure." },
+          { title: "Scalable Ecosystem", desc: "A rapidly growing network of verified global buyers and premium producers." }
+        ]
       }
     },
     about: {
@@ -568,6 +589,27 @@ export const translations = {
           { title: "Pusat Edukasi", desc: "Menarik peneliti, pelajar, dan kolektor, menumbuhkan apresiasi yang lebih dalam terhadap mutiara alami." },
           { title: "Utilitas NFT", desc: "Pengunjung dan pendukung museum menerima 'Legacy NFT' eksklusif dengan keuntungan ekosistem nyata." },
           { title: "Pariwisata & Prestise", desc: "Menjadi destinasi wajib dikunjungi di NTB, mendorong keterlibatan lokal dan visibilitas internasional." }
+        ]
+      },
+      pearlTrading: {
+        title: "Ekosistem Perdagangan Mutiara",
+        subtitle: "Akses Global ke Mutiara Laut Selatan Terbaik Indonesia",
+        narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, dan integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
+        budgetTitle: "Investasi Platform Perdagangan",
+        budgetText: "Untuk memperluas jejak perdagangan global kami, kami telah mengalokasikan anggaran strategis sebesar **$1,5 Juta USD**:",
+        budgetList: [
+          { item: "Pengembangan & Keamanan Platform", cost: "$600.000", desc: "Membangun mesin perdagangan frekuensi tinggi dengan keamanan multi-tanda tangan." },
+          { item: "Logistik & Pergudangan Global", cost: "$450.000", desc: "Membangun pusat distribusi yang aman di pasar internasional utama." },
+          { item: "Pemasaran & Pengembangan Bisnis", cost: "$300.000", desc: "Jangkauan strategis ke peritel mewah global dan kolektor elit." },
+          { item: "Kepatuhan Hukum & Perdagangan", cost: "$150.000", desc: "Memastikan kelancaran operasional perdagangan lintas batas dan kepatuhan regulasi." }
+        ],
+        benefitsTitle: "Keunggulan Pasar",
+        benefitsText: "Ekosistem perdagangan kami menawarkan manfaat signifikan bagi mitra global kami:",
+        benefitsList: [
+          { title: "Akses Pasar Langsung", desc: "Menghilangkan perantara untuk margin yang lebih baik dan hubungan langsung dengan produsen." },
+          { title: "Transparansi Harga", desc: "Penilaian pasar global secara real-time berdasarkan metrik kualitas mutiara standar." },
+          { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
+          { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
         ]
       }
     },
