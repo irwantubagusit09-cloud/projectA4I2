@@ -97,7 +97,7 @@ export const translations = {
         { 
           title: "Asset Security", 
           desc: "Premium Protection",
-          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\n\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security."
+          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\n\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security.\n\nEvery client has unique needs. We tailor our protection systems to match the character and value of your assets."
         }
       ]
     },
@@ -611,7 +611,7 @@ export const translations = {
         { 
           title: "Keamanan Aset", 
           desc: "Perlindungan Premium",
-          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi."
+          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda."
         }
       ]
     },
@@ -740,7 +740,7 @@ export const translations = {
       description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital Mutiara Laut Selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
       description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi profesional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh dan menyeluruh. Serta besar harapan PT. Genesis Digital Pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan dan terpercaya.",
       profileTitle: "Profil Perusahaan",
-      profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kemewahan alam dengan teknologi tinggi.",
+      profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemira yang menjembatani kemewahan alam dengan teknologi tinggi.",
       historyTitle: "Sejarah Kami",
       historyTitle2: "2018 - 2020",
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
