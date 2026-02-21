@@ -117,7 +117,7 @@ export default function ServicesPage() {
                         {service.desc}
                       </p>
                       {service.subDesc && (
-                        <p className="text-muted-foreground leading-relaxed font-light italic">
+                        <p className="text-muted-foreground leading-relaxed font-light italic whitespace-pre-line">
                           {service.subDesc}
                         </p>
                       )}

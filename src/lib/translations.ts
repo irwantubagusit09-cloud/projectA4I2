@@ -76,7 +76,7 @@ export const translations = {
         { 
           title: "Professional & Trusted", 
           desc: "- Exclusive Assistance",
-          subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards."
+          subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
         { title: "Digital Innovation", desc: "- Digital Integration" },
         { title: "Heritage & Culture", desc: "- Cultural Preservation" },
@@ -568,7 +568,7 @@ export const translations = {
         { 
           title: "Profesional & Terpercaya", 
           desc: "- Pendampingan Eksklusif",
-          subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional."
+          subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
         },
         { title: "Inovasi Digital", desc: "- Integrasi Digital" },
         { title: "Warisan & Budaya", desc: "- Pelestarian Budaya" },
@@ -668,7 +668,7 @@ export const translations = {
         budgetTitle: "Anggaran Infrastruktur Sertifikasi",
         budgetText: "Pengembangan standar global ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
         budgetList: [
-          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450.000", desc: "Membangun lapisan inti blockchain untuk paspor mutiara yang tidak dapat diubah." },
+          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun lapisan inti blockchain untuk paspor mutiara yang tidak dapat diubah." },
           { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
           { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
           { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Memastikan kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
