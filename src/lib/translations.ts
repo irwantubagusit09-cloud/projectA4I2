@@ -88,7 +88,7 @@ export const translations = {
           desc: "Premium Quality",
           subDesc: "We combine international standards with local cultural richness, creating a unique and unparalleled harmony.\n\nEach of our services is oriented towards high quality, because we believe that your satisfaction is the top priority."
         },
-        { title: "Global Network", desc: "- Global Connectivity" },
+        { title: "Commitment to Excellence", desc: "- Global Connectivity" },
         { title: "Asset Security", desc: "- Asset Protection" }
       ]
     },
@@ -575,20 +575,20 @@ export const translations = {
       items: [
         { 
           title: "Profesional & Terpercaya", 
-          desc: "- Pendampingan Eksklusif",
-          subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
+          desc: "- Exclusive Assistance",
+          subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
         { 
           title: "Inovasi & Kreativitas", 
-          desc: "- Karya yang Berbicara",
-          subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise.\n\nKami selalu menghadirkan ide-ide segar dan solusi kreatif yang relevan dengan perkembangan zaman."
+          desc: "- Masterpieces That Speak",
+          subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\n\nWe always present fresh ideas and creative solutions that are relevant to current developments."
         },
         { 
           title: "Integrasi Global & Lokal", 
           desc: "Kualitas Premium",
           subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\n\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
         },
-        { title: "Jaringan Global", desc: "- Konektivitas Global" },
+        { title: "Komitmen Pada Keunggulan", desc: "- Konektivitas Global" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
       ]
     },
