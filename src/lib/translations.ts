@@ -72,6 +72,13 @@ export const translations = {
     },
     services: {
       description: "We are here to provide solutions that not only meet your needs, but also deliver a classy and meaningful experience. Every service we offer is designed with attention to detail, quality, and innovation, ensuring the best results for you.",
+      items: [
+        { title: "- Professional & Trusted" },
+        { title: "- Digital Innovation" },
+        { title: "- Heritage & Culture" },
+        { title: "- Global Network" },
+        { title: "- Asset Security" }
+      ]
     },
     projectDetails: {
       rwa: {
@@ -553,6 +560,13 @@ export const translations = {
     },
     services: {
       description: "Kami hadir untuk memberikan solusi yang tidak hanya memenuhi kebutuhan Anda, tetapi juga menghadirkan pengalaman yang berkelas dan penuh makna. Setiap layanan yang kami tawarkan dirancang dengan perhatian pada detail, kualitas, dan inovasi, sehingga mampu memberikan hasil terbaik bagi Anda.",
+      items: [
+        { title: "- Profesional & Terpercaya" },
+        { title: "- Inovasi Digital" },
+        { title: "- Warisan & Budaya" },
+        { title: "- Jaringan Global" },
+        { title: "- Keamanan Aset" }
+      ]
     },
     projectDetails: {
       rwa: {
@@ -647,9 +661,9 @@ export const translations = {
         budgetText: "Pengembangan standar global ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
         budgetList: [
           { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450.000", desc: "Membangun lapisan inti blockchain untuk paspor mutiara yang tidak dapat diubah." },
-          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350.000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
-          { item: "Registri Global & Integrasi API", cost: "$250.000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
-          { item: "Jaminan Kualitas & Standarisasi", cost: "$150.000", desc: "Memastikan kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
+          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
+          { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
+          { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Memastikan kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
         ],
         benefitsTitle: "Manfaat Ekosistem",
         benefitsText: "Standarisasi adalah landasan pasar yang sehat dan berkembang:",
@@ -687,7 +701,7 @@ export const translations = {
       values: {
         integrity: { 
           title: "Apa Itu Mutiara", 
-          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (seperti tiram) melapisi iritan yang tidak disengaja—setelah parasit atau pecahan cangkang—dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
+          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (setelah parasit atau pecahan cangkang) melapisi iritan yang tidak disengaja dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
         },
         excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen Mutiara Laut Selatan terbaik dunia." },
         digitalTransformation: { title: "Transformasi Digital", desc: "Merintis pergeseran dari perdagangan tradisional ke ekosistem digital yang transparan berbasis blockchain." },
@@ -740,7 +754,7 @@ export const translations = {
         },
         {
           title: "Mitra Bisnis",
-          content: "Sejak awal perjalanan, Genesis Digital Pearl membangun jaringan kemitraan strategis dengan penyelam tradisional, komunitas lokal, serta pelaku industri mutiara di berbagai wilayah Nusantara. Kolaborasi ini menjadi fondasi kuat dalam menjaga autentisitas dan keberlanjutan setiap produk yang kami hasilkan.\n\nPada pertengahan 2010, kami memperluas kerja sama dengan mitra budidaya mutiara di perairan Lombok. Kemitraan ini berkembang menjadi ekosistem bisnis yang terintegrasi, melibatkan pengrajin, desainer, dan asosiasi perdagangan mutiara terbesar di Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\n\nKini, mitra bisnis kami tidak hanya berperan dalam produksi, tetapi juga dalam transformasi digital. Bersama mereka, kami menghadirkan sistem perdagangan berbasis teknologi RFID-blockchain yang menjamin transparansi, keaslian, dan nilai investasi. Dengan dukungan mitra yang solid, Genesis Digital Pearl membuka peluang bagi investor global untuk bergabung dalam jaringan perdagangan mutiara yang visioner dan berkelas dunia."
+          content: "Sejak awal perjalanan, Genesis Digital Pearl telah membangun jaringan kemitraan strategis dengan penyelam tradisional, komunitas lokal, serta pelaku industri mutiara di berbagai wilayah Nusantara. Kolaborasi ini menjadi fondasi kuat dalam menjaga autentisitas dan keberlanjutan setiap produk yang kami hasilkan.\n\nPada pertengahan 2010, kami memperluas kerja sama dengan mitra budidaya mutiara di perairan Lombok. Kemitraan ini berkembang menjadi ekosistem bisnis yang terintegrasi, melibatkan pengrajin, desainer, dan asosiasi perdagangan mutiara terbesar di Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\n\nKini, mitra bisnis kami tidak hanya berperan dalam produksi, tetapi juga dalam transformasi digital. Bersama mereka, kami menghadirkan sistem perdagangan berbasis teknologi RFID-blockchain yang menjamin transparansi, keaslian, dan nilai investasi. Dengan dukungan mitra yang solid, Genesis Digital Pearl membuka peluang bagi investor global untuk bergabung dalam jaringan perdagangan mutiara yang visioner dan berkelas dunia."
         }
       ],
       characteristicsList: [

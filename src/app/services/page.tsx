@@ -32,35 +32,35 @@ export default function ServicesPage() {
 
   const services = [
     {
-      title: t.projects.items[0].title,
+      title: t.services.items[0].title,
       desc: t.projects.items[0].desc,
       icon: ShieldCheck,
       image: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
       category: "Authenticity"
     },
     {
-      title: t.projects.items[1].title,
+      title: t.services.items[1].title,
       desc: t.projects.items[1].desc,
       icon: Coins,
       image: PlaceHolderImages.find(img => img.id === "product-obsidian-wallet")?.imageUrl,
       category: "Finance"
     },
     {
-      title: t.projects.items[2].title,
+      title: t.services.items[2].title,
       desc: t.projects.items[2].desc,
       icon: Cpu,
       image: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
       category: "Innovation"
     },
     {
-      title: t.projects.items[3].title,
+      title: t.services.items[3].title,
       desc: t.projects.items[3].desc,
       icon: Globe,
       image: PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
       category: "Global Trade"
     },
     {
-      title: t.projects.items[4].title,
+      title: t.services.items[4].title,
       desc: t.projects.items[4].desc,
       icon: Layers,
       image: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
