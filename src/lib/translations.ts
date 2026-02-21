@@ -88,7 +88,11 @@ export const translations = {
           desc: "Premium Quality",
           subDesc: "We combine international standards with local cultural richness, creating a unique and unparalleled harmony.\n\nEach of our services is oriented towards high quality, because we believe that your satisfaction is the top priority."
         },
-        { title: "Commitment to Excellence", desc: "Personal Approach" },
+        { 
+          title: "Commitment to Excellence", 
+          desc: "Personal Approach",
+          subDesc: "We understand that every client has unique needs. Therefore, our services are always personally tailored to provide targeted results."
+        },
         { title: "Asset Security", desc: "- Asset Protection" }
       ]
     },
@@ -267,7 +271,7 @@ export const translations = {
           content: "A single natural South Sea Pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
         },
         {
-          title: "Digital Transformation",
+          title: "Transformasi Digital",
           content: "Genesis Digital Pearl is pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain, ensuring absolute provenance for every natural treasure.",
           subTitle: "RFID and Blockchain Integration",
           subContent: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated."
@@ -576,19 +580,23 @@ export const translations = {
         { 
           title: "Profesional & Terpercaya", 
           desc: "- Pendampingan Eksklusif",
-          subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
+          subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
         },
         { 
           title: "Inovasi & Kreativitas", 
           desc: "- Karya yang Berbicara",
-          subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\n\nWe always present fresh ideas and creative solutions that are relevant to current developments."
+          subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise.\n\nKami selalu menghadirkan ide-ide segar dan solusi kreatif yang relevan dengan perkembangan zaman."
         },
         { 
           title: "Integrasi Global & Lokal", 
           desc: "Kualitas Premium",
           subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\n\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
         },
-        { title: "Komitmen Pada Keunggulan", desc: "Pendekatan Personal" },
+        { 
+          title: "Komitmen Pada Keunggulan", 
+          desc: "Pendekatan Personal",
+          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran."
+        },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
       ]
     },
@@ -805,7 +813,7 @@ export const translations = {
         {
           date: "12 Nov 2023",
           title: "Pencapaian Optimalisasi AI",
-          desc: "Sustainable Farm AI kami telah mencapai peningkatan presisi panen sebesar 15% melalui pembaruan deep learning."
+          desc: "Our Sustainable Farm AI kami telah mencapai peningkatan presisi panen sebesar 15% melalui pembaruan deep learning."
         },
         {
           date: "05 Des 2023",

@@ -58,6 +58,7 @@ export default function ServicesPage() {
     {
       title: t.services.items[3].title,
       desc: t.services.items[3].desc,
+      subDesc: t.services.items[3].subDesc,
       icon: Globe,
       image: PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
       category: "Global Trade"
