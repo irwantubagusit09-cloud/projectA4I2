@@ -97,7 +97,7 @@ export const translations = {
         { 
           title: "Asset Security", 
           desc: "Premium Protection",
-          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\n\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security.\n\nEvery client has unique needs. We tailor our protection systems to match the character and value of your assets."
+          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\n\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security.\n\nEvery client has unique needs. We tailor our protection systems to match the character and value of your assets.\n\nSecurity is not just about today, but about the future. We ensure your assets remain protected, verified, and valuable across generations."
         }
       ]
     },
@@ -269,7 +269,7 @@ export const translations = {
       intro: "Most of the world's South Sea Pearl are born in Indonesian waters — from Lombok, Sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
       sections: [
         {
-          title: "Who We Are",
+          title: "Siapa Kami",
           content: "Genesis Digital Pearl is a digital company that bridges the gap between natural beauty and pure digital technology, ensuring the legacy of the South Sea Pearl continues in the era of a global digital ecosystem."
         },
         {
@@ -611,7 +611,7 @@ export const translations = {
         { 
           title: "Keamanan Aset", 
           desc: "Perlindungan Premium",
-          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda."
+          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\n\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi."
         }
       ]
     },
@@ -748,7 +748,7 @@ export const translations = {
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi gairah umum untuk keunggulan.",
       visionTitle: "Visi Dan Misi",
       integrationTitle: "Integrasi RFID dan Blockchain",
-      rfidText: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, dan tidak bisa dimanipulasi.",
+      rfidText: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi.",
       visionText: " Vision:\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMission:\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
@@ -798,7 +798,7 @@ export const translations = {
           title: "Transformasi Digital",
           content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutiara mutlak untuk setiap harta karun alami.",
           subTitle: "Integrasi RFID dan Blockchain",
-          subContent: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, dan tidak bisa dimanipulasi."
+          subContent: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi."
         },
         {
           title: "Produk",
