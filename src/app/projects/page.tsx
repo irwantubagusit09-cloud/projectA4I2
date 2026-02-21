@@ -78,9 +78,11 @@ export default function ProjectsPage() {
                 </div>
                 <CardContent className="p-10 space-y-6">
                   <div className="space-y-4">
-                    <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors tracking-wide uppercase">
-                      {project.title}
-                    </h3>
+                    <Link href={`/projects/${project.slug}`} className="block">
+                      <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors tracking-wide uppercase hover:underline underline-offset-8">
+                        {project.title}
+                      </h3>
+                    </Link>
                     <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
                       {project.desc}
                     </p>

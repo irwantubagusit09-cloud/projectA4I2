@@ -15,6 +15,7 @@ export const translations = {
     },
     common: {
       backToTop: "TOP",
+      back: "Back",
     },
     hero: {
       badge: "Redefining Digital Elegance",
@@ -38,31 +39,59 @@ export const translations = {
       viewDetails: "View Details",
       items: [
         {
+          slug: "real-world-asset",
           title: "REAL WORLD ASSET",
           desc: "A blockchain-powered certification system ensuring the absolute authenticity and ethical origin of every pearl in our ecosystem.",
           category: "Technology"
         },
         {
+          slug: "cryptocurrency",
           title: "CRYPTOCURRENCY",
           desc: "An exclusive digital currency integrated with our ecosystem, providing a secure and efficient medium for global pearl transactions.",
           category: "Finance"
         },
         {
+          slug: "gdp-museum-creation",
           title: "GDP MUSEUM CREATION",
           desc: "Building digital and physical museums to educate the public about the history, heritage, and richness of the South Sea Pearl.",
           category: "Education"
         },
         {
+          slug: "pearl-trading",
           title: "PEARL TRADING",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
         },
         {
+          slug: "pearl-certification",
           title: "Pearl Certification and Standardization Services",
           desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network. Every pearl we certify is inspected, recorded, and presented with full responsibility to the buyer, to history, and to future generations.",
           category: "Security"
         }
       ]
+    },
+    projectDetails: {
+      rwa: {
+        title: "Real World Asset (RWA) Tokenization",
+        subtitle: "Bridging Physical Luxury with Digital Liquidity",
+        narrative: "The Real World Asset (RWA) project by Genesis Digital Pearl is a groundbreaking initiative to tokenize high-value physical assets—primarily our premium South Sea Pearls—on the blockchain. By converting physical assets into digital tokens, we solve the age-old problems of liquidity, provenance, and global accessibility in the luxury market. Every token represents a fractional or full ownership of a certified, physical pearl stored in our high-security vaults. This system allows for instant, peer-to-peer trading without the need for traditional intermediaries, reducing costs and increasing transparency.",
+        budgetTitle: "Strategic Budget Allocation",
+        budgetText: "To ensure the successful launch and scalability of the RWA ecosystem, we have outlined a strategic budget of approximately **$2.5M USD** for the initial phase:",
+        budgetList: [
+          { item: "Blockchain Infrastructure Development", cost: "$850,000", desc: "Building secure smart contracts and a custom marketplace." },
+          { item: "Legal & Compliance Framework", cost: "$500,000", desc: "Securing international licenses for digital asset trading." },
+          { item: "Asset Acquisition & Appraisal", cost: "$750,000", desc: "Initial inventory of investment-grade South Sea Pearls." },
+          { item: "Marketing & Global Outreach", cost: "$400,000", desc: "Brand positioning in European and Asian luxury hubs." }
+        ],
+        benefitsTitle: "Investor Benefits & ROI",
+        benefitsText: "Investors participating in the RWA ecosystem stand to gain significant advantages:",
+        benefitsList: [
+          { title: "Enhanced Liquidity", desc: "Trade luxury assets 24/7 on our digital platform with near-instant settlement." },
+          { title: "Fractional Ownership", desc: "Lower barriers to entry, allowing diverse investors to own portions of high-value assets." },
+          { title: "Absolute Provenance", desc: "Immutably recorded history ensures the asset's value and ethical origin are never in doubt." },
+          { title: "Projected ROI", desc: "Anticipated appreciation of 15-20% annually based on the rising scarcity of natural pearls and platform adoption." }
+        ]
+      }
     },
     about: {
       legacy: "Company Profile",
@@ -379,6 +408,7 @@ export const translations = {
     },
     common: {
       backToTop: "KE ATAS",
+      back: "Kembali",
     },
     hero: {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
@@ -402,31 +432,59 @@ export const translations = {
       viewDetails: "Lihat Detail",
       items: [
         {
+          slug: "real-world-asset",
           title: "REAL WORLD ASSET",
           desc: "Sistem sertifikasi bertenaga blockchain yang memastikan keaslian absolut dan asal etis dari setiap mutiara dalam ekosistem kami.",
           category: "Teknologi"
         },
         {
+          slug: "cryptocurrency",
           title: "CRYPTOCURRENCY",
           desc: "Mata uang digital eksklusif yang terintegrasi dengan ekosistem kami, menyediakan media yang aman dan efisien untuk transaksi mutiara global.",
           category: "Keuangan"
         },
         {
+          slug: "gdp-museum-creation",
           title: "PEMBUATAN MUSEUM GDP",
           desc: "Pembangunan museum digital dan fisik untuk mengedukasi masyarakat mengenai sejarah, warisan, dan kekayaan Mutiara Laut Selatan.",
           category: "Edukasi"
         },
         {
+          slug: "pearl-trading",
           title: "PERDAGANGAN MUTIARA",
           desc: "Sistem perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui transparansi harga.",
           category: "Pasar"
         },
         {
+          slug: "pearl-certification",
           title: "JASA SERTIFIKASI DAN STANDARISASI MUTIARA",
           desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, dan disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, dan kepada generasi mendatang.",
           category: "Keamanan"
         }
       ]
+    },
+    projectDetails: {
+      rwa: {
+        title: "Tokenisasi Real World Asset (RWA)",
+        subtitle: "Menjembatani Kemewahan Fisik dengan Likuiditas Digital",
+        narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemilikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
+        budgetTitle: "Alokasi Anggaran Strategis",
+        budgetText: "Untuk memastikan keberhasilan peluncuran dan skalabilitas ekosistem RWA, kami telah menguraikan anggaran strategis sekitar **$2,5 Juta USD** untuk fase awal:",
+        budgetList: [
+          { item: "Pengembangan Infrastruktur Blockchain", cost: "$850.000", desc: "Membangun smart contract yang aman dan pasar kustom." },
+          { item: "Kerangka Kerja Legal & Kepatuhan", cost: "$500.000", desc: "Mengamankan lisensi internasional untuk perdagangan aset digital." },
+          { item: "Akuisisi & Penilaian Aset", cost: "$750.000", desc: "Inventaris awal Mutiara Laut Selatan kelas investasi." },
+          { item: "Pemasaran & Jangkauan Global", cost: "$400.000", desc: "Positioning merek di pusat kemewahan Eropa dan Asia." }
+        ],
+        benefitsTitle: "Manfaat Investor & ROI",
+        benefitsText: "Investor yang berpartisipasi dalam ekosistem RWA akan mendapatkan keuntungan signifikan:",
+        benefitsList: [
+          { title: "Likuiditas yang Ditingkatkan", desc: "Perdagangkan aset mewah 24/7 di platform digital kami dengan penyelesaian instan." },
+          { title: "Kepemilikan Fraksional", desc: "Hambatan masuk yang lebih rendah, memungkinkan investor beragam untuk memiliki bagian dari aset bernilai tinggi." },
+          { title: "Asal-usul Absolut", desc: "Riwayat yang dicatat secara permanen memastikan nilai dan asal etis aset tidak pernah diragukan." },
+          { title: "Proyeksi ROI", desc: "Antisipasi kenaikan nilai 15-20% per tahun berdasarkan kelangkaan mutiara alami dan adopsi platform." }
+        ]
+      }
     },
     about: {
       legacy: "Company Profile",
