@@ -83,7 +83,7 @@ export const translations = {
           desc: "- Masterpieces That Speak",
           subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\n\nWe always present fresh ideas and creative solutions that are relevant to current developments."
         },
-        { title: "Heritage & Culture", desc: "- Cultural Preservation" },
+        { title: "Global & Local Integration", desc: "- Cultural Preservation" },
         { title: "Global Network", desc: "- Global Connectivity" },
         { title: "Asset Security", desc: "- Asset Protection" }
       ]
@@ -579,7 +579,7 @@ export const translations = {
           desc: "- Karya yang Berbicara",
           subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise.\n\nKami selalu menghadirkan ide-ide segar dan solusi kreatif yang relevan dengan perkembangan zaman."
         },
-        { title: "Warisan & Budaya", desc: "- Pelestarian Budaya" },
+        { title: "Integrasi Global & Lokal", desc: "- Pelestarian Budaya" },
         { title: "Jaringan Global", desc: "- Konektivitas Global" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
       ]
@@ -588,7 +588,7 @@ export const translations = {
       rwa: {
         title: "Tokenisasi Real World Asset (RWA)",
         subtitle: "Menjembatani Kemewahan Fisik dengan Likuiditas Digital",
-        narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan Indonesia premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemilikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
+        narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan Indonesia premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemipikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
         budgetTitle: "Anggaran Strategis",
         budgetText: "Untuk memastikan keberhasilan peluncuran dan skalabilitas ekosistem RWA, kami telah menguraikan anggaran strategis sekitar **$2,5 Juta USD** untuk fase awal:",
         budgetList: [
@@ -653,7 +653,7 @@ export const translations = {
         subtitle: "Akses Global ke Mutiara Laut Selatan Terbaik Indonesia",
         narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, dan integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
         budgetTitle: "Investasi Platform Perdagangan",
-        budgetText: "Untuk memperluas jejak perdagangan global kami, kami telah mengalokasikan anggaran strategis sebesar **$1,5 Juta USD**:",
+        budgetText: "To scale our global trade footprint, we have allocated a strategic budget of **$1,5 Juta USD**:",
         budgetList: [
           { item: "Pengembangan & Keamanan Platform", cost: "$600.000", desc: "Membangun mesin perdagangan frekuensi tinggi dengan keamanan multi-tanda tangan." },
           { item: "Logistik & Pergudangan Global", cost: "$450.000", desc: "Membangun pusat distribusi yang aman di pasar internasional utama." },
@@ -661,12 +661,12 @@ export const translations = {
           { item: "Kepatuhan Hukum & Perdagangan", cost: "$150.000", desc: "Memastikan kelancaran operasional perdagangan lintas batas dan kepatuhan regulasi." }
         ],
         benefitsTitle: "Keunggulan Pasar",
-        benefitsText: "Ekosistem perdagangan kami menawarkan manfaat signifikan bagi mitra global kami:",
+        benefitsText: "Our trading ecosystem offers significant benefits for our global partners:",
         benefitsList: [
-          { title: "Akses Pasar Langsung", desc: "Menghilangkan perantara untuk margin yang lebih baik dan hubungan langsung dengan produsen." },
-          { title: "Transparansi Harga", desc: "Penilaian pasar global secara real-time berdasarkan metrik kualitas mutiara standar." },
-          { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
-          { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
+          { title: "Akses Pasar Langsung", desc: "Eliminate intermediaries for better margins and direct relationships with producers." },
+          { title: "Transparansi Harga", desc: "Real-time global market valuation based on standardized pearl quality metrics." },
+          { title: "Escrow yang Aman", desc: "Safe and irreversible financial transactions powered by our digital infrastructure." },
+          { title: "Ekosistem Terukur", desc: "A rapidly growing network of verified global buyers and premium producers." }
         ]
       },
       pearlCertification: {
@@ -674,12 +674,12 @@ export const translations = {
         subtitle: "Tolok Ukur Global untuk Kepercayaan Mutlak",
         narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat memverifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
         budgetTitle: "Anggaran Infrastruktur Sertifikasi",
-        budgetText: "Pengembangan standar global ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
+        budgetText: "The development of this global standard requires a strategic investment of **$1,2 Juta USD**:",
         budgetList: [
-          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun lapisan inti blockchain untuk paspor mutiara yang tidak dapat diubah." },
-          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
-          { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
-          { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Memastikan kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
+          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Building the core blockchain layer for immutable pearl passports." },
+          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Hiring top-tier professionals to oversee physical grading processes." },
+          { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Connecting our database with international luxury trade platforms." },
+          { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Ensuring compliance with international jewelry and trade regulations." }
         ],
         benefitsTitle: "Manfaat Ekosistem",
         benefitsText: "Standarisasi adalah landasan pasar yang sehat dan berkembang:",
@@ -687,7 +687,7 @@ export const translations = {
           { title: "Catatan Anti-Tanda Tangan", desc: "Setiap sertifikasi disimpan di buku besar terdesentralisasi, sehingga mustahil untuk diubah atau dipalsukan." },
           { title: "Kepercayaan Global", desc: "Metrik standar memungkinkan perdagangan lintas batas yang lebih mudah dan kepercayaan pasar yang lebih tinggi." },
           { title: "Apresiasi Nilai Aset", desc: "Mutiara bersertifikat secara konsisten mendapatkan harga yang lebih tinggi di pasar sekunder." },
-          { title: "Jaminan Etis", desc: "Ketertelusuran penuh memastikan bahwa setiap gem adalah bersumber secara bertanggung jawab dan berkelanjutan." }
+          { title: "Jaminan Etis", desc: "Full traceability ensures that every gem is sourced responsibly and sustainably." }
         ]
       }
     },
