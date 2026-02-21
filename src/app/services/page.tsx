@@ -30,6 +30,12 @@ export default function ServicesPage() {
 
   if (!mounted) return null;
 
+  const renderSubDesc = (text: string) => {
+    return text.split('**').map((part, i) => 
+      i % 2 === 1 ? <strong key={i} className="font-bold text-primary">{part}</strong> : part
+    );
+  };
+
   const services = [
     {
       title: t.services.items[0].title,
@@ -127,7 +133,7 @@ export default function ServicesPage() {
                       </p>
                       {service.subDesc && (
                         <p className="text-muted-foreground leading-relaxed font-light italic whitespace-pre-line text-justify">
-                          {service.subDesc}
+                          {renderSubDesc(service.subDesc)}
                         </p>
                       )}
                     </div>
