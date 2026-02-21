@@ -73,11 +73,11 @@ export const translations = {
     services: {
       description: "We are here to provide solutions that not only meet your needs, but also deliver a classy and meaningful experience. Every service we offer is designed with attention to detail, quality, and innovation, ensuring the best results for you.",
       items: [
-        { title: "- Professional & Trusted" },
-        { title: "- Digital Innovation" },
-        { title: "- Heritage & Culture" },
-        { title: "- Global Network" },
-        { title: "- Asset Security" }
+        { title: "Professional & Trusted" },
+        { title: "Digital Innovation" },
+        { title: "Heritage & Culture" },
+        { title: "Global Network" },
+        { title: "Asset Security" }
       ]
     },
     projectDetails: {
@@ -220,7 +220,7 @@ export const translations = {
         stability: { title: "Products", desc: "We provide a solid foundation for long-lasting digital growth and exceptional quality." },
         businessPartner: { title: "Future", desc: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
-        ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future-proof digital infrastructure, setting the global standard for pearl ecosystem technology." },
+        ourAuthority: { title: "Our Authority (Why Us)", desc: "Kami adalah jembatan definitif antara kemewahan warisan dan infrastruktur digital masa depan, menetapkan standar global untuk teknologi ekosistem mutiara." },
         digitalCertificate: { title: "Digital Certificate", desc: "Immutable blockchain-backed certification ensuring absolute provenance and authenticity for every natural pearl in our ecosystem." },
         museumHeritage: { title: "Museum & Heritage", desc: "A curated digital journey through the centuries-old history and cultural significance of the South Sea Pearl." }
       },
@@ -561,11 +561,11 @@ export const translations = {
     services: {
       description: "Kami hadir untuk memberikan solusi yang tidak hanya memenuhi kebutuhan Anda, tetapi juga menghadirkan pengalaman yang berkelas dan penuh makna. Setiap layanan yang kami tawarkan dirancang dengan perhatian pada detail, kualitas, dan inovasi, sehingga mampu memberikan hasil terbaik bagi Anda.",
       items: [
-        { title: "- Profesional & Terpercaya" },
-        { title: "- Inovasi Digital" },
-        { title: "- Warisan & Budaya" },
-        { title: "- Jaringan Global" },
-        { title: "- Keamanan Aset" }
+        { title: "Profesional & Terpercaya" },
+        { title: "Inovasi Digital" },
+        { title: "Warisan & Budaya" },
+        { title: "Jaringan Global" },
+        { title: "Keamanan Aset" }
       ]
     },
     projectDetails: {
@@ -708,7 +708,7 @@ export const translations = {
         stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
         businessPartner: { title: "Masa Depan", desc: "Aliansi strategis dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
-        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitit antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
+        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara kemewahan warisan dan infrastruktur digital masa depan, menetapkan standar global untuk teknologi ekosistem mutiara." },
         digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutiara mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
         museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya Mutiara Laut Selatan." }
       },
