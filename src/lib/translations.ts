@@ -87,14 +87,14 @@ export const translations = {
         { 
           title: "Global & Local Integration", 
           desc: "Premium Quality",
-          subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\n\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
+          subDesc: "We combine international standards with local cultural richness, creating a unique and incomparable harmony.\n\nEvery one of our services is high-quality oriented, as we believe your satisfaction is the top priority."
         },
         { 
           title: "Commitment to Excellence", 
           desc: "Personal Approach",
           subDesc: "We understand that every client has unique needs. Therefore, our services are always personally tailored to provide targeted results.\n\nWe never stop innovating. Every service is a reflection of our dedication to delivering the best, without compromise."
         },
-        { title: "Asset Security", desc: "- Asset Protection" }
+        { title: "Asset Security", desc: "Premium Protection" }
       ]
     },
     projectDetails: {
@@ -130,7 +130,7 @@ export const translations = {
         budgetList: [
           { item: "Tokenomics & Smart Contract Audit", cost: "$450,000", desc: "Developing a robust economic model and securing rigorous security audits." },
           { item: "Exchange Listing & Liquidity", cost: "$600,000", desc: "Ensuring token availability on major global digital asset exchanges." },
-          { item: "Dompet & Gerbang Pembayaran", cost: "$400,000", desc: "Integrating secure digital wallets and seamless merchant payment solutions." },
+          { item: "Wallets & Payment Gateways", cost: "$400,000", desc: "Integrating secure digital wallets and seamless merchant payment solutions." },
           { item: "Community & Ecosystem Growth", cost: "$350,000", desc: "Building a global community of traders, collectors, and investors." }
         ],
         benefitsTitle: "Strategic Advantages",
@@ -277,7 +277,7 @@ export const translations = {
           content: "A single natural South Sea Pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
         },
         {
-          title: "Transformasi Digital",
+          title: "Digital Transformation",
           content: "Genesis Digital Pearl is pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain, ensuring absolute provenance for every natural treasure.",
           subTitle: "RFID and Blockchain Integration",
           subContent: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated."
@@ -386,11 +386,11 @@ export const translations = {
         assets: "Assets Under Management",
         assetsDesc: "Total value of physical and digital assets under management.",
         efficiency: "Operational Efficiency",
-        efficiencyDesc: "Efisiensi biaya terhadap pendapatan di seluruh operasi global."
+        efficiencyDesc: "Cost-to-income efficiency across global operations."
       },
       strategy: {
-        title: "Outlook Investasi Strategis",
-        content: "Strategi alokasi modal kami memprioritaskan perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas jangka panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
+        title: "Strategic Investment Outlook",
+        content: "Our capital allocation strategy prioritizes the expansion of AI-driven cultivation centers and the scaling of global digital trade infrastructure. We maintain a conservative leverage ratio to ensure long-term stability while pursuing high-growth market opportunities in Asia and Europe.",
         tags: ["Low Leverage", "High ROI", "Sustainable Growth"]
       },
       backToIRDeck: "Back to IR Deck"
@@ -401,13 +401,13 @@ export const translations = {
       description: "Genesis Digital Pearl is scaling its vision to integrate physical excellence with digital trust. We invite strategic partners to join our global journey.",
       stats: {
         growth: "Global Reach",
-        security: "Keamanan Aset",
+        security: "Asset Security",
         returns: "Projected ROI",
         growthVal: "12+ Nations",
         growthDesc: "Strategic presence in key global luxury markets.",
         securityVal: "A+ Rated",
         securityDesc: "Unwavering commitment to digital asset protection.",
-        returnsVal: "22% Tahunan",
+        returnsVal: "22% Annual",
         returnsDesc: "Strong historical and projected performance.",
       },
       cta: "Request Prospectus",
@@ -604,7 +604,7 @@ export const translations = {
           desc: "Pendekatan Personal",
           subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran.\n\nKami tidak pernah berhenti berinovasi. Setiap layanan adalah refleksi dari dedikasi kami untuk menghadirkan yang terbaik, tanpa kompromi."
         },
-        { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
+        { title: "Keamanan Aset", desc: "Perlindungan Premium" }
       ]
     },
     projectDetails: {
@@ -649,7 +649,7 @@ export const translations = {
           { title: "Transaksi Tanpa Batas", desc: "Eksekusi transaksi bernilai jutaan dolar antar negara dalam hitungan detik, bukan hari." },
           { title: "Hadiah Ekosistem", desc: "Pemegang mendapatkan akses eksklusif ke rilis mutiara edisi terbatas dan lelang pribadi." },
           { title: "Utilitas & Tata Kelola", desc: "Token memberikan hak suara pada pengembangan ekosistem dan perluasan pertanian di masa depan." },
-          { title: "Market Adoption", desc: "As the primary medium for our global trade, token utility is directly tied to ecosystem growth." }
+          { title: "Market Adoption", desc: "Sebagai media utama untuk perdagangan global kami, utilitas token terkait langsung dengan pertumbuhan ekosistem." }
         ]
       },
       museum: {
@@ -680,7 +680,7 @@ export const translations = {
         narrativeHeader: "Infrastruktur Perdagangan Global",
         narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, dan integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
         budgetTitle: "Investasi Platform Perdagangan",
-        budgetText: "To scale our global trade footprint, we have allocated a strategic budget of **$1,5 Juta USD**:",
+        budgetText: "Untuk menskalakan jejak perdagangan global kami, kami telah mengalokasikan anggaran strategis sebesar **$1,5 Juta USD**:",
         budgetList: [
           { item: "Pengembangan & Keamanan Platform", cost: "$600.000", desc: "Membangun mesin perdagangan frekuensi tinggi dengan keamanan multi-tanda tangan." },
           { item: "Logistik & Pergudangan Global", cost: "$450.000", desc: "Membangun pusat distribusi yang aman di pasar internasional utama." },
@@ -688,12 +688,12 @@ export const translations = {
           { item: "Kepatuhan Hukum & Perdagangan", cost: "$150.000", desc: "Memastikan kelancaran operasional perdagangan lintas batas dan kepatuhan regulasi." }
         ],
         benefitsTitle: "Keunggulan Pasar",
-        benefitsText: "Our trading ecosystem offers significant benefits for our global partners:",
+        benefitsText: "Ekosistem perdagangan kami menawarkan manfaat signifikan bagi mitra global kami:",
         benefitsList: [
-          { title: "Akses Pasar Langsung", desc: "Eliminate intermediaries for better margins and direct relationships with producers." },
-          { title: "Transparansi Harga", desc: "Real-time global market valuation based on standardized pearl quality metrics." },
-          { title: "Escrow yang Aman", desc: "Safe and irreversible financial transactions powered by our digital infrastructure." },
-          { title: "Ekosistem Terukur", desc: "A rapidly growing network of verified global buyers and premium producers." }
+          { title: "Akses Pasar Langsung", desc: "Hilangkan perantara untuk margin yang lebih baik dan hubungan langsung dengan produsen." },
+          { title: "Transparansi Harga", desc: "Valuasi pasar global real-time berdasarkan metrik kualitas mutiara standar." },
+          { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
+          { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
         ]
       },
       pearlCertification: {
@@ -702,12 +702,12 @@ export const translations = {
         narrativeHeader: "Kerangka Sertifikasi",
         narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat memverifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
         budgetTitle: "Anggaran Infrastruktur Sertifikasi",
-        budgetText: "The development of this global standard requires a strategic investment of **$1,2 Juta USD**:",
+        budgetText: "Pengembangan standar global ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
         budgetList: [
-          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Building the core blockchain layer for immutable pearl passports." },
-          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Hiring top-tier professionals to oversee physical grading processes." },
-          { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Connecting our database with international luxury trade platforms." },
-          { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Ensuring compliance with international jewelry and trade regulations." }
+          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun lapisan blockchain inti untuk paspor mutiara yang tidak dapat diubah." },
+          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
+          { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
+          { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Memastikan kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
         ],
         benefitsTitle: "Manfaat Ekosistem",
         benefitsText: "Standarisasi adalah landasan pasar yang sehat dan berkembang:",
@@ -715,7 +715,7 @@ export const translations = {
           { title: "Catatan Anti-Tanda Tangan", desc: "Setiap sertifikasi disimpan di buku besar terdesentralisasi, sehingga mustahil untuk diubah atau dipalsukan." },
           { title: "Kepercayaan Global", desc: "Metrik standar memungkinkan perdagangan lintas batas yang lebih mudah dan kepercayaan pasar yang lebih tinggi." },
           { title: "Apresiasi Nilai Aset", desc: "Mutiara bersertifikat secara konsisten mendapatkan harga yang lebih tinggi di pasar sekunder." },
-          { title: "Jaminan Etis", desc: "Full traceability ensures that every gem is sourced responsibly and sustainably." }
+          { title: "Jaminan Etis", desc: "Ketertelusuran penuh memastikan setiap permata bersumber secara bertanggung jawab dan berkelanjutan." }
         ]
       }
     },
