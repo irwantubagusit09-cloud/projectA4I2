@@ -34,6 +34,7 @@ export default function ServicesPage() {
     {
       title: t.services.items[0].title,
       desc: t.services.items[0].desc,
+      subDesc: t.services.items[0].subDesc,
       icon: ShieldCheck,
       image: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
       category: "Authenticity"
@@ -111,9 +112,16 @@ export default function ServicesPage() {
                     <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors tracking-wide">
                       {service.title}
                     </h3>
-                    <p className="text-muted-foreground leading-relaxed font-bold italic">
-                      {service.desc}
-                    </p>
+                    <div className="space-y-2">
+                      <p className="text-muted-foreground leading-relaxed font-bold italic">
+                        {service.desc}
+                      </p>
+                      {service.subDesc && (
+                        <p className="text-muted-foreground leading-relaxed font-light italic">
+                          {service.subDesc}
+                        </p>
+                      )}
+                    </div>
                   </div>
                 </CardContent>
               </Card>

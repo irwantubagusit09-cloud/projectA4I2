@@ -73,7 +73,11 @@ export const translations = {
     services: {
       description: "We are here to provide solutions that not only meet your needs, but also deliver a classy and meaningful experience. Every service we offer is designed with attention to detail, quality, and innovation, ensuring the best results for you.",
       items: [
-        { title: "Professional & Trusted", desc: "- Exclusive Assistance" },
+        { 
+          title: "Professional & Trusted", 
+          desc: "- Exclusive Assistance",
+          subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards."
+        },
         { title: "Digital Innovation", desc: "- Digital Integration" },
         { title: "Heritage & Culture", desc: "- Cultural Preservation" },
         { title: "Global Network", desc: "- Global Connectivity" },
@@ -561,7 +565,11 @@ export const translations = {
     services: {
       description: "Kami hadir untuk memberikan solusi yang tidak hanya memenuhi kebutuhan Anda, tetapi juga menghadirkan pengalaman yang berkelas dan penuh makna. Setiap layanan yang kami tawarkan dirancang dengan perhatian pada detail, kualitas, dan inovasi, sehingga mampu memberikan hasil terbaik bagi Anda.",
       items: [
-        { title: "Profesional & Terpercaya", desc: "- Pendampingan Eksklusif" },
+        { 
+          title: "Profesional & Terpercaya", 
+          desc: "- Pendampingan Eksklusif",
+          subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional."
+        },
         { title: "Inovasi Digital", desc: "- Integrasi Digital" },
         { title: "Warisan & Budaya", desc: "- Pelestarian Budaya" },
         { title: "Jaringan Global", desc: "- Konektivitas Global" },
@@ -701,12 +709,12 @@ export const translations = {
       values: {
         integrity: { 
           title: "Apa Itu Mutiara", 
-          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (setelah parasit atau pecahan cangkang) melapisi iritan yang tidak disengaja dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, dan sangat berharga." 
+          desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (setelah parasit atau pecahan cangkang) melapisi iritan yang tidak disengaja dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, and sangat berharga." 
         },
         excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen Mutiara Laut Selatan terbaik dunia." },
         digitalTransformation: { title: "Transformasi Digital", desc: "Merintis pergeseran dari perdagangan tradisional ke ekosistem digital yang transparan berbasis blockchain." },
         stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
-        businessPartner: { title: "Masa Depan", desc: "Aliansi strategis dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
+        businessPartner: { title: "Masa Depan", desc: "Strategis aliansi dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
         ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara kemewahan warisan and infrastruktur digital masa depan, menetapkan standar global untuk teknologi ekosistem mutiara." },
         digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutiara mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
