@@ -83,7 +83,7 @@ export const translations = {
           desc: "- Masterpieces That Speak",
           subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\n\nWe always present fresh ideas and creative solutions that are relevant to current developments."
         },
-        { title: "Global & Local Integration", desc: "- Cultural Preservation" },
+        { title: "Global & Local Integration", desc: "Premium Quality" },
         { title: "Global Network", desc: "- Global Connectivity" },
         { title: "Asset Security", desc: "- Asset Protection" }
       ]
@@ -579,7 +579,7 @@ export const translations = {
           desc: "- Karya yang Berbicara",
           subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise.\n\nKami selalu menghadirkan ide-ide segar dan solusi kreatif yang relevan dengan perkembangan zaman."
         },
-        { title: "Integrasi Global & Lokal", desc: "- Pelestarian Budaya" },
+        { title: "Integrasi Global & Lokal", desc: "Kualitas Premium" },
         { title: "Jaringan Global", desc: "- Konektivitas Global" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
       ]
