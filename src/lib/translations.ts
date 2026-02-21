@@ -43,9 +43,9 @@ export const translations = {
           category: "Technology"
         },
         {
-          title: "AI Sustainable Pearl Cultivation",
-          desc: "Advanced sensor arrays and AI models monitoring ocean health and optimize cultivation conditions with zero environmental impact.",
-          category: "Technology"
+          title: "GDP MUSEUM CREATION",
+          desc: "Building digital and physical museums to educate the public about the history, heritage, and richness of the South Sea Pearls.",
+          category: "Education"
         },
         {
           title: "PEARL TRADING",
@@ -217,9 +217,9 @@ export const translations = {
       title: "Navigating the Future",
       description: "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust.",
       items: [
-        { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
+        { title: "Foundation & Budidaya", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
         { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
-        { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
+        { title: "Global Ecosystem Expansion", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
         { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
       ]
     },
@@ -402,9 +402,9 @@ export const translations = {
           category: "Teknologi"
         },
         {
-          title: "AI Budidaya Mutiara Berkelanjutan",
-          desc: "Sensor canggih dan model AI yang memantau kesehatan laut serta mengoptimalkan kondisi budidaya dengan dampak lingkungan nol.",
-          category: "Teknologi"
+          title: "PEMBUATAN MUSEUM GDP",
+          desc: "Pembangunan museum digital dan fisik untuk mengedukasi masyarakat mengenai sejarah, warisan, dan kekayaan Mutiara Laut Selatan.",
+          category: "Edukasi"
         },
         {
           title: "PERDAGANGAN MUTIARA",
