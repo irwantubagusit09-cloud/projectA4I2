@@ -479,7 +479,7 @@ export const translations = {
         {
           slug: "pearl-certification",
           title: "JASA SERTIFIKASI DAN STANDARISASI MUTIARA",
-          desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat. Setiap Mutiara yang kami sertifikasi diperiksa, dicatat, dan disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, dan kepada generasi mendatang.",
+          desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat. Setiap mutiara yang kami sertifikasi diperiksa, dicatat, dan disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, dan kepada generasi mendatang.",
           category: "Keamanan"
         }
       ]
@@ -561,7 +561,7 @@ export const translations = {
         businessPartner: { title: "Masa Depan", desc: "Aliansi strategis dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
         ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitit antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
-        digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
+        digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutiara mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
         museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya Mutiara Laut Selatan." }
       },
       features: {
@@ -687,9 +687,9 @@ export const translations = {
       description: "Perjalanan kami dari warisan Indonesia menuju ekosistem digital global yang mewah dan terpercaya.",
       items: [
         { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
-        { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT dan pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
-        { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
-        { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
+        { title: "Fondasi & Budidaya", desc: "Meluncurkan sistem asal-usul berbasis NFT dan pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
+        { title: "Fondasi & Budidaya", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
+        { title: "Fondasi & Budidaya", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
       ]
     },
     financials: {

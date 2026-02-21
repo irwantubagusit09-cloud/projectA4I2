@@ -6,7 +6,7 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent } from "@/components/ui/card";
-import { Briefcase, ArrowRight, ArrowLeft } from "lucide-react";
+import { Briefcase, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
@@ -22,7 +22,7 @@ export default function ProjectsPage() {
 
   if (!mounted) return null;
 
-  // Placeholder images for projects
+  // Placeholder images mapping for projects
   const projectImages = [
     PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "product-obsidian-wallet")?.imageUrl,
@@ -90,22 +90,6 @@ export default function ProjectsPage() {
                 </CardContent>
               </Card>
             ))}
-          </div>
-
-          {/* Bottom CTA */}
-          <div className="mt-32 max-w-4xl mx-auto">
-            <div className="bg-primary rounded-[4rem] p-16 text-center text-white relative overflow-hidden shadow-2xl">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-              <h2 className="text-3xl md:text-4xl font-light mb-6 text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
-              <p className="text-lg text-primary-foreground/70 mb-12 font-light italic leading-relaxed">
-                {t.investor.transparency.description}
-              </p>
-              <Button asChild size="lg" variant="secondary" className="rounded-full px-12 py-8 h-auto text-lg gap-3 font-light">
-                <Link href="/investor">
-                  {t.nav.getStarted} <ArrowRight className="w-6 h-6" />
-                </Link>
-              </Button>
-            </div>
           </div>
         </div>
       </section>
