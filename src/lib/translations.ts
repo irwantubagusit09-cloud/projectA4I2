@@ -97,7 +97,7 @@ export const translations = {
         { 
           title: "Asset Security", 
           desc: "Premium Protection",
-          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity."
+          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\n\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security."
         }
       ]
     },
@@ -611,7 +611,7 @@ export const translations = {
         { 
           title: "Keamanan Aset", 
           desc: "Perlindungan Premium",
-          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas."
+          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi."
         }
       ]
     },
@@ -642,7 +642,7 @@ export const translations = {
         title: "Mata Uang Ekosistem Digital",
         subtitle: "Transaksi Global Tanpa Hambatan untuk Pasar Mewah",
         narrativeHeader: "Narasi Visioner",
-        narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, dan menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalihnya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, and tidak dapat dibatalkan.",
+        narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, and menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalihnya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, and tidak dapat dibatalkan.",
         budgetTitle: "Investasi Infrastruktur Kripto",
         budgetText: "Pengembangan dan integrasi global mata uang digital GDP memerlukan investasi strategis sebesar **$1,8 Juta USD**:",
         budgetList: [
