@@ -75,23 +75,23 @@ export const translations = {
       items: [
         { 
           title: "Professional & Trusted", 
-          desc: "- Exclusive Assistance",
+          desc: "Exclusive Assistance",
           subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
         { 
           title: "Innovation & Creativity", 
-          desc: "- Masterpieces That Speak",
+          desc: "Masterpieces That Speak",
           subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\n\nWe always present fresh ideas and creative solutions that are relevant to current developments."
         },
         { 
           title: "Global & Local Integration", 
           desc: "Premium Quality",
-          subDesc: "We combine international standards with local cultural richness, creating a unique and unparalleled harmony.\n\nEach of our services is oriented towards high quality, because we believe that your satisfaction is the top priority."
+          subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\n\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
         },
         { 
           title: "Commitment to Excellence", 
           desc: "Personal Approach",
-          subDesc: "We understand that every client has unique needs. Therefore, our services are always personally tailored to provide targeted results."
+          subDesc: "We understand that every client has unique needs. Therefore, our services are always personally tailored to provide targeted results.\n\nWe never stop innovating. Every service is a reflection of our dedication to delivering the best, without compromise."
         },
         { title: "Asset Security", desc: "- Asset Protection" }
       ]
@@ -401,7 +401,7 @@ export const translations = {
         growthDesc: "Strategic presence in key global luxury markets.",
         securityVal: "A+ Rated",
         securityDesc: "Unwavering commitment to digital asset protection.",
-        returnsVal: "22% Annually",
+        returnsVal: "22% Tahunan",
         returnsDesc: "Strong historical and projected performance.",
       },
       cta: "Request Prospectus",
@@ -579,12 +579,12 @@ export const translations = {
       items: [
         { 
           title: "Profesional & Terpercaya", 
-          desc: "- Pendampingan Eksklusif",
+          desc: "Pendampingan Eksklusif",
           subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
         },
         { 
           title: "Inovasi & Kreativitas", 
-          desc: "- Karya yang Berbicara",
+          desc: "Karya yang Berbicara",
           subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise.\n\nKami selalu menghadirkan ide-ide segar dan solusi kreatif yang relevan dengan perkembangan zaman."
         },
         { 
@@ -595,7 +595,7 @@ export const translations = {
         { 
           title: "Komitmen Pada Keunggulan", 
           desc: "Pendekatan Personal",
-          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran."
+          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran.\n\nKami tidak pernah berhenti berinovasi. Setiap layanan adalah refleksi dari dedikasi kami untuk menghadirkan yang terbaik, tanpa kompromi."
         },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
       ]
@@ -632,7 +632,7 @@ export const translations = {
           { item: "Audit Tokenomics & Smart Contract", cost: "$450.000", desc: "Mengembangkan model ekonomi yang kokoh dan mengamankan audit keamanan yang ketat." },
           { item: "Listing di Bursa & Likuiditas", cost: "$600.000", desc: "Memastikan ketersediaan token di bursa aset digital global utama." },
           { item: "Dompet & Gerbang Pembayaran", cost: "$400.000", desc: "Mengintegrasikan dompet digital yang aman dan solusi pembayaran pedagang yang mulus." },
-          { item: "Pertumbuhan Komunitas & Ekosistem", cost: "$350.000", desc: "Membangun komunitas global pedagang, kolektor, dan investor." }
+          { item: "Pertumbuhan Komunitas & Ekosistem", cost: "$350.000", desc: "Membangun komunitas global pedagang, kolektor, and investor." }
         ],
         benefitsTitle: "Keunggulan Strategis",
         benefitsText: "Cryptocurrency GDP menawarkan proposisi nilai unik bagi mitra global kami:",
