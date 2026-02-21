@@ -1,3 +1,4 @@
+
 export const translations = {
   EN: {
     nav: {
@@ -44,7 +45,7 @@ export const translations = {
         {
           title: "AI Sustainable Pearl Cultivation",
           desc: "Advanced sensor arrays and AI models monitoring ocean health and optimize cultivation conditions with zero environmental impact.",
-          category: "Sustainability"
+          category: "Technology"
         },
         {
           title: "Pearl Trading",
@@ -53,7 +54,7 @@ export const translations = {
         },
         {
           title: "Certificate Services",
-          desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network.",
+          desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network. Every pearl we certify is inspected, recorded, and presented with full responsibility to the buyer, to history, and to future generations.",
           category: "Security"
         }
       ]
@@ -380,7 +381,7 @@ export const translations = {
       title2: "DIGITAL PEARL",
       description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, dan benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Seiring dengan perkembangan zaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
       ctaPrimary: "Jelajahi",
-      ctaSecondary: "Projects",
+      ctaSecondary: "Proyek",
       stats: {
         stability: "Mitra",
         performance: "Performa",

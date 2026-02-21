@@ -103,7 +103,7 @@ export function Hero() {
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-4 h-auto text-sm w-full sm:w-auto transition-all duration-300 active:scale-95 font-light">
-              <Link href="/investor/roadmap">
+              <Link href="/projects">
                 {t.hero.ctaSecondary}
               </Link>
             </Button>
