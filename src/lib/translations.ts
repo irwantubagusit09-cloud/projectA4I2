@@ -78,7 +78,7 @@ export const translations = {
           desc: "- Exclusive Assistance",
           subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
-        { title: "Innovation & Creativity", desc: "- Digital Integration" },
+        { title: "Innovation & Creativity", desc: "- Masterpieces That Speak" },
         { title: "Heritage & Culture", desc: "- Cultural Preservation" },
         { title: "Global Network", desc: "- Global Connectivity" },
         { title: "Asset Security", desc: "- Asset Protection" }
@@ -130,7 +130,7 @@ export const translations = {
       museum: {
         title: "GDP Museum Creation",
         subtitle: "Preserving Heritage, Inspiring the Future",
-        narrative: "The GDP Museum Creation is a flagship initiative to honor the 17-year legacy of Genesis Digital Pearl and the centuries-old history of Indonesia's South Sea Pearls. This dual-presence project involves building a state-of-the-art physical museum in Mataram and a cutting-edge Digital Museum in the Metaverse. Our goal is to create an immersive educational and luxury experience that showcases rare natural pearls, ancient maritime artifacts, and the evolution of pearl technology. It serves as a physical anchor for our brand's trust and a digital portal for global enthusiasts.",
+        narrative: "The GDP Museum Creation is a flagship initiative to honor the 17-year legacy of Genesis Digital Pearl and the centuries-old history of Indonesia's South Sea Pearls. This dual-presence project involves building a state-of-art physical museum in Mataram and a cutting-edge Digital Museum in the Metaverse. Our goal is to create an immersive educational and luxury experience that showcases rare natural pearls, ancient maritime artifacts, and the evolution of pearl technology. It serves as a physical anchor for our brand's trust and a digital portal for global enthusiasts.",
         budgetTitle: "Museum Development Budget",
         budgetText: "The realization of this cultural and brand landmark is estimated at **$1.2M USD**:",
         budgetList: [
@@ -570,7 +570,7 @@ export const translations = {
           desc: "- Pendampingan Eksklusif",
           subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
         },
-        { title: "Inovasi & Kreativitas", desc: "- Digital Integration" },
+        { title: "Inovasi & Kreativitas", desc: "- Karya yang Berbicara" },
         { title: "Warisan & Budaya", desc: "- Pelestarian Budaya" },
         { title: "Jaringan Global", desc: "- Konektivitas Global" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
@@ -616,7 +616,7 @@ export const translations = {
           { title: "Transaksi Tanpa Batas", desc: "Eksekusi transaksi bernilai jutaan dolar antar negara dalam hitungan detik, bukan hari." },
           { title: "Hadiah Ekosistem", desc: "Pemegang mendapatkan akses eksklusif ke rilis mutiara edisi terbatas dan lelang pribadi." },
           { title: "Utilitas & Tata Kelola", desc: "Token memberikan hak suara pada pengembangan ekosistem dan perluasan pertanian di masa depan." },
-          { title: "Adopsi Pasar", desc: "Sebagai media utama perdagangan global kami, utilitas token terkait langsung dengan pertumbuhan ekosistem." }
+          { title: "Market Adoption", desc: "As the primary medium for our global trade, token utility is directly tied to ecosystem growth." }
         ]
       },
       museum: {
@@ -804,7 +804,7 @@ export const translations = {
       subtitle: "Identitas Legal & Kepatuhan",
       legalInfo: "Informasi Legal",
       compliance: "Kepatuhan",
-      complianceDesc: "Beroperasi dengan kepatuhan penuh terhadap hukum nasional dan internasional dalam perdagangan mutiara dan aset digital.",
+      complianceDesc: "Beroperasi dengan kepatuhan penuh terhadap hukum nasional and internasional dalam perdagangan mutiara dan aset digital.",
       content: "PT. Genesis Digital Pearl didirikan dengan visi untuk membawa transparansi dan keamanan ke dalam industri mutiara tradisional melalui inovasi digital. Sebagai entitas hukum yang sah, kami memastikan setiap langkah operasional kami, mulai dari budidaya hingga sertifikasi digital, dilakukan dengan integritas tinggi dan tanggung jawab hukum sesuai dengan akta pendirian perusahaan.",
       details: {
         entity: "Entitas: PT. Genesis Digital Pearl",
