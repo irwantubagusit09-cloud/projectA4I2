@@ -91,6 +91,27 @@ export const translations = {
           { title: "Absolute Provenance", desc: "Immutably recorded history ensures the asset's value and ethical origin are never in doubt." },
           { title: "Projected ROI", desc: "Anticipated appreciation of 15-20% annually based on the rising scarcity of natural pearls and platform adoption." }
         ]
+      },
+      crypto: {
+        title: "Digital Ecosystem Currency",
+        subtitle: "Seamless Global Transactions for the Luxury Market",
+        narrative: "Our Cryptocurrency project introduces a native digital utility token designed to power the Genesis Digital Pearl ecosystem. By integrating a dedicated currency, we eliminate the complexities of international wire transfers, reduce high currency exchange fees, and provide a near-instant settlement layer for global pearl trading. This digital asset acts as the lifeblood of our platform, facilitating everything from direct pearl purchases to governance and ecosystem rewards. It is built on a high-performance blockchain network, ensuring that every transaction is secure, transparent, and irreversible.",
+        budgetTitle: "Crypto Infrastructure Investment",
+        budgetText: "The development and global integration of the GDP digital currency require a strategic investment of **$1.8M USD**:",
+        budgetList: [
+          { item: "Tokenomics & Smart Contract Audit", cost: "$450,000", desc: "Developing a robust economic model and securing rigorous security audits." },
+          { item: "Exchange Listing & Liquidity", cost: "$600,000", desc: "Ensuring token availability on major global digital asset exchanges." },
+          { item: "Wallet & Payment Gateway", cost: "$400,000", desc: "Integrating secure digital wallets and seamless merchant payment solutions." },
+          { item: "Community & Ecosystem Growth", cost: "$350,000", desc: "Building a global community of traders, collectors, and investors." }
+        ],
+        benefitsTitle: "Strategic Advantages",
+        benefitsText: "The GDP cryptocurrency offers unique value propositions for our global partners:",
+        benefitsList: [
+          { title: "Zero Border Friction", desc: "Execute multi-million dollar transactions across borders in seconds, not days." },
+          { title: "Ecosystem Rewards", desc: "Holders gain exclusive access to limited-edition pearl drops and private auctions." },
+          { title: "Utility & Governance", desc: "Tokens provide voting rights on future ecosystem developments and farm expansions." },
+          { title: "Market Adoption", desc: "As the primary medium for our global trade, token utility is directly tied to ecosystem growth." }
+        ]
       }
     },
     about: {
@@ -484,6 +505,27 @@ export const translations = {
           { title: "Asal-usul Absolut", desc: "Riwayat yang dicatat secara permanen memastikan nilai dan asal etis aset tidak pernah diragukan." },
           { title: "Proyeksi ROI", desc: "Antisipasi kenaikan nilai 15-20% per tahun berdasarkan kelangkaan mutiara alami dan adopsi platform." }
         ]
+      },
+      crypto: {
+        title: "Mata Uang Ekosistem Digital",
+        subtitle: "Transaksi Global Tanpa Hambatan untuk Pasar Mewah",
+        narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, dan menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalanya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, dan tidak dapat dibatalkan.",
+        budgetTitle: "Investasi Infrastruktur Kripto",
+        budgetText: "Pengembangan dan integrasi global mata uang digital GDP memerlukan investasi strategis sebesar **$1,8 Juta USD**:",
+        budgetList: [
+          { item: "Audit Tokenomics & Smart Contract", cost: "$450.000", desc: "Mengembangkan model ekonomi yang kokoh dan mengamankan audit keamanan yang ketat." },
+          { item: "Listing di Bursa & Likuiditas", cost: "$600.000", desc: "Memastikan ketersediaan token di bursa aset digital global utama." },
+          { item: "Dompet & Gerbang Pembayaran", cost: "$400.000", desc: "Mengintegrasikan dompet digital yang aman dan solusi pembayaran pedagang yang mulus." },
+          { item: "Pertumbuhan Komunitas & Ekosistem", cost: "$350.000", desc: "Membangun komunitas global pedagang, kolektor, dan investor." }
+        ],
+        benefitsTitle: "Keunggulan Strategis",
+        benefitsText: "Cryptocurrency GDP menawarkan proposisi nilai unik bagi mitra global kami:",
+        benefitsList: [
+          { title: "Transaksi Tanpa Batas", desc: "Eksekusi transaksi bernilai jutaan dolar antar negara dalam hitungan detik, bukan hari." },
+          { title: "Hadiah Ekosistem", desc: "Pemegang mendapatkan akses eksklusif ke rilis mutiara edisi terbatas dan lelang pribadi." },
+          { title: "Utilitas & Tata Kelola", desc: "Token memberikan hak suara pada pengembangan ekosistem dan perluasan pertanian di masa depan." },
+          { title: "Adopsi Pasar", desc: "Sebagai media utama perdagangan global kami, utilitas token terkait langsung dengan pertumbuhan ekosistem." }
+        ]
       }
     },
     about: {
@@ -518,7 +560,7 @@ export const translations = {
         stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
         businessPartner: { title: "Masa Depan", desc: "Aliansi strategis dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
-        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
+        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitit antara warisan kemewahan dan infrastruktur digital yang tangguh, menetapkan standar global untuk teknologi ekosistem mutiara." },
         digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
         museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya Mutiara Laut Selatan." }
       },
