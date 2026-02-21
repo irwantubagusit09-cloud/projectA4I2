@@ -112,6 +112,27 @@ export const translations = {
           { title: "Utility & Governance", desc: "Tokens provide voting rights on future ecosystem developments and farm expansions." },
           { title: "Market Adoption", desc: "As the primary medium for our global trade, token utility is directly tied to ecosystem growth." }
         ]
+      },
+      museum: {
+        title: "GDP Museum Creation",
+        subtitle: "Preserving Heritage, Inspiring the Future",
+        narrative: "The GDP Museum Creation is a flagship initiative to honor the 17-year legacy of Genesis Digital Pearl and the centuries-old history of Indonesia's South Sea Pearls. This dual-presence project involves building a state-of-the-art physical museum in Mataram and a cutting-edge Digital Museum in the Metaverse. Our goal is to create an immersive educational and luxury experience that showcases rare natural pearls, ancient maritime artifacts, and the evolution of pearl technology. It serves as a physical anchor for our brand's trust and a digital portal for global enthusiasts.",
+        budgetTitle: "Museum Development Budget",
+        budgetText: "The realization of this cultural and brand landmark is estimated at **$1.2M USD**:",
+        budgetList: [
+          { item: "Physical Museum Construction & Design", cost: "$550,000", desc: "Developing a luxury gallery space with high-security climate-controlled cases." },
+          { item: "Metaverse & VR Experience Development", cost: "$300,000", desc: "Creating a high-fidelity digital twin of the museum accessible globally." },
+          { item: "Historical Artifact & Gem Acquisition", cost: "$250,000", desc: "Procuring rare ancient pearls and maritime heritage pieces." },
+          { item: "Educational Curation & Technology", cost: "$100,000", desc: "Interactive AI guides and multi-language educational displays." }
+        ],
+        benefitsTitle: "Legacy & Strategic Value",
+        benefitsText: "The GDP Museum serves as more than just a gallery; it is a strategic asset for our ecosystem:",
+        benefitsList: [
+          { title: "Brand Authority", desc: "Solidifies Genesis Digital Pearl as the global thought leader and guardian of pearl heritage." },
+          { title: "Educational Hub", desc: "Attracts researchers, students, and collectors, fostering a deeper appreciation for natural pearls." },
+          { title: "NFT Utility", desc: "Museum visitors and supporters receive exclusive 'Legacy NFTs' with real-world ecosystem perks." },
+          { title: "Tourism & Prestige", desc: "Becomes a must-visit destination in NTB, driving local engagement and international visibility." }
+        ]
       }
     },
     about: {
@@ -129,6 +150,7 @@ export const translations = {
       profileTitle: "Company Profile",
       profileText: "PT. Genesis Digital Pearl is a leading digital architecture firm that bridges the gap between raw natural luxury and refined technology.",
       historyTitle: "Our History",
+      historyTitle2: "2018 - 2020",
       historyText: "Founded in 2018, we began with a simple vision: to bring the meticulous attention to detail found in fine pearl harvesting to the world of enterprise software.",
       teamTitle: "The Elite Team",
       teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
@@ -188,7 +210,7 @@ export const translations = {
         },
         {
           title: "Products",
-          content: "our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investor not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
+          content: "our produk lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investor not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
         },
         {
           title: "Business Partners",
@@ -526,6 +548,27 @@ export const translations = {
           { title: "Utilitas & Tata Kelola", desc: "Token memberikan hak suara pada pengembangan ekosistem dan perluasan pertanian di masa depan." },
           { title: "Adopsi Pasar", desc: "Sebagai media utama perdagangan global kami, utilitas token terkait langsung dengan pertumbuhan ekosistem." }
         ]
+      },
+      museum: {
+        title: "Pembuatan Museum GDP",
+        subtitle: "Melestarikan Warisan, Menginspirasi Masa Depan",
+        narrative: "Pembangunan Museum GDP adalah inisiatif utama untuk menghormati warisan 17 tahun Genesis Digital Pearl dan sejarah berabad-abad Mutiara Laut Selatan Indonesia. Proyek dengan kehadiran ganda ini melibatkan pembangunan museum fisik mutakhir di Mataram dan Museum Digital canggih di Metaverse. Tujuan kami adalah menciptakan pengalaman edukasi dan kemewahan yang imersif yang menampilkan mutiara alam langka, artefak maritim kuno, dan evolusi teknologi mutiara. Ini berfungsi sebagai jangkar fisik bagi kepercayaan merek kami dan portal digital bagi penggemar global.",
+        budgetTitle: "Anggaran Pengembangan Museum",
+        budgetText: "Realisasi landmark budaya dan merek ini diperkirakan sebesar **$1,2 Juta USD**:",
+        budgetList: [
+          { item: "Konstruksi & Desain Museum Fisik", cost: "$550.000", desc: "Membangun ruang galeri mewah dengan kotak pajangan beriklim terkontrol keamanan tinggi." },
+          { item: "Pengembangan Metaverse & VR", cost: "$300.000", desc: "Menciptakan kembaran digital fidelitas tinggi dari museum yang dapat diakses secara global." },
+          { item: "Akuisisi Artefak Sejarah & Permata", cost: "$250.000", desc: "Pengadaan mutiara kuno langka dan potongan warisan maritim." },
+          { item: "Kurasi Edukasi & Teknologi", cost: "$100.000", desc: "Panduan AI interaktif dan tampilan edukasi multi-bahasa." }
+        ],
+        benefitsTitle: "Warisan & Nilai Strategis",
+        benefitsText: "Museum GDP berfungsi lebih dari sekadar galeri; ini adalah aset strategis bagi ekosistem kami:",
+        benefitsList: [
+          { title: "Otoritas Merek", desc: "Memperkuat Genesis Digital Pearl sebagai pemimpin pemikiran global dan penjaga warisan mutiara." },
+          { title: "Pusat Edukasi", desc: "Menarik peneliti, pelajar, dan kolektor, menumbuhkan apresiasi yang lebih dalam terhadap mutiara alami." },
+          { title: "Utilitas NFT", desc: "Pengunjung dan pendukung museum menerima 'Legacy NFT' eksklusif dengan keuntungan ekosistem nyata." },
+          { title: "Pariwisata & Prestise", desc: "Menjadi destinasi wajib dikunjungi di NTB, mendorong keterlibatan lokal dan visibilitas internasional." }
+        ]
       }
     },
     about: {
@@ -543,6 +586,7 @@ export const translations = {
       profileTitle: "Profil Perusahaan",
       profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kemewahan alam dengan teknologi tinggi.",
       historyTitle: "Sejarah Kami",
+      historyTitle2: "2018 - 2020",
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
       teamTitle: "Sejarah Kami",
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi gairah umum untuk keunggulan.",
@@ -774,7 +818,7 @@ export const translations = {
         {
           name: "Dompet Aman Obsidian Node",
           price: "$4,900",
-          desc: "Solusi cold-storage utama untuk aset mutiara bernilai tinggi."
+          desc: "Dompet dingin utama untuk aset mutiara bernilai tinggi."
         }
       ],
       inquiry: {
