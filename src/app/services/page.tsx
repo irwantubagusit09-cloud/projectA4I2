@@ -87,9 +87,14 @@ export default function ServicesPage() {
               <span>{t.about.systemBadge}</span>
             </div>
             
-            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight tracking-widest uppercase">
-              {t.about.systemTitle}
-            </h1>
+            <div className="space-y-4">
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight tracking-widest uppercase">
+                {t.about.systemTitle}
+              </h1>
+              <div className="text-[10px] font-bold tracking-[0.4em] text-secondary/60 uppercase animate-fade-in [animation-delay:300ms]">
+                {t.services.ctaTitle}
+              </div>
+            </div>
             
             <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto font-light italic">
               {t.services.description}

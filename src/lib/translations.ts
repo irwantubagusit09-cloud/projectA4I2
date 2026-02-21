@@ -72,6 +72,7 @@ export const translations = {
     },
     services: {
       description: "We are here to provide solutions that not only meet your needs, but also deliver a classy and meaningful experience. Every service we offer is designed with attention to detail, quality, and innovation, ensuring the best results for you.",
+      ctaTitle: "CALL TO ACTION (CTA)",
       items: [
         { 
           title: "Professional & Trusted", 
@@ -123,7 +124,7 @@ export const translations = {
         title: "Digital Ecosystem Currency",
         subtitle: "Seamless Global Transactions for the Luxury Market",
         narrativeHeader: "Digital Utility Framework",
-        narrative: "Our Cryptocurrency project introduces a native digital utility token designed to power the Genesis Digital Pearl ecosystem. By integrating a dedicated currency, we eliminate the complexities of international wire transfers, reduce high currency exchange fees, and provide a near-instant settlement layer for global pearl trading. This digital asset acts as the lifeblood of our platform, facilitating everything from direct pearl purchases to governance and ecosystem rewards. It is built on a high-performance blockchain network, ensuring that every transaction is secure, transparent, and irreversible.",
+        narrative: "Our Cryptocurrency project introduces a native digital utility token designed to power the Genesis Digital Pearl ecosystem. By integrating a dedicated currency, we eliminate the complexities of international wire transfers, reduce high currency exchange fees, and provide a near-instant settlement layer for global pearl trading. This digital asset acts as the blood of our platform, facilitating everything from direct pearl purchases to governance and ecosystem rewards. It is built on a high-performance blockchain network, ensuring that every transaction is secure, transparent, and irreversible.",
         budgetTitle: "Crypto Infrastructure Investment",
         budgetText: "The development and global integration of the GDP digital currency require a strategic investment of **$1.8M USD**:",
         budgetList: [
@@ -581,6 +582,7 @@ export const translations = {
     },
     services: {
       description: "Kami hadir untuk memberikan solusi yang tidak hanya memenuhi kebutuhan Anda, tetapi juga menghadirkan pengalaman yang berkelas dan penuh makna. Setiap layanan yang kami tawarkan dirancang dengan perhatian pada detail, kualitas, dan inovasi, sehingga mampu memberikan hasil terbaik bagi Anda.",
+      ctaTitle: "CALL TO ACTION (CTA)",
       items: [
         { 
           title: "Profesional & Terpercaya", 
