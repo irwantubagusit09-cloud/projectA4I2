@@ -101,7 +101,7 @@ export const translations = {
         budgetList: [
           { item: "Tokenomics & Smart Contract Audit", cost: "$450,000", desc: "Developing a robust economic model and securing rigorous security audits." },
           { item: "Exchange Listing & Liquidity", cost: "$600,000", desc: "Ensuring token availability on major global digital asset exchanges." },
-          { item: "Wallet & Payment Gateway", cost: "$400,000", desc: "Integrating secure digital wallets and seamless merchant payment solutions." },
+          { item: "Dompet & Gerbang Pembayaran", cost: "$400,000", desc: "Integrating secure digital wallets and seamless merchant payment solutions." },
           { item: "Community & Ecosystem Growth", cost: "$350,000", desc: "Building a global community of traders, collectors, and investors." }
         ],
         benefitsTitle: "Strategic Advantages",
@@ -180,7 +180,7 @@ export const translations = {
     about: {
       legacy: "Company Profile",
       systemBadge: "BENEFIT",
-      systemTitle: "PIONEER OF THE SOUTH SEA PEARL DIGITAL ECOSYSTEM",
+      systemTitle: "Discover the services that suit your needs, and feel the difference with us.",
       readMore: "Read More",
       title: "Rooted in Luxury, Built for the Future",
       companyDeed: "Company Deed",
@@ -658,7 +658,7 @@ export const translations = {
     about: {
       legacy: "Company Profile",
       systemBadge: "MANFAAT",
-      systemTitle: "PELOPOR EKOSISTEM DIGITAL MUTIARA LAUT SELATAN",
+      systemTitle: "Temukan layanan yang sesuai dengan kebutuhan Anda, dan rasakan perbedaan bersama kami.",
       readMore: "Baca Selanjutnya",
       title: "Berakar pada Kemewahan, Dibangun untuk Masa Depan",
       companyDeed: "Akta Perusahaan",
