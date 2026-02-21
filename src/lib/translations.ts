@@ -75,10 +75,14 @@ export const translations = {
       items: [
         { 
           title: "Professional & Trusted", 
-          desc: "- Exclusive Assistance",
+          desc: "Exclusive Assistance",
           subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
-        { title: "Innovation & Creativity", desc: "- Masterpieces That Speak" },
+        { 
+          title: "Innovation & Creativity", 
+          desc: "- Masterpieces That Speak",
+          subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige."
+        },
         { title: "Heritage & Culture", desc: "- Cultural Preservation" },
         { title: "Global Network", desc: "- Global Connectivity" },
         { title: "Asset Security", desc: "- Asset Protection" }
@@ -567,10 +571,14 @@ export const translations = {
       items: [
         { 
           title: "Profesional & Terpercaya", 
-          desc: "- Pendampingan Eksklusif",
+          desc: "Pendampingan Eksklusif",
           subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
         },
-        { title: "Inovasi & Kreativitas", desc: "- Karya yang Berbicara" },
+        { 
+          title: "Inovasi & Kreativitas", 
+          desc: "- Karya yang Berbicara",
+          subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise."
+        },
         { title: "Warisan & Budaya", desc: "- Pelestarian Budaya" },
         { title: "Jaringan Global", desc: "- Konektivitas Global" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
@@ -580,7 +588,7 @@ export const translations = {
       rwa: {
         title: "Tokenisasi Real World Asset (RWA)",
         subtitle: "Menjembatani Kemewahan Fisik dengan Likuiditas Digital",
-        narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemilikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
+        narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan Indonesia premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemilikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
         budgetTitle: "Anggaran Strategis",
         budgetText: "Untuk memastikan keberhasilan peluncuran dan skalabilitas ekosistem RWA, kami telah menguraikan anggaran strategis sekitar **$2,5 Juta USD** untuk fase awal:",
         budgetList: [
@@ -627,9 +635,9 @@ export const translations = {
         budgetText: "Realisasi landmark budaya dan merek ini diperkirakan sebesar **$1,2 Juta USD**:",
         budgetList: [
           { item: "Konstruksi & Desain Museum Fisik", cost: "$550.000", desc: "Membangun ruang galeri mewah dengan kotak pajangan beriklim terkontrol keamanan tinggi." },
-          { item: "Pengembangan Metaverse & VR", cost: "$300.000", desc: "Menciptakan kembaran digital fidelitas tinggi dari museum yang dapat diakses secara global." },
+          { item: "Pengembangan Metaverse & VR", cost: "$300,000", desc: "Menciptakan kembaran digital fidelitas tinggi dari museum yang dapat diakses secara global." },
           { item: "Akuisisi Artefak Sejarah & Permata", cost: "$250.000", desc: "Pengadaan mutiara kuno langka dan potongan warisan maritim." },
-          { item: "Kurasi Edukasi & Teknologi", cost: "$100.000", desc: "Panduan AI interaktif dan tampilan edukasi multi-bahasa." }
+          { item: "Kurasi Edukasi & Teknologi", cost: "$100,000", desc: "Panduan AI interaktif dan tampilan edukasi multi-bahasa." }
         ],
         benefitsTitle: "Warisan & Nilai Strategis",
         benefitsText: "Museum GDP berfungsi lebih dari sekadar galeri; ini adalah aset strategis bagi ekosistem kami:",
@@ -758,7 +766,7 @@ export const translations = {
         },
         {
           title: "Produk",
-          content: "produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, dan nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
+          content: "produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya exclusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, dan nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
         },
         {
           title: "Mitra Bisnis",

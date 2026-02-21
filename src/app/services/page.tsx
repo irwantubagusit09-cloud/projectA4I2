@@ -42,6 +42,7 @@ export default function ServicesPage() {
     {
       title: t.services.items[1].title,
       desc: t.services.items[1].desc,
+      subDesc: t.services.items[1].subDesc,
       icon: Coins,
       image: PlaceHolderImages.find(img => img.id === "product-obsidian-wallet")?.imageUrl,
       category: "Finance"
@@ -49,6 +50,7 @@ export default function ServicesPage() {
     {
       title: t.services.items[2].title,
       desc: t.services.items[2].desc,
+      subDesc: t.services.items[2].subDesc,
       icon: Cpu,
       image: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
       category: "Innovation"
