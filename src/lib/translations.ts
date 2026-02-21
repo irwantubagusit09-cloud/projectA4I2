@@ -88,7 +88,7 @@ export const translations = {
           desc: "Premium Quality",
           subDesc: "We combine international standards with local cultural richness, creating a unique and unparalleled harmony.\n\nEach of our services is oriented towards high quality, because we believe that your satisfaction is the top priority."
         },
-        { title: "Commitment to Excellence", desc: "- Global Connectivity" },
+        { title: "Commitment to Excellence", desc: "Personal Approach" },
         { title: "Asset Security", desc: "- Asset Protection" }
       ]
     },
@@ -575,12 +575,12 @@ export const translations = {
       items: [
         { 
           title: "Profesional & Terpercaya", 
-          desc: "- Exclusive Assistance",
+          desc: "- Pendampingan Eksklusif",
           subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
         { 
           title: "Inovasi & Kreativitas", 
-          desc: "- Masterpieces That Speak",
+          desc: "- Karya yang Berbicara",
           subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\n\nWe always present fresh ideas and creative solutions that are relevant to current developments."
         },
         { 
@@ -588,7 +588,7 @@ export const translations = {
           desc: "Kualitas Premium",
           subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\n\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
         },
-        { title: "Komitmen Pada Keunggulan", desc: "- Konektivitas Global" },
+        { title: "Komitmen Pada Keunggulan", desc: "Pendekatan Personal" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
       ]
     },
@@ -859,7 +859,7 @@ export const translations = {
       description: "Perjalanan kami dari warisan Indonesia menuju ekosistem digital global yang mewah dan terpercaya.",
       items: [
         { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
-        { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT dan pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
+        { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT and pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
         { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
         { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
       ]
