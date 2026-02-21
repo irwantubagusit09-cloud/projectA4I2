@@ -85,7 +85,7 @@ export const translations = {
           subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\n\nWe always present fresh ideas and creative solutions that are relevant to current developments."
         },
         { 
-          title: "Global & Local Integration", 
+          title: "Premium Quality", 
           desc: "Premium Quality",
           subDesc: "We combine international standards with local cultural richness, creating a unique and incomparable harmony.\n\nEvery one of our services is high-quality oriented, as we believe your satisfaction is the top priority."
         },
@@ -684,7 +684,7 @@ export const translations = {
       },
       pearlTrading: {
         title: "Ekosistem Perdagangan Mutiara",
-        subtitle: "Akses Global ke Mutiara Laut Selatan Terbaik Indonesia",
+        subtitle: "Akses Global ke Mutiara Laut Selatan Terbaik DI Indonesia",
         narrativeHeader: "Narasi Visioner",
         narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, dan integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
         budgetTitle: "Investasi Platform Perdagangan",
@@ -945,7 +945,7 @@ export const translations = {
       documentHub: "Pusat Dokumen",
       sections: {
         financials: "Kinerja Keuangan",
-        financialsDesc: "Pendapatan kuartalan terperinci, pertumbuhan pendapatan, dan margin keuntungan.",
+        financialsDesc: "Pendapatan kuartalan terperinci, pertumbuhan pendapatan, and margin keuntungan.",
         roadmap: "Peta Jalan Strategis",
         roadmapDesc: "Representasi visual dari inovasi teknologi kami yang akan datang.",
         governance: "Tata Kelola & Etika",
