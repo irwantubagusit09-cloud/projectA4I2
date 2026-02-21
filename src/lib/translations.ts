@@ -122,7 +122,9 @@ export const translations = {
           { title: "Fractional Ownership", desc: "Lower barriers to entry, allowing diverse investors to own portions of high-value assets." },
           { title: "Absolute Provenance", desc: "Immutably recorded history ensures the asset's value and ethical origin are never in doubt." },
           { title: "Projected ROI", desc: "Anticipated appreciation of 15-20% annually based on the rising scarcity of natural pearls and platform adoption." }
-        ]
+        ],
+        ctaTitle: "Participate in the Future",
+        ctaButton: "Consult with an Expert"
       },
       crypto: {
         title: "Digital Ecosystem Currency",
@@ -144,7 +146,9 @@ export const translations = {
           { title: "Ecosystem Rewards", desc: "Holders gain exclusive access to limited-edition pearl drops and private auctions." },
           { title: "Utility & Governance", desc: "Tokens provide voting rights on future ecosystem developments and farm expansions." },
           { title: "Market Adoption", desc: "As the primary medium for our global trade, token utility is directly tied to ecosystem growth." }
-        ]
+        ],
+        ctaTitle: "Empower the Economy",
+        ctaButton: "Join the Digital Transformation"
       },
       museum: {
         title: "GDP Museum Creation",
@@ -166,7 +170,9 @@ export const translations = {
           { title: "Educational Hub", desc: "Attracts researchers, students, and collectors, fostering a deeper appreciation for natural pearls." },
           { title: "Utility NFT", desc: "Museum visitors and supporters receive exclusive 'Legacy NFTs' with real-world ecosystem perks." },
           { title: "Tourism & Prestige", desc: "Becomes a must-visit destination in NTB, driving local engagement and international visibility." }
-        ]
+        ],
+        ctaTitle: "Experience the Legacy",
+        ctaButton: "Join the Journey"
       },
       pearlTrading: {
         title: "Pearl Trading Ecosystem",
@@ -188,7 +194,9 @@ export const translations = {
           { title: "Price Transparency", desc: "Real-time global market valuation based on standardized pearl quality metrics." },
           { title: "Secure Escrow", desc: "Safe and irreversible financial transactions powered by our digital infrastructure." },
           { title: "Scalable Ecosystem", desc: "A rapidly growing network of verified global buyers and premium producers." }
-        ]
+        ],
+        ctaTitle: "Expand Your Network",
+        ctaButton: "Contact Our Trade Desk"
       },
       pearlCertification: {
         title: "Pearl Certification & Standardization",
@@ -210,7 +218,9 @@ export const translations = {
           { title: "Global Trust", desc: "Standardized metrics allow for easier cross-border trading and higher market confidence." },
           { title: "Asset Value Appreciation", desc: "Certified pearls consistently command higher prices in the secondary market." },
           { title: "Ethical Assurance", desc: "Full traceability ensures that every gem is sourced responsibly and sustainably." }
-        ]
+        ],
+        ctaTitle: "Guarantee the Standard",
+        ctaButton: "Consult Our Experts"
       }
     },
     about: {
@@ -636,7 +646,9 @@ export const translations = {
           { title: "Kepemilikan Fraksional", desc: "Hambatan masuk yang lebih rendah, memungkinkan investor beragam untuk memiliki bagian dari aset bernilai tinggi." },
           { title: "Asal-usul Absolut", desc: "Riwayat yang dicatat secara permanen memastikan nilai dan asal etis aset tidak pernah diragukan." },
           { title: "Proyeksi ROI", desc: "Antisipasi kenaikan nilai 15-20% per tahun berdasarkan kelangkaan mutiara alami dan adopsi platform." }
-        ]
+        ],
+        ctaTitle: "Berpartisipasi dalam Masa Depan",
+        ctaButton: "Konsultasi dengan Ahli"
       },
       crypto: {
         title: "Mata Uang Ekosistem Digital",
@@ -658,7 +670,9 @@ export const translations = {
           { title: "Hadiah Ekosistem", desc: "Pemegang mendapatkan akses eksklusif ke rilis mutiara edisi terbatas dan lelang pribadi." },
           { title: "Utilitas & Tata Kelola", desc: "Token memberikan hak suara pada pengembangan ekosistem dan perluasan pertanian di masa depan." },
           { title: "Market Adoption", desc: "Sebagai media utama untuk perdagangan global kami, utilitas token terkait langsung dengan pertumbuhan ekosistem." }
-        ]
+        ],
+        ctaTitle: "Berdayakan Ekonomi",
+        ctaButton: "Bergabung dengan Transformasi Digital"
       },
       museum: {
         title: "Pembuatan Museum GDP",
@@ -680,11 +694,13 @@ export const translations = {
           { title: "Pusat Edukasi", desc: "Menarik peneliti, pelajar, dan kolektor, menumbuhkan apresiasi yang lebih dalam terhadap mutiara alami." },
           { title: "Utilitas NFT", desc: "Pengunjung dan pendukung museum menerima 'Legacy NFT' eksklusif dengan keuntungan ekosistem nyata." },
           { title: "Pariwisata & Prestise", desc: "Menjadi destinasi wajib dikunjungi di NTB, mendorong keterlibatan lokal dan visibilitas internasional." }
-        ]
+        ],
+        ctaTitle: "Rasakan Warisannya",
+        ctaButton: "Bergabung dalam Perjalanan"
       },
       pearlTrading: {
         title: "Ekosistem Perdagangan Mutiara",
-        subtitle: "Akses Global ke Mutiara Laut Selatan Terbaik DI Indonesia",
+        subtitle: "Global Access to Indonesia's Finest South Sea Pearls",
         narrativeHeader: "Narasi Visioner",
         narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, dan integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
         budgetTitle: "Investasi Platform Perdagangan",
@@ -702,7 +718,9 @@ export const translations = {
           { title: "Transparansi Harga", desc: "Valuasi pasar global real-time berdasarkan metrik kualitas mutiara standar." },
           { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
           { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
-        ]
+        ],
+        ctaTitle: "Perluas Jaringan Anda",
+        ctaButton: "Hubungi Meja Perdagangan Kami"
       },
       pearlCertification: {
         title: "Sertifikasi & Standarisasi Mutiara",
@@ -724,7 +742,9 @@ export const translations = {
           { title: "Kepercayaan Global", desc: "Metrik standar memungkinkan perdagangan lintas batas yang lebih mudah dan kepercayaan pasar yang lebih tinggi." },
           { title: "Apresiasi Nilai Aset", desc: "Mutiara bersertifikat secara konsisten mendapatkan harga yang lebih tinggi di pasar sekunder." },
           { title: "Jaminan Etis", desc: "Ketertelusuran penuh memastikan setiap permata bersumber secara bertanggung jawab dan berkelanjutan." }
-        ]
+        ],
+        ctaTitle: "Jamin Standar",
+        ctaButton: "Konsultasikan dengan Ahli Kami"
       }
     },
     about: {

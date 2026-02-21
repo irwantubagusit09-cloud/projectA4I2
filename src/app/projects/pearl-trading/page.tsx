@@ -150,10 +150,12 @@ export default function PearlTradingDetail() {
             <div className="mt-32 text-center animate-fade-in [animation-delay:800ms]">
               <div className="bg-primary rounded-[4rem] p-16 text-white relative overflow-hidden shadow-2xl">
                 <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                <h2 className="text-3xl md:text-4xl font-light mb-8 text-secondary tracking-widest uppercase">Expand Your Network</h2>
+                <h2 className="text-3xl md:text-4xl font-light mb-8 text-secondary tracking-widest uppercase">
+                  {tradingData.ctaTitle}
+                </h2>
                 <Button asChild size="lg" variant="secondary" className="rounded-full px-12 py-8 h-auto text-xl gap-3 font-light">
                   <Link href="/investor">
-                    Contact Our Trade Desk
+                    {tradingData.ctaButton}
                   </Link>
                 </Button>
               </div>
