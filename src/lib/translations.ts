@@ -86,7 +86,7 @@ export const translations = {
         { 
           title: "Global & Local Integration", 
           desc: "Premium Quality",
-          subDesc: "We combine international standards with local cultural richness, creating a unique and unparalleled harmony."
+          subDesc: "We combine international standards with local cultural richness, creating a unique and unparalleled harmony.\n\nEach of our services is oriented towards high quality, because we believe that your satisfaction is the top priority."
         },
         { title: "Global Network", desc: "- Global Connectivity" },
         { title: "Asset Security", desc: "- Asset Protection" }
@@ -376,11 +376,11 @@ export const translations = {
         assets: "Assets Under Management",
         assetsDesc: "Total value of physical and digital assets under management.",
         efficiency: "Operational Efficiency",
-        efficiencyDesc: "Cost-to-revenue efficiency across global operations."
+        efficiencyDesc: "Efisiensi biaya terhadap pendapatan di seluruh operasi global."
       },
       strategy: {
-        title: "Strategic Investment Outlook",
-        content: "Our capital allocation strategy prioritizes the expansion of AI-driven cultivation centers and the global scaling of our digital trade infrastructure. We maintain a conservative leverage ratio to ensure long-term stability while pursuing high-growth market opportunities in Asia and Europe.",
+        title: "Outlook Investasi Strategis",
+        content: "Strategi alokasi modal kami memprioritaskan perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas jangka panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
         tags: ["Low Leverage", "High ROI", "Sustainable Growth"]
       },
       backToIRDeck: "Back to IR Deck"
@@ -586,7 +586,7 @@ export const translations = {
         { 
           title: "Integrasi Global & Lokal", 
           desc: "Kualitas Premium",
-          subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi."
+          subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\n\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
         },
         { title: "Jaringan Global", desc: "- Konektivitas Global" },
         { title: "Keamanan Aset", desc: "- Perlindungan Aset" }
