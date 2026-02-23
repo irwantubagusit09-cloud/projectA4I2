@@ -107,7 +107,7 @@ export const translations = {
         subtitle: "Bridging Physical Luxury with Digital Liquidity",
         narrativeHeader: "Visionary Narrative",
         narrative: "The Real World Asset (RWA) project by Genesis Digital Pearl is a groundbreaking initiative to tokenize high-value physical assets—primarily our premium South Sea Pearls—on the blockchain. By converting physical assets into digital tokens, we solve the age-old problems of liquidity, provenance, and global accessibility in the luxury market. Every token represents a fractional or full ownership of a certified, physical pearl stored in our high-security vaults. This system allows for instant, peer-to-peer trading without the need for traditional intermediaries, reducing costs and increasing transparency.",
-        budgetTitle: "Strategic Budget Allocation",
+        budgetTitle: "FRAME WORK",
         budgetText: "To ensure the successful launch and scalability of the RWA ecosystem, we have outlined a strategic budget of approximately **$2.5M USD** for the initial phase:",
         budgetList: [
           { item: "Blockchain Infrastructure Development", cost: "$850,000", desc: "Building secure smart contracts and a custom marketplace." },
@@ -131,7 +131,7 @@ export const translations = {
         subtitle: "Seamless Global Transactions for the Luxury Market",
         narrativeHeader: "Visionary Narrative",
         narrative: "Our Cryptocurrency project introduces a native digital utility token designed to power the Genesis Digital Pearl ecosystem. By integrating a dedicated currency, we eliminate the complexities of international wire transfers, reduce high currency exchange fees, and provide a near-instant settlement layer for global pearl trading. This digital asset acts as the blood of our platform, facilitating everything from direct pearl purchases to governance and ecosystem rewards. It is built on a high-performance blockchain network, ensuring that every transaction is secure, transparent, and irreversible.",
-        budgetTitle: "Crypto Infrastructure Investment",
+        budgetTitle: "FRAME WORK",
         budgetText: "The development and global integration of the GDP digital currency require a strategic investment of **$1.8M USD**:",
         budgetList: [
           { item: "Tokenomics & Smart Contract Audit", cost: "$450,000", desc: "Developing a robust economic model and securing rigorous security audits." },
@@ -155,7 +155,7 @@ export const translations = {
         subtitle: "Preserving Heritage, Inspiring the Future",
         narrativeHeader: "Visionary Narrative",
         narrative: "The GDP Museum Creation is a flagship initiative to honor the 17-year legacy of Genesis Digital Pearl and the centuries-old history of Indonesia's South Sea Pearls. This dual-presence project involves building a state-of-art physical museum in Mataram and a cutting-edge Digital Museum in the Metaverse. Our goal is to create an immersive educational and luxury experience that showcases rare natural pearls, ancient maritime artifacts, and the evolution of pearl technology. It serves as a physical anchor for our brand's trust and a digital portal for global enthusiasts.",
-        budgetTitle: "Museum Development Budget",
+        budgetTitle: "FRAME WORK",
         budgetText: "The realization of this cultural and brand landmark is estimated at **$1.2M USD**:",
         budgetList: [
           { item: "Physical Museum Construction & Design", cost: "$550,000", desc: "Developing a luxury gallery space with high-security climate-controlled cases." },
@@ -179,7 +179,7 @@ export const translations = {
         subtitle: "Global Access to Indonesia's Finest South Sea Pearls",
         narrativeHeader: "Visionary Narrative",
         narrative: "The Pearl Trading project by Genesis Digital Pearl is a sophisticated digital B2B and B2C marketplace designed to connect elite Indonesian pearl cultivators directly with international luxury houses and private collectors. By leveraging a transparent auction and direct-sale platform, we remove non-transparent middlemen, ensuring that farmers receive fair value and buyers receive authentic, high-quality gems. The platform features real-time price tracking, secure escrow services, and direct integration with our blockchain-based provenance system.",
-        budgetTitle: "Trading Platform Investment",
+        budgetTitle: "FRAME WORK",
         budgetText: "To scale our global trade footprint, we have allocated a strategic budget of **$1.5M USD**:",
         budgetList: [
           { item: "Platform Development & Security", cost: "$600,000", desc: "Building a high-frequency trading engine with multi-signature security." },
@@ -203,7 +203,7 @@ export const translations = {
         subtitle: "Global Benchmarks for Absolute Trust",
         narrativeHeader: "Visionary Narrative",
         narrative: "The Certification and Standardization project by Genesis Digital Pearl establishes a world-class framework for the valuation and authentication of South Sea Pearls. By integrating traditional gemological expertise with blockchain-based digital identity (NFTs), we create an immutable record for every gem. This project aims to set the 'Gold Standard' for the industry, ensuring that every buyer—from private collectors to international luxury houses—can verify the size, luster, color, and ethical origin of their assets with 100% certainty. This system eliminates counterfeit risks and provides a solid foundation for the global pearl trade.",
-        budgetTitle: "Certification Infrastructure Budget",
+        budgetTitle: "FRAME WORK",
         budgetText: "The development of this global standard requires a strategic investment of **$1.2M USD**:",
         budgetList: [
           { item: "Digital Identity & NFT Lab Development", cost: "$450,000", desc: "Building the core blockchain layer for immutable pearl passports." },
@@ -419,9 +419,9 @@ export const translations = {
         returns: "Projected ROI",
         growthVal: "12+ Nations",
         growthDesc: "Strategic presence in key global luxury markets.",
-        securityVal: "A+ Rated",
-        securityDesc: "Unwavering commitment to digital asset protection.",
-        returnsVal: "22% Annual",
+        securityVal: "Peringkat A+",
+        securityDesc: "Komitmen teguh terhadap perlindungan aset digital.",
+        returnsVal: "22% Tahunan",
         returnsDesc: "Strong historical and projected performance.",
       },
       cta: "Request Prospectus",
@@ -565,7 +565,7 @@ export const translations = {
         {
           slug: "real-world-asset",
           title: "REAL WORLD ASSET",
-          desc: "Infrastruktur blockchain canggih yang memungkinkan tokenisasi aset mewah fisik, menjamin keaslian absolut dan likuiditas global yang mulus.",
+          desc: "Infrastruktur blockchain canggih yang memungkinkan tokenisasi aset fisik bernilai tinggi, menjamin keaslian absolut dan likuiditas global yang mulus.",
           category: "Teknologi"
         },
         {
@@ -629,9 +629,9 @@ export const translations = {
       rwa: {
         title: "Tokenisasi Real World Asset (RWA)",
         subtitle: "Menjembatani Kemewahan Fisik dengan Likuiditas Digital",
-        narrativeHeader: "Narasi Visioner",
+        narrativeHeader: "Visionary Narrative",
         narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan Indonesia premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemipikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
-        budgetTitle: "Anggaran Strategis",
+        budgetTitle: "FRAME WORK",
         budgetText: "Untuk memastikan keberhasilan peluncuran dan skalabilitas ekosistem RWA, kami telah menguraikan anggaran strategis sekitar **$2,5 Juta USD** untuk fase awal:",
         budgetList: [
           { item: "Pengembangan Infrastruktur Blockchain", cost: "$850.000", desc: "Membangun smart contract yang aman dan pasar kustom." },
@@ -653,9 +653,9 @@ export const translations = {
       crypto: {
         title: "Mata Uang Ekosistem Digital",
         subtitle: "Transaksi Global Tanpa Hambatan untuk Pasar Mewah",
-        narrativeHeader: "Narasi Visioner",
+        narrativeHeader: "Visionary Narrative",
         narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, and menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalihnya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, and tidak dapat dibatalkan.",
-        budgetTitle: "Investasi Infrastruktur Kripto",
+        budgetTitle: "FRAME WORK",
         budgetText: "Pengembangan dan integrasi global mata uang digital GDP memerlukan investasi strategis sebesar **$1,8 Juta USD**:",
         budgetList: [
           { item: "Audit Tokenomics & Smart Contract", cost: "$450.000", desc: "Mengembangkan model ekonomi yang kokoh dan mengamankan audit keamanan yang ketat." },
@@ -677,9 +677,9 @@ export const translations = {
       museum: {
         title: "Pembuatan Museum GDP",
         subtitle: "Melestarikan Warisan, Menginspirasi Masa Depan",
-        narrativeHeader: "Narasi Visioner",
+        narrativeHeader: "Visionary Narrative",
         narrative: "Pembangunan Museum GDP adalah inisiatif utama untuk menghormati warisan 17 tahun Genesis Digital Pearl dan sejarah berabad-abad Mutiara Laut Selatan Indonesia. Proyek dengan kehadiran ganda ini melibatkan pembangunan museum fisik mutakhir di Mataram dan Museum Digital canggih di Metaverse. Tujuan kami adalah menciptakan pengalaman edukasi dan kemewahan yang imersif yang menampilkan mutiara alam langka, artefak maritim kuno, dan evolusi teknologi mutiara. Ini berfungsi sebagai jangkar fisik bagi kepercayaan merek kami dan portal digital bagi penggemar global.",
-        budgetTitle: "Anggaran Pengembangan Museum",
+        budgetTitle: "FRAME WORK",
         budgetText: "Realisasi landmark budaya dan merek ini diperkirakan sebesar **$1,2 Juta USD**:",
         budgetList: [
           { item: "Konstruksi & Desain Museum Fisik", cost: "$550.000", desc: "Membangun ruang galeri mewah dengan kotak pajangan beriklim terkontrol keamanan tinggi." },
@@ -701,9 +701,9 @@ export const translations = {
       pearlTrading: {
         title: "Ekosistem Perdagangan Mutiara",
         subtitle: "Global Access to Indonesia's Finest South Sea Pearls",
-        narrativeHeader: "Narasi Visioner",
-        narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, dan integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
-        budgetTitle: "Investasi Platform Perdagangan",
+        narrativeHeader: "Visionary Narrative",
+        narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, and integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
+        budgetTitle: "FRAME WORK",
         budgetText: "Untuk menskalakan jejak perdagangan global kami, kami telah mengalokasikan anggaran strategis sebesar **$1,5 Juta USD**:",
         budgetList: [
           { item: "Pengembangan & Keamanan Platform", cost: "$600.000", desc: "Membangun mesin perdagangan frekuensi tinggi dengan keamanan multi-tanda tangan." },
@@ -719,15 +719,15 @@ export const translations = {
           { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
           { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
         ],
-        ctaTitle: "Perluas Jaringan Anda",
-        ctaButton: "Hubungi Meja Perdagangan Kami"
+        ctaTitle: "Expand Your Network",
+        ctaButton: "Contact Our Trade Desk"
       },
       pearlCertification: {
         title: "Sertifikasi & Standarisasi Mutiara",
         subtitle: "Tolok Ukur Global untuk Kepercayaan Mutlak",
-        narrativeHeader: "Narasi Visioner",
+        narrativeHeader: "Visionary Narrative",
         narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat memverifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
-        budgetTitle: "Anggaran Infrastruktur Sertifikasi",
+        budgetTitle: "FRAME WORK",
         budgetText: "Pengembangan ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
         budgetList: [
           { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun lapisan blockchain inti untuk paspor mutiara yang tidak dapat diubah." },
