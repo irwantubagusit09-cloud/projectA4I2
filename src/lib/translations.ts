@@ -58,20 +58,20 @@ export const translations = {
         },
         {
           slug: "pearl-trading",
-          title: "PEARL TRADING",
+          title: "GDP WORKS",
           desc: "A secure, global digital trade platform connecting elite cultivators with international luxury houses through transparent pricing.",
           category: "Marketplace"
         },
         {
           slug: "pearl-certification",
           title: "PEARL CERTIFICATION",
-          desc: "Comprehensive digital identity and standardization services ensuring absolute trust and global verification for every natural gem.",
+          desc: "A blockchain-powered certification system ensuring the absolute authenticity and ethical origin of every pearl in our ecosystem.",
           category: "Security"
         }
       ]
     },
     services: {
-      description: "We are here to provide solutions that not only meet your needs, but also deliver a classy and meaningful experience. Every service we offer is designed with attention to detail, quality, and innovation, ensuring the best results for you.",
+      description: "Discover the services that suit your needs, and feel the difference with us.",
       ctaTitle: "CALL TO ACTION (CTA)",
       items: [
         { 
@@ -92,12 +92,12 @@ export const translations = {
         { 
           title: "Commitment to Excellence", 
           desc: "Personal Approach",
-          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran.\n\nKami tidak pernah berhenti berinovasi. Setiap layanan adalah refleksi dari dedikasi kami untuk menghadirkan yang terbaik, tanpa kompromi."
+          subDesc: "We understand that every client has unique needs. Therefore, our services are always personally tailored to provide on-target results.\n\nWe never stop innovating. Every service is a reflection of our dedication to delivering the best, without compromise."
         },
         { 
           title: "Asset Security", 
           desc: "Premium Protection",
-          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\n\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi.\n\n**Percayakan aset berharga Anda pada kami, dan rasakan ketenangan dalam genggaman teknologi premium.**"
+          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\n\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security.\n\nEvery client has unique needs. We tailor our protection systems to match the character and value of your assets.\n\nSecurity is not just about today, but about the future. We ensure your assets remain protected, verified, and valuable across generations.\n\n**Entrust your valuable assets to us, and feel the peace in the palm of premium technology.**"
         }
       ]
     },
@@ -261,7 +261,7 @@ export const translations = {
         stability: { title: "Products", desc: "We provide a solid foundation for long-lasting digital growth and exceptional quality." },
         businessPartner: { title: "Future", desc: "Strategic alliances with traditional divers and global luxury houses to ensure ethical sourcing." },
         whoWeAre: { title: "Who We Are", desc: "Genesis Digital Pearl is a premier digital architecture firm that bridges the gap between raw natural beauty and refined digital technology." },
-        ourAuthority: { title: "Our Authority (Why Us)", desc: "Kami adalah jembatan definitif antara kemewahan warisan and infrastruktur digital masa depan, menetapkan standar global untuk teknologi ekosistem mutiara." },
+        ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future digital infrastructure, setting the global standard for pearl ecosystem technology." },
         digitalCertificate: { title: "Digital Certificate", desc: "Immutable blockchain-backed certification ensuring absolute provenance and authenticity for every natural pearl in our ecosystem." },
         museumHeritage: { title: "Museum & Heritage", desc: "A curated digital journey through the centuries-old history and cultural significance of the South Sea Pearl." }
       },
@@ -284,7 +284,7 @@ export const translations = {
       intro: "Most of the world's South Sea Pearl are born in Indonesian waters — from Lombok, Sumbawa, Maluku to Papua. However, for a long time, volume dominance has not been directly proportional to value control. This is the strategic gap we aim to close: transforming resource mastery into standard mastery. The fact is that the best Pinctada maxima in the world comes from Indonesian waters, which means some of the highest quality pearls meeting the criteria for best luster, size, shape, surface, and color are found in the depths of the Nusantara seas.",
       sections: [
         {
-          title: "Siapa Kami",
+          title: "Who We Are",
           content: "Genesis Digital Pearl is a digital company that bridges the gap between natural beauty and pure digital technology, ensuring the legacy of the South Sea Pearl continues in the era of a global digital ecosystem."
         },
         {
@@ -303,11 +303,11 @@ export const translations = {
         },
         {
           title: "Products",
-          content: "our produk lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya eksklusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investor not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
+          content: "Our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation yields in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investors not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
         },
         {
           title: "Business Partners",
-          content: "Since the beginning of the journey, Genesis Digital Pearl has built a strategic partnership network with traditional divers, local communities, and pearl industry players in various regions of the archipelago. This collaboration has become a strong foundation in maintaining the authenticity and sustainability of every product we produce.\n\nIn mid-2010, we expanded our cooperation with pearl cultivation partners in Lombok waters. This partnership developed into an integrated business ecosystem, involving craftsmen, designers, and the largest pearl trade association in Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\n\nNow, our business partners not only play a role in production, but also in digital transformation. Together with them, we present a trade system based on RFID-blockchain technology that guarantees transparency, authenticity, and investment value. With the support of solid partners, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl network."
+          content: "Since the beginning of the journey, Genesis Digital Pearl has built a strategic partnership network with traditional divers, local communities, and pearl industry players in various regions of the archipelago. This collaboration has become a strong foundation in maintaining the authenticity and sustainability of every product we produce.\n\nIn mid-2010, we expanded our cooperation with pearl cultivation partners in Lombok waters. This partnership developed into an integrated business ecosystem, involving craftsmen, designers, and the largest pearl trade association in Indonesia. This synergy ensures premium quality while strengthening our position in the international market.\n\nNow, our business partners not only play a role in production, but also in digital transformation. Together with them, we present a trade system based on RFID-blockchain technology that guarantees transparency, authenticity, and investment value. With the support of solid partners, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl network."
         }
       ],
       characteristicsList: [
@@ -405,7 +405,7 @@ export const translations = {
         assets: "Assets Under Management",
         assetsDesc: "Total value of physical and digital assets under management.",
         efficiency: "Operational Efficiency",
-        efficiencyDesc: "Efisiensi biaya terhadap pendapatan di seluruh operasi global."
+        efficiencyDesc: "Cost efficiency relative to revenue across all global operations."
       },
       strategy: {
         title: "Strategic Investment Outlook",
@@ -424,9 +424,9 @@ export const translations = {
         returns: "Projected ROI",
         growthVal: "12+ Nations",
         growthDesc: "Strategic presence in key global luxury markets.",
-        securityVal: "Peringkat A+",
-        securityDesc: "Komitmen teguh terhadap perlindungan aset digital.",
-        returnsVal: "22% Tahunan",
+        securityVal: "A+ Rating",
+        securityDesc: "Unwavering commitment to digital asset protection.",
+        returnsVal: "22% Annual",
         returnsDesc: "Strong historical and projected performance.",
       },
       cta: "Request Prospectus",
@@ -587,20 +587,20 @@ export const translations = {
         },
         {
           slug: "pearl-trading",
-          title: "PERDAGANGAN MUTIARA",
+          title: "KARYA GDP",
           desc: "Sistem perdagangan digital global yang aman, menghubungkan pembudidaya elit dengan rumah mode mewah internasional melalui transparansi harga.",
           category: "Pasar"
         },
         {
           slug: "pearl-certification",
           title: "SERTIFIKASI MUTIARA",
-          desc: "Layanan identitas digital dan standarisasi komprehensif yang menjamin kepercayaan mutlak dan verifikasi global untuk setiap permata alami.",
+          desc: "Sistem sertifikasi berbasis blockchain yang menjamin autentisitas absolut dan asal etis dari setiap mutiara dalam ekosistem kami.",
           category: "Keamanan"
         }
       ]
     },
     services: {
-      description: "Kami hadir untuk memberikan solusi yang tidak hanya memenuhi kebutuhan Anda, tetapi juga menghadirkan pengalaman yang berkelas dan penuh makna. Setiap layanan yang kami tawarkan dirancang dengan perhatian pada detail, kualitas, dan inovasi, sehingga mampu memberikan hasil terbaik bagi Anda.",
+      description: "Temukan layanan yang sesuai dengan kebutuhan Anda, dan rasakan perbedaan bersama kami.",
       ctaTitle: "CALL TO ACTION (CTA)",
       items: [
         { 
