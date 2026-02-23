@@ -23,7 +23,8 @@ export default function PearlTradingDetail() {
   if (!mounted) return null;
 
   const tradingData = t.projectDetails.pearlTrading;
-  const showcaseImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
+  // Updated image ID to "product-genesis-core" which corresponds to /asset%20foto/WhatsApp%20Image%202026-02-10%20at%2014.08.08.jpeg
+  const showcaseImage = PlaceHolderImages.find(img => img.id === "product-genesis-core")!;
 
   return (
     <main className="min-h-screen bg-background">
