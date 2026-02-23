@@ -92,17 +92,18 @@ export const translations = {
         { 
           title: "Commitment to Excellence", 
           desc: "Personal Approach",
-          subDesc: "We understand that every client has unique needs. Therefore, our services are always personally tailored to provide targeted results.\n\nWe never stop innovating. Every service is a reflection of our dedication to delivering the best, without compromise."
+          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran.\n\nKami tidak pernah berhenti berinovasi. Setiap layanan adalah refleksi dari dedikasi kami untuk menghadirkan yang terbaik, tanpa kompromi."
         },
         { 
           title: "Asset Security", 
           desc: "Premium Protection",
-          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\n\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security.\n\nEvery client has unique needs. We tailor our protection systems to match the character and value of your assets.\n\nSecurity is not just about today, but about the future. We ensure your assets remain protected, verified, and valuable across generations.\n\n**Trust your valuable assets to us, and experience peace of mind in the grip of premium technology.**"
+          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\n\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi.\n\n**Percayakan aset berharga Anda pada kami, dan rasakan ketenangan dalam genggaman teknologi premium.**"
         }
       ]
     },
     projectDetails: {
       rwa: {
+        badge: "RWA Project",
         title: "Real World Asset (RWA) Tokenization",
         subtitle: "Bridging Physical Luxury with Digital Liquidity",
         narrativeHeader: "Visionary Narrative",
@@ -127,6 +128,7 @@ export const translations = {
         ctaButton: "Consult with an Expert"
       },
       crypto: {
+        badge: "Ecosystem Project",
         title: "Digital Ecosystem Currency",
         subtitle: "Seamless Global Transactions for the Luxury Market",
         narrativeHeader: "Visionary Narrative",
@@ -151,6 +153,7 @@ export const translations = {
         ctaButton: "Join the Digital Transformation"
       },
       museum: {
+        badge: "Heritage Project",
         title: "GDP Museum Creation",
         subtitle: "Preserving Heritage, Inspiring the Future",
         narrativeHeader: "Visionary Narrative",
@@ -175,6 +178,7 @@ export const translations = {
         ctaButton: "Join the Journey"
       },
       pearlTrading: {
+        badge: "Marketplace Project",
         title: "Pearl Trading Ecosystem",
         subtitle: "Global Access to Indonesia's Finest South Sea Pearls",
         narrativeHeader: "Visionary Narrative",
@@ -199,6 +203,7 @@ export const translations = {
         ctaButton: "Contact Our Trade Desk"
       },
       pearlCertification: {
+        badge: "Security Project",
         title: "Pearl Certification & Standardization",
         subtitle: "Global Benchmarks for Absolute Trust",
         narrativeHeader: "Visionary Narrative",
@@ -627,9 +632,10 @@ export const translations = {
     },
     projectDetails: {
       rwa: {
+        badge: "Proyek RWA",
         title: "Tokenisasi Real World Asset (RWA)",
         subtitle: "Menjembatani Kemewahan Fisik dengan Likuiditas Digital",
-        narrativeHeader: "Visionary Narrative",
+        narrativeHeader: "Narasi Visioner",
         narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan Indonesia premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemipikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
         budgetTitle: "FRAME WORK",
         budgetText: "Untuk memastikan keberhasilan peluncuran dan skalabilitas ekosistem RWA, kami telah menguraikan anggaran strategis sekitar **$2,5 Juta USD** untuk fase awal:",
@@ -651,9 +657,10 @@ export const translations = {
         ctaButton: "Konsultasi dengan Ahli"
       },
       crypto: {
+        badge: "Proyek Ekosistem",
         title: "Mata Uang Ekosistem Digital",
         subtitle: "Transaksi Global Tanpa Hambatan untuk Pasar Mewah",
-        narrativeHeader: "Visionary Narrative",
+        narrativeHeader: "Narasi Visioner",
         narrative: "Proyek Cryptocurrency kami memperkenalkan token utilitas digital asli yang dirancang untuk menggerakkan ekosistem Genesis Digital Pearl. Dengan mengintegrasikan mata uang khusus, kami menghilangkan kerumitan transfer bank internasional, mengurangi biaya pertukaran mata uang yang tinggi, and menyediakan lapisan penyelesaian instan untuk perdagangan mutiara global. Aset digital ini bertindak sebagai urat nadi platform kami, memfasilitasi segalihnya mulai dari pembelian mutiara langsung hingga tata kelola dan hadiah ekosistem. Dibangun di atas jaringan blockchain berkinerja tinggi, memastikan setiap transaksi aman, transparan, and tidak dapat dibatalkan.",
         budgetTitle: "FRAME WORK",
         budgetText: "Pengembangan dan integrasi global mata uang digital GDP memerlukan investasi strategis sebesar **$1,8 Juta USD**:",
@@ -675,9 +682,10 @@ export const translations = {
         ctaButton: "Bergabung dengan Transformasi Digital"
       },
       museum: {
+        badge: "Proyek Warisan",
         title: "Pembuatan Museum GDP",
         subtitle: "Melestarikan Warisan, Menginspirasi Masa Depan",
-        narrativeHeader: "Visionary Narrative",
+        narrativeHeader: "Narasi Visioner",
         narrative: "Pembangunan Museum GDP adalah inisiatif utama untuk menghormati warisan 17 tahun Genesis Digital Pearl dan sejarah berabad-abad Mutiara Laut Selatan Indonesia. Proyek dengan kehadiran ganda ini melibatkan pembangunan museum fisik mutakhir di Mataram dan Museum Digital canggih di Metaverse. Tujuan kami adalah menciptakan pengalaman edukasi dan kemewahan yang imersif yang menampilkan mutiara alam langka, artefak maritim kuno, dan evolusi teknologi mutiara. Ini berfungsi sebagai jangkar fisik bagi kepercayaan merek kami dan portal digital bagi penggemar global.",
         budgetTitle: "FRAME WORK",
         budgetText: "Realisasi landmark budaya dan merek ini diperkirakan sebesar **$1,2 Juta USD**:",
@@ -699,9 +707,10 @@ export const translations = {
         ctaButton: "Bergabung dalam Perjalanan"
       },
       pearlTrading: {
+        badge: "Proyek Pasar",
         title: "Ekosistem Perdagangan Mutiara",
-        subtitle: "Global Access to Indonesia's Finest South Sea Pearls",
-        narrativeHeader: "Visionary Narrative",
+        subtitle: "Akses Global ke Mutiara Laut Selatan Terbaik DI Indonesia",
+        narrativeHeader: "Narasi Visioner",
         narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, and integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
         budgetTitle: "FRAME WORK",
         budgetText: "Untuk menskalakan jejak perdagangan global kami, kami telah mengalokasikan anggaran strategis sebesar **$1,5 Juta USD**:",
@@ -723,10 +732,11 @@ export const translations = {
         ctaButton: "Contact Our Trade Desk"
       },
       pearlCertification: {
+        badge: "Proyek Keamanan",
         title: "Sertifikasi & Standarisasi Mutiara",
         subtitle: "Tolok Ukur Global untuk Kepercayaan Mutlak",
-        narrativeHeader: "Visionary Narrative",
-        narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat memverifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
+        narrativeHeader: "Narasi Visioner",
+        narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan sebuah catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat memverifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
         budgetTitle: "FRAME WORK",
         budgetText: "Pengembangan ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
         budgetList: [

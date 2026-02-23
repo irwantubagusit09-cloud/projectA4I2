@@ -48,7 +48,7 @@ export default function CryptocurrencyDetail() {
             <div className="text-center space-y-6 mb-16 animate-fade-in">
               <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-light uppercase tracking-widest">
                 <Coins className="w-4 h-4" />
-                <span>Ecosystem Project</span>
+                <span>{cryptoData.badge}</span>
               </div>
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-headline font-light text-primary leading-tight tracking-tight uppercase">
                 {cryptoData.title}
