@@ -41,7 +41,7 @@ export const translations = {
         {
           slug: "real-world-asset",
           title: "REAL WORLD ASSET",
-          desc: "A blockchain-powered certification system ensuring the absolute authenticity and ethical origin of every pearl in our ecosystem.",
+          desc: "A sophisticated blockchain infrastructure enabling the tokenization of physical luxury assets, ensuring absolute authenticity and seamless global liquidity.",
           category: "Technology"
         },
         {
@@ -64,8 +64,8 @@ export const translations = {
         },
         {
           slug: "pearl-certification",
-          title: "Pearl Certification and Standardization Services",
-          desc: "An immutable digital identity for each pearl, capturing its unique characteristics and provenance on a private blockchain network. Every pearl we certify is inspected, recorded, and presented with full responsibility to the buyer, to history, and to future generations.",
+          title: "PEARL CERTIFICATION",
+          desc: "Comprehensive digital identity and standardization services ensuring absolute trust and global verification for every natural gem.",
           category: "Security"
         }
       ]
@@ -400,7 +400,7 @@ export const translations = {
         assets: "Assets Under Management",
         assetsDesc: "Total value of physical and digital assets under management.",
         efficiency: "Operational Efficiency",
-        efficiencyDesc: "Cost-to-income efficiency across global operations."
+        efficiencyDesc: "Efisiensi biaya terhadap pendapatan di seluruh operasi global."
       },
       strategy: {
         title: "Strategic Investment Outlook",
@@ -565,7 +565,7 @@ export const translations = {
         {
           slug: "real-world-asset",
           title: "REAL WORLD ASSET",
-          desc: "Sistem sertifikasi bertenaga blockchain yang memastikan keaslian absolut dan asal etis dari setiap mutiara dalam ekosistem kami.",
+          desc: "Infrastruktur blockchain canggih yang memungkinkan tokenisasi aset mewah fisik, menjamin keaslian absolut dan likuiditas global yang mulus.",
           category: "Teknologi"
         },
         {
@@ -588,8 +588,8 @@ export const translations = {
         },
         {
           slug: "pearl-certification",
-          title: "JASA SERTIFIKASI DAN STANDARISASI MUTIARA",
-          desc: "Identitas digital permanen untuk setiap mutiara, mencatat karakteristik unik dan asal-usulnya pada jaringan blockchain privat. Setiap mutiara yang kami sertifikasi diperiksa, dicatat, dan disajikan dengan tanggung jawab penuh kepada pembeli, kepada sejarah, dan kepada generasi mendatang.",
+          title: "SERTIFIKASI MUTIARA",
+          desc: "Layanan identitas digital dan standarisasi komprehensif yang menjamin kepercayaan mutlak dan verifikasi global untuk setiap permata alami.",
           category: "Keamanan"
         }
       ]
