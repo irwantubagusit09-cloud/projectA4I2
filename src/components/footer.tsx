@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Instagram, Facebook } from "lucide-react";
 import { useLanguage } from "@/context/language-context";
 import { useState, useEffect } from "react";
+import { cn } from "@/lib/utils";
 
 const XIcon = ({ size = 18 }: { size?: number }) => (
   <svg
@@ -37,10 +38,10 @@ export function Footer() {
   }, []);
 
   const socialLinks = [
-    { icon: XIcon, href: "#" },
-    { icon: TiktokIcon, href: "#" },
-    { icon: Instagram, href: "#" },
-    { icon: Facebook, href: "#" },
+    { icon: XIcon, href: "#", hoverColor: "hover:bg-black hover:text-white" },
+    { icon: TiktokIcon, href: "#", hoverColor: "hover:bg-black hover:text-white" },
+    { icon: Instagram, href: "#", hoverColor: "hover:bg-[#E4405F] hover:text-white" },
+    { icon: Facebook, href: "#", hoverColor: "hover:bg-[#1877F2] hover:text-white" },
   ];
 
   return (
@@ -68,7 +69,14 @@ export function Footer() {
 
           <div className="flex space-x-4">
             {socialLinks.map((social, i) => (
-              <Link key={i} href={social.href} className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-white transition-all">
+              <Link 
+                key={i} 
+                href={social.href} 
+                className={cn(
+                  "w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground transition-all",
+                  social.hoverColor
+                )}
+              >
                 <social.icon size={18} />
               </Link>
             ))}
