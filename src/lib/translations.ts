@@ -515,7 +515,7 @@ export const translations = {
         newArrivals: "NEW ARRIVALS",
         shopAll: "SHOP ALL",
         collections: "CUSTOM ORDERS",
-        bestSeller: "BEST SELLER",
+        bestSeller: "BEST SELLING",
         shopAllItems: [
           "LOOSE PEARL", "PEARL PENDANT", "PEARL RING", "PEARL NECKLACE", 
           "PEARL BRACELET", "PEARLS SET", "PEARL BROOCH", "NATURAL PEARL", 
@@ -610,8 +610,8 @@ export const translations = {
       ]
     },
     bestSellerPage: {
-      title: "BEST SELLER | GENESIS DIGITAL PEARL",
-      subtitle: "BEST SELLERS",
+      title: "BEST SELLING | GENESIS DIGITAL PEARL",
+      subtitle: "BEST SELLING",
       description: "Explore our most coveted masterpieces, highly curated by elite collectors globally.",
       backToShop: "Back to Shop",
       sortBy: "Popularity",
@@ -722,7 +722,7 @@ export const translations = {
         {
           slug: "gdp-museum-creation",
           title: "PEMBUATAN MUSEUM GDP",
-          desc: "Pembangunan museum digital dan fisik untuk mengedukasi masyarakat mengenai sejarah, warisan, dan kekayaan Mutiara Laut Selatan.",
+          desc: "Pembangunan museum digital and fisik untuk mengedukasi masyarakat mengenai sejarah, warisan, dan kekayaan Mutiara Laut Selatan.",
           category: "Edukasi"
         },
         {
@@ -1239,7 +1239,7 @@ export const translations = {
         email: "Email Pribadi",
         product: "Aset yang Diminati",
         message: "Persyaratan Khusus",
-        submit: "Kirim Permintaan",
+        submit: "Send Request",
         success: "Permintaan Anda telah diterima oleh tim concierge kami.",
         successSub: "Layanan concierge pribadi kami akan segera menghubungi Anda."
       }
@@ -1279,7 +1279,7 @@ export const translations = {
       ]
     },
     bestSellerPage: {
-      title: "BEST SELLER | GENESIS DIGITAL PEARL",
+      title: "BEST SELLING | GENESIS DIGITAL PEARL",
       subtitle: "TERLARIS",
       description: "Jelajahi karya-karya kami yang paling diincar, dikurasi secara khusus oleh para kolektor elit global.",
       backToShop: "Kembali ke Toko",
