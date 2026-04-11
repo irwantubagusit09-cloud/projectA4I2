@@ -26,11 +26,10 @@ export default function ShopPage() {
   if (!mounted) return null;
 
   const productImages = [
-    PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase"),
-    PlaceHolderImages.find(img => img.id === "farmer-main"),
+    PlaceHolderImages.find(img => img.id === "product-genesis-core"),
     PlaceHolderImages.find(img => img.id === "product-nft-cert"),
     PlaceHolderImages.find(img => img.id === "product-obsidian-wallet"),
-    PlaceHolderImages.find(img => img.id === "museum-heritage"),
+    PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase"),
   ];
 
   const handleInquirySubmit = (e: React.FormEvent) => {
@@ -65,14 +64,14 @@ export default function ShopPage() {
             <p className="text-xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
-          {/* Portrait Grid - Slimmer and Framed */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-32 max-w-[1900px] mx-auto px-4">
-            {t.shop.items.map((product: any, i: number) => {
+          {/* 4R Portrait Grid - 4 Columns, Slim and Framed */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-32 max-w-[1400px] mx-auto px-4">
+            {t.shop.items.slice(0, 4).map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
-                  {/* Portrait Container - Ramping (2/3) and with Borders */}
-                  <div className="relative aspect-[2/3] bg-white rounded-none overflow-hidden border border-primary/10 p-0.5">
+                  {/* Portrait Container - 4R Ratio (2/3) and with Borders */}
+                  <div className="relative aspect-[2/3] bg-white rounded-none overflow-hidden border border-primary/10 p-0.5 shadow-sm group-hover:shadow-md transition-shadow">
                     <div className="relative w-full h-full overflow-hidden bg-muted">
                       {productImage && (
                         <Image 
