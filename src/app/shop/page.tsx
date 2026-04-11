@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -64,24 +65,26 @@ export default function ShopPage() {
             <p className="text-xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
-          {/* Large Portrait Grid - Minimalist Style like reference image */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-32 max-w-[1900px] mx-auto px-4">
+          {/* Portrait Grid - Slimmer and Framed */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-32 max-w-[1900px] mx-auto px-4">
             {t.shop.items.map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
-                  {/* Portrait Container - Sharp corners, no border, large size */}
-                  <div className="relative aspect-[3/4] bg-muted rounded-none overflow-hidden">
-                    {productImage && (
-                      <Image 
-                        src={productImage.imageUrl} 
-                        alt={product.name} 
-                        fill 
-                        className="object-cover transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
-                        priority={i < 4} 
-                      />
-                    )}
-                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-700" />
+                  {/* Portrait Container - Ramping (2/3) and with Borders */}
+                  <div className="relative aspect-[2/3] bg-white rounded-none overflow-hidden border border-primary/10 p-0.5">
+                    <div className="relative w-full h-full overflow-hidden bg-muted">
+                      {productImage && (
+                        <Image 
+                          src={productImage.imageUrl} 
+                          alt={product.name} 
+                          fill 
+                          className="object-cover transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
+                          priority={i < 4} 
+                        />
+                      )}
+                    </div>
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-700 pointer-events-none" />
                   </div>
 
                   {/* Centered Minimalist Text below image */}
