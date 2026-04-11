@@ -150,7 +150,7 @@ export function About({ isHomePage = false }: AboutProps) {
                       <div className="w-full space-y-4 text-center">
                         <div className="space-y-2 flex flex-col items-center">
                           <Link href={value.href}>
-                            <h4 className="text-xl md:text-2xl font-light transition-colors tracking-tight leading-tight text-primary hover:text-secondary h-auto md:h-14 overflow-hidden line-clamp-2">
+                            <h4 className="text-xl md:text-2xl font-light transition-colors tracking-tight leading-tight text-primary hover:text-secondary">
                               {value.title}
                             </h4>
                           </Link>
