@@ -438,7 +438,7 @@ export const translations = {
       description: "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust.",
       items: [
         { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
-        { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
+        { title: "Digital Transformation", desc: "Meluncurkan sistem asal-usul berbasis NFT and pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
         { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
         { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
       ]
@@ -607,6 +607,28 @@ export const translations = {
         { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
         { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
         { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." }
+      ]
+    },
+    bestSellerPage: {
+      title: "BEST SELLER | GENESIS DIGITAL PEARL",
+      subtitle: "BEST SELLERS",
+      description: "Explore our most coveted masterpieces, highly curated by elite collectors globally.",
+      backToShop: "Back to Shop",
+      sortBy: "Popularity",
+      quickBuy: "QUICK BUY",
+      items: [
+        { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Iconic 18mm White South Sea Pearl." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature deep blue luster." },
+        { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." },
+        { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Iconic 18mm White South Sea Pearl." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature deep blue luster." },
+        { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." },
+        { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Iconic 18mm White South Sea Pearl." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature deep blue luster." },
+        { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." },
+        { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Iconic 18mm White South Sea Pearl." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature deep blue luster." },
+        { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." }
       ]
     },
     contact: {
@@ -1254,6 +1276,28 @@ export const translations = {
         { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
         { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
         { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." }
+      ]
+    },
+    bestSellerPage: {
+      title: "BEST SELLER | GENESIS DIGITAL PEARL",
+      subtitle: "TERLARIS",
+      description: "Jelajahi karya-karya kami yang paling diincar, dikurasi secara khusus oleh para kolektor elit global.",
+      backToShop: "Kembali ke Toko",
+      sortBy: "Popularitas",
+      quickBuy: "QUICK BUY",
+      items: [
+        { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Mutiara Laut Selatan Putih 18mm ikonik." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Kilau biru laut yang khas." },
+        { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Edisi kolektor elit." },
+        { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Mutiara Laut Selatan Putih 18mm ikonik." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Kilau biru laut yang khas." },
+        { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Edisi kolektor elit." },
+        { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Mutiara Laut Selatan Putih 18mm ikonik." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Kilau biru laut yang khas." },
+        { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Edisi kolektor elit." },
+        { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Mutiara Laut Selatan Putih 18mm ikonik." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Kilau biru laut yang khas." },
+        { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Edisi kolektor elit." }
       ]
     },
     contact: {

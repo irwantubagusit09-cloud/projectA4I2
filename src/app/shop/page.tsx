@@ -112,9 +112,9 @@ export default function ShopPage() {
               {t.shop.categories.collections}
             </button>
 
-            <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+            <Link href="/shop/best-seller" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
               {t.shop.categories.bestSeller}
-            </button>
+            </Link>
           </div>
 
           {/* 4R Portrait Grid - Larger images with tighter gap */}
