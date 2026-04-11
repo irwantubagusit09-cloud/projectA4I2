@@ -47,17 +47,17 @@ export default function NewArrivalsPage() {
             </Button>
           </div>
 
-          {/* Header Section */}
-          <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-center border-b border-primary/5 pb-12 mb-16 gap-8">
-            <h1 className="text-3xl md:text-4xl font-headline font-extralight text-primary tracking-tight">
+          {/* Header Section - Now centered and tighter */}
+          <div className="max-w-[1400px] mx-auto flex flex-col items-center text-center border-b border-primary/5 pb-12 mb-16 gap-6">
+            <h1 className="text-xl md:text-2xl font-headline font-extralight text-primary tracking-[0.2em] uppercase">
               {data.title}
             </h1>
             
             <div className="flex items-center gap-2 cursor-pointer group">
-              <span className="text-sm font-light text-primary/60 group-hover:text-primary transition-colors">
+              <span className="text-[10px] font-bold tracking-[0.2em] text-primary/40 group-hover:text-primary transition-colors uppercase">
                 {data.sortBy}
               </span>
-              <ChevronDown className="w-4 h-4 text-primary/40 group-hover:text-primary transition-colors" />
+              <ChevronDown className="w-3 h-3 text-primary/20 group-hover:text-primary transition-colors" />
             </div>
           </div>
 
