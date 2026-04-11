@@ -100,9 +100,9 @@ export default function ShopPage() {
           {/* New Collection Featured Section - Full Bleed Split Layout */}
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
-              {/* Left: Dramatic Collection Image - Large and Borderless */}
-              <div className="p-0 flex items-center justify-center bg-[#F9F7F2]">
-                <div className="relative aspect-[3/4] w-full overflow-hidden">
+              {/* Left: Collection Image - Now sized with padding for an elegant framed look */}
+              <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2]">
+                <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
                   <Image 
                     src={PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl || ""} 
                     alt="Ophidia Collection"
