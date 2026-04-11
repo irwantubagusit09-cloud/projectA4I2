@@ -68,8 +68,8 @@ export default function ShopPage() {
               const productImage = productImages[i];
               return (
                 <Card key={i} className="border-none shadow-[0_32px_64px_-15px_rgba(0,0,0,0.15)] bg-white rounded-[3.5rem] overflow-hidden group hover:-translate-y-4 transition-all duration-700">
-                  <div className="aspect-[4/3] bg-white relative overflow-hidden p-20">
-                    {productImage && <Image src={productImage.imageUrl} alt={product.name} fill className="object-contain transition-transform duration-1000 group-hover:scale-105" priority={i < 2} />}
+                  <div className="aspect-[4/3] relative overflow-hidden">
+                    {productImage && <Image src={productImage.imageUrl} alt={product.name} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" priority={i < 2} />}
                   </div>
                   <CardContent className="p-16 space-y-8">
                     <h3 className="text-3xl font-light text-primary group-hover:text-secondary transition-colors leading-tight">{product.name}</h3>
