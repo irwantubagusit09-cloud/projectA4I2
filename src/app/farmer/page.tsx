@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -91,7 +90,7 @@ export default function FarmerPage() {
                 <div className="bg-primary rounded-[3rem] p-12 text-white relative overflow-hidden shadow-xl text-center">
                   <div className="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
                   <p className="text-lg font-light italic leading-relaxed max-w-2xl mx-auto">
-                    "Every pearl is a testament to the patience of nature and the dedication of the human hand."
+                    "{t.farmer.quote}"
                   </p>
                 </div>
               </div>

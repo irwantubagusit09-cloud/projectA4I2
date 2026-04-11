@@ -1,4 +1,3 @@
-
 export const translations = {
   EN: {
     nav: {
@@ -235,6 +234,7 @@ export const translations = {
       subtitle: "The Soul of South Sea Pearl",
       backToHome: "Back to Home",
       intro: "At the heart of Genesis Digital Pearl are the people who nurture life beneath the waves. Our farmers in the pristine waters of Lombok are not just workers; they are master cultivators who blend ancestral wisdom with precision technology.",
+      quote: "Every pearl is a testament to the patience of nature and the dedication of the human hand.",
       sections: [
         {
           title: "Generational Expertise",
@@ -643,7 +643,7 @@ export const translations = {
         { 
           title: "Komitmen Pada Keunggulan", 
           desc: "Pendekatan Personal",
-          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran.\n\nKami tidak pernah berhenti berinovasi. Setiap layanan adalah refleksi dari dedikasi kami untuk menghadirkan yang terbaik, tanpa kompromi."
+          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran.\n\nKami tidak pernah berhenti berinnovasi. Setiap layanan adalah refleksi dari dedikasi kami untuk menghadirkan yang terbaik, tanpa kompromi."
         },
         { 
           title: "Keamanan Aset", 
@@ -747,7 +747,7 @@ export const translations = {
         benefitsText: "Ekosistem perdagangan kami menawarkan manfaat signifikan bagi mitra global kami:",
         benefitsList: [
           { title: "Akses Pasar Langsung", desc: "Hilangkan perantara untuk margin yang lebih baik dan hubungan langsung dengan produsen." },
-          { title: "Transparansi Harga", desc: "Valuasi pasar global real-time berdasarkan metrik kualitas mutiara standar." },
+          { title: "Transparansi Harga", desc: "Real-time global pasar valuas berdasarkan metrik kualitas mutiara standar." },
           { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
           { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
         ],
@@ -786,6 +786,7 @@ export const translations = {
       subtitle: "Jiwa dari Mutiara Laut Selatan",
       backToHome: "Kembali ke Beranda",
       intro: "Di jantung Genesis Digital Pearl terdapat orang-orang yang membina kehidupan di bawah ombak. Pembudidaya kami di perairan murni Lombok bukan sekadar pekerja; mereka adalah pembudidaya master yang memadukan kearifan leluhur dengan teknologi presisi.",
+      quote: "Setiap mutiara adalah bukti kesabaran alam dan dedikasi tangan manusia.",
       sections: [
         {
           title: "Keahlian Lintas Generasi",
@@ -871,6 +872,7 @@ export const translations = {
         {
           title: "Transformasi Digital",
           content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutiara mutlak untuk setiap harta karun alami.",
+          subTitle: "Integrasi RFID dan Blockchain",
           subTitle: "Integrasi RFID dan Blockchain",
           subContent: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi."
         },
