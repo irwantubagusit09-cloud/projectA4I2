@@ -43,7 +43,7 @@ const LanguageSwitcher = ({
           variant="ghost" 
           size="sm" 
           className={cn(
-            "group flex items-center gap-2 text-primary hover:bg-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm hover:shadow-md cursor-pointer select-none", 
+            "group flex items-center gap-2 text-primary hover:bg-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm hover:shadow-md cursor-pointer select-none shrink-0", 
             className
           )}
         >
@@ -131,13 +131,13 @@ export function Navbar() {
   return (
     <nav
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 md:px-12",
+        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 md:px-8 lg:px-12",
         isScrolled 
           ? "bg-background/95 backdrop-blur-md shadow-md py-4" 
           : "bg-transparent py-6"
       )}
     >
-      <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 md:gap-4">
+      <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
         <Link href="/" className="flex items-center group shrink-0">
           <div className="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
             <Image 
@@ -150,8 +150,8 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Clock and Mobile Language Switcher Section */}
-        <div className="flex items-center gap-2">
+        {/* Clock Section - Visible on Tablet and Desktop */}
+        <div className="flex items-center gap-2 shrink-0">
           <div className="flex items-center space-x-2 md:space-x-4 text-[9px] sm:text-[10px] md:text-xs font-light uppercase tracking-tight md:tracking-[0.15em] text-primary-foreground bg-primary px-3 sm:px-4 md:px-5 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
             <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
             <div className="flex items-center space-x-2 md:space-x-3 whitespace-nowrap">
@@ -174,8 +174,8 @@ export function Navbar() {
         </div>
 
         {/* Desktop Menu */}
-        <div className="hidden lg:flex items-center space-x-6 text-primary">
-          <div className="flex items-center space-x-8 mr-4">
+        <div className="hidden lg:flex items-center text-primary flex-1 justify-end">
+          <div className="flex items-center space-x-4 xl:space-x-8 mr-6">
             {navLinks.map((link) => {
               const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
               return (
@@ -183,7 +183,7 @@ export function Navbar() {
                   key={link.name}
                   href={link.href}
                   className={cn(
-                    "text-sm font-light hover:text-secondary transition-colors uppercase tracking-widest relative group",
+                    "text-[11px] xl:text-sm font-light hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
                     isActive ? "text-secondary" : "text-primary"
                   )}
                 >
@@ -196,12 +196,12 @@ export function Navbar() {
               );
             })}
           </div>
-          <div className="flex items-center space-x-3 border-l border-primary/10 pl-6">
+          <div className="flex items-center space-x-3 border-l border-primary/10 pl-6 shrink-0">
             <LanguageSwitcher 
               language={language} 
               setLanguage={setLanguage} 
             />
-            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-10 font-light">
+            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 xl:px-8 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-10 font-light whitespace-nowrap">
               <Link href="/investor">
                 {t.nav.getStarted}
               </Link>
@@ -210,7 +210,7 @@ export function Navbar() {
         </div>
 
         {/* Mobile Menu Trigger */}
-        <div className="flex items-center lg:hidden">
+        <div className="flex items-center lg:hidden shrink-0">
           <button
             className="text-primary p-2 transition-transform active:scale-90 hover:text-secondary"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
