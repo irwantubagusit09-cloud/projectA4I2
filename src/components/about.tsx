@@ -79,7 +79,7 @@ export function About({ isHomePage = false }: AboutProps) {
     <section id="about" className={cn("py-24 relative overflow-hidden", isHomePage ? "bg-white" : "bg-transparent")}>
       {isHomePage && (
         <div className="w-full mb-16 animate-scale-in">
-          <div className="relative w-full max-w-[1400px] mx-auto overflow-hidden bg-black group rounded-[2.5rem] shadow-2xl">
+          <div className="relative w-full max-w-[1400px] mx-auto overflow-hidden bg-black group rounded-none shadow-2xl">
             <video 
               key="home-video"
               className="w-full h-full object-cover"
