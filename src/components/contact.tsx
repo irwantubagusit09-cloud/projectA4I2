@@ -94,7 +94,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                     <div className="space-y-3">
                       <div className="w-12 h-px bg-secondary/30 mx-auto mb-4" />
                       <p className="text-secondary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] mb-1">
-                        FARM :
+                        PEARL FARM :
                       </p>
                       <p className="text-white text-sm md:text-lg font-light whitespace-pre-line leading-relaxed italic">
                         Jl Raya Sekotong 88x Lombok Barat
