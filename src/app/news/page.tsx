@@ -33,15 +33,15 @@ export default function NewsPage() {
       <Navbar />
       
       {/* Educational Section (formerly Pearl Details) */}
-      <section className="pt-40 pb-24 relative overflow-hidden bg-white">
+      <section className="pt-40 pb-24 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/4 h-full bg-primary/5 -skew-x-12 transform translate-x-10" />
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border">
-              <div className="p-12 md:p-16 space-y-12">
+            <div className="bg-transparent overflow-visible">
+              <div className="py-12 md:py-16 space-y-12">
                 <div className="text-center space-y-6">
-                  <div className="w-64 h-64 rounded-[2rem] bg-white flex items-center justify-center mx-auto animate-fade-in shadow-2xl overflow-hidden relative border-none">
+                  <div className="w-64 h-64 rounded-[2rem] bg-transparent flex items-center justify-center mx-auto animate-fade-in overflow-hidden relative border-none">
                     <Image 
                       src={newsLogoImage} 
                       alt="GDP Logo" 
@@ -60,7 +60,7 @@ export default function NewsPage() {
 
                 {/* Top Image Section */}
                 <div className="space-y-8 animate-fade-in [animation-delay:500ms]">
-                  <div className="relative aspect-[3/2] md:aspect-[16/10] rounded-[2.5rem] overflow-hidden shadow-2xl bg-muted border-none">
+                  <div className="relative aspect-[3/2] md:aspect-[16/10] rounded-[2.5rem] overflow-hidden bg-transparent border-none">
                     <Image 
                       src={visitImage} 
                       alt="Visit BPPMHKP" 
@@ -69,7 +69,7 @@ export default function NewsPage() {
                       priority
                     />
                   </div>
-                  <div className="bg-primary/5 p-4 rounded-xl border-l-2 border-secondary shadow-sm max-w-3xl mx-auto">
+                  <div className="bg-primary/5 p-4 rounded-xl border-l-2 border-secondary max-w-3xl mx-auto">
                     <p className="text-primary text-xs md:text-sm font-light italic leading-relaxed text-center">
                       {t.news.visitCaption}
                     </p>
@@ -84,7 +84,7 @@ export default function NewsPage() {
                   <div className="flex flex-col gap-12 mt-16">
                     {t.pearlDetails.sections.map((section: any, i: number) => (
                       <div key={i} className="space-y-4 p-8 md:p-12 bg-primary/5 rounded-[2.5rem] border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
-                        <div className="w-16 h-16 bg-white flex items-center justify-center shadow-md overflow-hidden relative rounded-2xl border-none">
+                        <div className="w-16 h-16 bg-transparent flex items-center justify-center overflow-hidden relative rounded-2xl border-none">
                           <Image src={newsLogoImage} alt="GDP Logo" fill className="object-cover" />
                         </div>
                         <h3 className="text-2xl font-bold text-primary tracking-wide">{section.title}</h3>
@@ -122,7 +122,7 @@ export default function NewsPage() {
                   </div>
                 </div>
 
-                <div className="relative aspect-video rounded-[2.5rem] overflow-hidden shadow-2xl bg-muted mt-12 animate-fade-in [animation-delay:1000ms] border-none">
+                <div className="relative aspect-video rounded-[2.5rem] overflow-hidden bg-transparent mt-12 animate-fade-in [animation-delay:1000ms] border-none">
                   <Image src={bottomShowcase.imageUrl} alt={bottomShowcase.description} fill className="object-cover" />
                 </div>
               </div>
@@ -141,8 +141,8 @@ export default function NewsPage() {
           </div>
           <div className="grid gap-8 max-w-5xl mx-auto">
             {t.news.items.map((news: any, i: number) => (
-              <Card key={i} className="border-none shadow-xl bg-white rounded-[2rem] overflow-hidden group hover:shadow-2xl transition-all duration-500">
-                <CardContent className="p-0">
+              <div key={i} className="border-none bg-white/50 backdrop-blur-sm rounded-[2rem] overflow-hidden group hover:bg-white transition-all duration-500">
+                <div className="p-0">
                   <div className="grid md:grid-cols-[1fr_2fr]">
                     <div className="bg-primary/5 p-10 flex flex-col justify-center items-center text-center space-y-4 border-r border-border/50">
                       <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
@@ -160,8 +160,8 @@ export default function NewsPage() {
                       </div>
                     </div>
                   </div>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             ))}
           </div>
         </div>
