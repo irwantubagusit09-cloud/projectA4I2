@@ -168,9 +168,9 @@ export function About({ isHomePage = false }: AboutProps) {
                 ))}
               </CarouselContent>
               
-              {/* Posisi Navigasi Tombol yang lebih kecil dan berada di luar area gambar */}
-              <CarouselPrevious className="absolute -left-10 lg:-left-12 top-1/2 -translate-y-1/2 z-30 h-10 w-10 bg-white/90 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-lg rounded-full" />
-              <CarouselNext className="absolute -right-10 lg:-right-12 top-1/2 -translate-y-1/2 z-30 h-10 w-10 bg-white/90 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-lg rounded-full" />
+              {/* Posisi Navigasi Tombol digeser jauh ke sisi luar agar tidak menutupi gambar */}
+              <CarouselPrevious className="absolute -left-12 lg:-left-24 top-1/2 -translate-y-1/2 z-30 h-10 w-10 bg-white/90 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-lg rounded-full" />
+              <CarouselNext className="absolute -right-12 lg:-right-24 top-1/2 -translate-y-1/2 z-30 h-10 w-10 bg-white/90 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-lg rounded-full" />
             </Carousel>
           ) : (
             /* Standard Layout for About Page */
