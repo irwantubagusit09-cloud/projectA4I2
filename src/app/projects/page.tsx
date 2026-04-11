@@ -44,6 +44,7 @@ export default function ProjectsPage() {
       
       {/* Page Hero */}
       <section className="pt-40 pb-24 relative overflow-hidden">
+        {/* Background Decor */}
         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20" />
         
         <div className="container mx-auto px-6 relative z-10">
@@ -69,7 +70,7 @@ export default function ProjectsPage() {
                 align: "start",
                 loop: true
               }} 
-              className="w-full relative px-4"
+              className="w-full relative px-12 md:px-20"
             >
               <CarouselContent className="-ml-4 md:-ml-6 py-6">
                 {t.projects.items.map((project: any, i: number) => (
@@ -120,11 +121,9 @@ export default function ProjectsPage() {
                 ))}
               </CarouselContent>
               
-              {/* Carousel Controls - Adjusted for the smaller grid */}
-              <div className="flex justify-center gap-6 mt-12">
-                <CarouselPrevious className="static translate-y-0 h-12 w-12 border-primary/10 bg-white hover:bg-primary hover:text-white transition-all duration-300 shadow-lg" />
-                <CarouselNext className="static translate-y-0 h-12 w-12 border-primary/10 bg-white hover:bg-primary hover:text-white transition-all duration-300 shadow-lg" />
-              </div>
+              {/* Carousel Controls - Positioned at Left and Right edges */}
+              <CarouselPrevious className="h-12 w-12 border-primary/10 bg-white hover:bg-primary hover:text-white transition-all duration-300 shadow-lg" />
+              <CarouselNext className="h-12 w-12 border-primary/10 bg-white hover:bg-primary hover:text-white transition-all duration-300 shadow-lg" />
             </Carousel>
           </div>
         </div>
