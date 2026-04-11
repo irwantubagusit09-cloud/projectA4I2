@@ -99,7 +99,7 @@ export function About({ isHomePage = false }: AboutProps) {
 
         {isHomePage && (
           <div id="services" className="text-center max-w-3xl mx-auto mb-20 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
-            <h3 className="text-2xl md:text-4xl font-bold text-primary tracking-widest uppercase">
+            <h3 className="text-2xl md:text-4xl font-light text-primary tracking-widest uppercase">
               {t.about.systemTitle}
             </h3>
           </div>
@@ -123,9 +123,9 @@ export function About({ isHomePage = false }: AboutProps) {
               ]}
               className="w-full relative px-2"
             >
-              <CarouselContent className="-ml-6 md:-ml-10">
+              <CarouselContent className="-ml-4 md:-ml-6">
                 {values.map((value, i) => (
-                  <CarouselItem key={i} className="pl-6 md:pl-10 basis-full md:basis-[80%] lg:basis-[33.333333%]">
+                  <CarouselItem key={i} className="pl-4 md:pl-6 basis-full md:basis-[80%] lg:basis-[33.333333%]">
                     <div className="flex flex-col animate-fade-in items-center group">
                       <div className="w-full mb-8">
                         <Link href={value.href} className="block relative">
