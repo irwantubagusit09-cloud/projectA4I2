@@ -48,7 +48,7 @@ const LanguageSwitcher = ({
           )}
         >
           <Languages className="w-4 h-4 text-secondary shrink-0 transition-colors group-hover:text-secondary" />
-          <span className="text-xs font-light uppercase tracking-widest min-w-[1.5rem] text-center transition-colors group-hover:text-secondary">
+          <span className="text-xs font-bold uppercase tracking-widest min-w-[1.5rem] text-center transition-colors group-hover:text-secondary">
             {language}
           </span>
           <ChevronDown className="w-3 h-3 opacity-50 transition-transform duration-300 group-data-[state=open]:rotate-180 group-hover:text-secondary" />
@@ -67,7 +67,7 @@ const LanguageSwitcher = ({
               if (setIsMobileMenuOpen) setIsMobileMenuOpen(false);
             }}
             className={cn(
-              "cursor-pointer font-light text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none",
+              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none",
               language === lang.code 
                 ? "text-secondary bg-primary shadow-inner focus:bg-primary focus:text-secondary hover:bg-primary hover:text-secondary" 
                 : "text-primary hover:text-secondary focus:text-secondary focus:bg-primary/5 hover:bg-primary/5"
@@ -152,12 +152,12 @@ export function Navbar() {
 
         {/* Clock Section - Visible on Tablet and Desktop */}
         <div className="flex items-center gap-2 shrink-0">
-          <div className="flex items-center space-x-2 md:space-x-4 text-[9px] sm:text-[10px] md:text-xs font-light uppercase tracking-tight md:tracking-[0.15em] text-primary-foreground bg-primary px-3 sm:px-4 md:px-5 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
+          <div className="flex items-center space-x-2 md:space-x-4 text-[9px] sm:text-[10px] md:text-xs font-bold uppercase tracking-tight md:tracking-[0.15em] text-primary-foreground bg-primary px-3 sm:px-4 md:px-5 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
             <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
             <div className="flex items-center space-x-2 md:space-x-3 whitespace-nowrap">
-              <span className="text-primary-foreground/90 font-medium">{formattedDate}</span>
+              <span className="text-primary-foreground/90 font-bold">{formattedDate}</span>
               <span className="text-secondary/50 font-thin">|</span>
-              <span className="text-secondary font-mono font-medium text-[11px] sm:text-xs md:text-sm tracking-normal">
+              <span className="text-secondary font-mono font-bold text-[11px] sm:text-xs md:text-sm tracking-normal">
                 {formattedTime}
               </span>
             </div>
@@ -183,7 +183,7 @@ export function Navbar() {
                   key={link.name}
                   href={link.href}
                   className={cn(
-                    "text-[12px] xl:text-[15px] font-light hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
+                    "text-[12px] xl:text-[15px] font-bold hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
                     isActive ? "text-secondary" : "text-primary"
                   )}
                 >
@@ -201,7 +201,7 @@ export function Navbar() {
               language={language} 
               setLanguage={setLanguage} 
             />
-            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-5 xl:px-10 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-11 font-light whitespace-nowrap min-w-fit">
+            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-5 xl:px-10 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-11 font-bold whitespace-nowrap min-w-fit">
               <Link href="/investor">
                 {t.nav.getStarted}
               </Link>
@@ -231,7 +231,7 @@ export function Navbar() {
                 href={link.href}
                 onClick={() => setIsMobileMenuOpen(false)}
                 className={cn(
-                  "text-sm font-light py-2 px-4 rounded-xl hover:bg-primary/5 transition-all uppercase tracking-widest",
+                  "text-sm font-bold py-2 px-4 rounded-xl hover:bg-primary/5 transition-all uppercase tracking-widest",
                   isActive ? "text-secondary bg-primary/5" : "text-primary"
                 )}
               >
@@ -239,7 +239,7 @@ export function Navbar() {
               </Link>
             );
           })}
-          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-light shadow-lg mt-2">
+          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-bold shadow-lg mt-2">
             <Link href="/investor" onClick={() => setIsMobileMenuOpen(false)}>
               {t.nav.getStarted}
             </Link>
