@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -68,20 +69,18 @@ export default function ShopPage() {
               const productImage = productImages[i];
               return (
                 <div key={i} className="flex flex-col space-y-6 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
-                  {/* Square Box Container for Image */}
-                  <div className="relative aspect-square p-3 bg-white shadow-2xl border border-primary/5 rounded-sm transition-transform duration-500 group-hover:-translate-y-2 group-hover:shadow-primary/10">
-                    <div className="relative w-full h-full overflow-hidden bg-muted">
-                      {productImage && (
-                        <Image 
-                          src={productImage.imageUrl} 
-                          alt={product.name} 
-                          fill 
-                          className="object-cover transition-transform duration-1000 group-hover:scale-110" 
-                          priority={i < 5} 
-                        />
-                      )}
-                      <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                    </div>
+                  {/* Square Box Container for Image - Updated to be seamless */}
+                  <div className="relative aspect-square bg-white shadow-2xl border border-primary/5 rounded-[2.5rem] overflow-hidden transition-transform duration-500 group-hover:-translate-y-2 group-hover:shadow-primary/10">
+                    {productImage && (
+                      <Image 
+                        src={productImage.imageUrl} 
+                        alt={product.name} 
+                        fill 
+                        className="object-cover transition-transform duration-[1500ms] group-hover:scale-110" 
+                        priority={i < 5} 
+                      />
+                    )}
+                    <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
                   </div>
 
                   {/* Clean Text Content Below Box */}
