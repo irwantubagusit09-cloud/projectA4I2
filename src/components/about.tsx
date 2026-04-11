@@ -123,9 +123,9 @@ export function About({ isHomePage = false }: AboutProps) {
               ]}
               className="w-full relative px-2"
             >
-              <CarouselContent className="-ml-8 md:-ml-12">
+              <CarouselContent className="-ml-4 md:-ml-6">
                 {values.map((value, i) => (
-                  <CarouselItem key={i} className="pl-8 md:pl-12 basis-full md:basis-[80%] lg:basis-[32%]">
+                  <CarouselItem key={i} className="pl-4 md:pl-6 basis-full md:basis-[85%] lg:basis-[34%]">
                     <div className="flex flex-col animate-fade-in items-start group">
                       <div className="w-full mb-8">
                         <Link href={value.href} className="block relative">
