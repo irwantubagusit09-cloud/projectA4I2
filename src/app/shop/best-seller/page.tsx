@@ -6,7 +6,7 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
-import { ChevronDown, ArrowLeft } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -45,13 +45,6 @@ export default function BestSellerPage() {
                 {data.backToShop}
               </Link>
             </Button>
-
-            <div className="flex items-center gap-2 cursor-pointer group">
-              <span className="text-[10px] font-bold tracking-[0.2em] text-primary/40 group-hover:text-primary transition-colors uppercase">
-                {data.sortBy}
-              </span>
-              <ChevronDown className="w-3 h-3 text-primary/20 group-hover:text-primary transition-colors" />
-            </div>
           </div>
 
           {/* Header Section - Rata Tengah & Kecil */}
