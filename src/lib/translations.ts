@@ -576,24 +576,30 @@ export const translations = {
       backToShop: "Back to Shop",
       sortBy: "Best selling",
       items: [
-        {
-          title: "Bezel Wave Ring",
-          price: "Rp 124.357.000,00 IDR",
-          desc: "A rare, perfectly spherical 16mm pearl with deep obsidian overtones, paired with an exclusive NFT identity card for absolute global provenance.",
-          narrative: "Born from the deepest waters of the Lombok archipelago, this gem represents 12 years of natural formation."
-        },
-        {
-          title: "Bezel Drop Pendant Necklace",
-          price: "Rp 66.488.000,00 IDR",
-          desc: "A curated set of three 14mm Golden South Sea Pearls, featuring high-precision RFID integration.",
-          narrative: "The Celestial Gold series is the pinnacle of our sustainable cultivation program."
-        },
-        {
-          title: "Bezel Huggies",
-          price: "Rp 150.213.000,00 IDR",
-          desc: "Elegant Huggies from the Bezel collection, representing the perfect balance of luxury and precision.",
-          narrative: "Designed for the modern collector who values both heritage and innovation."
-        }
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Modern luxury diamond earrings.", narrative: "Precision heritage design." }
       ]
     },
     contact: {
@@ -1210,24 +1216,30 @@ export const translations = {
       backToShop: "Kembali ke Toko",
       sortBy: "Terlaris",
       items: [
-        {
-          title: "Bezel Wave Ring",
-          price: "Rp 124.357.000,00 IDR",
-          desc: "Cincin gelombang Bezel yang langka, perpaduan sempurna antara keindahan alam dan presisi digital.",
-          narrative: "Lahir dari perairan terdalam kepulauan Lombok, permata ini mewakili 12 tahun pembentukan alami."
-        },
-        {
-          title: "Bezel Drop Pendant Necklace",
-          price: "Rp 66.488.000,00 IDR",
-          desc: "Kalung liontin Bezel yang menawan, menampilkan mutiara pilihan dengan standar kualitas tertinggi.",
-          narrative: "Setiap butir mutiara mencerminkan cahaya bulan di laut yang tenang."
-        },
-        {
-          title: "Bezel Huggies",
-          price: "Rp 150.213.000,00 IDR",
-          desc: "Anting Bezel Huggies yang elegan, simbol dari kelahiran kembali dan kebebasan.",
-          narrative: "Didesain untuk mereka yang menghargai detail rumit dan keaslian yang tak terbantahkan."
-        }
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." },
+        { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
+        { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
+        { title: "Bezel Huggies", price: "Rp 150.213.000,00 IDR", desc: "Anting Bezel Huggies yang elegan.", narrative: "Keseimbangan kemewahan dan presisi." }
       ]
     },
     contact: {

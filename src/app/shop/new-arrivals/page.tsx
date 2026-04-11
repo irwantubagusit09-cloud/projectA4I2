@@ -23,7 +23,7 @@ export default function NewArrivalsPage() {
 
   const data = t.newArrivals;
   
-  // Mapping placeholder images to the specific products from the reference
+  // Mapping placeholder images to cycle through the products
   const productImages = [
     PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
@@ -60,33 +60,36 @@ export default function NewArrivalsPage() {
             </div>
           </div>
 
-          {/* Product Grid - 3 Columns */}
+          {/* Product Grid - 3 Columns with 24 items */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20 max-w-[1400px] mx-auto">
-            {data.items.map((item: any, i: number) => (
-              <div key={i} className="flex flex-col group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
-                {/* Image Container - Square Aspect for Ring/Necklace focus */}
-                <div className="relative aspect-square overflow-hidden bg-white mb-8">
-                  {productImages[i] && (
-                    <Image 
-                      src={productImages[i]} 
-                      alt={item.title} 
-                      fill 
-                      className="object-contain p-4 transition-transform duration-1000 group-hover:scale-105"
-                    />
-                  )}
-                </div>
+            {data.items.map((item: any, i: number) => {
+              const imageSrc = productImages[i % productImages.length];
+              return (
+                <div key={i} className="flex flex-col group animate-fade-in" style={{ animationDelay: `${(i % 6) * 100}ms` }}>
+                  {/* Image Container - Square Aspect */}
+                  <div className="relative aspect-square overflow-hidden bg-white mb-8">
+                    {imageSrc && (
+                      <Image 
+                        src={imageSrc} 
+                        alt={item.title} 
+                        fill 
+                        className="object-contain p-4 transition-transform duration-1000 group-hover:scale-105"
+                      />
+                    )}
+                  </div>
 
-                {/* Product Meta - Centered Text */}
-                <div className="text-center space-y-2">
-                  <h3 className="text-lg font-light text-primary tracking-wide leading-tight">
-                    {item.title}
-                  </h3>
-                  <p className="text-sm text-primary/60 font-light tracking-widest uppercase">
-                    {item.price}
-                  </p>
+                  {/* Product Meta - Centered Text */}
+                  <div className="text-center space-y-2">
+                    <h3 className="text-lg font-light text-primary tracking-wide leading-tight">
+                      {item.title}
+                    </h3>
+                    <p className="text-sm text-primary/60 font-light tracking-widest uppercase">
+                      {item.price}
+                    </p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
 
           {/* Empty Space for Balance */}
