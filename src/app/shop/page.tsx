@@ -69,8 +69,8 @@ export default function ShopPage() {
               const productImage = productImages[i];
               return (
                 <div key={i} className="flex flex-col space-y-6 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
-                  {/* Square Box Container for Image - Updated to be seamless */}
-                  <div className="relative aspect-square bg-white shadow-2xl border border-primary/5 rounded-[2.5rem] overflow-hidden transition-transform duration-500 group-hover:-translate-y-2 group-hover:shadow-primary/10">
+                  {/* Square Box Container for Image - Set to rounded-none for sharp corners */}
+                  <div className="relative aspect-square bg-white shadow-2xl border border-primary/5 rounded-none overflow-hidden transition-transform duration-500 group-hover:-translate-y-2 group-hover:shadow-primary/10">
                     {productImage && (
                       <Image 
                         src={productImage.imageUrl} 
