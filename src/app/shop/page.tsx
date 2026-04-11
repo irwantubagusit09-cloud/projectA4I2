@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -97,14 +96,20 @@ export default function ShopPage() {
                 onMouseEnter={() => setIsShopAllOpen(true)}
                 onMouseLeave={() => setIsShopAllOpen(false)}
               >
-                {t.shop.categories.shopAllItems.map((item, idx) => (
-                  <DropdownMenuItem 
-                    key={idx} 
-                    className="text-[10px] font-bold tracking-[0.2em] uppercase py-1.5 px-4 hover:bg-primary/5 cursor-pointer rounded-lg transition-all focus:bg-primary/5 focus:text-secondary"
-                  >
-                    {item}
-                  </DropdownMenuItem>
-                ))}
+                {t.shop.categories.shopAllItems.map((item, idx) => {
+                  const slug = item.toLowerCase().replace(/ /g, '-');
+                  return (
+                    <DropdownMenuItem 
+                      key={idx} 
+                      asChild
+                      className="text-[10px] font-bold tracking-[0.2em] uppercase py-1.5 px-4 hover:bg-primary/5 cursor-pointer rounded-lg transition-all focus:bg-primary/5 focus:text-secondary"
+                    >
+                      <Link href={`/shop/${slug}`}>
+                        {item}
+                      </Link>
+                    </DropdownMenuItem>
+                  );
+                })}
               </DropdownMenuContent>
             </DropdownMenu>
 

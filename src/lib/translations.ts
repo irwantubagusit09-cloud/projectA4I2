@@ -631,6 +631,22 @@ export const translations = {
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." }
       ]
     },
+    loosePearlPage: {
+      title: "LOOSE PEARL | GENESIS DIGITAL PEARL",
+      backToShop: "Back to Shop",
+      quickBuy: "QUICK BUY",
+      items: [
+        { title: "Premium Loose Pearl A1", price: "Rp 25.000.000,00 IDR" },
+        { title: "Premium Loose Pearl B2", price: "Rp 18.500.000,00 IDR" },
+        { title: "Premium Loose Pearl C3", price: "Rp 32.000.000,00 IDR" },
+        { title: "Premium Loose Pearl D4", price: "Rp 21.000.000,00 IDR" },
+        { title: "Premium Loose Pearl E5", price: "Rp 28.500.000,00 IDR" },
+        { title: "Premium Loose Pearl F6", price: "Rp 15.000.000,00 IDR" },
+        { title: "Premium Loose Pearl G7", price: "Rp 42.000.000,00 IDR" },
+        { title: "Premium Loose Pearl H8", price: "Rp 36.500.000,00 IDR" },
+        { title: "Premium Loose Pearl I9", price: "Rp 29.000.000,00 IDR" }
+      ]
+    },
     contact: {
       badge: "Contact Us",
       title: "Ready to Grow Your Digital Legacy?",
@@ -1131,7 +1147,7 @@ export const translations = {
         content: "Strategi alokasi modal kami memprioritaskan perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
         tags: ["Leverage Rendah", "ROI Tinggi", "Pertumbuhan Berkelanjutan"]
       },
-      backToIRDeck: "Kembali ke IR Deck"
+      backToIRDeck: "Back to IR Deck"
     },
     investor: {
       badge: "Peluang Investasi",
@@ -1186,9 +1202,9 @@ export const translations = {
         collections: "PESANAN KHUSUS",
         bestSeller: "TERLARIS",
         shopAllItems: [
-          "MUTIARA LEPAS", "LIONTIN MUTIARA", "CINCIN MUTIARA", "KALUNG MUTIARA", 
-          "GELANG MUTIARA", "SET MUTIARA", "BROS MUTIARA", "MUTIARA ALAMI", 
-          "ANTING MUTIARA"
+          "LOOSE PEARL", "PEARL PENDANT", "PEARL RING", "PEARL NECKLACE", 
+          "PEARL BRACELET", "PEARLS SET", "PEARL BROOCH", "NATURAL PEARL", 
+          "PEARL EARRINGS"
         ]
       },
       items: [
@@ -1298,6 +1314,22 @@ export const translations = {
         { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Mutiara Laut Selatan Putih 18mm ikonik." },
         { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Kilau biru laut yang khas." },
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Edisi kolektor elit." }
+      ]
+    },
+    loosePearlPage: {
+      title: "LOOSE PEARL | GENESIS DIGITAL PEARL",
+      backToShop: "Kembali ke Toko",
+      quickBuy: "BELI SEKARANG",
+      items: [
+        { title: "Mutiara Lepas Premium A1", price: "Rp 25.000.000,00 IDR" },
+        { title: "Mutiara Lepas Premium B2", price: "Rp 18.500.000,00 IDR" },
+        { title: "Mutiara Lepas Premium C3", price: "Rp 32.000.000,00 IDR" },
+        { title: "Mutiara Lepas Premium D4", price: "Rp 21.000.000,00 IDR" },
+        { title: "Mutiara Lepas Premium E5", price: "Rp 28.500.000,00 IDR" },
+        { title: "Mutiara Lepas Premium F6", price: "Rp 15.000.000,00 IDR" },
+        { title: "Mutiara Lepas Premium G7", price: "Rp 42.000.000,00 IDR" },
+        { title: "Mutiara Lepas Premium H8", price: "Rp 36.500.000,00 IDR" },
+        { title: "Mutiara Lepas Premium I9", price: "Rp 29.000.000,00 IDR" }
       ]
     },
     contact: {
