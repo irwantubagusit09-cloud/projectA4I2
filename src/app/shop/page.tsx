@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
-import { Card, CardContent, CardFooter } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { ShoppingBag, Gem, ArrowRight, Send, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -44,13 +44,14 @@ export default function ShopPage() {
       <Navbar />
       
       <section className="pt-40 pb-24 relative overflow-hidden">
+        {/* Background Decor */}
         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20" />
         <div className="absolute bottom-0 left-0 w-1/4 h-1/2 bg-secondary/5 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2" />
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
             <div className="flex justify-center animate-fade-in">
-              <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
+              <div className="w-48 h-48 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
                 <Image src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" alt="Logo" fill className="object-cover" priority />
               </div>
             </div>
@@ -60,56 +61,56 @@ export default function ShopPage() {
               <span>{t.shop.badge}</span>
             </div>
             
-            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight">{t.shop.title}</h1>
-            <p className="text-xl md:text-2xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
+            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-wider">{t.shop.title}</h1>
+            <p className="text-xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-24 max-w-[1800px] mx-auto">
+          {/* Large Portrait Grid - Minimalist Style like reference image */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-32 max-w-[1900px] mx-auto px-4">
             {t.shop.items.map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
-                <div key={i} className="flex flex-col space-y-6 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
-                  {/* Square Box Container for Image - Set to rounded-none for sharp corners */}
-                  <div className="relative aspect-square bg-white shadow-2xl border border-primary/5 rounded-none overflow-hidden transition-transform duration-500 group-hover:-translate-y-2 group-hover:shadow-primary/10">
+                <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
+                  {/* Portrait Container - Sharp corners, no border, large size */}
+                  <div className="relative aspect-[3/4] bg-muted rounded-none overflow-hidden">
                     {productImage && (
                       <Image 
                         src={productImage.imageUrl} 
                         alt={product.name} 
                         fill 
-                        className="object-cover transition-transform duration-[1500ms] group-hover:scale-110" 
-                        priority={i < 5} 
+                        className="object-cover transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
+                        priority={i < 4} 
                       />
                     )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-700" />
                   </div>
 
-                  {/* Clean Text Content Below Box */}
-                  <div className="space-y-3 px-2">
-                    <h3 className="text-xs font-bold text-primary/40 uppercase tracking-[0.2em] group-hover:text-secondary transition-colors">{product.name}</h3>
-                    <div className="flex items-center justify-between">
-                      <p className="text-lg font-light text-primary tracking-tighter">{product.price}</p>
-                      <Button variant="ghost" size="sm" className="p-0 h-auto text-[10px] font-bold tracking-widest uppercase text-secondary hover:bg-transparent hover:text-primary group/btn">
-                        {t.shop.buyNow} <ArrowRight className="ml-1 w-3 h-3 group-hover/btn:translate-x-1 transition-transform" />
-                      </Button>
-                    </div>
-                    <p className="text-[10px] text-foreground/40 leading-relaxed font-light italic line-clamp-2">{product.desc}</p>
+                  {/* Centered Minimalist Text below image */}
+                  <div className="text-center px-2">
+                    <p className="text-[10px] md:text-[11px] font-medium text-primary/70 uppercase tracking-[0.15em] leading-relaxed">
+                      {product.name} | {product.price}
+                    </p>
                   </div>
                 </div>
               );
             })}
           </div>
 
-          <div className="mt-40 max-w-5xl mx-auto">
+          {/* Concierge Section */}
+          <div className="mt-48 max-w-5xl mx-auto">
             <Card className="border-none shadow-[0_50px_100px_-20px_rgba(0,0,0,0.1)] bg-white rounded-[4rem] overflow-hidden">
               <div className="grid lg:grid-cols-2">
                 <div className="p-16 bg-primary text-white flex flex-col justify-center space-y-8 relative overflow-hidden">
-                  <h2 className="text-3xl md:text-4xl font-light text-secondary">{t.shop.inquiry.title}</h2>
-                  <p className="text-white/80 text-xl font-light">{t.shop.inquiry.subtitle}</p>
+                  <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
+                  <h2 className="text-3xl md:text-4xl font-light text-secondary uppercase tracking-widest">{t.shop.inquiry.title}</h2>
+                  <p className="text-white/80 text-xl font-light italic">{t.shop.inquiry.subtitle}</p>
                   <div className="pt-12 flex items-center space-x-6">
-                    <Gem className="w-8 h-8 text-secondary" />
+                    <div className="w-16 h-16 rounded-2xl bg-white/5 flex items-center justify-center border border-white/10">
+                      <Gem className="w-8 h-8 text-secondary" />
+                    </div>
                     <div>
-                      <p className="text-sm font-light uppercase tracking-widest text-secondary">{t.shop.inquiry.conciergeLabel}</p>
-                      <p className="text-white/40 text-xs">{t.shop.inquiry.conciergeSub}</p>
+                      <p className="text-sm font-bold uppercase tracking-widest text-secondary">{t.shop.inquiry.conciergeLabel}</p>
+                      <p className="text-white/40 text-xs tracking-wide">{t.shop.inquiry.conciergeSub}</p>
                     </div>
                   </div>
                 </div>
@@ -117,34 +118,34 @@ export default function ShopPage() {
                 <div className="p-16">
                   {submitted ? (
                     <div className="h-full flex flex-col items-center justify-center space-y-8 text-center animate-in zoom-in-95">
-                      <CheckCircle2 className="w-14 h-14 text-green-600" />
+                      <CheckCircle2 className="w-14 h-14 text-secondary" />
                       <div className="space-y-4">
-                        <p className="text-primary font-light text-2xl">{t.shop.inquiry.success}</p>
-                        <p className="text-muted-foreground font-light">{t.shop.inquiry.successSub}</p>
+                        <p className="text-primary font-light text-2xl uppercase tracking-widest">{t.shop.inquiry.success}</p>
+                        <p className="text-muted-foreground font-light italic">{t.shop.inquiry.successSub}</p>
                       </div>
                     </div>
                   ) : (
                     <form onSubmit={handleInquirySubmit} className="space-y-8">
                       <div className="grid md:grid-cols-2 gap-8">
                         <div className="space-y-3">
-                          <Label className="text-xs font-light uppercase tracking-widest text-foreground/40">{t.shop.inquiry.name}</Label>
-                          <Input required className="rounded-2xl h-14" />
+                          <Label className="text-[10px] font-bold uppercase tracking-widest text-primary/40">{t.shop.inquiry.name}</Label>
+                          <Input required className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent" />
                         </div>
                         <div className="space-y-3">
-                          <Label className="text-xs font-light uppercase tracking-widest text-foreground/40">{t.shop.inquiry.email}</Label>
-                          <Input type="email" required className="rounded-2xl h-14" />
+                          <Label className="text-[10px] font-bold uppercase tracking-widest text-primary/40">{t.shop.inquiry.email}</Label>
+                          <Input type="email" required className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent" />
                         </div>
                       </div>
                       <div className="space-y-3">
-                        <Label className="text-xs font-light uppercase tracking-widest text-foreground/40">{t.shop.inquiry.product}</Label>
-                        <Input className="rounded-2xl h-14" />
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-primary/40">{t.shop.inquiry.product}</Label>
+                        <Input className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent" />
                       </div>
                       <div className="space-y-3">
-                        <Label className="text-xs font-light uppercase tracking-widest text-foreground/40">{t.shop.inquiry.message}</Label>
-                        <Textarea required className="rounded-2xl min-h-[150px]" />
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-primary/40">{t.shop.inquiry.message}</Label>
+                        <Textarea required className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors min-h-[100px] px-0 bg-transparent resize-none" />
                       </div>
-                      <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl py-8 h-auto font-light text-xl group shadow-lg">
-                        {t.shop.inquiry.submit} <Send className="ml-3 w-6 h-6 transition-transform" />
+                      <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-8 h-auto font-light text-lg uppercase tracking-[0.2em] group shadow-xl transition-all active:scale-95">
+                        {t.shop.inquiry.submit} <Send className="ml-3 w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                       </Button>
                     </form>
                   )}
