@@ -3,12 +3,10 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 import { cn } from "@/lib/utils";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import Autoplay from "embla-carousel-autoplay";
 import {
   Carousel,
   CarouselContent,
@@ -22,7 +20,7 @@ interface AboutProps {
 }
 
 export function About({ isHomePage = false }: AboutProps) {
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
   
   const allValues = [
     {
@@ -109,23 +107,28 @@ export function About({ isHomePage = false }: AboutProps) {
 
         <div className="max-w-[2800px] mx-auto px-4 mb-32">
           {isHomePage ? (
-            /* Carousel Layout for Home Page */
+            /* Carousel Layout for Home Page with Cinematic Autoplay */
             <Carousel 
               opts={{ 
                 align: "start",
                 loop: true
               }} 
+              plugins={[
+                Autoplay({
+                  delay: 3000,
+                  stopOnInteraction: false,
+                })
+              ]}
               className="w-full relative"
             >
-              <CarouselContent className="-ml-12 md:-ml-16">
+              <CarouselContent className="-ml-8 md:-ml-12">
                 {values.map((value, i) => (
-                  <CarouselItem key={i} className="pl-12 md:pl-16 basis-full md:basis-1/2 lg:basis-1/3">
+                  <CarouselItem key={i} className="pl-8 md:pl-12 basis-full md:basis-1/2 lg:basis-1/3">
                     <div className="flex flex-col animate-fade-in items-start group">
                       <div className="w-full mb-8">
                         <Link href={value.href} className="block relative">
-                          {/* Container Gambar - Bingkai dihapus agar gambar tampil penuh */}
-                          <div className="relative aspect-square overflow-hidden transition-all duration-700 rounded-none shadow-2xl group-hover:shadow-3xl bg-white border-0">
-                            <div className="absolute inset-0 scale-100 transition-transform duration-700 group-hover:scale-110">
+                          <div className="relative aspect-square overflow-hidden transition-all duration-1000 rounded-none shadow-2xl bg-white border-0">
+                            <div className="absolute inset-0 scale-100 transition-transform duration-1000 group-hover:scale-110">
                               {value.imageUrl && (
                                 <Image 
                                   src={value.imageUrl}
@@ -136,9 +139,8 @@ export function About({ isHomePage = false }: AboutProps) {
                                   priority={i < 3}
                                 />
                               )}
-                              {/* Overlay halus untuk kedalaman visual */}
-                              <div className="absolute inset-0 shadow-[inset_0_0_80px_rgba(0,0,0,0.15)] pointer-events-none" />
-                              <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                              <div className="absolute inset-0 shadow-[inset_0_0_80px_rgba(0,0,0,0.2)] pointer-events-none" />
+                              <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
                             </div>
                           </div>
                         </Link>
