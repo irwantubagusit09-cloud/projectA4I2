@@ -123,9 +123,9 @@ export function About({ isHomePage = false }: AboutProps) {
                     <div className="flex flex-col animate-fade-in items-start group">
                       <div className="w-full mb-8">
                         <Link href={value.href} className="block relative">
-                          {/* Unified Image & Frame Container */}
+                          {/* Unified Image & Frame Container - Enlarged Area */}
                           <div className="relative aspect-square overflow-hidden transition-all duration-700 rounded-none border-[32px] border-white shadow-2xl group-hover:shadow-3xl bg-white">
-                            <div className="absolute inset-0 scale-100 transition-transform duration-700 group-hover:scale-110">
+                            <div className="absolute inset-0 scale-110 transition-transform duration-700 group-hover:scale-125">
                               {value.imageUrl && (
                                 <Image 
                                   src={value.imageUrl}
@@ -133,13 +133,14 @@ export function About({ isHomePage = false }: AboutProps) {
                                   fill
                                   className="object-cover"
                                   data-ai-hint={value.imageHint}
+                                  priority={i < 3}
                                 />
                               )}
-                              {/* Soft Inner Shadow for integration */}
-                              <div className="absolute inset-0 shadow-[inset_0_0_40px_rgba(0,0,0,0.15)] pointer-events-none" />
+                              {/* Integrated Soft Inner Shadow for depth */}
+                              <div className="absolute inset-0 shadow-[inset_0_0_60px_rgba(0,0,0,0.2)] pointer-events-none" />
                               <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                             </div>
-                            {/* Fine Inner Border Line for precision */}
+                            {/* Precision Inner Border Line */}
                             <div className="absolute inset-0 border border-black/5 pointer-events-none" />
                           </div>
                         </Link>
