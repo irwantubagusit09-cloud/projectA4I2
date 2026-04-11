@@ -46,12 +46,12 @@ export default function NewArrivalsPage() {
               </Link>
             </Button>
 
-            <div className="flex items-center gap-2 cursor-pointer group">
+            <Link href="/shop/best-seller" className="flex items-center gap-2 cursor-pointer group">
               <span className="text-[10px] font-bold tracking-[0.2em] text-primary/40 group-hover:text-primary transition-colors uppercase">
                 {data.sortBy}
               </span>
               <ChevronDown className="w-3 h-3 text-primary/20 group-hover:text-primary transition-colors" />
-            </div>
+            </Link>
           </div>
 
           {/* Header Section - Centered and clean */}
