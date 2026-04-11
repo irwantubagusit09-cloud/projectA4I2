@@ -569,6 +569,26 @@ export const translations = {
         successSub: "Our private concierge will contact you shortly."
       }
     },
+    newArrivals: {
+      title: "New Arrivals",
+      subtitle: "The Latest Treasures of Genesis",
+      description: "Explore our newest acquisitions, where timeless heritage meets the pinnacle of modern luxury and digital authenticity.",
+      backToShop: "Back to Shop",
+      items: [
+        {
+          title: "The Midnight South Sea Pearl",
+          price: "$18,500",
+          desc: "A rare, perfectly spherical 16mm pearl with deep obsidian overtones, paired with an exclusive NFT identity card for absolute global provenance.",
+          narrative: "Born from the deepest waters of the Lombok archipelago, this gem represents 12 years of natural formation. Its luster is unparalleled, reflecting the moon's glow on a calm sea. Each pearl comes with a digital twin that records its exact harvest location and grade."
+        },
+        {
+          title: "Celestial Gold Collection",
+          price: "$32,000",
+          desc: "A curated set of three 14mm Golden South Sea Pearls, featuring high-precision RFID integration for instant verification via our elite mobile application.",
+          narrative: "The Celestial Gold series is the pinnacle of our sustainable cultivation program. These pearls are selected for their deep champagne hue and flawless surface. The integrated RFID technology allows the collector to access the full marine sensor data recorded during the oyster's growth period."
+        }
+      ]
+    },
     contact: {
       badge: "Contact Us",
       title: "Ready to Grow Your Digital Legacy?",
@@ -820,11 +840,11 @@ export const translations = {
         budgetTitle: "FRAME WORK",
         budgetText: "Untuk menskalakan jejak perdagangan global kami, kami telah mengalokasikan anggaran strategis sebesar **$1,7 Juta USD**:",
         budgetList: [
-          { item: "Pengembangan & Keamanan Platform", cost: "$600.000", desc: "Membangun mesin perdagangan frekuensi tinggi dengan keamanan multi-tanda tangan." },
-          { item: "Logistik & Pergudangan Global", cost: "$450.000", desc: "Membangun pusat distribusi yang aman di pasar internasional utama." },
+          { item: "Pengembangan & Keamanan Platform", cost: "$600,000", desc: "Membangun mesin perdagangan frekuensi tinggi dengan keamanan multi-tanda tangan." },
+          { item: "Logistik & Pergudangan Global", cost: "$450,000", desc: "Membangun pusat distribusi yang aman di pasar internasional utama." },
           { item: "Design Produk", cost: "$200,000", desc: "Menciptakan kemasan mewah eksklusif dan identitas visual digital untuk koleksi elit." },
-          { item: "Pemasaran & Pengembangan Bisnis", cost: "$300.000", desc: "Jangkauan strategis ke peritel mewah global dan kolektor elit." },
-          { item: "Kepatuhan Hukum & Perdagangan", cost: "$150.000", desc: "Memastikan kelancaran operasional perdagangan lintas batas dan kepatuhan regulasi." }
+          { item: "Pemasaran & Pengembangan Bisnis", cost: "$300,000", desc: "Jangkauan strategis ke peritel mewah global dan kolektor elit." },
+          { item: "Kepatuhan Hukum & Perdagangan", cost: "$150,000", desc: "Memastikan kelancaran operasional perdagangan lintas batas dan kepatuhan regulasi." }
         ],
         benefitsTitle: "Keunggulan Pasar",
         benefitsText: "Ekosistem perdagangan kami menawarkan manfaat signifikan bagi mitra global kami:",
@@ -1175,6 +1195,26 @@ export const translations = {
         success: "Permintaan Anda telah diterima oleh tim concierge kami.",
         successSub: "Layanan concierge pribadi kami akan segera menghubungi Anda."
       }
+    },
+    newArrivals: {
+      title: "Produk Terbaru",
+      subtitle: "Harta Karun Terbaru dari Genesis",
+      description: "Jelajahi akuisisi terbaru kami, di mana warisan abadi bertemu dengan puncak kemewahan modern dan autentisitas digital.",
+      backToShop: "Kembali ke Toko",
+      items: [
+        {
+          title: "The Midnight South Sea Pearl",
+          price: "$18,500",
+          desc: "Mutiara laut selatan 16mm berbentuk bola sempurna yang langka dengan rona obsidian yang dalam, dipasangkan dengan kartu identitas NFT eksklusif untuk asal-usul global mutlak.",
+          narrative: "Lahir dari perairan terdalam kepulauan Lombok, permata ini mewakili 12 tahun pembentukan alami. Kilaunya tak tertandingi, mencerminkan cahaya bulan di laut yang tenang. Setiap mutiara dilengkapi dengan kembaran digital yang mencatat lokasi panen dan peringkat tepatnya."
+        },
+        {
+          title: "Koleksi Celestial Gold",
+          price: "$32,000",
+          desc: "Satu set terkurasi dari tiga Mutiara Laut Selatan Emas 14mm, menampilkan integrasi RFID presisi tinggi untuk verifikasi instan melalui aplikasi seluler elit kami.",
+          narrative: "Seri Celestial Gold adalah puncak dari program budidaya berkelanjutan kami. Mutiara-mutiara ini dipilih karena rona sampanyenya yang dalam dan permukaannya yang tanpa cacat. Teknologi RFID yang terintegrasi memungkinkan kolektor untuk mengakses data sensor laut lengkap yang dicatat selama periode pertumbuhan tiram."
+        }
+      ]
     },
     contact: {
       badge: "Hubungi Kami",

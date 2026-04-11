@@ -11,6 +11,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import Image from "next/image";
+import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { cn } from "@/lib/utils";
 
@@ -66,9 +67,9 @@ export default function ShopPage() {
 
           {/* Category Tabs Section */}
           <div className="flex justify-center items-center gap-12 md:gap-24 mt-20 mb-4 animate-fade-in [animation-delay:400ms]">
-            <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+            <Link href="/shop/new-arrivals" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
               {t.shop.categories.newArrivals}
-            </button>
+            </Link>
             <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase">
               {t.shop.categories.shopAll}
             </button>
