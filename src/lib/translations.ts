@@ -21,7 +21,7 @@ export const translations = {
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
       description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From simple voyages on small boats to interactions with traditional divers and local communities, we discovered natural pearls, ancient pearls, and rare artifacts that became the foundation of our grand vision.\n\nIn mid-2010, we established pearl cultivation partnerships in Lombok waters and expanded our strategic network to become part of the largest pearl trade association in Indonesia. Since then, we have continued to be tempered by industry challenges, strengthening our commitment to providing authentic, transparent, and world-class pearl trade.\n\nNow, **Genesis Digital Pearl** has transformed into a digital ecosystem, connecting Indonesia's natural luxury with global markets and investors. We are not just a pearl company, but a movement towards the future of integrated, sustainable, and technology-based luxury goods trade—opening opportunities for investors to be part of a new history on the world stage.",
-      ctaPrimary: "Explore",
+      ctaPrimary: "Best Seller",
       ctaSecondary: "Projects",
       stats: {
         stability: "Partners",
@@ -690,7 +690,7 @@ export const translations = {
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
       description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, dan benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Seiring dengan perkembangan zaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
-      ctaPrimary: "Jelajahi",
+      ctaPrimary: "Terlaris",
       ctaSecondary: "Proyek",
       stats: {
         stability: "Mitra",
@@ -807,7 +807,7 @@ export const translations = {
         budgetTitle: "FRAME WORK",
         budgetText: "Untuk memastikan keberhasilan peluncuran dan skalabilitas ekosistem RWA, kami telah menguraikan anggaran strategis sekitar **$2,5 Juta USD** untuk fase awal:",
         budgetList: [
-          { item: "Pengembangan Infrastruktur Blockchain", cost: "$850.000", desc: "Membangun smart contract yang aman dan pasar kustom." },
+          { item: "Konstruksi & Desain Museum Fisik", cost: "$550.000", desc: "Membangun ruang galeri mewah dengan kotak pajangan beriklim terkontrol keamanan tinggi." },
           { item: "Kerangka Kerja Legal & Kepatuhan", cost: "$500.000", desc: "Mengamankan lisensi internasional untuk perdagangan aset digital." },
           { item: "Akuisisi & Penilaian Aset", cost: "$750.000", desc: "Inventaris awal Mutiara Laut Selatan kelas investasi." },
           { item: "Pemasaran & Jangkauan Global", cost: "$400.000", desc: "Positioning merek di pusat kemewahan Eropa dan Asia." }
@@ -968,7 +968,7 @@ export const translations = {
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi gairah umum untuk keunggulan.",
       visionTitle: "Visi Dan Misi",
       integrationTitle: "Integrasi RFID dan Blockchain",
-      rfidText: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi.",
+      rfidText: "- RFID sebagai jembatan fisik-digital. Setiap product diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi.",
       visionText: " Vision:\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMission:\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, and integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
