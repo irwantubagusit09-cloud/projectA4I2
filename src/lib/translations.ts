@@ -570,7 +570,7 @@ export const translations = {
       }
     },
     newArrivals: {
-      title: "Bezel Collection | Autore Pearls",
+      title: "NEW ARRIVAL | GENESIS DIGITAL PEARL",
       subtitle: "NEW ARRIVALS",
       description: "Explore our newest acquisitions, where timeless heritage meets the pinnacle of modern luxury and digital authenticity.",
       backToShop: "Back to Shop",
@@ -731,7 +731,7 @@ export const translations = {
         { 
           title: "Keamanan Aset", 
           desc: "Perlindungan Premium",
-          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\n\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi.\n\n**Entrust your valuable assets to us, and feel the peace in the palm of premium technology.**\n\n**Percayakan aset berharga Anda pada kami, dan rasakan ketenangan dalam genggaman teknologi premium.**"
+          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, and warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\n\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi.\n\n**Entrust your valuable assets to us, and feel the peace in the palm of premium technology.**\n\n**Percayakan aset berharga Anda pada kami, dan rasakan ketenangan dalam genggaman teknologi premium.**"
         }
       ]
     },
@@ -1204,7 +1204,7 @@ export const translations = {
       }
     },
     newArrivals: {
-      title: "Bezel Collection | Autore Pearls",
+      title: "NEW ARRIVAL | GENESIS DIGITAL PEARL",
       subtitle: "PRODUK TERBARU",
       description: "Jelajahi koleksi terbaru kami yang memadukan warisan abadi dengan kemewahan modern.",
       backToShop: "Kembali ke Toko",
