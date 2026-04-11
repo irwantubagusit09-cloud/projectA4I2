@@ -6,7 +6,7 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent } from "@/components/ui/card";
-import { Briefcase, ArrowRight, ArrowLeft } from "lucide-react";
+import { Briefcase, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
@@ -88,11 +88,6 @@ export default function ProjectsPage() {
                           />
                         )}
                         <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                        <div className="absolute top-4 left-4">
-                          <div className="px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm border border-primary/10 text-[8px] font-bold uppercase tracking-widest text-primary shadow-sm">
-                            {project.category}
-                          </div>
-                        </div>
                       </div>
 
                       {/* Content Section (Bottom) */}
