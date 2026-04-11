@@ -175,7 +175,7 @@ export function Navbar() {
 
         {/* Desktop Menu */}
         <div className="hidden lg:flex items-center text-primary flex-1 justify-end min-w-0">
-          <div className="flex items-center space-x-3 xl:space-x-8 mr-4 xl:mr-10 shrink-0">
+          <div className="flex items-center space-x-6 xl:space-x-12 mr-8 xl:mr-16 shrink-0">
             {navLinks.map((link) => {
               const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
               return (

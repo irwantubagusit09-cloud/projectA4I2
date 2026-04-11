@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -122,9 +123,9 @@ export function About({ isHomePage = false }: AboutProps) {
               ]}
               className="w-full relative px-2"
             >
-              <CarouselContent className="-ml-4 md:-ml-6">
+              <CarouselContent className="-ml-6 md:-ml-10">
                 {values.map((value, i) => (
-                  <CarouselItem key={i} className="pl-4 md:pl-6 basis-full md:basis-[80%] lg:basis-[34%]">
+                  <CarouselItem key={i} className="pl-6 md:pl-10 basis-full md:basis-[80%] lg:basis-[33.333333%]">
                     <div className="flex flex-col animate-fade-in items-center group">
                       <div className="w-full mb-8">
                         <Link href={value.href} className="block relative">
