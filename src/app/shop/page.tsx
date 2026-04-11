@@ -63,24 +63,24 @@ export default function ShopPage() {
             <p className="text-xl md:text-2xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mt-24 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-24 max-w-[1600px] mx-auto">
             {t.shop.items.map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
-                <Card key={i} className="border-none shadow-[0_32px_64px_-15px_rgba(0,0,0,0.15)] bg-white rounded-[3.5rem] overflow-hidden group hover:-translate-y-4 transition-all duration-700">
+                <Card key={i} className="border-none shadow-[0_20px_40px_-10px_rgba(0,0,0,0.1)] bg-white rounded-[2.5rem] overflow-hidden group hover:-translate-y-2 transition-all duration-500 flex flex-col h-full">
                   <div className="aspect-[4/3] relative overflow-hidden">
-                    {productImage && <Image src={productImage.imageUrl} alt={product.name} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" priority={i < 2} />}
+                    {productImage && <Image src={productImage.imageUrl} alt={product.name} fill className="object-cover transition-transform duration-1000 group-hover:scale-110" priority={i < 4} />}
                   </div>
-                  <CardContent className="p-16 space-y-8">
-                    <h3 className="text-3xl font-light text-primary group-hover:text-secondary transition-colors leading-tight">{product.name}</h3>
-                    <p className="text-4xl font-light text-secondary tracking-tighter">{product.price}</p>
-                    <p className="text-xl text-foreground/80 leading-relaxed font-light">{product.desc}</p>
+                  <CardContent className="p-8 space-y-4 flex-1">
+                    <h3 className="text-lg font-light text-primary group-hover:text-secondary transition-colors leading-tight uppercase tracking-wide">{product.name}</h3>
+                    <p className="text-2xl font-light text-secondary tracking-tighter">{product.price}</p>
+                    <p className="text-sm text-foreground/60 leading-relaxed font-light italic line-clamp-3">{product.desc}</p>
                   </CardContent>
-                  <CardFooter className="px-16 pb-16 pt-0 flex flex-col space-y-6">
-                    <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-[2rem] py-10 h-auto text-2xl group font-light transition-all">
-                      {t.shop.buyNow} <ArrowRight className="ml-3 w-8 h-8 group-hover:translate-x-2 transition-transform" />
+                  <CardFooter className="px-8 pb-8 pt-0 flex flex-col space-y-4">
+                    <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 h-auto text-sm group font-light transition-all">
+                      {t.shop.buyNow} <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </Button>
-                    <Button variant="ghost" className="w-full text-foreground/40 hover:text-primary text-lg tracking-widest uppercase font-light">{t.shop.viewDetails}</Button>
+                    <Button variant="ghost" className="w-full text-foreground/40 hover:text-primary text-[10px] tracking-widest uppercase font-bold">{t.shop.viewDetails}</Button>
                   </CardFooter>
                 </Card>
               );
