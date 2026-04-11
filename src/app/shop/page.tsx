@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -95,6 +94,40 @@ export default function ShopPage() {
               );
             })}
           </div>
+
+          {/* New Collection Featured Section - Elegant Split Layout */}
+          <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
+            <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
+              {/* Left: Dramatic Collection Image */}
+              <div className="relative aspect-square md:aspect-auto h-full min-h-[500px] lg:min-h-[700px]">
+                <Image 
+                  src={PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl || ""} 
+                  alt="Ophidia Collection"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              {/* Right: Elegant Typography */}
+              <div className="p-12 md:p-20 lg:p-32 space-y-10 flex flex-col justify-center bg-[#F9F7F2]">
+                <div className="space-y-6">
+                  <p className="text-[11px] font-bold tracking-[0.4em] text-primary/40 uppercase">
+                    {t.shop.collectionSection.label}
+                  </p>
+                  <h2 className="text-5xl md:text-6xl lg:text-7xl font-light text-primary tracking-tight leading-tight italic">
+                    {t.shop.collectionSection.title}
+                  </h2>
+                </div>
+                <p className="text-primary/70 text-sm md:text-base leading-relaxed font-light max-w-xl text-justify">
+                  {t.shop.collectionSection.description}
+                </p>
+                <div className="pt-6">
+                  <Button variant="outline" className="rounded-none border-primary/20 px-12 py-8 h-auto text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-primary hover:text-white transition-all duration-700 bg-transparent">
+                    {t.shop.collectionSection.button}
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </section>
 
           {/* Concierge Section */}
           <div className="mt-48 max-w-5xl mx-auto">

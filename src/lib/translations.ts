@@ -537,6 +537,12 @@ export const translations = {
           desc: "Exclusive lifetime access to our digital museum and historical archives."
         }
       ],
+      collectionSection: {
+        label: "NEW COLLECTION",
+        title: "Ophidia",
+        description: "To celebrate The Year of The Snake, AUTORE's Ophidia Collection of jewelled Serpents, draw inspiration from the historical and ancient mythological symbolism of fertility, rebirth, transformation, healing and protection.",
+        button: "SHOP THE COLLECTION"
+      },
       inquiry: {
         title: "Exclusive Inquiry",
         subtitle: "Apply for Private Certification",
@@ -848,7 +854,7 @@ export const translations = {
       badge: "Penjaga Kualitas",
       title: "Pembudidaya Master Kami",
       subtitle: "Jiwa dari Mutiara Laut Selatan",
-      backToHome: "Kembali ke Beranda",
+      backToHome: "Beranda",
       intro: "Di jantung Genesis Digital Pearl terdapat orang-orang yang membina kehidupan di bawah ombak. Pembudidaya kami di perairan murni Lombok bukan sekadar pekerja; mereka adalah pembudidaya master yang memadukan kearifan leluhur dengan teknologi presisi.",
       quote: "Setiap mutiara adalah bukti kesabaran alam dan dedikasi tangan manusia.",
       sections: [
@@ -1070,7 +1076,7 @@ export const translations = {
       cta: "Minta Prospektus",
       backToHome: "Kembali ke Beranda",
       transparency: {
-        title: "Transparansi & Kepercayaan",
+        title: "Transparency & Trust",
         description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, dan akses langsung ke tim kemitraan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan dan integritas absolut.",
         interestTitle: "Tertarik dengan detail lebih lanjut?",
         interestDesc: "Unduh ringkasan Hubungan Investor terbaru kami untuk melihat peta jalan keuangan kami yang komprehensif.",
@@ -1126,6 +1132,12 @@ export const translations = {
           desc: "Akses seumur hidup eksklusif ke museum digital dan arsip sejarah kami."
         }
       ],
+      collectionSection: {
+        label: "KOLEKSI BARU",
+        title: "Ophidia",
+        description: "Untuk merayakan Tahun Ular, Koleksi Ophidia dari AUTORE menampilkan ular-ular bertahtakan permata, mengambil inspirasi dari simbolisme mitologi kuno dan sejarah tentang kesuburan, kelahiran kembali, transformasi, penyembuhan, dan perlindungan.",
+        button: "SHOP THE COLLECTION"
+      },
       inquiry: {
         title: "Pertanyaan Eksklusif",
         subtitle: "Ajukan Sertifikat Pribadi",
