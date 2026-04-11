@@ -76,7 +76,7 @@ export function About({ isHomePage = false }: AboutProps) {
       <div className="container mx-auto px-6">
         {isHomePage && (
           <div className="max-w-5xl mx-auto mb-12 animate-scale-in">
-            <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white bg-black group">
+            <div className="relative aspect-video rounded-none overflow-hidden shadow-2xl border-4 border-white bg-black group">
               <video 
                 key="home-video"
                 className="w-full h-full object-cover"
@@ -120,7 +120,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 {isHomePage && (
                   <div className="w-full group mb-6">
                     <Link href={value.href} className="block relative">
-                      <div className="relative aspect-square overflow-hidden transition-all duration-700 rounded-[2.5rem] border-4 border-white shadow-2xl group-hover:rounded-[1.5rem]">
+                      <div className="relative aspect-square overflow-hidden transition-all duration-700 rounded-none border-4 border-white shadow-2xl group-hover:rounded-none">
                         <div className="absolute inset-0 scale-100 transition-transform duration-700 group-hover:scale-110">
                           {value.imageUrl && (
                             <Image 
