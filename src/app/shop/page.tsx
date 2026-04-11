@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -6,12 +5,11 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
-import { ShoppingBag, Gem, ArrowRight, ArrowLeft, Send, CheckCircle2 } from "lucide-react";
+import { ShoppingBag, Gem, ArrowRight, Send, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
@@ -30,6 +28,7 @@ export default function ShopPage() {
     PlaceHolderImages.find(img => img.id === "product-genesis-core"),
     PlaceHolderImages.find(img => img.id === "product-nft-cert"),
     PlaceHolderImages.find(img => img.id === "product-obsidian-wallet"),
+    PlaceHolderImages.find(img => img.id === "digital-pearl"),
   ];
 
   const handleInquirySubmit = (e: React.FormEvent) => {

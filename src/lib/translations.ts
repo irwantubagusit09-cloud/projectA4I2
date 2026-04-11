@@ -525,6 +525,11 @@ export const translations = {
           name: "Obsidian Node Secure Wallet",
           price: "$4,900",
           desc: "The ultimate cold-storage solution for high-value pearl assets."
+        },
+        {
+          name: "Heritage Digital Asset",
+          price: "$25,000",
+          desc: "A limited-edition digital representation of historical 17-year old South Sea Pearl artifacts."
         }
       ],
       inquiry: {
@@ -768,7 +773,7 @@ export const translations = {
         budgetList: [
           { item: "Konstruksi & Desain Museum Fisik", cost: "$550.000", desc: "Membangun ruang galeri mewah dengan kotak pajangan beriklim terkontrol keamanan tinggi." },
           { item: "Pengembangan Metaverse & VR", cost: "$300,000", desc: "Menciptakan kembaran digital fidelitas tinggi dari museum yang dapat diakses secara global." },
-          { item: "Akuisisi Artefak Sejarah & Permata", cost: "$250.000", desc: "Pengadaan mutiara kuno langka dan potongan warisan maritim." },
+          { item: "Akuisisi Artefak Sejarah & Permata", cost: "$250,000", desc: "Pengadaan mutiara kuno langka dan potongan warisan maritim." },
           { item: "Kurasi Edukasi & Teknologi", cost: "$100,000", desc: "Panduan AI interaktif dan tampilan edukasi multi-bahasa." }
         ],
         benefitsTitle: "Warisan & Nilai Strategis",
@@ -793,7 +798,7 @@ export const translations = {
         budgetList: [
           { item: "Pengembangan & Keamanan Platform", cost: "$600.000", desc: "Membangun mesin perdagangan frekuensi tinggi dengan keamanan multi-tanda tangan." },
           { item: "Logistik & Pergudangan Global", cost: "$450.000", desc: "Membangun pusat distribusi yang aman di pasar internasional utama." },
-          { item: "Design Produk", cost: "$200.000", desc: "Menciptakan kemasan mewah eksklusif dan identitas visual digital untuk koleksi elit." },
+          { item: "Design Produk", cost: "$200,000", desc: "Menciptakan kemasan mewah eksklusif dan identitas visual digital untuk koleksi elit." },
           { item: "Pemasaran & Pengembangan Bisnis", cost: "$300.000", desc: "Jangkauan strategis ke peritel mewah global dan kolektor elit." },
           { item: "Kepatuhan Hukum & Perdagangan", cost: "$150.000", desc: "Memastikan kelancaran operasional perdagangan lintas batas dan kepatuhan regulasi." }
         ],
@@ -885,7 +890,7 @@ export const translations = {
           desc: "Mutiara alami adalah Permata organik yang sangat langka, terbentuk sepenuhnya di alam liar tanpa campur tangan manusia ketika moluska (setelah parasit atau pecahan cangkang) melapisi iritan yang tidak disengaja dengan lapisan nacre. Tidak seperti mutiara budidaya, mutiara ini tidak memiliki inti, 100% berupa nacre, and sangat berharga." 
         },
         excellence: { title: "Pembudidaya", desc: "Pembudidaya terampil kami memadukan pengetahuan tradisional dengan teknologi modern untuk memanen Mutiara Laut Selatan terbaik dunia." },
-        digitalTransformation: { title: "Transformasi Digital", desc: "Merintis pergeseran dari perdagangan tradisional ke ekosistem digital yang transparan berbasis blockchain." },
+        digitalTransformation: { title: "Transformasi Digital", desc: "Merintis pergeseran dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain." },
         stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
         businessPartner: { title: "Masa Depan", desc: "Strategis aliansi dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
@@ -1104,6 +1109,11 @@ export const translations = {
           name: "Dompet Aman Obsidian Node",
           price: "$4,900",
           desc: "Dompet dingin utama untuk aset mutiara bernilai tinggi."
+        },
+        {
+          name: "Aset Digital Warisan",
+          price: "$25,000",
+          desc: "Representasi digital edisi terbatas dari artefak Mutiara Laut Selatan bersejarah yang berusia 17 tahun."
         }
       ],
       inquiry: {
