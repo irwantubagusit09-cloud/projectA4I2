@@ -125,7 +125,7 @@ export function About({ isHomePage = false }: AboutProps) {
             >
               <CarouselContent className="-ml-8 md:-ml-12">
                 {values.map((value, i) => (
-                  <CarouselItem key={i} className="pl-8 md:pl-12 basis-full md:basis-1/2 lg:basis-1/3">
+                  <CarouselItem key={i} className="pl-8 md:pl-12 basis-full md:basis-[80%] lg:basis-[48%]">
                     <div className="flex flex-col animate-fade-in items-start group">
                       <div className="w-full mb-8">
                         <Link href={value.href} className="block relative">
@@ -151,13 +151,13 @@ export function About({ isHomePage = false }: AboutProps) {
                       <div className="w-full space-y-4 text-left">
                         <div className="space-y-2">
                           <Link href={value.href}>
-                            <h4 className="text-xl font-bold transition-colors tracking-tight leading-tight text-primary hover:text-secondary h-auto md:h-14 overflow-hidden line-clamp-2">
+                            <h4 className="text-xl md:text-2xl font-bold transition-colors tracking-tight leading-tight text-primary hover:text-secondary h-auto md:h-14 overflow-hidden line-clamp-2">
                               {value.title}
                             </h4>
                           </Link>
                           <Link href={value.href} className="inline-flex items-center group/link">
                             <span className="text-secondary/40 mr-2 text-xl font-bold">|</span>
-                            <span className="text-[10px] font-bold uppercase tracking-[0.2em] transition-colors text-muted-foreground group-hover/link:text-secondary">
+                            <span className="text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] transition-colors text-muted-foreground group-hover/link:text-secondary">
                               {t.about.readMore}
                             </span>
                           </Link>
@@ -168,7 +168,6 @@ export function About({ isHomePage = false }: AboutProps) {
                 ))}
               </CarouselContent>
               
-              {/* Posisi Navigasi Tombol digeser jauh ke sisi luar agar tidak menutupi gambar */}
               <CarouselPrevious className="absolute -left-12 lg:-left-24 top-1/2 -translate-y-1/2 z-30 h-10 w-10 bg-white/90 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-lg rounded-full" />
               <CarouselNext className="absolute -right-12 lg:-right-24 top-1/2 -translate-y-1/2 z-30 h-10 w-10 bg-white/90 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-lg rounded-full" />
             </Carousel>
