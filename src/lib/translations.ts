@@ -514,7 +514,7 @@ export const translations = {
       categories: {
         newArrivals: "NEW ARRIVALS",
         shopAll: "SHOP ALL",
-        collections: "COLLECTIONS",
+        collections: "CUSTOM ORDERS",
         shopAllItems: [
           "LOOSE PEARL", "PEARL PENDANT", "PEARL RING", "PEARL NECKLACE", 
           "PEARL BRACELET", "PEARLS SET", "PEARL BROOCH", "NATURAL PEARL", 
@@ -1160,7 +1160,7 @@ export const translations = {
       categories: {
         newArrivals: "PRODUK TERBARU",
         shopAll: "SEMUA PRODUK",
-        collections: "KOLEKSI",
+        collections: "PESANAN KHUSUS",
         shopAllItems: [
           "MUTIARA LEPAS", "LIONTIN MUTIARA", "CINCIN MUTIARA", "KALUNG MUTIARA", 
           "GELANG MUTIARA", "SET MUTIARA", "BROS MUTIARA", "MUTIARA ALAMI", 
