@@ -37,28 +37,28 @@ export default function NewArrivalsPage() {
       
       <section className="pt-40 pb-24">
         <div className="container mx-auto px-6">
-          {/* Back Navigation */}
-          <div className="max-w-[1400px] mx-auto mb-12">
+          {/* Top Navigation Row - Back button and Filter aligned */}
+          <div className="max-w-[1400px] mx-auto mb-12 flex justify-between items-center">
             <Button asChild variant="ghost" className="p-0 h-auto text-primary hover:text-secondary hover:bg-transparent group transition-colors font-light text-xs uppercase tracking-widest gap-2">
               <Link href="/shop">
                 <ArrowLeft className="w-3 h-3 group-hover:-translate-x-1 transition-transform" />
                 {data.backToShop}
               </Link>
             </Button>
-          </div>
 
-          {/* Header Section - Now centered and tighter */}
-          <div className="max-w-[1400px] mx-auto flex flex-col items-center text-center border-b border-primary/5 pb-12 mb-16 gap-6">
-            <h1 className="text-xl md:text-2xl font-headline font-extralight text-primary tracking-[0.2em] uppercase">
-              {data.title}
-            </h1>
-            
             <div className="flex items-center gap-2 cursor-pointer group">
               <span className="text-[10px] font-bold tracking-[0.2em] text-primary/40 group-hover:text-primary transition-colors uppercase">
                 {data.sortBy}
               </span>
               <ChevronDown className="w-3 h-3 text-primary/20 group-hover:text-primary transition-colors" />
             </div>
+          </div>
+
+          {/* Header Section - Centered and clean */}
+          <div className="max-w-[1400px] mx-auto flex flex-col items-center text-center border-b border-primary/5 pb-12 mb-16 gap-6">
+            <h1 className="text-xl md:text-2xl font-headline font-extralight text-primary tracking-[0.2em] uppercase">
+              {data.title}
+            </h1>
           </div>
 
           {/* Product Grid - 3 Columns with 24 items */}
