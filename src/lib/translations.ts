@@ -540,7 +540,7 @@ export const translations = {
       projects: "Proyek",
       governance: "Tata Kelola",
       getStarted: "INVESTOR",
-      shop: "PRODUK BARU",
+      shop: "PRODUK",
       services: "Layanan Kami",
     },
     common: {
@@ -672,7 +672,7 @@ export const translations = {
           { item: "Pertumbuhan Komunitas & Ekosistem", cost: "$350.000", desc: "Membangun komunitas global pedagang, kolektor, and investor." }
         ],
         benefitsTitle: "Keunggulan Strategis",
-        benefitsText: "Cryptocurrency GDP menawarkan proposisi nilai unik bagi mitra global kami:",
+        benefitsText: "Cryptocurrency GDP menawarkan proposisi nilai unik bagi kompetitor global kami:",
         benefitsList: [
           { title: "Transaksi Tanpa Batas", desc: "Eksekusi transaksi bernilai jutaan dolar antar negara dalam hitungan detik, bukan hari." },
           { title: "Hadiah Ekosistem", desc: "Pemegang mendapatkan akses eksklusif ke rilis mutiara edisi terbatas dan lelang pribadi." },
