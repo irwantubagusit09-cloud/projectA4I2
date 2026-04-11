@@ -25,10 +25,11 @@ export default function ShopPage() {
   if (!mounted) return null;
 
   const productImages = [
-    PlaceHolderImages.find(img => img.id === "product-genesis-core"),
+    PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase"),
+    PlaceHolderImages.find(img => img.id === "farmer-main"),
     PlaceHolderImages.find(img => img.id === "product-nft-cert"),
     PlaceHolderImages.find(img => img.id === "product-obsidian-wallet"),
-    PlaceHolderImages.find(img => img.id === "digital-pearl"),
+    PlaceHolderImages.find(img => img.id === "museum-heritage"),
   ];
 
   const handleInquirySubmit = (e: React.FormEvent) => {
@@ -62,26 +63,39 @@ export default function ShopPage() {
             <p className="text-xl md:text-2xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-24 max-w-[1600px] mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-10 mt-24 max-w-[1800px] mx-auto">
             {t.shop.items.map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
-                <Card key={i} className="border-none shadow-[0_20px_40px_-10px_rgba(0,0,0,0.1)] bg-white rounded-[2.5rem] overflow-hidden group hover:-translate-y-2 transition-all duration-500 flex flex-col h-full">
-                  <div className="aspect-[4/3] relative overflow-hidden">
-                    {productImage && <Image src={productImage.imageUrl} alt={product.name} fill className="object-cover transition-transform duration-1000 group-hover:scale-110" priority={i < 4} />}
+                <div key={i} className="flex flex-col space-y-6 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
+                  {/* Square Box Container for Image */}
+                  <div className="relative aspect-square p-3 bg-white shadow-2xl border border-primary/5 rounded-sm transition-transform duration-500 group-hover:-translate-y-2 group-hover:shadow-primary/10">
+                    <div className="relative w-full h-full overflow-hidden bg-muted">
+                      {productImage && (
+                        <Image 
+                          src={productImage.imageUrl} 
+                          alt={product.name} 
+                          fill 
+                          className="object-cover transition-transform duration-1000 group-hover:scale-110" 
+                          priority={i < 5} 
+                        />
+                      )}
+                      <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                    </div>
                   </div>
-                  <CardContent className="p-8 space-y-4 flex-1">
-                    <h3 className="text-lg font-light text-primary group-hover:text-secondary transition-colors leading-tight uppercase tracking-wide">{product.name}</h3>
-                    <p className="text-2xl font-light text-secondary tracking-tighter">{product.price}</p>
-                    <p className="text-sm text-foreground/60 leading-relaxed font-light italic line-clamp-3">{product.desc}</p>
-                  </CardContent>
-                  <CardFooter className="px-8 pb-8 pt-0 flex flex-col space-y-4">
-                    <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 h-auto text-sm group font-light transition-all">
-                      {t.shop.buyNow} <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                    </Button>
-                    <Button variant="ghost" className="w-full text-foreground/40 hover:text-primary text-[10px] tracking-widest uppercase font-bold">{t.shop.viewDetails}</Button>
-                  </CardFooter>
-                </Card>
+
+                  {/* Clean Text Content Below Box */}
+                  <div className="space-y-3 px-2">
+                    <h3 className="text-xs font-bold text-primary/40 uppercase tracking-[0.2em] group-hover:text-secondary transition-colors">{product.name}</h3>
+                    <div className="flex items-center justify-between">
+                      <p className="text-lg font-light text-primary tracking-tighter">{product.price}</p>
+                      <Button variant="ghost" size="sm" className="p-0 h-auto text-[10px] font-bold tracking-widest uppercase text-secondary hover:bg-transparent hover:text-primary group/btn">
+                        {t.shop.buyNow} <ArrowRight className="ml-1 w-3 h-3 group-hover/btn:translate-x-1 transition-transform" />
+                      </Button>
+                    </div>
+                    <p className="text-[10px] text-foreground/40 leading-relaxed font-light italic line-clamp-2">{product.desc}</p>
+                  </div>
+                </div>
               );
             })}
           </div>

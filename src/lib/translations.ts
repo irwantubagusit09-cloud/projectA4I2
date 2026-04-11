@@ -530,6 +530,11 @@ export const translations = {
           name: "Heritage Digital Asset",
           price: "$25,000",
           desc: "A limited-edition digital representation of historical 17-year old South Sea Pearl artifacts."
+        },
+        {
+          name: "GDP Museum Digital Pass",
+          price: "$1,500",
+          desc: "Exclusive lifetime access to our digital museum and historical archives."
         }
       ],
       inquiry: {
@@ -818,17 +823,17 @@ export const translations = {
         title: "Sertifikasi & Standarisasi Mutiara",
         subtitle: "Tolok Ukur Global untuk Kepercayaan Mutlak",
         narrativeHeader: "Narasi Visioner",
-        narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan sebuah catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat memverifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
+        narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan sebuah catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat verifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
         budgetTitle: "FRAME WORK",
         budgetText: "The development of this global standard requires a strategic investment of **$1.2M USD**:",
         budgetList: [
           { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun lapisan blockchain inti untuk paspor mutiara yang tidak dapat diubah." },
           { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
           { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
-          { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Memastikan kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
+          { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Menjamin kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
         ],
         benefitsTitle: "Manfaat Ekosistem",
-        benefitsText: "Standarisasi adalah landasan pasar yang sehat dan berkembang:",
+        benefitsText: "Standardisasi adalah landasan pasar yang sehat dan berkembang:",
         benefitsList: [
           { title: "Catatan Anti-Tanda Tangan", desc: "Setiap sertifikasi disimpan di buku besar terdesentralisasi, sehingga mustahil untuk diubah atau dipalsukan." },
           { title: "Kepercayaan Global", desc: "Metrik standar memungkinkan perdagangan lintas batas yang lebih mudah dan kepercayaan pasar yang lebih tinggi." },
@@ -1114,6 +1119,11 @@ export const translations = {
           name: "Aset Digital Warisan",
           price: "$25,000",
           desc: "Representasi digital edisi terbatas dari artefak Mutiara Laut Selatan bersejarah yang berusia 17 tahun."
+        },
+        {
+          name: "Pass Digital Museum GDP",
+          price: "$1,500",
+          desc: "Akses seumur hidup eksklusif ke museum digital dan arsip sejarah kami."
         }
       ],
       inquiry: {
@@ -1150,7 +1160,7 @@ export const translations = {
         photoLabel: "Lampirkan Foto",
         projectLabel: "Detail Proyek",
         projectPlaceholder: "Ceritakan tentang tujuan digital Anda...",
-        submit: "Kirim Pertanyaan",
+        submit: "Send Inquiry",
         successTitle: "Pesan Berhasil Terkirim!",
         successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
         another: "Pesan Lain",
