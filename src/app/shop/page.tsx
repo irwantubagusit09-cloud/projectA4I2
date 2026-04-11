@@ -64,7 +64,7 @@ export default function ShopPage() {
             <p className="text-xl md:text-2xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mt-24 max-w-[1600px] mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-24 max-w-[1800px] mx-auto">
             {t.shop.items.map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
