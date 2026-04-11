@@ -615,7 +615,7 @@ export const translations = {
           subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise.\n\nKami selalu menghadirkan ide-ide segar dan solusi kreatif yang relevan dengan perkembangan zaman."
         },
         { 
-          title: "Integrasi Global & Lokal", 
+          title: "Premium Quality", 
           desc: "Kualitas Premium",
           subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\n\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
         },
@@ -627,7 +627,7 @@ export const translations = {
         { 
           title: "Keamanan Aset", 
           desc: "Perlindungan Premium",
-          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\n\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi.\n\n**Percayakan aset berharga Anda pada kami, dan rasakan ketenangan dalam genggaman teknologi premium.**"
+          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, dan warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\n\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi.\n\n**Entrust your valuable assets to us, and feel the peace in the palm of premium technology.**\n\n**Percayakan aset berharga Anda pada kami, dan rasakan ketenangan dalam genggaman teknologi premium.**"
         }
       ]
     },
@@ -730,8 +730,8 @@ export const translations = {
           { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
           { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
         ],
-        ctaTitle: "Expand Your Network",
-        ctaButton: "Contact Our Trade Desk"
+        ctaTitle: "Perluas Jaringan Anda",
+        ctaButton: "Hubungi Meja Dagang Kami"
       },
       pearlCertification: {
         badge: "Proyek Keamanan",
@@ -781,7 +781,7 @@ export const translations = {
       visionTitle: "Visi Dan Misi",
       integrationTitle: "Integrasi RFID dan Blockchain",
       rfidText: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi.",
-      visionText: " Vision:\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMission:\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, dan integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
+      visionText: " Vision:\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMission:\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, and integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
           title: "Apa Itu Mutiara", 
@@ -988,7 +988,7 @@ export const translations = {
     },
     shop: {
       badge: "Pasar Elit",
-      title: "PRODUK BARU",
+      title: "PRODUK",
       description: "Temukan aset digital-fisik eksklusif yang mendefinisikan ulang kemewahan di era modern.",
       buyNow: "Dapatkan Sekarang",
       viewDetails: "Lihat Spesifikasi",
