@@ -10,7 +10,7 @@ export const translations = {
       projects: "Projects",
       governance: "Governance",
       getStarted: "INVESTOR",
-      shop: "Shop",
+      shop: "SHOP",
       services: "Services",
     },
     common: {
@@ -188,7 +188,7 @@ export const translations = {
         budgetList: [
           { item: "Platform Development & Security", cost: "$600,000", desc: "Building a high-frequency trading engine with multi-signature security." },
           { item: "Global Logistics & Warehousing", cost: "$450,000", desc: "Establishing secure distribution hubs in key international markets." },
-          { item: "Product Design", cost: "$200,000", desc: "Creating exclusive luxury packaging and digital visual identities for elite collections." },
+          { item: "Design Produk", cost: "$200,000", desc: "Creating exclusive luxury packaging and digital visual identities for elite collections." },
           { item: "Marketing & Business Development", cost: "$300,000", desc: "Strategic outreach to global luxury retailers and elite collectors." },
           { item: "Legal & Trade Compliance", cost: "$150,000", desc: "Ensuring smooth cross-border trade operations and regulatory compliance." }
         ],
@@ -540,7 +540,7 @@ export const translations = {
       projects: "Proyek",
       governance: "Tata Kelola",
       getStarted: "INVESTOR",
-      shop: "Toko",
+      shop: "PRODUK BARU",
       services: "Layanan Kami",
     },
     common: {
@@ -637,7 +637,7 @@ export const translations = {
         title: "Tokenisasi Real World Asset (RWA)",
         subtitle: "Menjembatani Kemewahan Fisik dengan Likuiditas Digital",
         narrativeHeader: "Narasi Visioner",
-        narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan Indonesia premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), dan aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemipikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
+        narrative: "Proyek Real World Asset (RWA) oleh Genesis Digital Pearl adalah inisiatif terobosan untuk melakukan tokenisasi pada aset fisik bernilai tinggi—terutama Mutiara Laut Selatan Indonesia premium kami—di dalam blockchain. Dengan mengubah aset fisik menjadi token digital, kami menyelesaikan masalah klasik likuiditas, asal-usul (provenance), and aksesibilitas global di pasar barang mewah. Setiap token mewakili kepemipikan sebagian atau penuh atas mutiara fisik tersertifikasi yang disimpan di brankas dengan keamanan tinggi. Sistem ini memungkinkan perdagangan langsung antar-pengguna tanpa memerlukan perantara tradisional, sehingga mengurangi biaya dan meningkatkan transparansi.",
         budgetTitle: "FRAME WORK",
         budgetText: "Untuk memastikan keberhasilan peluncuran dan skalabilitas ekosistem RWA, kami telah menguraikan anggaran strategis sekitar **$2,5 Juta USD** untuk fase awal:",
         budgetList: [
@@ -988,7 +988,7 @@ export const translations = {
     },
     shop: {
       badge: "Pasar Elit",
-      title: "Mutiara Digital",
+      title: "PRODUK BARU",
       description: "Temukan aset digital-fisik eksklusif yang mendefinisikan ulang kemewahan di era modern.",
       buyNow: "Dapatkan Sekarang",
       viewDetails: "Lihat Spesifikasi",

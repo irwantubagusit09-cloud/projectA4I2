@@ -111,6 +111,7 @@ export function Navbar() {
     { name: t.nav.about, href: "/about" },
     { name: t.nav.services, href: "/services" },
     { name: t.nav.news, href: "/news" },
+    { name: t.nav.shop, href: "/shop" },
     { name: t.nav.investor, href: "/investor" },
   ];
 
