@@ -33,7 +33,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: !isHomePage ? t.about.legalCompany : t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
-      href: "/news",
+      href: isHomePage ? "/farmer" : "/news",
       imageUrl: PlaceHolderImages.find(img => img.id === (isHomePage ? "farmer-main" : "digital-pearl"))?.imageUrl,
       imageHint: isHomePage ? "pearl farmer" : "luxury jewelry"
     },

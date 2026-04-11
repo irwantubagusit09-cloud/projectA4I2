@@ -229,6 +229,27 @@ export const translations = {
         ctaButton: "Consult Our Experts"
       }
     },
+    farmer: {
+      badge: "The Guardians of Quality",
+      title: "Our Master Cultivators",
+      subtitle: "The Soul of South Sea Pearl",
+      backToHome: "Back to Home",
+      intro: "At the heart of Genesis Digital Pearl are the people who nurture life beneath the waves. Our farmers in the pristine waters of Lombok are not just workers; they are master cultivators who blend ancestral wisdom with precision technology.",
+      sections: [
+        {
+          title: "Generational Expertise",
+          content: "Our team consists of experts who have lived by the sea for generations. They understand the subtle rhythms of the tides, the health of the Pinctada maxima oysters, and the delicate art of pearl nucleation."
+        },
+        {
+          title: "Sustainable Practices",
+          content: "We believe in a symbiotic relationship with the ocean. Our farming methods prioritize marine biodiversity and ecological health, ensuring that we give back to the waters that provide us with such treasures."
+        },
+        {
+          title: "Precision & Technology",
+          content: "While the touch is traditional, the monitoring is digital. We use AI-driven environmental sensors and digital health records for our oysters to ensure every pearl meets the highest global standards."
+        }
+      ]
+    },
     about: {
       legacy: "Company Profile",
       systemBadge: "BENEFIT",
@@ -758,6 +779,27 @@ export const translations = {
         ctaTitle: "Jamin Standar",
         ctaButton: "Konsultasikan dengan Ahli Kami"
       }
+    },
+    farmer: {
+      badge: "Penjaga Kualitas",
+      title: "Pembudidaya Master Kami",
+      subtitle: "Jiwa dari Mutiara Laut Selatan",
+      backToHome: "Kembali ke Beranda",
+      intro: "Di jantung Genesis Digital Pearl terdapat orang-orang yang membina kehidupan di bawah ombak. Pembudidaya kami di perairan murni Lombok bukan sekadar pekerja; mereka adalah pembudidaya master yang memadukan kearifan leluhur dengan teknologi presisi.",
+      sections: [
+        {
+          title: "Keahlian Lintas Generasi",
+          content: "Tim kami terdiri dari para ahli yang telah hidup berdampingan dengan laut selama beberapa generasi. Mereka memahami ritme pasang surut yang halus, kesehatan kerang Pinctada maxima, dan seni nukleasi mutiara yang sensitif."
+        },
+        {
+          title: "Praktik Berkelanjutan",
+          content: "Kami percaya pada hubungan simbiosis dengan lautan. Metode budidaya kami memprioritaskan keanekaragaman hayati laut dan kesehatan ekologi, memastikan bahwa kami memberikan kembali kepada perairan yang memberi kami harta karun tersebut."
+        },
+        {
+          title: "Presisi & Teknologi",
+          content: "Meskipun sentuhannya tradisional, pemantauannya bersifat digital. Kami menggunakan sensor lingkungan berbasis AI dan catatan kesehatan digital untuk kerang kami guna memastikan setiap mutiara memenuhi standar global tertinggi."
+        }
+      ]
     },
     about: {
       legacy: "Company Profile",
