@@ -95,37 +95,33 @@ export function About({ isHomePage = false }: AboutProps) {
         )}
 
         {isHomePage && (
-          <div id="services" className="text-center max-w-3xl mx-auto mb-12 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
-            <h3 className="text-2xl md:text-3xl font-light text-primary tracking-widest uppercase">
+          <div id="services" className="text-center max-w-3xl mx-auto mb-20 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
+            <h3 className="text-2xl md:text-4xl font-bold text-primary tracking-widest uppercase">
               {t.about.systemTitle}
             </h3>
           </div>
         )}
 
-        <div className={cn("max-w-6xl mx-auto px-4 mb-32", isHomePage ? "space-y-24 md:space-y-32" : "space-y-12 md:space-y-16 mt-4 md:mt-6")}>
+        <div className={cn(
+          "max-w-[1700px] mx-auto px-4 mb-32", 
+          isHomePage 
+            ? "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8" 
+            : "space-y-12 md:space-y-16 mt-4 md:mt-6"
+        )}>
           {values.map((value, i) => {
-            const isEven = i % 2 === 0;
             return (
               <div 
                 key={i} 
                 className={cn(
-                  "flex flex-col items-center animate-fade-in",
-                  isHomePage ? (isEven ? "md:flex-row md:gap-20" : "md:flex-row-reverse md:gap-20") : "gap-6"
+                  "flex flex-col animate-fade-in",
+                  isHomePage ? "items-start" : "items-center gap-6"
                 )}
               >
                 {isHomePage && (
-                  <div className="w-full md:w-1/2 group">
+                  <div className="w-full group mb-6">
                     <Link href={value.href} className="block relative">
-                      <div className={cn(
-                        "relative aspect-[4/3] overflow-hidden transition-all duration-700",
-                        isEven ? "-skew-x-12 rounded-[2rem]" : "skew-x-12 rounded-[2rem]",
-                        "border-4 border-white shadow-2xl group-hover:skew-x-0"
-                      )}>
-                        <div className={cn(
-                          "absolute inset-0 scale-125 transition-transform duration-700 group-hover:scale-110",
-                          isEven ? "skew-x-12" : "-skew-x-12",
-                          "group-hover:skew-x-0"
-                        )}>
+                      <div className="relative aspect-square overflow-hidden transition-all duration-700 rounded-[2.5rem] border-4 border-white shadow-2xl group-hover:rounded-[1.5rem]">
+                        <div className="absolute inset-0 scale-100 transition-transform duration-700 group-hover:scale-110">
                           {value.imageUrl && (
                             <Image 
                               src={value.imageUrl}
@@ -138,32 +134,27 @@ export function About({ isHomePage = false }: AboutProps) {
                           <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                         </div>
                       </div>
-                      <div className={cn(
-                        "absolute -z-10 inset-0 translate-y-4 blur-3xl opacity-20 bg-primary",
-                        isEven ? "-skew-x-12" : "skew-x-12"
-                      )} />
                     </Link>
                   </div>
                 )}
 
                 <div className={cn(
                   "w-full space-y-4",
-                  isHomePage ? "md:w-1/2" : "max-w-3xl mx-auto",
-                  isHomePage ? (isEven ? "text-left" : "text-left md:text-right") : "text-center"
+                  isHomePage ? "text-left" : "max-w-3xl mx-auto text-center"
                 )}>
-                  <div className={cn("space-y-1", !isHomePage && "flex flex-col items-center")}>
+                  <div className={cn("space-y-2", !isHomePage && "flex flex-col items-center")}>
                     <Link href={value.href}>
                       <h4 className={cn(
-                        "text-xl md:text-2xl font-light italic transition-colors tracking-tight leading-tight",
-                        isHomePage ? "text-primary hover:text-secondary" : "text-white hover:text-secondary"
+                        "text-xl font-bold transition-colors tracking-tight leading-tight",
+                        isHomePage ? "text-primary hover:text-secondary h-auto md:h-14 overflow-hidden line-clamp-2" : "text-white hover:text-secondary"
                       )}>
                         {value.title}
                       </h4>
                     </Link>
                     <Link href={value.href} className="inline-flex items-center group/link">
-                      <span className="text-secondary/40 mr-2 text-xl font-light">|</span>
+                      <span className="text-secondary/40 mr-2 text-xl font-bold">|</span>
                       <span className={cn(
-                        "text-[9px] font-bold uppercase tracking-[0.2em] transition-colors",
+                        "text-[10px] font-bold uppercase tracking-[0.2em] transition-colors",
                         isHomePage ? "text-muted-foreground group-hover/link:text-secondary" : "text-white group-hover/link:text-secondary"
                       )}>
                         {t.about.readMore}
