@@ -21,7 +21,7 @@ export const translations = {
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
       description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From simple voyages on small boats to interactions with traditional divers and local communities, we discovered natural pearls, ancient pearls, and rare artifacts that became the foundation of our grand vision.\n\nIn mid-2010, we established pearl cultivation partnerships in Lombok waters and expanded our strategic network to become part of the largest pearl trade association in Indonesia. Since then, we have continued to be tempered by industry challenges, strengthening our commitment to providing authentic, transparent, and world-class pearl trade.\n\nNow, **Genesis Digital Pearl** has transformed into a digital ecosystem, connecting Indonesia's natural luxury with global markets and investors. We are not just a pearl company, but a movement towards the future of integrated, sustainable, and technology-based luxury goods trade—opening opportunities for investors to be part of a new history on the world stage.",
-      ctaPrimary: "Best Seller",
+      ctaPrimary: "Best Selling",
       ctaSecondary: "Projects",
       stats: {
         stability: "Partners",
@@ -690,7 +690,7 @@ export const translations = {
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
       description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, dan benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Seiring dengan perkembangan zaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
-      ctaPrimary: "Terlaris",
+      ctaPrimary: "Best Selling",
       ctaSecondary: "Proyek",
       stats: {
         stability: "Mitra",
