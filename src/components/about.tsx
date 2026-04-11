@@ -89,7 +89,7 @@ export function About({ isHomePage = false }: AboutProps) {
               >
                 <source 
                   src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2019.03.24.mp4" 
-                  type="video/mp4" 
+                  type="video/Log" 
                 />
                 Your browser does not support the video tag.
               </video>
@@ -105,7 +105,7 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         )}
 
-        <div className="max-w-[2800px] mx-auto px-4 mb-32">
+        <div className="max-w-[2800px] mx-auto px-12 md:px-20 mb-32">
           {isHomePage ? (
             /* Carousel Layout for Home Page with Cinematic Autoplay */
             <Carousel 
@@ -168,9 +168,9 @@ export function About({ isHomePage = false }: AboutProps) {
                 ))}
               </CarouselContent>
               
-              {/* Posisi Navigasi Tombol di Kiri dan Kanan Gambar */}
-              <CarouselPrevious className="absolute left-0 lg:-left-4 top-1/2 -translate-y-1/2 z-30 h-16 w-16 bg-white/80 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-xl rounded-full" />
-              <CarouselNext className="absolute right-0 lg:-right-4 top-1/2 -translate-y-1/2 z-30 h-16 w-16 bg-white/80 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-xl rounded-full" />
+              {/* Posisi Navigasi Tombol yang lebih kecil dan berada di luar area gambar */}
+              <CarouselPrevious className="absolute -left-10 lg:-left-12 top-1/2 -translate-y-1/2 z-30 h-10 w-10 bg-white/90 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-lg rounded-full" />
+              <CarouselNext className="absolute -right-10 lg:-right-12 top-1/2 -translate-y-1/2 z-30 h-10 w-10 bg-white/90 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-lg rounded-full" />
             </Carousel>
           ) : (
             /* Standard Layout for About Page */
