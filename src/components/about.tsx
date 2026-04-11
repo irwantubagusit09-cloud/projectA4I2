@@ -117,6 +117,8 @@ export function About({ isHomePage = false }: AboutProps) {
                 Autoplay({
                   delay: 3000,
                   stopOnInteraction: false,
+                  stopOnMouseEnter: true,
+                  playOnMouseLeave: true,
                 })
               ]}
               className="w-full relative"
