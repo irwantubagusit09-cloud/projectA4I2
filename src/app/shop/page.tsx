@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -97,10 +96,10 @@ export default function ShopPage() {
             })}
           </div>
 
-          {/* New Collection Featured Section - Full Bleed Split Layout */}
+          {/* Ophidia Collection Featured Section - Image Left, Text Right */}
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
-              {/* Left: Collection Image - Now sized with padding for an elegant framed look */}
+              {/* Left: Collection Image */}
               <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2]">
                 <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
                   <Image 
@@ -128,6 +127,42 @@ export default function ShopPage() {
                   <Button variant="outline" className="rounded-none border-primary/20 px-12 py-8 h-auto text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-primary hover:text-white transition-all duration-700 bg-transparent">
                     {t.shop.collectionSection.button}
                   </Button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Papillion Collection Featured Section - Text Left, Image Right */}
+          <section className="bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24 border-t border-primary/5">
+            <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
+              {/* Left: Elegant Typography */}
+              <div className="p-12 md:p-20 lg:p-32 space-y-10 flex flex-col justify-center bg-[#F9F7F2] md:order-1">
+                <div className="space-y-6">
+                  <p className="text-[11px] font-bold tracking-[0.4em] text-primary/40 uppercase">
+                    {t.shop.papillionSection.label}
+                  </p>
+                  <h2 className="text-5xl md:text-6xl lg:text-7xl font-light text-primary tracking-tight leading-tight italic">
+                    {t.shop.papillionSection.title}
+                  </h2>
+                </div>
+                <p className="text-primary/70 text-sm md:text-base leading-relaxed font-light max-w-xl text-justify">
+                  {t.shop.papillionSection.description}
+                </p>
+                <div className="pt-6">
+                  <Button variant="outline" className="rounded-none border-primary/20 px-12 py-8 h-auto text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-primary hover:text-white transition-all duration-700 bg-transparent">
+                    {t.shop.papillionSection.button}
+                  </Button>
+                </div>
+              </div>
+              {/* Right: Collection Image */}
+              <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2] md:order-2">
+                <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
+                  <Image 
+                    src={PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl || ""} 
+                    alt="Papillion Collection"
+                    fill
+                    className="object-cover"
+                  />
                 </div>
               </div>
             </div>

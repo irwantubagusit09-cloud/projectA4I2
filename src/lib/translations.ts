@@ -543,6 +543,12 @@ export const translations = {
         description: "To celebrate The Year of The Snake, AUTORE's Ophidia Collection of jewelled Serpents, draw inspiration from the historical and ancient mythological symbolism of fertility, rebirth, transformation, healing and protection.",
         button: "SHOP THE COLLECTION"
       },
+      papillionSection: {
+        label: "NEW COLLECTION",
+        title: "Papillion",
+        description: "A Symbol of rebirth, freedom and love, the AUTORE Papillion collection is inspired by the beauty of butterflies. Intricate diamond and Mother of Pearl detail in the winged designs, The Papillion Collection represent joy and good fortune.",
+        button: "SHOP THE COLLECTION"
+      },
       inquiry: {
         title: "Exclusive Inquiry",
         subtitle: "Apply for Private Certification",
@@ -829,7 +835,7 @@ export const translations = {
         title: "Sertifikasi & Standarisasi Mutiara",
         subtitle: "Tolok Ukur Global untuk Kepercayaan Mutlak",
         narrativeHeader: "Narasi Visioner",
-        narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan sebuah catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dapat verifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
+        narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan sebuah catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dan dapat verifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
         budgetTitle: "FRAME WORK",
         budgetText: "The development of this global standard requires a strategic investment of **$1.2M USD**:",
         budgetList: [
@@ -1136,6 +1142,12 @@ export const translations = {
         label: "KOLEKSI BARU",
         title: "Ophidia",
         description: "Untuk merayakan Tahun Ular, Koleksi Ophidia dari AUTORE menampilkan ular-ular bertahtakan permata, mengambil inspirasi dari simbolisme mitologi kuno dan sejarah tentang kesuburan, kelahiran kembali, transformasi, penyembuhan, dan perlindungan.",
+        button: "SHOP THE COLLECTION"
+      },
+      papillionSection: {
+        label: "KOLEKSI BARU",
+        title: "Papillion",
+        description: "Simbol kelahiran kembali, kebebasan dan cinta, koleksi AUTORE Papillion terinspirasi oleh keindahan kupu-kupu. Detail berlian dan Mother of Pearl yang rumit dalam desain bersayap, Koleksi Papillion melambangkan kegembiraan dan keberuntungan.",
         button: "SHOP THE COLLECTION"
       },
       inquiry: {
