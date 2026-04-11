@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -87,12 +88,12 @@ export default function ShopPage() {
               <DropdownMenuContent 
                 align="center" 
                 sideOffset={15}
-                className="bg-white/95 backdrop-blur-md border-primary/5 rounded-[1.5rem] p-3 min-w-[240px] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.2)] animate-in fade-in zoom-in-95 duration-300"
+                className="bg-white/95 backdrop-blur-md border-primary/5 rounded-[1.25rem] p-2 min-w-[220px] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.2)] animate-in fade-in zoom-in-95 duration-300"
               >
                 {t.shop.categories.shopAllItems.map((item, idx) => (
                   <DropdownMenuItem 
                     key={idx} 
-                    className="text-[10px] font-bold tracking-[0.25em] uppercase p-4 hover:bg-primary/5 cursor-pointer rounded-xl transition-all focus:bg-primary/5 focus:text-secondary"
+                    className="text-[10px] font-bold tracking-[0.2em] uppercase py-2 px-4 hover:bg-primary/5 cursor-pointer rounded-lg transition-all focus:bg-primary/5 focus:text-secondary"
                   >
                     {item}
                   </DropdownMenuItem>
