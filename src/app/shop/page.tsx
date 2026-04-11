@@ -64,8 +64,8 @@ export default function ShopPage() {
             <p className="text-xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
-          {/* 4R Portrait Grid - 4 Columns, Larger and Borderless */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mt-32 max-w-[1800px] mx-auto px-4">
+          {/* 4R Portrait Grid - Larger images with tighter gap */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-32 max-w-[1900px] mx-auto px-4">
             {t.shop.items.slice(0, 4).map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
