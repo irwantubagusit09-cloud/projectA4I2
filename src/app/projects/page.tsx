@@ -6,11 +6,18 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent } from "@/components/ui/card";
-import { Briefcase } from "lucide-react";
+import { Briefcase, ArrowRight, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 export default function ProjectsPage() {
   const { t } = useLanguage();
@@ -41,7 +48,7 @@ export default function ProjectsPage() {
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-light uppercase tracking-widest">
+            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
               <Briefcase className="w-4 h-4 text-secondary" />
               <span>{t.projects.badge}</span>
             </div>
@@ -55,34 +62,71 @@ export default function ProjectsPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12 mt-24 max-w-6xl mx-auto">
-            {t.projects.items.map((project: any, i: number) => (
-              <Card key={i} className="border-none shadow-2xl bg-white rounded-[3rem] overflow-hidden group hover:-translate-y-2 transition-all duration-500">
-                <div className="relative aspect-video overflow-hidden">
-                  {projectImages[i] && (
-                    <Image 
-                      src={projectImages[i]} 
-                      alt={project.title} 
-                      fill 
-                      className="object-cover transition-transform duration-700 group-hover:scale-110"
-                    />
-                  )}
-                  <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                </div>
-                <CardContent className="p-10 space-y-6">
-                  <div className="space-y-4">
-                    <Link href={`/projects/${project.slug}`} className="block">
-                      <h3 className="text-2xl font-light text-primary group-hover:text-secondary transition-colors tracking-wide uppercase hover:underline underline-offset-8">
-                        {project.title}
-                      </h3>
-                    </Link>
-                    <p className="text-muted-foreground leading-relaxed font-light italic text-justify">
-                      {project.desc}
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
+          {/* Horizontal Elongated Cards Showcase */}
+          <div className="mt-24 max-w-[1600px] mx-auto">
+            <Carousel 
+              opts={{ 
+                align: "start",
+                loop: true
+              }} 
+              className="w-full relative"
+            >
+              <CarouselContent className="-ml-6 md:-ml-10">
+                {t.projects.items.map((project: any, i: number) => (
+                  <CarouselItem key={i} className="pl-6 md:pl-10 basis-full lg:basis-[85%] xl:basis-[75%]">
+                    <Card className="border-none shadow-2xl bg-white rounded-[3.5rem] overflow-hidden group hover:shadow-primary/5 transition-all duration-700 h-full">
+                      <div className="grid md:grid-cols-[1.2fr_1fr] h-full min-h-[450px]">
+                        {/* Image Section */}
+                        <div className="relative overflow-hidden bg-muted">
+                          {projectImages[i] && (
+                            <Image 
+                              src={projectImages[i]} 
+                              alt={project.title} 
+                              fill 
+                              className="object-cover transition-transform duration-1000 group-hover:scale-105"
+                            />
+                          )}
+                          <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                          <div className="absolute top-8 left-8">
+                            <div className="px-4 py-1.5 rounded-full bg-white/90 backdrop-blur-sm border border-primary/10 text-[10px] font-bold uppercase tracking-widest text-primary shadow-sm">
+                              {project.category}
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* Content Section */}
+                        <CardContent className="p-10 md:p-16 flex flex-col justify-center space-y-8">
+                          <div className="space-y-4">
+                            <h3 className="text-3xl md:text-4xl font-light text-primary group-hover:text-secondary transition-colors tracking-wide uppercase">
+                              {project.title}
+                            </h3>
+                            <div className="w-12 h-0.5 bg-secondary/30" />
+                            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-light italic text-justify">
+                              {project.desc}
+                            </p>
+                          </div>
+                          
+                          <div className="pt-4">
+                            <Button asChild variant="ghost" className="p-0 text-primary hover:text-secondary hover:bg-transparent group/btn text-lg font-light tracking-widest uppercase gap-3">
+                              <Link href={`/projects/${project.slug}`} className="flex items-center gap-3">
+                                {t.projects.viewDetails} 
+                                <ArrowRight className="w-5 h-5 group-hover/btn:translate-x-2 transition-transform" />
+                              </Link>
+                            </Button>
+                          </div>
+                        </CardContent>
+                      </div>
+                    </Card>
+                  </CarouselItem>
+                ))}
+              </CarouselContent>
+              
+              {/* Carousel Controls */}
+              <div className="flex justify-center md:justify-end gap-6 mt-16 px-4">
+                <CarouselPrevious className="static translate-y-0 h-16 w-16 border-primary/10 hover:bg-primary hover:text-white transition-all duration-300 shadow-lg" />
+                <CarouselNext className="static translate-y-0 h-16 w-16 border-primary/10 hover:bg-primary hover:text-white transition-all duration-300 shadow-lg" />
+              </div>
+            </Carousel>
           </div>
         </div>
       </section>
