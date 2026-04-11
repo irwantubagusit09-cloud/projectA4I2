@@ -137,7 +137,7 @@ export function Navbar() {
           : "bg-transparent py-6"
       )}
     >
-      <div className="max-w-[1700px] mx-auto flex items-center justify-between gap-4 md:gap-6">
+      <div className="max-w-[1750px] mx-auto flex items-center justify-between gap-3 md:gap-6">
         <Link href="/" className="flex items-center group shrink-0">
           <div className="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
             <Image 
@@ -174,8 +174,8 @@ export function Navbar() {
         </div>
 
         {/* Desktop Menu */}
-        <div className="hidden lg:flex items-center text-primary flex-1 justify-end">
-          <div className="flex items-center space-x-4 xl:space-x-8 mr-4 xl:mr-10 shrink-0">
+        <div className="hidden lg:flex items-center text-primary flex-1 justify-end min-w-0">
+          <div className="flex items-center space-x-3 xl:space-x-8 mr-4 xl:mr-10 shrink-0">
             {navLinks.map((link) => {
               const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
               return (
@@ -183,7 +183,7 @@ export function Navbar() {
                   key={link.name}
                   href={link.href}
                   className={cn(
-                    "text-[13px] xl:text-[15px] font-light hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
+                    "text-[12px] xl:text-[15px] font-light hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
                     isActive ? "text-secondary" : "text-primary"
                   )}
                 >
@@ -196,12 +196,12 @@ export function Navbar() {
               );
             })}
           </div>
-          <div className="flex items-center space-x-4 border-l border-primary/10 pl-4 xl:pl-10 shrink-0">
+          <div className="flex items-center space-x-3 xl:space-x-4 border-l border-primary/10 pl-4 xl:pl-10 shrink-0 min-w-fit">
             <LanguageSwitcher 
               language={language} 
               setLanguage={setLanguage} 
             />
-            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 xl:px-10 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-11 font-light whitespace-nowrap">
+            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-5 xl:px-10 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-11 font-light whitespace-nowrap min-w-fit">
               <Link href="/investor">
                 {t.nav.getStarted}
               </Link>
