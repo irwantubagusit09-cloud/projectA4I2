@@ -26,6 +26,7 @@ export default function ShopPage() {
   const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [isShopAllOpen, setIsShopAllOpen] = useState(false);
 
   useEffect(() => {
     setMounted(true);
@@ -78,22 +79,28 @@ export default function ShopPage() {
               {t.shop.categories.newArrivals}
             </Link>
             
-            {/* SHOP ALL Dropdown */}
-            <DropdownMenu>
+            {/* SHOP ALL Dropdown - Opens on Hover */}
+            <DropdownMenu open={isShopAllOpen} onOpenChange={setIsShopAllOpen}>
               <DropdownMenuTrigger asChild>
-                <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase outline-none">
+                <button 
+                  className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase outline-none"
+                  onMouseEnter={() => setIsShopAllOpen(true)}
+                  onMouseLeave={() => setIsShopAllOpen(false)}
+                >
                   {t.shop.categories.shopAll}
                 </button>
               </DropdownMenuTrigger>
               <DropdownMenuContent 
                 align="center" 
-                sideOffset={15}
+                sideOffset={10}
                 className="bg-white/95 backdrop-blur-md border-primary/5 rounded-[1.25rem] p-2 min-w-[220px] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.2)] animate-in fade-in zoom-in-95 duration-300"
+                onMouseEnter={() => setIsShopAllOpen(true)}
+                onMouseLeave={() => setIsShopAllOpen(false)}
               >
                 {t.shop.categories.shopAllItems.map((item, idx) => (
                   <DropdownMenuItem 
                     key={idx} 
-                    className="text-[10px] font-bold tracking-[0.2em] uppercase py-2 px-4 hover:bg-primary/5 cursor-pointer rounded-lg transition-all focus:bg-primary/5 focus:text-secondary"
+                    className="text-[10px] font-bold tracking-[0.2em] uppercase py-1.5 px-4 hover:bg-primary/5 cursor-pointer rounded-lg transition-all focus:bg-primary/5 focus:text-secondary"
                   >
                     {item}
                   </DropdownMenuItem>
