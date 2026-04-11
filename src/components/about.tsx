@@ -82,7 +82,9 @@ export function About({ isHomePage = false }: AboutProps) {
             <video 
               key="home-video"
               className="w-full h-full object-cover"
-              controls
+              autoPlay
+              muted
+              loop
               playsInline
               poster="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2018.14.16.jpeg"
             >
