@@ -76,27 +76,26 @@ export function About({ isHomePage = false }: AboutProps) {
 
   return (
     <section id="about" className={cn("py-24 relative overflow-hidden", isHomePage ? "bg-white" : "bg-transparent")}>
-      <div className="container mx-auto px-6">
-        {isHomePage && (
-          <div className="max-w-5xl mx-auto mb-12 animate-scale-in">
-            <div className="relative aspect-video rounded-none overflow-hidden shadow-2xl border-4 border-white bg-black group">
-              <video 
-                key="home-video"
-                className="w-full h-full object-cover"
-                controls
-                playsInline
-                poster="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2018.14.16.jpeg"
-              >
-                <source 
-                  src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2019.03.24.mp4" 
-                  type="video/Log" 
-                />
-                Your browser does not support the video tag.
-              </video>
-            </div>
+      {isHomePage && (
+        <div className="w-full mb-16 animate-scale-in">
+          <div className="relative aspect-video overflow-hidden bg-black group">
+            <video 
+              key="home-video"
+              className="w-full h-full object-cover"
+              controls
+              playsInline
+              poster="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2018.14.16.jpeg"
+            >
+              <source 
+                src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2019.03.24.mp4" 
+                type="video/mp4" 
+              />
+              Your browser does not support the video tag.
+            </video>
           </div>
-        )}
-
+        </div>
+      )}
+      <div className="container mx-auto px-6">
         {isHomePage && (
           <div id="services" className="text-center max-w-3xl mx-auto mb-20 mt-32 space-y-6 flex flex-col items-center animate-fade-in">
             <h3 className="text-2xl md:text-4xl font-light text-primary tracking-widest uppercase">
@@ -157,7 +156,7 @@ export function About({ isHomePage = false }: AboutProps) {
                           </Link>
                           <Link href={value.href} className="inline-flex items-center group/link">
                             <span className="text-secondary/40 mr-2 text-xl font-bold">|</span>
-                            <span className="text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] transition-colors text-muted-foreground group-hover:link:text-secondary">
+                            <span className="text-[10px] font-bold uppercase tracking-[0.2em] transition-colors text-muted-foreground group-hover:link:text-secondary">
                               {t.about.readMore}
                             </span>
                           </Link>
