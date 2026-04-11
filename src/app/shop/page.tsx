@@ -74,7 +74,7 @@ export default function ShopPage() {
           </div>
 
           {/* Category Tabs Section */}
-          <div className="flex justify-center items-center gap-12 md:gap-24 mt-20 mb-4 animate-fade-in [animation-delay:400ms]">
+          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16 lg:gap-24 mt-20 mb-4 animate-fade-in [animation-delay:400ms]">
             <Link href="/shop/new-arrivals" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
               {t.shop.categories.newArrivals}
             </Link>
@@ -110,6 +110,10 @@ export default function ShopPage() {
 
             <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
               {t.shop.categories.collections}
+            </button>
+
+            <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+              {t.shop.categories.bestSeller}
             </button>
           </div>
 
