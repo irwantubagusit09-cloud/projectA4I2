@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -28,11 +29,12 @@ export default function PearlDetailsPage() {
       <Navbar />
       
       <section className="pt-40 pb-24 relative overflow-hidden">
+        {/* Background Decor */}
         <div className="absolute top-0 right-0 w-1/4 h-full bg-primary/5 -skew-x-12 transform translate-x-10" />
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
-            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300">
+            <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
               <Link href="/">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                 {t.pearlDetails.backToHome}
@@ -58,7 +60,7 @@ export default function PearlDetailsPage() {
                   </p>
                 </div>
 
-                {/* Top Video Section (17.25.21) */}
+                {/* Top Video Section */}
                 <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-black mt-8 animate-fade-in [animation-delay:500ms]">
                   <video 
                     className="w-full h-full object-cover"
@@ -136,7 +138,7 @@ export default function PearlDetailsPage() {
                   </div>
                 </div>
 
-                {/* Bottom Video Section (18.01.20) */}
+                {/* Bottom Video Section */}
                 <div className="relative aspect-[21/9] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-black mt-12 animate-fade-in [animation-delay:1000ms]">
                   <video 
                     className="w-full h-full object-cover"
@@ -149,9 +151,9 @@ export default function PearlDetailsPage() {
                   </video>
                 </div>
 
-                {/* Secondary Image Column (Below and Right) */}
+                {/* Secondary Image Column */}
                 <div className="grid md:grid-cols-2 gap-8 mt-8">
-                  <div className="hidden md:block" /> {/* Spacer for left side */}
+                  <div className="hidden md:block" />
                   <div className="relative aspect-video rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white group animate-fade-in [animation-delay:1200ms]">
                     <Image 
                       src={luxuryShowcaseImage.imageUrl} 

@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useLanguage } from "@/context/language-context";
 import { cn } from "@/lib/utils";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import Autoplay from "embla-carousel-autoplay";
+import Autoplay from "autoplay-carousel-react";
 import {
   Carousel,
   CarouselContent,
@@ -14,6 +14,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
+import AutoplayPlugin from "embla-carousel-autoplay";
 
 interface AboutProps {
   isHomePage?: boolean;
@@ -26,7 +27,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: !isHomePage ? t.about.companyDeed : t.about.values.integrity.title,
       desc: t.about.values.integrity.desc,
-      href: !isHomePage ? "/legal" : "/news",
+      href: !isHomePage ? "/legal" : "/pearl-details",
       imageUrl: PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
       imageHint: "natural pearl"
     },
@@ -40,7 +41,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: !isHomePage ? t.about.boardOfDirectors : t.about.values.digitalTransformation.title,
       desc: t.about.values.digitalTransformation.desc,
-      href: "/news",
+      href: "/pearl-details",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
       imageHint: "digital innovation"
     },
@@ -78,7 +79,7 @@ export function About({ isHomePage = false }: AboutProps) {
     <section id="about" className={cn("py-24 relative overflow-hidden", isHomePage ? "bg-white" : "bg-transparent")}>
       {isHomePage && (
         <div className="w-full mb-16 animate-scale-in">
-          <div className="relative aspect-video overflow-hidden bg-black group">
+          <div className="relative w-full max-w-[1400px] mx-auto overflow-hidden bg-black group rounded-[2.5rem] shadow-2xl">
             <video 
               key="home-video"
               className="w-full h-full object-cover"
@@ -115,7 +116,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 loop: true
               }} 
               plugins={[
-                Autoplay({
+                AutoplayPlugin({
                   delay: 3000,
                   stopOnInteraction: false,
                   stopOnMouseEnter: true,
