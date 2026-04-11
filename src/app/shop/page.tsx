@@ -64,13 +64,13 @@ export default function ShopPage() {
             <p className="text-xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
-          {/* 4R Portrait Grid - 4 Columns, Slim and Framed */}
+          {/* 4R Portrait Grid - 4 Columns, Slim and Framed like elite jewelry displays */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-32 max-w-[1400px] mx-auto px-4">
             {t.shop.items.slice(0, 4).map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
-                  {/* Portrait Container - 4R Ratio (2/3) and with Borders */}
+                  {/* Portrait Container - 4R Ratio (2/3) Slim with Luxury Border */}
                   <div className="relative aspect-[2/3] bg-white rounded-none overflow-hidden border border-primary/10 p-0.5 shadow-sm group-hover:shadow-md transition-shadow">
                     <div className="relative w-full h-full overflow-hidden bg-muted">
                       {productImage && (
@@ -97,7 +97,7 @@ export default function ShopPage() {
             })}
           </div>
 
-          {/* New Collection Featured Section - Elegant Split Layout */}
+          {/* New Collection Featured Section - Elegant Split Layout precisely matching the reference image */}
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
               {/* Left: Dramatic Collection Image */}
