@@ -573,6 +573,128 @@ export const translations = {
         submit: "Send Request",
         success: "Your request has been received by our concierge team.",
         successSub: "Our private concierge will contact you shortly."
+      },
+      categoryPages: {
+        "loose-pearl": {
+          title: "LOOSE PEARL | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Premium Loose Pearl A1", price: "Rp 25.000.000,00 IDR" },
+            { title: "Premium Loose Pearl B2", price: "Rp 18.500.000,00 IDR" },
+            { title: "Premium Loose Pearl C3", price: "Rp 32.000.000,00 IDR" },
+            { title: "Premium Loose Pearl D4", price: "Rp 21.000.000,00 IDR" },
+            { title: "Premium Loose Pearl E5", price: "Rp 28.500.000,00 IDR" },
+            { title: "Premium Loose Pearl F6", price: "Rp 15.000.000,00 IDR" },
+            { title: "Premium Loose Pearl G7", price: "Rp 42.000.000,00 IDR" },
+            { title: "Premium Loose Pearl H8", price: "Rp 36.500.000,00 IDR" },
+            { title: "Premium Loose Pearl I9", price: "Rp 29.000.000,00 IDR" }
+          ]
+        },
+        "pearl-pendant": {
+          title: "PEARL PENDANT | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Classic Pearl Pendant", price: "Rp 15.000.000,00 IDR" },
+            { title: "Diamond Halo Pendant", price: "Rp 28.500.000,00 IDR" },
+            { title: "Golden South Sea Pendant", price: "Rp 35.000.000,00 IDR" },
+            { title: "Minimalist Silver Pendant", price: "Rp 8.500.000,00 IDR" },
+            { title: "Royal Crown Pendant", price: "Rp 42.000.000,00 IDR" },
+            { title: "Heart Shape Pendant", price: "Rp 19.500.000,00 IDR" }
+          ]
+        },
+        "pearl-ring": {
+          title: "PEARL RING | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Solitaire Pearl Ring", price: "Rp 12.000.000,00 IDR" },
+            { title: "Double Pearl Wrap Ring", price: "Rp 18.000.000,00 IDR" },
+            { title: "Vintage Pearl & Diamond Ring", price: "Rp 31.000.000,00 IDR" },
+            { title: "Modern Wave Ring", price: "Rp 14.500.000,00 IDR" },
+            { title: "Black Pearl Statement Ring", price: "Rp 25.000.000,00 IDR" },
+            { title: "Petite Pearl Band", price: "Rp 7.500.000,00 IDR" }
+          ]
+        },
+        "pearl-necklace": {
+          title: "PEARL NECKLACE | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Classic Graduated Strand", price: "Rp 85.000.000,00 IDR" },
+            { title: "Opera Length Pearl Strand", price: "Rp 120.000.000,00 IDR" },
+            { title: "Choker Multi-Strand", price: "Rp 65.000.000,00 IDR" },
+            { title: "Baroque Pearl Chain", price: "Rp 45.000.000,00 IDR" },
+            { title: "Lariat Diamond Necklace", price: "Rp 150.000.000,00 IDR" },
+            { title: "Minimalist Y-Necklace", price: "Rp 22.000.000,00 IDR" }
+          ]
+        },
+        "pearl-bracelet": {
+          title: "PEARL BRACELET | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Single Strand Bracelet", price: "Rp 18.000.000,00 IDR" },
+            { title: "Multi-Row Pearl Cuff", price: "Rp 42.000.000,00 IDR" },
+            { title: "Pearl & Gold Link Bracelet", price: "Rp 28.000.000,00 IDR" },
+            { title: "Charm Pearl Bracelet", price: "Rp 12.500.000,00 IDR" },
+            { title: "Elasticated Pearl Band", price: "Rp 5.000.000,00 IDR" },
+            { title: "Bangle with Pearl Terminals", price: "Rp 35.000.000,00 IDR" }
+          ]
+        },
+        "pearls-set": {
+          title: "PEARLS SET | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Bridal Pearl Set", price: "Rp 185.000.000,00 IDR" },
+            { title: "Royal Gala Collection", price: "Rp 250.000.000,00 IDR" },
+            { title: "Daily Luxury Trio", price: "Rp 45.000.000,00 IDR" },
+            { title: "Black Pearl Duo", price: "Rp 75.000.000,00 IDR" },
+            { title: "Golden Heritage Set", price: "Rp 120.000.000,00 IDR" },
+            { title: "Minimalist Duo Set", price: "Rp 28.000.000,00 IDR" }
+          ]
+        },
+        "pearl-brooch": {
+          title: "PEARL BROOCH | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Floral Pearl Brooch", price: "Rp 14.000.000,00 IDR" },
+            { title: "Art Deco Geometric Brooch", price: "Rp 22.000.000,00 IDR" },
+            { title: "Classic Bow Pearl Pin", price: "Rp 9.500.000,00 IDR" },
+            { title: "Peacock Baroque Brooch", price: "Rp 38.000.000,00 IDR" },
+            { title: "Vintage Starburst Brooch", price: "Rp 19.000.000,00 IDR" },
+            { title: "Modernist Stick Pin", price: "Rp 6.000.000,00 IDR" }
+          ]
+        },
+        "natural-pearl": {
+          title: "NATURAL PEARL | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Museum Grade Natural Pearl", price: "Rp 450.000.000,00 IDR" },
+            { title: "Unset Baroque Natural Gem", price: "Rp 125.000.000,00 IDR" },
+            { title: "Heritage Seed Pearls", price: "Rp 35.000.000,00 IDR" },
+            { title: "Rare Pink Natural Pearl", price: "Rp 280.000.000,00 IDR" },
+            { title: "Ancient Found Pearl", price: "Rp 1.200.000.000,00 IDR" },
+            { title: "Symmetrical Natural Drop", price: "Rp 195.000.000,00 IDR" }
+          ]
+        },
+        "pearl-earrings": {
+          title: "PEARL EARRINGS | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "QUICK BUY",
+          items: [
+            { title: "Diamond Halo Studs", price: "Rp 32.000.000,00 IDR" },
+            { title: "Classic Drop Earrings", price: "Rp 18.000.000,00 IDR" },
+            { title: "Modern Pearl Hoops", price: "Rp 12.500.000,00 IDR" },
+            { title: "Chandelier Pearl Drops", price: "Rp 55.000.000,00 IDR" },
+            { title: "Minimalist Threader Earrings", price: "Rp 7.500.000,00 IDR" },
+            { title: "Royal Cluster Earrings", price: "Rp 48.000.000,00 IDR" }
+          ]
+        }
       }
     },
     newArrivals: {
@@ -629,22 +751,6 @@ export const translations = {
         { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Iconic 18mm White South Sea Pearl." },
         { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature deep blue luster." },
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." }
-      ]
-    },
-    loosePearlPage: {
-      title: "LOOSE PEARL | GENESIS DIGITAL PEARL",
-      backToShop: "Back to Shop",
-      quickBuy: "QUICK BUY",
-      items: [
-        { title: "Premium Loose Pearl A1", price: "Rp 25.000.000,00 IDR" },
-        { title: "Premium Loose Pearl B2", price: "Rp 18.500.000,00 IDR" },
-        { title: "Premium Loose Pearl C3", price: "Rp 32.000.000,00 IDR" },
-        { title: "Premium Loose Pearl D4", price: "Rp 21.000.000,00 IDR" },
-        { title: "Premium Loose Pearl E5", price: "Rp 28.500.000,00 IDR" },
-        { title: "Premium Loose Pearl F6", price: "Rp 15.000.000,00 IDR" },
-        { title: "Premium Loose Pearl G7", price: "Rp 42.000.000,00 IDR" },
-        { title: "Premium Loose Pearl H8", price: "Rp 36.500.000,00 IDR" },
-        { title: "Premium Loose Pearl I9", price: "Rp 29.000.000,00 IDR" }
       ]
     },
     contact: {
@@ -750,7 +856,7 @@ export const translations = {
         {
           slug: "pearl-certification",
           title: "PEARL CERTIFICATION",
-          desc: "Sistem sertifikasi berbasis blockchain yang menjamin autentisitas absolut dan asal etis dari setiap mutiara dalam ekosistem kami.",
+          desc: "Sistem sertifikasi berbasis blockchain yang menjamin autentisitas absolut and asal etis dari setiap mutiara dalam ekosistem kami.",
           category: "Keamanan"
         }
       ]
@@ -1243,7 +1349,7 @@ export const translations = {
       papillionSection: {
         label: "KOLEKSI BARU",
         title: "Papillion",
-        description: "Simbol kelahiran kembali, kebebasan dan cinta, koleksi AUTORE Papillion terinspirasi oleh keindahan kupu-kupu. Detail berlian dan Mother of Pearl yang rumit dalam desain bersayap, Koleksi Papillion melambangkan kegembiraan dan keberuntungan.",
+        description: "Simbol kelahiran kembali, kebebasan dan cinta, koleksi AUTORE Papillion terinspirasi oleh keindahan kupu-pupu. Detail berlian dan Mother of Pearl yang rumit dalam desain bersayap, Koleksi Papillion melambangkan kegembiraan dan keberuntungan.",
         button: "SHOP THE COLLECTION"
       },
       inquiry: {
@@ -1258,10 +1364,132 @@ export const translations = {
         submit: "Send Request",
         success: "Permintaan Anda telah diterima oleh tim concierge kami.",
         successSub: "Layanan concierge pribadi kami akan segera menghubungi Anda."
+      },
+      categoryPages: {
+        "loose-pearl": {
+          title: "LOOSE PEARL | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Mutiara Lepas Premium A1", price: "Rp 25.000.000,00 IDR" },
+            { title: "Mutiara Lepas Premium B2", price: "Rp 18.500.000,00 IDR" },
+            { title: "Mutiara Lepas Premium C3", price: "Rp 32.000.000,00 IDR" },
+            { title: "Mutiara Lepas Premium D4", price: "Rp 21.000.000,00 IDR" },
+            { title: "Mutiara Lepas Premium E5", price: "Rp 28.500.000,00 IDR" },
+            { title: "Mutiara Lepas Premium F6", price: "Rp 15.000.000,00 IDR" },
+            { title: "Mutiara Lepas Premium G7", price: "Rp 42.000.000,00 IDR" },
+            { title: "Mutiara Lepas Premium H8", price: "Rp 36.500.000,00 IDR" },
+            { title: "Mutiara Lepas Premium I9", price: "Rp 29.000.000,00 IDR" }
+          ]
+        },
+        "pearl-pendant": {
+          title: "PEARL PENDANT | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Liontin Mutiara Klasik", price: "Rp 15.000.000,00 IDR" },
+            { title: "Liontin Halo Berlian", price: "Rp 28.500.000,00 IDR" },
+            { title: "Liontin Mutiara Golden", price: "Rp 35.000.000,00 IDR" },
+            { title: "Liontin Perak Minimalis", price: "Rp 8.500.000,00 IDR" },
+            { title: "Liontin Royal Crown", price: "Rp 42.000.000,00 IDR" },
+            { title: "Liontin Bentuk Hati", price: "Rp 19.500.000,00 IDR" }
+          ]
+        },
+        "pearl-ring": {
+          title: "PEARL RING | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Cincin Mutiara Solitaire", price: "Rp 12.000.000,00 IDR" },
+            { title: "Cincin Wrap Mutiara Ganda", price: "Rp 18.000.000,00 IDR" },
+            { title: "Cincin Vintage Mutiara & Berlian", price: "Rp 31.000.000,00 IDR" },
+            { title: "Cincin Gelombang Modern", price: "Rp 14.500.000,00 IDR" },
+            { title: "Cincin Mutiara Hitam", price: "Rp 25.000.000,00 IDR" },
+            { title: "Band Mutiara Petite", price: "Rp 7.500.000,00 IDR" }
+          ]
+        },
+        "pearl-necklace": {
+          title: "PEARL NECKLACE | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Kalung Untaian Klasik", price: "Rp 85.000.000,00 IDR" },
+            { title: "Kalung Opera Mutiara", price: "Rp 120.000.000,00 IDR" },
+            { title: "Choker Multi-Untai", price: "Rp 65.000.000,00 IDR" },
+            { title: "Kalung Rantai Barok", price: "Rp 45.000.000,00 IDR" },
+            { title: "Kalung Lariat Berlian", price: "Rp 150.000.000,00 IDR" },
+            { title: "Kalung Y-Necklace Minimalis", price: "Rp 22.000.000,00 IDR" }
+          ]
+        },
+        "pearl-bracelet": {
+          title: "PEARL BRACELET | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Gelang Untaian Tunggal", price: "Rp 18.000.000,00 IDR" },
+            { title: "Cuff Mutiara Multi-Baris", price: "Rp 42.000.000,00 IDR" },
+            { title: "Gelang Rantai Mutiara & Emas", price: "Rp 28.000.000,00 IDR" },
+            { title: "Gelang Charm Mutiara", price: "Rp 12.500.000,00 IDR" },
+            { title: "Gelang Elastis Mutiara", price: "Rp 5.000.000,00 IDR" },
+            { title: "Bangle Mutiara", price: "Rp 35.000.000,00 IDR" }
+          ]
+        },
+        "pearls-set": {
+          title: "PEARLS SET | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Set Mutiara Pengantin", price: "Rp 185.000.000,00 IDR" },
+            { title: "Koleksi Royal Gala", price: "Rp 250.000.000,00 IDR" },
+            { title: "Trio Mewah Harian", price: "Rp 45.000.000,00 IDR" },
+            { title: "Duo Mutiara Hitam", price: "Rp 75.000.000,00 IDR" },
+            { title: "Set Warisan Golden", price: "Rp 120.000.000,00 IDR" },
+            { title: "Set Duo Minimalis", price: "Rp 28.000.000,00 IDR" }
+          ]
+        },
+        "pearl-brooch": {
+          title: "PEARL BROOCH | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Bros Mutiara Floral", price: "Rp 14.000.000,00 IDR" },
+            { title: "Bros Geometris Art Deco", price: "Rp 22.000.000,00 IDR" },
+            { title: "Pin Mutiara Klasik Bow", price: "Rp 9.500.000,00 IDR" },
+            { title: "Bros Barok Peacock", price: "Rp 38.000.000,00 IDR" },
+            { title: "Bros Vintage Starburst", price: "Rp 19.000.000,00 IDR" },
+            { title: "Pin Stick Pin Modern", price: "Rp 6.000.000,00 IDR" }
+          ]
+        },
+        "natural-pearl": {
+          title: "NATURAL PEARL | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Mutiara Alam Kelas Museum", price: "Rp 450.000.000,00 IDR" },
+            { title: "Permata Mutiara Alam Barok", price: "Rp 125.000.000,00 IDR" },
+            { title: "Mutiara Biji Warisan", price: "Rp 35.000.000,00 IDR" },
+            { title: "Mutiara Alam Merah Muda Langka", price: "Rp 280.000.000,00 IDR" },
+            { title: "Mutiara Temuan Kuno", price: "Rp 1.200.000.000,00 IDR" },
+            { title: "Mutiara Alam Drop Simetris", price: "Rp 195.000.000,00 IDR" }
+          ]
+        },
+        "pearl-earrings": {
+          title: "PEARL EARRINGS | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "BELI SEKARANG",
+          items: [
+            { title: "Stud Mutiara Halo Berlian", price: "Rp 32.000.000,00 IDR" },
+            { title: "Anting Drop Klasik", price: "Rp 18.000.000,00 IDR" },
+            { title: "Hoop Mutiara Modern", price: "Rp 12.500.000,00 IDR" },
+            { title: "Anting Drop Chandelier", price: "Rp 55.000.000,00 IDR" },
+            { title: "Anting Threader Minimalis", price: "Rp 7.500.000,00 IDR" },
+            { title: "Anting Royal Cluster", price: "Rp 48.000.000,00 IDR" }
+          ]
+        }
       }
     },
     newArrivals: {
-      title: "NEW ARRIVAL | GENESIS DIGITAL PEARL",
+      title: "PRODUK TERBARU | GENESIS DIGITAL PEARL",
       subtitle: "PRODUK TERBARU",
       description: "Jelajahi koleksi terbaru kami yang memadukan warisan abadi dengan kemewahan modern.",
       backToShop: "Kembali ke Toko",
@@ -1314,22 +1542,6 @@ export const translations = {
         { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Mutiara Laut Selatan Putih 18mm ikonik." },
         { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Kilau biru laut yang khas." },
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Edisi kolektor elit." }
-      ]
-    },
-    loosePearlPage: {
-      title: "LOOSE PEARL | GENESIS DIGITAL PEARL",
-      backToShop: "Kembali ke Toko",
-      quickBuy: "BELI SEKARANG",
-      items: [
-        { title: "Mutiara Lepas Premium A1", price: "Rp 25.000.000,00 IDR" },
-        { title: "Mutiara Lepas Premium B2", price: "Rp 18.500.000,00 IDR" },
-        { title: "Mutiara Lepas Premium C3", price: "Rp 32.000.000,00 IDR" },
-        { title: "Mutiara Lepas Premium D4", price: "Rp 21.000.000,00 IDR" },
-        { title: "Mutiara Lepas Premium E5", price: "Rp 28.500.000,00 IDR" },
-        { title: "Mutiara Lepas Premium F6", price: "Rp 15.000.000,00 IDR" },
-        { title: "Mutiara Lepas Premium G7", price: "Rp 42.000.000,00 IDR" },
-        { title: "Mutiara Lepas Premium H8", price: "Rp 36.500.000,00 IDR" },
-        { title: "Mutiara Lepas Premium I9", price: "Rp 29.000.000,00 IDR" }
       ]
     },
     contact: {

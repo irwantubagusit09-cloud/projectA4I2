@@ -20,9 +20,9 @@ export default function LoosePearlPage() {
 
   if (!mounted) return null;
 
-  const data = t.loosePearlPage;
+  // Use updated translation path
+  const data = t.shop.categoryPages["loose-pearl"];
   
-  // Mapping placeholder images
   const productImages = [
     PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
@@ -45,20 +45,19 @@ export default function LoosePearlPage() {
             </Button>
           </div>
 
-          {/* Header Section - Rata Tengah & Kecil */}
+          {/* Header Section */}
           <div className="max-w-[1400px] mx-auto flex flex-col items-center text-center border-b border-primary/5 pb-12 mb-16 gap-6">
             <h1 className="text-xl md:text-2xl font-headline font-extralight text-primary tracking-[0.2em] uppercase">
               {data.title}
             </h1>
           </div>
 
-          {/* Product Grid - 3 Columns */}
+          {/* Product Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20 max-w-[1400px] mx-auto">
             {data.items.map((item: any, i: number) => {
               const imageSrc = productImages[i % productImages.length];
               return (
                 <div key={i} className="flex flex-col group animate-fade-in" style={{ animationDelay: `${(i % 6) * 100}ms` }}>
-                  {/* Image Container */}
                   <div className="relative aspect-square overflow-hidden bg-white mb-8">
                     {imageSrc && (
                       <Image 
@@ -70,7 +69,6 @@ export default function LoosePearlPage() {
                     )}
                   </div>
 
-                  {/* Product Meta */}
                   <div className="text-center flex flex-col items-center">
                     <button className="text-[11px] font-bold tracking-[0.25em] text-primary/70 hover:text-secondary transition-all active:scale-95 uppercase mb-2 cursor-pointer border-b border-primary/10 hover:border-secondary/40 pb-1 outline-none">
                       {data.quickBuy}
