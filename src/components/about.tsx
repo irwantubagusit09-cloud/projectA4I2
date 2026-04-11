@@ -109,7 +109,7 @@ export function About({ isHomePage = false }: AboutProps) {
 
         <div className="max-w-[2800px] mx-auto px-4 mb-32">
           {isHomePage ? (
-            /* Carousel Layout for Home Page - Moving from left to right */
+            /* Carousel Layout for Home Page */
             <Carousel 
               opts={{ 
                 align: "start",
@@ -123,7 +123,8 @@ export function About({ isHomePage = false }: AboutProps) {
                     <div className="flex flex-col animate-fade-in items-start group">
                       <div className="w-full mb-8">
                         <Link href={value.href} className="block relative">
-                          <div className="relative aspect-square overflow-hidden transition-all duration-700 rounded-none border-[24px] border-white shadow-2xl group-hover:shadow-3xl">
+                          {/* Unified Image & Frame Container */}
+                          <div className="relative aspect-square overflow-hidden transition-all duration-700 rounded-none border-[32px] border-white shadow-2xl group-hover:shadow-3xl bg-white">
                             <div className="absolute inset-0 scale-100 transition-transform duration-700 group-hover:scale-110">
                               {value.imageUrl && (
                                 <Image 
@@ -134,8 +135,12 @@ export function About({ isHomePage = false }: AboutProps) {
                                   data-ai-hint={value.imageHint}
                                 />
                               )}
-                              <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                              {/* Soft Inner Shadow for integration */}
+                              <div className="absolute inset-0 shadow-[inset_0_0_40px_rgba(0,0,0,0.15)] pointer-events-none" />
+                              <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                             </div>
+                            {/* Fine Inner Border Line for precision */}
+                            <div className="absolute inset-0 border border-black/5 pointer-events-none" />
                           </div>
                         </Link>
                       </div>
