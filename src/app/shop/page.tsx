@@ -10,6 +10,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -70,9 +76,30 @@ export default function ShopPage() {
             <Link href="/shop/new-arrivals" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
               {t.shop.categories.newArrivals}
             </Link>
-            <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase">
-              {t.shop.categories.shopAll}
-            </button>
+            
+            {/* SHOP ALL Dropdown */}
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase outline-none">
+                  {t.shop.categories.shopAll}
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent 
+                align="center" 
+                sideOffset={15}
+                className="bg-white/95 backdrop-blur-md border-primary/5 rounded-[1.5rem] p-3 min-w-[240px] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.2)] animate-in fade-in zoom-in-95 duration-300"
+              >
+                {t.shop.categories.shopAllItems.map((item, idx) => (
+                  <DropdownMenuItem 
+                    key={idx} 
+                    className="text-[10px] font-bold tracking-[0.25em] uppercase p-4 hover:bg-primary/5 cursor-pointer rounded-xl transition-all focus:bg-primary/5 focus:text-secondary"
+                  >
+                    {item}
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
+
             <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
               {t.shop.categories.collections}
             </button>

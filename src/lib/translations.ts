@@ -514,7 +514,12 @@ export const translations = {
       categories: {
         newArrivals: "NEW ARRIVALS",
         shopAll: "SHOP ALL",
-        collections: "COLLECTIONS"
+        collections: "COLLECTIONS",
+        shopAllItems: [
+          "LOOSE PEARL", "PEARL PENDANT", "PEARL RING", "PEARL NECKLACE", 
+          "PEARL BRACELET", "PEARLS SET", "PEARL BROOCH", "NATURAL PEARL", 
+          "PEARL EARRINGS", "FRESHWATER PEARLS"
+        ]
       },
       items: [
         {
@@ -815,7 +820,7 @@ export const translations = {
           { title: "Transaksi Tanpa Batas", desc: "Eksekusi transaksi bernilai jutaan dolar antar negara dalam hitungan detik, bukan hari." },
           { title: "Hadiah Ekosistem", desc: "Pemegang mendapatkan akses eksklusif ke rilis mutiara edisi terbatas dan lelang pribadi." },
           { title: "Utilitas & Tata Kelola", desc: "Token memberikan hak suara pada pengembangan ekosistem dan perluasan pertanian di masa depan." },
-          { title: "Market Adoption", desc: "Sebagai media utama untuk perdagangan global kami, utilitas token terkait langsung dengan pertumbuhan ekosistem." }
+          { title: "Market Adoption", desc: "Asal-usul utama untuk perdagangan global kami, utilitas token terkait langsung dengan pertumbuhan ekosistem." }
         ],
         ctaTitle: "Berdayakan Ekonomi",
         ctaButton: "Bergabung dengan Transformasi Digital"
@@ -1155,7 +1160,12 @@ export const translations = {
       categories: {
         newArrivals: "PRODUK TERBARU",
         shopAll: "SEMUA PRODUK",
-        collections: "KOLEKSI"
+        collections: "KOLEKSI",
+        shopAllItems: [
+          "MUTIARA LEPAS", "LIONTIN MUTIARA", "CINCIN MUTIARA", "KALUNG MUTIARA", 
+          "GELANG MUTIARA", "SET MUTIARA", "BROS MUTIARA", "MUTIARA ALAMI", 
+          "ANTING MUTIARA", "MUTIARA AIR TAWAR"
+        ]
       },
       items: [
         {
