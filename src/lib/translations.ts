@@ -519,7 +519,7 @@ export const translations = {
         shopAllItems: [
           "LOOSE PEARL", "PEARL PENDANT", "PEARL RING", "PEARL NECKLACE", 
           "PEARL BRACELET", "PEARLS SET", "PEARL BROOCH", "NATURAL PEARL", 
-          "PEARL EARRINGS", "FRESHWATER PEARLS"
+          "PEARL EARRINGS"
         ]
       },
       items: [
@@ -853,7 +853,7 @@ export const translations = {
         title: "Pembuatan Museum GDP",
         subtitle: "Melestarikan Warisan, Menginspirasi Masa Depan",
         narrativeHeader: "Narasi Visioner",
-        narrative: "Pembangunan Museum GDP adalah inisiatif utama untuk menghormati warisan 17 tahun Genesis Digital Pearl dan sejarah berabad-abad Mutiara Laut Selatan Indonesia. Proyek dengan kehadiran ganda ini melibatkan pembangunan museum fisik mutakhir di Mataram dan Museum Digital canggih di Metaverse. Tujuan kami adalah menciptakan pengalaman edukasi dan kemewahan yang imersif yang menampilkan mutiara alam langka, artefak maritim kuno, dan evolusi teknologi mutiara. Ini berfungsi sebagai jangkar fisik bagi kepercayaan merek kami dan portal digital bagi penggemar global.",
+        narrative: "Pembangunan Museum GDP adalah inisiatif utama untuk menghormati warisan 17 tahun Genesis Digital Pearl and sejarah berabad-abad Mutiara Laut Selatan Indonesia. Proyek dengan kehadiran ganda ini melibatkan pembangunan museum fisik mutakhir di Mataram dan Museum Digital canggih di Metaverse. Tujuan kami adalah menciptakan pengalaman edukasi dan kemewahan yang imersif yang menampilkan mutiara alam langka, artefak maritim kuno, dan evolusi teknologi mutiara. Ini berfungsi sebagai jangkar fisik bagi kepercayaan merek kami dan portal digital bagi penggemar global.",
         budgetTitle: "FRAME WORK",
         budgetText: "Realisasi landmark budaya dan merek ini diperkirakan sebesar **$1,2 Juta USD**:",
         budgetList: [
@@ -1188,7 +1188,7 @@ export const translations = {
         shopAllItems: [
           "MUTIARA LEPAS", "LIONTIN MUTIARA", "CINCIN MUTIARA", "KALUNG MUTIARA", 
           "GELANG MUTIARA", "SET MUTIARA", "BROS MUTIARA", "MUTIARA ALAMI", 
-          "ANTING MUTIARA", "MUTIARA AIR TAWAR"
+          "ANTING MUTIARA"
         ]
       },
       items: [
