@@ -28,6 +28,7 @@ export const translations = {
         performance: "Performance",
         quality: "Quality",
       },
+      description2: "PT. Genesis Digital Pearl was intended for marine agriculture, wholesale pearl trade (export/import) and pearl jewelry retail located on the island of Lombok, West Nusa Tenggara. Over time, PT. Genesis Digital Pearl transformed into a South Sea Pearl digital ecosystem, certificate services, NFT digital authentic certificates specifically for natural pearls and making the governance of the Real World Assets we own so that they can be enjoyed by all ages as a forum for exploring natural wealth and education through the Genesis Digital Pearl Museum.",
       missionLabel: "Core value",
       missionText: "• Our commitment: products are safe from producer to consumer with authentic traceability technology.\n• The only pearl industry transforming using NFT digital certificates.\n• Managing asset value to be more transparent and valuable in the future.",
     },
@@ -510,6 +511,11 @@ export const translations = {
       description: "Discover exclusive digital-physical assets that redefine luxury in the modern era.",
       buyNow: "Get Now",
       viewDetails: "View Details",
+      categories: {
+        newArrivals: "NEW ARRIVALS",
+        shopAll: "SHOP ALL",
+        collections: "COLLECTIONS"
+      },
       items: [
         {
           name: "Genesis Core - Emerald Edition",
@@ -629,6 +635,7 @@ export const translations = {
         performance: "Performa",
         quality: "Kualitas",
       },
+      description2: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital Mutiara Laut Selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
       missionLabel: "Core value",
       missionText: "• Komitmen kami produk aman dari produsen sampai kepada konsumen dengan teknologi autentic traceability.\n• Satu satunya industri mutiara yang bertansformasi menggunakan sertifikat digital NFT.\n• Mengelola nilai aset menjadi lebih transparan dan bernilai di masa depan.",
     },
@@ -850,7 +857,7 @@ export const translations = {
           { title: "Catatan Anti-Tanda Tangan", desc: "Setiap sertifikasi disimpan di buku besar terdesentralisasi, sehingga mustahil untuk diubah atau dipalsukan." },
           { title: "Kepercayaan Global", desc: "Metrik standar memungkinkan perdagangan lintas batas yang lebih mudah dan kepercayaan pasar yang lebih tinggi." },
           { title: "Apresiasi Nilai Aset", desc: "Mutiara bersertifikat secara konsisten mendapatkan harga yang lebih tinggi di pasar sekunder." },
-          { title: "Jaminan Etis", desc: "Ketertelusuran penuh memastikan setiap permata bersumber secara bertanggung jawab dan berkelanjutan." }
+          { title: "Keaslian Terjamin", desc: "Ketertelusuran penuh memastikan setiap permata bersumber secara bertanggung jawab dan berkelanjutan." }
         ],
         ctaTitle: "Jamin Standar",
         ctaButton: "Konsultasikan dengan Ahli Kami"
@@ -957,7 +964,7 @@ export const translations = {
         },
         {
           title: "Mitra Bisnis",
-          content: "Sejak awal perjalanan, Genesis Digital Pearl telah membangun jaringan kemitraan strategis dengan penyelam tradisional, komunitas lokal, serta pelaku industri mutiara di berbagai wilayah Nusantara. Kolaborasi ini menjadi fondasi kuat dalam menjaga autentisitas dan keberlanjutan setiap produk yang kami hasilkan.\n\nPada pertengahan 2010, kami memperluas kerja sama dengan mitra budidaya mutiara di perairan Lombok. Kemitraan ini berkembang menjadi ekosistem bisnis yang terintegrasi, melibatkan pengrajin, desainer, dan asosiasi perdagangan mutiara terbesar di Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\n\nKini, mitra bisnis kami tidak hanya berperan dalam produksi, tetapi juga dalam transformasi digital. Bersama mereka, kami menghadirkan sistem perdagangan berbasis teknologi RFID-blockchain yang menjamin transparansi, keaslian, dan nilai investasi. Dengan dukungan mitra yang solid, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl network."
+          content: "Sejak awal perjalanan, Genesis Digital Pearl telah membangun jaringan kemitraan strategis dengan penyelam tradisional, komunitas lokal, serta pelaku industri mutiara di berbagai wilayah Nusantara. Kolaborasi ini menjadi fondasi kuat dalam menjaga autentisitas dan keberlanjutan setiap product yang kami hasilkan.\n\nPada pertengahan 2010, kami memperluas kerja sama dengan mitra budidaya mutiara di perairan Lombok. Kemitraan ini berkembang menjadi ekosistem bisnis yang terintegrasi, melibatkan pengrajin, desainer, dan asosiasi perdagangan mutiara terbesar di Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\n\nKini, mitra bisnis kami tidak hanya berperan dalam produksi, tetapi juga dalam transformasi digital. Bersama mereka, kami menghadirkan sistem perdagangan berbasis teknologi RFID-blockchain yang menjamin transparansi, keaslian, dan nilai investasi. Dengan dukungan mitra yang solid, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl network."
         }
       ],
       characteristicsList: [
@@ -1059,7 +1066,7 @@ export const translations = {
       },
       strategy: {
         title: "Outlook Investasi Strategis",
-        content: "Strategi alokasi modal kami memprioritaskan perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas jangka panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
+        content: "Strategi alokasi modal kami memprioritaskan perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
         tags: ["Leverage Rendah", "ROI Tinggi", "Pertumbuhan Berkelanjutan"]
       },
       backToIRDeck: "Kembali ke IR Deck"
@@ -1111,6 +1118,11 @@ export const translations = {
       description: "Temukan aset digital-fisik eksklusif yang mendefinisikan ulang kemewahan di era modern.",
       buyNow: "Dapatkan Sekarang",
       viewDetails: "Lihat Spesifikasi",
+      categories: {
+        newArrivals: "PRODUK TERBARU",
+        shopAll: "SEMUA PRODUK",
+        collections: "KOLEKSI"
+      },
       items: [
         {
           name: "Genesis Core - Emerald Edition",

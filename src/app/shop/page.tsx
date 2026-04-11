@@ -12,6 +12,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { cn } from "@/lib/utils";
 
 export default function ShopPage() {
   const { t } = useLanguage();
@@ -63,8 +64,21 @@ export default function ShopPage() {
             <p className="text-xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
+          {/* Category Tabs Section */}
+          <div className="flex justify-center items-center gap-12 md:gap-24 mt-20 mb-4 animate-fade-in [animation-delay:400ms]">
+            <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+              {t.shop.categories.newArrivals}
+            </button>
+            <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase">
+              {t.shop.categories.shopAll}
+            </button>
+            <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+              {t.shop.categories.collections}
+            </button>
+          </div>
+
           {/* 4R Portrait Grid - Larger images with tighter gap */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-32 max-w-[1900px] mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-12 max-w-[1900px] mx-auto px-4">
             {t.shop.items.slice(0, 4).map((product: any, i: number) => {
               const productImage = productImages[i];
               return (
