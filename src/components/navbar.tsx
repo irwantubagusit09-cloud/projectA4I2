@@ -183,7 +183,7 @@ export function Navbar() {
                   key={link.name}
                   href={link.href}
                   className={cn(
-                    "text-[11px] xl:text-sm font-light hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
+                    "text-[13px] xl:text-[15px] font-light hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
                     isActive ? "text-secondary" : "text-primary"
                   )}
                 >
