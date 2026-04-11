@@ -80,6 +80,9 @@ export default function NewArrivalsPage() {
 
                   {/* Product Meta - Centered Text */}
                   <div className="text-center space-y-2">
+                    <p className="text-[9px] font-bold tracking-[0.3em] text-primary/40 uppercase mb-1">
+                      {data.quickBuy}
+                    </p>
                     <h3 className="text-lg font-light text-primary tracking-wide leading-tight">
                       {item.title}
                     </h3>

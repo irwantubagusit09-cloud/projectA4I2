@@ -575,6 +575,7 @@ export const translations = {
       description: "Explore our newest acquisitions, where timeless heritage meets the pinnacle of modern luxury and digital authenticity.",
       backToShop: "Back to Shop",
       sortBy: "Best selling",
+      quickBuy: "QUICK BUY",
       items: [
         { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "A rare, perfectly spherical 16mm pearl.", narrative: "Lombok archipelago formation." },
         { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Elegant 14mm Golden South Sea Pearl.", narrative: "Sustainable cultivation pinnacle." },
@@ -1120,7 +1121,7 @@ export const translations = {
         returnsDesc: "Performa historis dan proyeksi yang kuat.",
       },
       cta: "Minta Prospektus",
-      backToHome: "Kembali ke Beranda",
+      backToHome: "Beranda",
       transparency: {
         title: "Transparency & Trust",
         description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, dan akses langsung ke tim kemitraan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan dan integritas absolut.",
@@ -1215,6 +1216,7 @@ export const translations = {
       description: "Jelajahi koleksi terbaru kami yang memadukan warisan abadi dengan kemewahan modern.",
       backToShop: "Kembali ke Toko",
       sortBy: "Terlaris",
+      quickBuy: "QUICK BUY",
       items: [
         { title: "Bezel Wave Ring", price: "Rp 124.357.000,00 IDR", desc: "Cincin gelombang Bezel yang langka.", narrative: "Pembentukan alami kepulauan Lombok." },
         { title: "Bezel Drop Pendant Necklace", price: "Rp 66.488.000,00 IDR", desc: "Kalung liontin Bezel yang menawan.", narrative: "Puncak budidaya berkelanjutan." },
