@@ -48,7 +48,7 @@ export default function NewArrivalsPage() {
 
           {/* Header Section */}
           <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-center border-b border-primary/5 pb-12 mb-16 gap-8">
-            <h1 className="text-3xl md:text-4xl font-headline font-light text-primary tracking-tight">
+            <h1 className="text-3xl md:text-4xl font-headline font-extralight text-primary tracking-tight">
               {data.title}
             </h1>
             
