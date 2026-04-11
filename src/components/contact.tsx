@@ -80,6 +80,9 @@ export function Contact({ hideImage = false }: ContactProps) {
                   {/* Centered Address */}
                   <div className="text-center max-w-2xl mx-auto space-y-3 px-4">
                     <div className="w-12 h-px bg-secondary/30 mx-auto mb-4" />
+                    <p className="text-secondary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] mb-1">
+                      HEAD OFFICE :
+                    </p>
                     <p className="text-white text-sm md:text-lg font-light whitespace-pre-line leading-relaxed italic">
                       {t.contact.visitContent}
                     </p>
