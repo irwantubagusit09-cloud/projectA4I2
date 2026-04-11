@@ -103,9 +103,9 @@ export function About({ isHomePage = false }: AboutProps) {
         )}
 
         <div className={cn(
-          "max-w-[1700px] mx-auto px-4 mb-32", 
+          "max-w-[2200px] mx-auto px-4 mb-32", 
           isHomePage 
-            ? "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8" 
+            ? "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12" 
             : "space-y-12 md:space-y-16 mt-4 md:mt-6"
         )}>
           {values.map((value, i) => {
