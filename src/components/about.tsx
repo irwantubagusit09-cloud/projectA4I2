@@ -124,7 +124,7 @@ export function About({ isHomePage = false }: AboutProps) {
             >
               <CarouselContent className="-ml-4 md:-ml-6">
                 {values.map((value, i) => (
-                  <CarouselItem key={i} className="pl-4 md:pl-6 basis-full md:basis-[85%] lg:basis-[34%]">
+                  <CarouselItem key={i} className="pl-4 md:pl-6 basis-full md:basis-[80%] lg:basis-[34%]">
                     <div className="flex flex-col animate-fade-in items-center group">
                       <div className="w-full mb-8">
                         <Link href={value.href} className="block relative">
@@ -150,7 +150,7 @@ export function About({ isHomePage = false }: AboutProps) {
                       <div className="w-full space-y-4 text-center">
                         <div className="space-y-2 flex flex-col items-center">
                           <Link href={value.href}>
-                            <h4 className="text-xl md:text-2xl font-bold transition-colors tracking-tight leading-tight text-primary hover:text-secondary h-auto md:h-14 overflow-hidden line-clamp-2">
+                            <h4 className="text-xl md:text-2xl font-light transition-colors tracking-tight leading-tight text-primary hover:text-secondary h-auto md:h-14 overflow-hidden line-clamp-2">
                               {value.title}
                             </h4>
                           </Link>
@@ -178,7 +178,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   <div className="w-full space-y-4 max-w-3xl mx-auto text-center">
                     <div className="space-y-2 flex flex-col items-center">
                       <Link href={value.href}>
-                        <h4 className="text-xl font-bold transition-colors tracking-tight leading-tight text-white hover:text-secondary">
+                        <h4 className="text-xl font-light transition-colors tracking-tight leading-tight text-white hover:text-secondary">
                           {value.title}
                         </h4>
                       </Link>
