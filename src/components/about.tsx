@@ -121,7 +121,7 @@ export function About({ isHomePage = false }: AboutProps) {
                   playOnMouseLeave: true,
                 })
               ]}
-              className="w-full relative"
+              className="w-full relative px-2"
             >
               <CarouselContent className="-ml-8 md:-ml-12">
                 {values.map((value, i) => (
@@ -167,10 +167,10 @@ export function About({ isHomePage = false }: AboutProps) {
                   </CarouselItem>
                 ))}
               </CarouselContent>
-              <div className="flex justify-center md:justify-end gap-6 mt-16 px-4">
-                <CarouselPrevious className="static translate-y-0 h-16 w-16 border-primary/10 hover:bg-primary hover:text-white transition-all duration-300 shadow-lg" />
-                <CarouselNext className="static translate-y-0 h-16 w-16 border-primary/10 hover:bg-primary hover:text-white transition-all duration-300 shadow-lg" />
-              </div>
+              
+              {/* Posisi Navigasi Tombol di Kiri dan Kanan Gambar */}
+              <CarouselPrevious className="absolute left-0 lg:-left-4 top-1/2 -translate-y-1/2 z-30 h-16 w-16 bg-white/80 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-xl rounded-full" />
+              <CarouselNext className="absolute right-0 lg:-right-4 top-1/2 -translate-y-1/2 z-30 h-16 w-16 bg-white/80 hover:bg-primary hover:text-white border-primary/10 transition-all duration-300 shadow-xl rounded-full" />
             </Carousel>
           ) : (
             /* Standard Layout for About Page */
