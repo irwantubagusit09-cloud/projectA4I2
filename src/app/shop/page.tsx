@@ -100,14 +100,18 @@ export default function ShopPage() {
           {/* New Collection Featured Section - Elegant Split Layout precisely matching the reference image */}
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
-              {/* Left: Dramatic Collection Image */}
-              <div className="relative aspect-square md:aspect-auto h-full min-h-[500px] lg:min-h-[700px]">
-                <Image 
-                  src={PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl || ""} 
-                  alt="Ophidia Collection"
-                  fill
-                  className="object-cover"
-                />
+              {/* Left: Dramatic Collection Image - Smaller/Shrinked as requested */}
+              <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2]">
+                <div className="relative aspect-[3/4] w-full max-w-[500px] shadow-2xl overflow-hidden bg-white p-2">
+                  <div className="relative w-full h-full overflow-hidden">
+                    <Image 
+                      src={PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl || ""} 
+                      alt="Ophidia Collection"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                </div>
               </div>
               {/* Right: Elegant Typography */}
               <div className="p-12 md:p-20 lg:p-32 space-y-10 flex flex-col justify-center bg-[#F9F7F2]">
