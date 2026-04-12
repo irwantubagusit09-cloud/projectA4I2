@@ -172,7 +172,7 @@ export const translations = {
         benefitsText: "The GDP cryptocurrency offers unique value propositions for our global partners:",
         benefitsList: [
           { title: "Zero Border Friction", desc: "Execute multi-million dollar transactions across borders in seconds, not days." },
-          { title: "Ecosystem Rewards", desc: "Holders gain exclusive access to limited-edition pearl drops and private auctions." },
+          { title: "Hadiah Ekosistem", desc: "Holders gain exclusive access to limited-edition pearl drops and private auctions." },
           { title: "Utility & Governance", desc: "Tokens provide voting rights on future ecosystem developments and farm expansions." },
           { title: "Market Adoption", desc: "As the primary medium for our global trade, token utility is directly tied to ecosystem growth." }
         ],
@@ -434,7 +434,7 @@ export const translations = {
       badge: "Governance",
       title: "Corporate Governance",
       description: "The ethical principles and operational standards that underpin every decision at Genesis Digital Pearl.",
-      backToIRDeck: "Back to IR Deck",
+      backToIRDeck: "Back to About Us",
       items: [
         { 
           title: "Business Ethics", 
@@ -484,7 +484,7 @@ export const translations = {
         content: "Our capital allocation strategy prioritizes the expansion of AI-driven cultivation centers and the scaling of global digital trade infrastructure. We maintain a conservative leverage ratio to ensure long-term stability while pursuing high-growth market opportunities in Asia and Europe.",
         tags: ["Low Leverage", "High ROI", "Sustainable Growth"]
       },
-      backToIRDeck: "Back to IR Deck"
+      backToIRDeck: "Back to About Us"
     },
     investor: {
       badge: "Investment Opportunities",
@@ -1247,7 +1247,7 @@ export const translations = {
       badge: "Tata Kelola",
       title: "Tata Kelola Perusahaan",
       description: "Prinsip-prinsip etika dan standar operasional yang mendasari setiap keputusan di Genesis Digital Pearl.",
-      backToIRDeck: "Kembali ke IR Deck",
+      backToIRDeck: "Kembali ke Tentang Kami",
       items: [
         { 
           title: "Etika Bisnis", 
@@ -1297,7 +1297,7 @@ export const translations = {
         content: "Strategi alokasi modal kami memprioritaskan perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
         tags: ["Leverage Rendah", "ROI Tinggi", "Pertumbuhan Berkelanjutan"]
       },
-      backToIRDeck: "Back to IR Deck"
+      backToIRDeck: "Kembali ke Tentang Kami"
     },
     investor: {
       badge: "Peluang Investasi",
