@@ -63,7 +63,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: t.about.values.businessPartner.title,
       desc: t.about.values.businessPartner.desc,
-      href: "/investor",
+      href: "/projects",
       imageUrl: PlaceHolderImages.find(img => img.id === "team-meeting")?.imageUrl,
       imageHint: "future innovation",
       isFuture: true
