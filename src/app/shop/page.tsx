@@ -163,7 +163,7 @@ export default function ShopPage() {
               <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2]">
                 <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
                   <Image 
-                    src={PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl || ""} 
+                    src={PlaceHolderImages.find(img => img.id === "collection-ophidia")?.imageUrl || ""} 
                     alt="Ophidia Collection"
                     fill
                     className="object-cover"
