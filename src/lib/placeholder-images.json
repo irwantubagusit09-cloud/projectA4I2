@@ -2,39 +2,33 @@
   "placeholderImages": [
     {
       "id": "digital-pearl",
-      "description": "Genesis Digital Pearl luxury jewelry detail",
+      "description": "Genesis Digital Pearl luxury necklace detail",
       "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2011.02.12.jpeg",
-      "imageHint": "luxury jewelry"
-    },
-    {
-      "id": "hero-abstract",
-      "description": "Genesis Digital Pearl Hero Image",
-      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg",
-      "imageHint": "luxury emerald"
-    },
-    {
-      "id": "about-office",
-      "description": "Sleek modern luxury office with high-end architecture",
-      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-09%20at%2017.27.42.jpeg",
-      "imageHint": "luxury office"
-    },
-    {
-      "id": "team-meeting",
-      "description": "Future vision of global expansion and luxury digital ecosystem",
-      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2010.38.22.jpeg",
-      "imageHint": "future innovation"
-    },
-    {
-      "id": "pearl-formation-detail",
-      "description": "Natural South Sea pearl formation detail",
-      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.17.03.jpeg",
-      "imageHint": "natural pearl"
+      "imageHint": "luxury necklace"
     },
     {
       "id": "product-genesis-core",
-      "description": "Genesis Core Emerald Edition Product",
+      "description": "Genesis Digital Pearl Ring Edition",
       "imageUrl": "/asset%20foto/download%20(1).jpg",
-      "imageHint": "luxury emerald"
+      "imageHint": "luxury ring"
+    },
+    {
+      "id": "pearl-luxury-showcase",
+      "description": "South Sea Pearl Earrings Collection",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2018.25.31.jpeg",
+      "imageHint": "pearl earrings"
+    },
+    {
+      "id": "collection-ophidia",
+      "description": "Ophidia Collection Image",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2014.08.08.jpeg",
+      "imageHint": "luxury jewelry"
+    },
+    {
+      "id": "collection-papillion",
+      "description": "Papillion Collection Image",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-01-27%20at%2013.39.25.jpeg",
+      "imageHint": "luxury jewelry"
     },
     {
       "id": "product-nft-cert",
@@ -55,10 +49,28 @@
       "imageHint": "luxury pearl"
     },
     {
-      "id": "pearl-luxury-showcase",
-      "description": "Exclusive Showcase of Genesis Digital Pearl",
-      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2018.25.31.jpeg",
-      "imageHint": "luxury pearl"
+      "id": "pearl-formation-detail",
+      "description": "Natural South Sea pearl formation detail",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.17.03.jpeg",
+      "imageHint": "natural pearl"
+    },
+    {
+      "id": "hero-abstract",
+      "description": "Genesis Digital Pearl Hero Image",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg",
+      "imageHint": "luxury emerald"
+    },
+    {
+      "id": "about-office",
+      "description": "Sleek modern luxury office with high-end architecture",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-09%20at%2017.27.42.jpeg",
+      "imageHint": "luxury office"
+    },
+    {
+      "id": "team-meeting",
+      "description": "Future vision of global expansion and luxury digital ecosystem",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2010.38.22.jpeg",
+      "imageHint": "future innovation"
     },
     {
       "id": "museum-heritage",
@@ -77,18 +89,6 @@
       "description": "Genesis Digital Pearl Farmer in action",
       "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg",
       "imageHint": "pearl farmer"
-    },
-    {
-      "id": "collection-ophidia",
-      "description": "Ophidia Collection Image",
-      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2014.08.08.jpeg",
-      "imageHint": "luxury jewelry"
-    },
-    {
-      "id": "collection-papillion",
-      "description": "Papillion Collection Image",
-      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-01-27%20at%2013.39.25.jpeg",
-      "imageHint": "luxury jewelry"
     },
     {
       "id": "ecosystem-blockchain",

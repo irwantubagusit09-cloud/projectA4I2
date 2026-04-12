@@ -633,14 +633,14 @@ export const translations = {
           desc: "An exquisite strand of authentic Indonesian South Sea Pearls, selected for their exceptional luster and size."
         },
         {
-          name: "NFT Provenance Certificate",
-          price: "$2,800",
-          desc: "Blockchain-based authentication for rare South Sea Pearl yields."
+          name: "RING SOUTH SEA PEARL",
+          price: "$4,200",
+          desc: "An elegant handcrafted ring with a 14mm silver-white South Sea pearl set in 18k white gold."
         },
         {
-          name: "NFT Provenance Certificate",
-          price: "$2,800",
-          desc: "Blockchain-based authentication for rare South Sea Pearl yields."
+          name: "EARRINGS SOUTH SEA PEARL",
+          price: "$3,500",
+          desc: "Sophisticated drop earrings featuring matched 11mm South Sea pearls with diamond accents."
         },
         {
           name: "Obsidian Node Secure Wallet",
@@ -1276,7 +1276,7 @@ export const translations = {
         budgetText: "Pengembangan standar global ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
         budgetList: [
           { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun lapisan blockchain inti untuk paspor mutiara yang tidak dapat diubah." },
-          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
+          { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengasi proses penilaian fisik." },
           { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
           { item: "Kualitas Dasar & Standarisasi", cost: "$150,000", desc: "Menjamin kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
         ],
@@ -1594,14 +1594,14 @@ export const translations = {
           desc: "Untaian indah Mutiara Laut Selatan Indonesia asli, dipilih karena kilau dan ukurannya yang luar biasa."
         },
         {
-          name: "Sertifikat NFT Provenans",
-          price: "$2,800",
-          desc: "Otentikasi berbasis blockchain for hasil Mutiara Laut Selatan yang langka."
+          name: "RING SOUTH SEA PEARL",
+          price: "$4,200",
+          desc: "Cincin buatan tangan yang elegan dengan mutiara Laut Selatan putih-perak 14mm dalam emas putih 18k."
         },
         {
-          name: "NFT Provenance Certificate",
-          price: "$2,800",
-          desc: "Blockchain-based authentication for rare South Sea Pearl yields."
+          name: "EARRINGS SOUTH SEA PEARL",
+          price: "$3,500",
+          desc: "Anting drop yang canggih menampilkan mutiara Laut Selatan 11mm yang serasi dengan aksen berlian."
         },
         {
           name: "Dompet Aman Obsidian Node",
@@ -1902,7 +1902,7 @@ export const translations = {
       title: "Profil Investor",
       badge: "Portal Elit",
       description: "Kelola aset digital mewah dan kredensial pribadi Anda.",
-      personalInfo: "Informasi Pribadi",
+      personalInfo: "Information Pribadi",
       name: "Nama Lengkap",
       email: "Alamat Email",
       idNumber: "Nomor ID",
