@@ -14,10 +14,47 @@ export const translations = {
       profile: "Profile",
       login: "Login",
       logout: "Log out",
+      admin: "Admin Portal"
     },
     common: {
       backToTop: "TOP",
       back: "Back",
+      approve: "Approve",
+      reject: "Reject",
+      view: "View",
+      status: "Status"
+    },
+    admin: {
+      title: "Admin Control Center",
+      badge: "System Authority",
+      description: "Manage ecosystem verifications, customer inquiries, and global asset distribution.",
+      stats: {
+        totalInvestors: "Total Investors",
+        pendingVerifications: "Pending Verifications",
+        activeInquiries: "New Inquiries",
+        revenueVolume: "Ecosystem Volume"
+      },
+      tabs: {
+        verifications: "User Verifications",
+        inquiries: "Customer Inquiries",
+        inventory: "Asset Inventory"
+      },
+      verificationTable: {
+        user: "User / Email",
+        idNumber: "ID Number",
+        idPhoto: "Document",
+        date: "Applied Date",
+        actions: "Actions"
+      },
+      inquiryTable: {
+        sender: "Sender",
+        subject: "Subject / Product",
+        message: "Message Preview",
+        date: "Received"
+      },
+      empty: "No pending records found.",
+      confirmAction: "Confirm Action",
+      confirmDesc: "Are you sure you want to process this request? This action will be recorded in the blockchain audit log."
     },
     hero: {
       badge: "Redefining Digital Elegance",
@@ -907,10 +944,47 @@ export const translations = {
       profile: "Profil",
       login: "Login",
       logout: "Log out",
+      admin: "Portal Admin"
     },
     common: {
       backToTop: "KE ATAS",
       back: "Kembali",
+      approve: "Setujui",
+      reject: "Tolak",
+      view: "Lihat",
+      status: "Status"
+    },
+    admin: {
+      title: "Pusat Kontrol Admin",
+      badge: "Otoritas Sistem",
+      description: "Kelola verifikasi ekosistem, pertanyaan pelanggan, dan distribusi aset global.",
+      stats: {
+        totalInvestors: "Total Investor",
+        pendingVerifications: "Verifikasi Tertunda",
+        activeInquiries: "Pertanyaan Baru",
+        revenueVolume: "Volume Ekosistem"
+      },
+      tabs: {
+        verifications: "Verifikasi Pengguna",
+        inquiries: "Pertanyaan Pelanggan",
+        inventory: "Inventaris Aset"
+      },
+      verificationTable: {
+        user: "Pengguna / Email",
+        idNumber: "Nomor ID",
+        idPhoto: "Dokumen",
+        date: "Tanggal Daftar",
+        actions: "Tindakan"
+      },
+      inquiryTable: {
+        sender: "Pengirim",
+        subject: "Subjek / Produk",
+        message: "Pratinjau Pesan",
+        date: "Diterima"
+      },
+      empty: "Tidak ada catatan tertunda.",
+      confirmAction: "Konfirmasi Tindakan",
+      confirmDesc: "Apakah Anda yakin ingin memproses permintaan ini? Tindakan ini akan dicatat dalam log audit blockchain."
     },
     hero: {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
