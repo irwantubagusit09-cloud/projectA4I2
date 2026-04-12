@@ -15,6 +15,7 @@ import {
   XCircle, 
   Search,
   Eye,
+  EyeOff,
   ArrowRight,
   Lock,
   LogIn,
@@ -36,9 +37,9 @@ import { useRouter } from "next/navigation";
 
 // Mock data for the dashboard
 const mockVerifications = [
-  { id: 1, name: "Ahmad Subarjo", email: "ahmad.s@email.com", tlpNumber: "081299887712", date: "2024-02-10", status: "pending" },
-  { id: 2, name: "Clara Wijaya", email: "clara.w@luxury.id", tlpNumber: "081922334455", date: "2024-02-11", status: "pending" },
-  { id: 3, name: "David Sterling", email: "d.sterling@private.com", tlpNumber: "087711223344", date: "2024-02-12", status: "pending" },
+  { id: 1, name: "Ahmad Subarjo", email: "ahmad.s@email.com", tlpNumber: "081299887712", date: "2024-02-10", password: "Password123!", status: "pending" },
+  { id: 2, name: "Clara Wijaya", email: "clara.w@luxury.id", tlpNumber: "081922334455", date: "2024-02-11", password: "SecurePass@2024", status: "pending" },
+  { id: 3, name: "David Sterling", email: "d.sterling@private.com", tlpNumber: "087711223344", date: "2024-02-12", password: "EliteVault#88", status: "pending" },
 ];
 
 const mockInquiries = [
@@ -53,6 +54,7 @@ export default function AdminDashboard() {
   const [mounted, setMounted] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
   const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [visiblePasswords, setVisiblePasswords] = useState<Record<number, boolean>>({});
 
   useEffect(() => {
     setMounted(true);
@@ -64,6 +66,13 @@ export default function AdminDashboard() {
       router.push("/login");
     }
   }, [router]);
+
+  const togglePasswordVisibility = (id: number) => {
+    setVisiblePasswords(prev => ({
+      ...prev,
+      [id]: !prev[id]
+    }));
+  };
 
   if (!mounted || !isAuthenticated) return null;
 
@@ -154,6 +163,7 @@ export default function AdminDashboard() {
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.tlpNumber}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.idPhoto}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.date}</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.password}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-right">{adminData.verificationTable.actions}</TableHead>
                     </TableRow>
                   </TableHeader>
@@ -178,6 +188,21 @@ export default function AdminDashboard() {
                           </Button>
                         </TableCell>
                         <TableCell className="p-6 text-muted-foreground text-sm italic">{user.date}</TableCell>
+                        <TableCell className="p-6">
+                          <div className="flex items-center gap-2">
+                            <code className="text-xs bg-muted px-2 py-1 rounded">
+                              {visiblePasswords[user.id] ? user.password : "••••••••"}
+                            </code>
+                            <Button 
+                              variant="ghost" 
+                              size="icon" 
+                              className="h-8 w-8 hover:bg-primary/5 text-muted-foreground hover:text-secondary"
+                              onClick={() => togglePasswordVisibility(user.id)}
+                            >
+                              {visiblePasswords[user.id] ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                            </Button>
+                          </div>
+                        </TableCell>
                         <TableCell className="p-6 text-right">
                           <div className="flex justify-end gap-2">
                             <Button size="sm" variant="ghost" className="text-destructive hover:bg-destructive/10 rounded-full">

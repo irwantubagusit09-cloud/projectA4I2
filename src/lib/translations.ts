@@ -44,6 +44,7 @@ export const translations = {
         tlpNumber: "Tlp Number",
         idPhoto: "Document",
         date: "Applied Date",
+        password: "Password",
         actions: "Actions"
       },
       inquiryTable: {
@@ -987,6 +988,7 @@ export const translations = {
         tlpNumber: "Nomor Tlp",
         idPhoto: "Dokumen",
         date: "Tanggal Daftar",
+        password: "Kata Sandi",
         actions: "Tindakan"
       },
       inquiryTable: {
@@ -1681,7 +1683,7 @@ export const translations = {
             { title: "Set Mutiara Pengantin", price: "Rp 185.000.000,00 IDR" },
             { title: "Koleksi Royal Gala", price: "Rp 250.000.000,00 IDR" },
             { title: "Trio Mewah Harian", price: "Rp 45.000.000,00 IDR" },
-            { title: "Duo Mutiara Hitam", price: "Rp 75.000.000,00 IDR" },
+            { title: "Duti Mutiara Hitam", price: "Rp 75.000.000,00 IDR" },
             { title: "Set Warisan Golden", price: "Rp 120.000.000,00 IDR" },
             { title: "Set Duo Minimalis", price: "Rp 28.000.000,00 IDR" }
           ]
