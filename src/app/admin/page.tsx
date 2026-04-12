@@ -480,55 +480,57 @@ export default function AdminDashboard() {
 
                 {/* Inventory List */}
                 <Card className="lg:col-span-2 border-none shadow-2xl bg-white rounded-[2.5rem] overflow-hidden h-fit">
-                  <TableHeader className="bg-primary/5">
-                    <TableRow>
-                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.product}</TableHead>
-                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.category}</TableHead>
-                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.price}</TableHead>
-                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-right">{adminData.inventory.table.actions}</TableHead>
-                    </TableRow>
-                  </TableHeader>
-                  <TableBody>
-                    {shopProducts.length === 0 ? (
+                  <Table>
+                    <TableHeader className="bg-primary/5">
                       <TableRow>
-                        <TableCell colSpan={4} className="p-20 text-center text-muted-foreground font-light italic">
-                          No products uploaded yet.
-                        </TableCell>
+                        <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.product}</TableHead>
+                        <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.category}</TableHead>
+                        <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.price}</TableHead>
+                        <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-right">{adminData.inventory.table.actions}</TableHead>
                       </TableRow>
-                    ) : (
-                      shopProducts.map((product) => (
-                        <TableRow key={product.id} className="hover:bg-primary/5 transition-colors border-b border-primary/5">
-                          <TableCell className="p-6">
-                            <div className="flex items-center gap-4">
-                              <div className="relative w-12 h-12 rounded-lg overflow-hidden bg-muted shrink-0 shadow-sm">
-                                <Image src={product.imageUrl} alt={product.name} fill className="object-cover" />
-                              </div>
-                              <div className="flex flex-col">
-                                <span className="font-bold text-primary">{product.name}</span>
-                                <span className="text-[10px] text-muted-foreground line-clamp-1">{product.description}</span>
-                              </div>
-                            </div>
-                          </TableCell>
-                          <TableCell className="p-6">
-                            <Badge variant="outline" className="text-[10px] uppercase font-bold tracking-tighter bg-primary/5 border-none">
-                              {product.category}
-                            </Badge>
-                          </TableCell>
-                          <TableCell className="p-6 font-mono text-secondary font-bold text-xs">{product.price}</TableCell>
-                          <TableCell className="p-6 text-right">
-                            <Button 
-                              variant="ghost" 
-                              size="sm" 
-                              onClick={() => handleDeleteProduct(product.id)}
-                              className="text-destructive hover:bg-destructive/10 rounded-full h-10 w-10 p-0"
-                            >
-                              <Trash2 className="w-4 h-4" />
-                            </Button>
+                    </TableHeader>
+                    <TableBody>
+                      {shopProducts.length === 0 ? (
+                        <TableRow>
+                          <TableCell colSpan={4} className="p-20 text-center text-muted-foreground font-light italic">
+                            No products uploaded yet.
                           </TableCell>
                         </TableRow>
-                      ))
-                    )}
-                  </TableBody>
+                      ) : (
+                        shopProducts.map((product) => (
+                          <TableRow key={product.id} className="hover:bg-primary/5 transition-colors border-b border-primary/5">
+                            <TableCell className="p-6">
+                              <div className="flex items-center gap-4">
+                                <div className="relative w-12 h-12 rounded-lg overflow-hidden bg-muted shrink-0 shadow-sm">
+                                  <Image src={product.imageUrl} alt={product.name} fill className="object-cover" />
+                                </div>
+                                <div className="flex flex-col">
+                                  <span className="font-bold text-primary">{product.name}</span>
+                                  <span className="text-[10px] text-muted-foreground line-clamp-1">{product.description}</span>
+                                </div>
+                              </div>
+                            </TableCell>
+                            <TableCell className="p-6">
+                              <Badge variant="outline" className="text-[10px] uppercase font-bold tracking-tighter bg-primary/5 border-none">
+                                {product.category}
+                              </Badge>
+                            </TableCell>
+                            <TableCell className="p-6 font-mono text-secondary font-bold text-xs">{product.price}</TableCell>
+                            <TableCell className="p-6 text-right">
+                              <Button 
+                                variant="ghost" 
+                                size="sm" 
+                                onClick={() => handleDeleteProduct(product.id)}
+                                className="text-destructive hover:bg-destructive/10 rounded-full h-10 w-10 p-0"
+                              >
+                                <Trash2 className="w-4 h-4" />
+                              </Button>
+                            </TableCell>
+                          </TableRow>
+                        ))
+                      )}
+                    </TableBody>
+                  </Table>
                 </Card>
               </div>
             </TabsContent>
