@@ -56,9 +56,10 @@ export default function RegisterPage() {
       return;
     }
 
-    // 3. Logic: Validate password complexity (Regex)
-    // Minimal 8 characters, must include Uppercase, Lowercase, and Number
-    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$/;
+    // 3. Logic: Validate password complexity
+    // Minimal 8 characters, must include Uppercase, Lowercase, and Number. 
+    // Allowing special characters but not requiring them.
+    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
     if (!passwordRegex.test(password)) {
       setError(t.register.passwordHint);
       return;
