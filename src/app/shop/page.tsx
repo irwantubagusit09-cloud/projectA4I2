@@ -135,9 +135,9 @@ export default function ShopPage() {
             </Link>
           </div>
 
-          {/* 4R Portrait Grid - Larger images with dynamic content */}
+          {/* 4R Portrait Grid - Displaying only top 4 items as requested */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-12 max-w-[1900px] mx-auto px-4">
-            {displayItems.slice(0, 8).map((product: any, i: number) => {
+            {displayItems.slice(0, 4).map((product: any, i: number) => {
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
                   {/* Portrait Container */}
