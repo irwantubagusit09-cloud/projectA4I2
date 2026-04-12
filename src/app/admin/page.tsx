@@ -216,6 +216,9 @@ export default function AdminDashboard() {
                                 </Button>
                               </DialogTrigger>
                               <DialogContent className="max-w-2xl p-0 bg-transparent border-none overflow-hidden shadow-none">
+                                <DialogHeader className="sr-only">
+                                  <DialogTitle>ID Document Preview</DialogTitle>
+                                </DialogHeader>
                                 <div className="relative aspect-video w-full bg-white rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                                   {user.idPhoto ? (
                                     <Image src={user.idPhoto} alt="ID Document" fill className="object-contain" />
