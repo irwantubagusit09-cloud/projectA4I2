@@ -36,7 +36,7 @@ export default function InvestorPage() {
 
   const ecosystemItems = [
     { 
-      name: "Blockchain", 
+      name: "ABI PEARL", 
       image: PlaceHolderImages.find(img => img.id === "ecosystem-blockchain")?.imageUrl,
       desc: t.investor.ecosystem?.blockchain || "Secure digital ledger technology."
     },
