@@ -195,7 +195,7 @@ export default function ShopPage() {
                   <p className="text-[11px] font-bold tracking-[0.4em] text-primary/40 uppercase">
                     {t.shop.collectionSection.label}
                   </p>
-                  <h2 className="text-3xl md:text-5xl lg:text-6xl font-light text-primary tracking-wide leading-tight italic">
+                  <h2 className="text-2xl md:text-4xl lg:text-5xl font-light text-primary tracking-wide leading-tight italic">
                     {t.shop.collectionSection.title}
                   </h2>
                 </div>
@@ -220,7 +220,7 @@ export default function ShopPage() {
                   <p className="text-[11px] font-bold tracking-[0.4em] text-primary/40 uppercase">
                     {t.shop.papillionSection.label}
                   </p>
-                  <h2 className="text-3xl md:text-5xl lg:text-6xl font-light text-primary tracking-wide leading-tight italic">
+                  <h2 className="text-2xl md:text-4xl lg:text-5xl font-light text-primary tracking-wide leading-tight italic">
                     {t.shop.papillionSection.title}
                   </h2>
                 </div>
