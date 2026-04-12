@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -7,7 +6,7 @@ import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Languages, ChevronDown, Clock, User, LogIn, LogOut } from "lucide-react";
+import { Menu, X, Languages, ChevronDown, Clock, User, LogIn, LogOut, UserPlus } from "lucide-react";
 import { useLanguage, type Language } from "@/context/language-context";
 import {
   DropdownMenu,
@@ -259,12 +258,20 @@ export function Navbar() {
                   </Link>
                 </DropdownMenuItem>
                 {!loggedInUser && (
-                  <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
-                    <Link href="/login" className="flex items-center gap-3 w-full">
-                      <LogIn className="w-4 h-4 text-secondary" />
-                      {t.nav.login}
-                    </Link>
-                  </DropdownMenuItem>
+                  <>
+                    <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
+                      <Link href="/login" className="flex items-center gap-3 w-full">
+                        <LogIn className="w-4 h-4 text-secondary" />
+                        {t.nav.login}
+                      </Link>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
+                      <Link href="/register" className="flex items-center gap-3 w-full">
+                        <UserPlus className="w-4 h-4 text-secondary" />
+                        {t.nav.register}
+                      </Link>
+                    </DropdownMenuItem>
+                  </>
                 )}
                 <DropdownMenuSeparator className="bg-primary/5 my-1" />
                 <DropdownMenuItem 
@@ -330,12 +337,20 @@ export function Navbar() {
                 </Link>
               </DropdownMenuItem>
               {!loggedInUser && (
-                <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
-                  <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
-                    <LogIn className="w-5 h-5 text-secondary" />
-                    {t.nav.login}
-                  </Link>
-                </DropdownMenuItem>
+                <>
+                  <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
+                    <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
+                      <LogIn className="w-5 h-5 text-secondary" />
+                      {t.nav.login}
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
+                    <Link href="/register" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
+                      <UserPlus className="w-5 h-5 text-secondary" />
+                      {t.nav.register}
+                    </Link>
+                  </DropdownMenuItem>
+                </>
               )}
               <DropdownMenuSeparator />
               <DropdownMenuItem 

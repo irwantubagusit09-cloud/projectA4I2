@@ -13,6 +13,7 @@ export const translations = {
       services: "Services",
       profile: "Profile",
       login: "Login",
+      register: "Register",
       logout: "Log out",
       admin: "Admin Portal"
     },
@@ -80,7 +81,7 @@ export const translations = {
       },
       description2: "PT. Genesis Digital Pearl was intended for marine agriculture, wholesale pearl trade (export/import) and pearl jewelry retail located on the island of Lombok, West Nusa Tenggara. Over time, PT. Genesis Digital Pearl transformed into a South Sea Pearl digital ecosystem, certificate services, NFT digital authentic certificates specifically for natural pearls and making the governance of the Real World Assets we own so that they can be enjoyed by all ages as a forum for exploring natural wealth and education through the Genesis Digital Pearl Museum.",
       missionLabel: "Core value",
-      missionText: "• Our commitment: products are safe from producer to consumer with authentic traceability technology.\n• The only pearl industry transforming using NFT digital certificates.\n• Managing asset value to be more transparent and valuable in the future.",
+      missionText: "• Our commitment: products are safe from producer to consumer with authentic traceability technology.\n•利益 the only pearl industry transforming using NFT digital certificates.\n• Managing asset value to be more transparent and valuable in the future.",
     },
     projects: {
       badge: "Our Portfolio",
@@ -957,6 +958,7 @@ export const translations = {
       services: "Layanan Kami",
       profile: "Profil",
       login: "Login",
+      register: "Daftar",
       logout: "Log out",
       admin: "Portal Admin"
     },
