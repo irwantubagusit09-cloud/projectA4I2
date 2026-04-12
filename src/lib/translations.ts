@@ -843,6 +843,22 @@ export const translations = {
       requestAccess: "Register",
       securePortal: "Secure GDP Portal"
     },
+    register: {
+      title: "Create Account",
+      description: "Join the exclusive Genesis Digital Pearl ecosystem",
+      nameLabel: "Full Name",
+      namePlaceholder: "Alexander Sterling",
+      emailLabel: "Email Address",
+      emailPlaceholder: "name@company.com",
+      passwordLabel: "Password",
+      passwordPlaceholder: "••••••••",
+      confirmPasswordLabel: "Confirm Password",
+      confirmPasswordPlaceholder: "••••••••",
+      signUp: "Create Account",
+      hasAccount: "Already have an account?",
+      signIn: "Sign In",
+      terms: "By registering, you agree to our Terms of Service and Privacy Policy."
+    },
     footer: {
       rights: "All rights reserved. Crafted with precision and elegance.",
       links: {
@@ -1556,7 +1572,7 @@ export const translations = {
             { title: "Bros Geometris Art Deco", price: "Rp 22.000.000,00 IDR" },
             { title: "Pin Mutiara Klasik Bow", price: "Rp 9.500.000,00 IDR" },
             { title: "Bros Barok Peacock", price: "Rp 38.000.000,00 IDR" },
-            { title: "Bros Vintage Starburst", price: "Rp 19.000.000,00 IDR" },
+            { title: "Vintage Starburst Bros", price: "Rp 19.000.000,00 IDR" },
             { title: "Pin Stick Pin Modern", price: "Rp 6.000.000,00 IDR" }
           ]
         },
@@ -1696,6 +1712,22 @@ export const translations = {
       noAccount: "Belum punya akun?",
       requestAccess: "Daftar",
       securePortal: "Portal GDP Aman"
+    },
+    register: {
+      title: "Buat Akun",
+      description: "Bergabunglah dengan ekosistem eksklusif Genesis Digital Pearl",
+      nameLabel: "Nama Lengkap",
+      namePlaceholder: "Alexander Sterling",
+      emailLabel: "Alamat Email",
+      emailPlaceholder: "nama@perusahaan.com",
+      passwordLabel: "Kata Sandi",
+      passwordPlaceholder: "••••••••",
+      confirmPasswordLabel: "Konfirmasi Kata Sandi",
+      confirmPasswordPlaceholder: "••••••••",
+      signUp: "Daftar Sekarang",
+      hasAccount: "Sudah memiliki akun?",
+      signIn: "Masuk",
+      terms: "Dengan mendaftar, Anda menyetujui Ketentuan Layanan dan Kebijakan Privasi kami."
     },
     footer: {
       rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi dan keanggunan.",

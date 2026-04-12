@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -98,9 +97,9 @@ export default function LoginPage() {
                 <div className="pt-8 border-t border-primary/5 text-center space-y-4">
                   <p className="text-xs text-muted-foreground font-light">
                     {t.login.noAccount}{" "}
-                    <button className="text-secondary font-bold hover:underline underline-offset-4">
+                    <Link href="/register" className="text-secondary font-bold hover:underline underline-offset-4">
                       {t.login.requestAccess}
-                    </button>
+                    </Link>
                   </p>
                   <div className="flex items-center justify-center gap-2 text-[10px] text-primary/30 uppercase tracking-[0.2em] font-bold">
                     <ShieldCheck className="w-3 h-3" />

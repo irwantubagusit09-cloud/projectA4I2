@@ -1,0 +1,140 @@
+"use client";
+
+import { useState, useEffect } from "react";
+import { Navbar } from "@/components/navbar";
+import { Footer } from "@/components/footer";
+import { useLanguage } from "@/context/language-context";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { ArrowLeft, UserPlus, ShieldCheck } from "lucide-react";
+import Link from "next/link";
+import Image from "next/image";
+
+export default function RegisterPage() {
+  const { t } = useLanguage();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
+  return (
+    <main className="min-h-screen bg-background flex flex-col">
+      <Navbar />
+      
+      <section className="flex-1 pt-40 pb-24 relative overflow-hidden flex items-center justify-center">
+        {/* Background Decor */}
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20 pointer-events-none" />
+        <div className="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl pointer-events-none" />
+        
+        <div className="container mx-auto px-6 relative z-10">
+          <div className="max-w-md mx-auto space-y-8">
+            <Button asChild variant="ghost" className="gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
+              <Link href="/login">
+                <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                {t.common.back}
+              </Link>
+            </Button>
+
+            <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
+              <CardHeader className="space-y-6 pt-12 pb-8 text-center">
+                <div className="flex justify-center mb-2">
+                  <div className="w-24 h-24 rounded-2xl bg-white flex items-center justify-center border border-secondary/20 shadow-xl overflow-hidden relative">
+                    <Image 
+                      src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                      alt="Logo" 
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                </div>
+                <div className="space-y-2">
+                  <CardTitle className="text-2xl font-light text-primary uppercase tracking-widest">
+                    {t.register.title}
+                  </CardTitle>
+                  <CardDescription className="font-light italic">
+                    {t.register.description}
+                  </CardDescription>
+                </div>
+              </CardHeader>
+              <CardContent className="px-10 pb-12 space-y-6">
+                <form className="space-y-6">
+                  <div className="space-y-2">
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.register.nameLabel}
+                    </Label>
+                    <Input 
+                      type="text" 
+                      placeholder={t.register.namePlaceholder} 
+                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.register.emailLabel}
+                    </Label>
+                    <Input 
+                      type="email" 
+                      placeholder={t.register.emailPlaceholder} 
+                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.register.passwordLabel}
+                    </Label>
+                    <Input 
+                      type="password" 
+                      placeholder={t.register.passwordPlaceholder} 
+                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.register.confirmPasswordLabel}
+                    </Label>
+                    <Input 
+                      type="password" 
+                      placeholder={t.register.confirmPasswordPlaceholder} 
+                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                    />
+                  </div>
+                  
+                  <div className="pt-2">
+                    <p className="text-[10px] text-muted-foreground font-light text-center leading-relaxed">
+                      {t.register.terms}
+                    </p>
+                  </div>
+
+                  <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 h-auto font-bold text-sm uppercase tracking-[0.2em] shadow-xl shadow-primary/20 group">
+                    {t.register.signUp}
+                    <UserPlus className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  </Button>
+                </form>
+
+                <div className="pt-8 border-t border-primary/5 text-center space-y-4">
+                  <p className="text-xs text-muted-foreground font-light">
+                    {t.register.hasAccount}{" "}
+                    <Link href="/login" className="text-secondary font-bold hover:underline underline-offset-4">
+                      {t.register.signIn}
+                    </Link>
+                  </p>
+                  <div className="flex items-center justify-center gap-2 text-[10px] text-primary/30 uppercase tracking-[0.2em] font-bold">
+                    <ShieldCheck className="w-3 h-3" />
+                    {t.login.securePortal}
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}
