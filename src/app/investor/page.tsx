@@ -69,15 +69,9 @@ export default function InvestorPage() {
               {t.investor.description}
             </p>
             
-            <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+            <div className="flex justify-center pt-4">
               <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 h-auto text-lg font-light">
                 {t.investor.cta}
-              </Button>
-              <Button asChild size="lg" variant="outline" className="rounded-full px-10 py-7 h-auto text-lg gap-2 border-primary/20 hover:bg-primary hover:text-white transition-all duration-300 font-light">
-                <Link href="/">
-                  <ArrowLeft className="w-5 h-5" />
-                  {t.investor.backToHome}
-                </Link>
               </Button>
             </div>
           </div>
