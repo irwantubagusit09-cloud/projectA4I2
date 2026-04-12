@@ -242,7 +242,7 @@ export const translations = {
         benefitsText: "The GDP cryptocurrency offers unique value propositions for our global partners:",
         benefitsList: [
           { title: "Zero Border Friction", desc: "Execute multi-million dollar transactions across borders in seconds, not days." },
-          { title: "Ecosystem Rewards", desc: "Holders gain exclusive access to limited-edition pearl drops and private auctions." },
+          { title: "Hadiah Ekosistem", desc: "Holders gain exclusive access to limited-edition pearl drops and private auctions." },
           { title: "Utility & Governance", desc: "Tokens provide voting rights on future ecosystem developments and farm expansions." },
           { title: "Market Adoption", desc: "As the primary medium for our global trade, token utility is directly tied to ecosystem growth." }
         ],
@@ -660,7 +660,7 @@ export const translations = {
       ],
       collectionSection: {
         label: "NEW COLLECTION",
-        title: "Ophidia",
+        title: "GALLERY GDP 88",
         description: "To celebrate The Year of The Snake, AUTORE's Ophidia Collection of jewelled Serpents, draw inspiration from the historical and ancient mythological symbolism of fertility, rebirth, transformation, healing and protection.",
         button: "SHOP THE COLLECTION"
       },
@@ -1621,7 +1621,7 @@ export const translations = {
       ],
       collectionSection: {
         label: "KOLEKSI BARU",
-        title: "Ophidia",
+        title: "GALLERY GDP 88",
         description: "Untuk merayakan Tahun Ular, Koleksi Ophidia dari AUTORE menampilkan ular-ular bertahtakan permata, mengambil inspirasi dari simbolisme mitologi kuno dan sejarah tentang kesuburan, kelahiran kembali, transformasi, penyembuhan, dan perlindungan.",
         button: "SHOP THE COLLECTION"
       },
