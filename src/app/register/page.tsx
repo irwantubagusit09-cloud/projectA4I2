@@ -96,6 +96,18 @@ export default function RegisterPage() {
                     />
                   </div>
 
+                  {/* Kolom Foto ID Baru */}
+                  <div className="space-y-2">
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.register.idPhotoLabel}
+                    </Label>
+                    <Input 
+                      type="file" 
+                      accept="image/*"
+                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent cursor-pointer file:bg-transparent file:border-0 file:text-[10px] file:font-bold file:uppercase file:tracking-widest file:text-secondary hover:file:text-primary file:cursor-pointer"
+                    />
+                  </div>
+
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.passwordLabel}

@@ -857,6 +857,7 @@ export const translations = {
       emailPlaceholder: "name@company.com",
       idLabel: "ID Number",
       idPlaceholder: "GDP-XXXXX",
+      idPhotoLabel: "ID Photo",
       passwordLabel: "Password",
       passwordPlaceholder: "••••••••",
       confirmPasswordLabel: "Confirm Password",
@@ -1127,7 +1128,7 @@ export const translations = {
           { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun lapisan blockchain inti untuk paspor mutiara yang tidak dapat diubah." },
           { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengawasi proses penilaian fisik." },
           { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
-          { item: "Jaminan Kualitas & Standarisasi", cost: "$150,000", desc: "Menjamin kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
+          { item: "Kualitas Dasar & Standarisasi", cost: "$150,000", desc: "Menjamin kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
         ],
         benefitsTitle: "Manfaat Ekosistem",
         benefitsText: "Standardisasi adalah landasan pasar yang sehat dan berkembang:",
@@ -1734,6 +1735,7 @@ export const translations = {
       emailPlaceholder: "nama@perusahaan.com",
       idLabel: "Nomor ID",
       idPlaceholder: "GDP-XXXXX",
+      idPhotoLabel: "Foto ID",
       passwordLabel: "Kata Sandi",
       passwordPlaceholder: "••••••••",
       confirmPasswordLabel: "Konfirmasi Kata Sandi",
