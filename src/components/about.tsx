@@ -39,7 +39,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: !isHomePage ? t.about.boardOfDirectors : t.about.values.digitalTransformation.title,
       desc: t.about.values.digitalTransformation.desc,
-      href: "/digital-transformation",
+      href: "/direksi",
       imageUrl: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
       imageHint: "digital innovation"
     },

@@ -326,6 +326,9 @@ export const translations = {
         }
       }
     },
+    direksi: {
+      subtitle: "Leadership & Visionaries Behind the Pearl Revolution",
+    },
     pearlDetails: {
       title: "The Essence of South Sea Pearl",
       subtitle: "A Journey Through Nature's Finest Gem",
@@ -805,7 +808,7 @@ export const translations = {
         home: "Home",
         about: "About Us",
         contact: "ROAD MAP",
-        privacy: "Privacy",
+        directors: "Board of Directors",
       }
     }
   },
@@ -1136,6 +1139,9 @@ export const translations = {
         }
       }
     },
+    direksi: {
+      subtitle: "Kepemimpinan & Visioner di Balik Revolusi Mutiara",
+    },
     pearlDetails: {
       title: "Karakteristik Mutiara Laut Selatan",
       subtitle: "Perjalanan Melalui Permata Alam Terbaik",
@@ -1360,7 +1366,7 @@ export const translations = {
         {
           name: "Sertifikat NFT Provenans",
           price: "$2,800",
-          desc: "Otentikasi berbasis blockchain untuk hasil Mutiara Laut Selatan yang langka."
+          desc: "Otentikasi berbasis blockchain for hasil Mutiara Laut Selatan yang langka."
         },
         {
           name: "Dompet Aman Obsidian Node",
@@ -1615,7 +1621,7 @@ export const translations = {
         home: "Beranda",
         about: "Tentang Kami",
         contact: "ROAD MAP",
-        privacy: "Privasi",
+        directors: "Direksi",
       }
     }
   }

@@ -64,7 +64,7 @@ export function Footer() {
             <Link href="/#home" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.home}</Link>
             <Link href="/about" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.about}</Link>
             <Link href="/investor/roadmap" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.contact}</Link>
-            <Link href="#" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.privacy}</Link>
+            <Link href="/direksi" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.directors}</Link>
           </div>
 
           <div className="flex space-x-4">
