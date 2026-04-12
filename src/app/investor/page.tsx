@@ -10,6 +10,7 @@ import { TrendingUp, ShieldCheck, Globe, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { cn } from "@/lib/utils";
 
 export default function InvestorPage() {
   const { t } = useLanguage();
@@ -116,7 +117,12 @@ export default function InvestorPage() {
                           src={item.image} 
                           alt={item.name} 
                           fill 
-                          className="object-cover scale-105 group-hover:scale-110 transition-transform duration-[2000ms]"
+                          className={cn(
+                            "transition-transform duration-[2000ms]",
+                            item.name === "ABI PEARL" 
+                              ? "object-contain p-4" 
+                              : "object-cover scale-105 group-hover:scale-110"
+                          )}
                         />
                       )}
                       <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-60 z-20" />
