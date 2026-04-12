@@ -6,7 +6,7 @@ import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Languages, ChevronDown, Clock, User, LogIn, LogOut, Settings } from "lucide-react";
+import { Menu, X, Languages, ChevronDown, Clock, User, LogIn, LogOut } from "lucide-react";
 import { useLanguage, type Language } from "@/context/language-context";
 import {
   DropdownMenu,
@@ -237,13 +237,6 @@ export function Navbar() {
                   </Link>
                 </DropdownMenuItem>
                 <DropdownMenuSeparator className="bg-primary/5 my-1" />
-                <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
-                  <Link href="/admin" className="flex items-center gap-3 w-full">
-                    <Settings className="w-4 h-4 text-secondary" />
-                    {t.nav.admin}
-                  </Link>
-                </DropdownMenuItem>
-                <DropdownMenuSeparator className="bg-primary/5 my-1" />
                 <DropdownMenuItem 
                   onClick={handleLogout}
                   className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all text-destructive hover:bg-destructive/5 hover:text-destructive focus:bg-destructive/5 focus:text-destructive outline-none"
@@ -310,12 +303,6 @@ export function Navbar() {
                 <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
                   <LogIn className="w-5 h-5 text-secondary" />
                   {t.nav.login}
-                </Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
-                <Link href="/admin" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
-                  <Settings className="w-5 h-5 text-secondary" />
-                  {t.nav.admin}
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuSeparator />
