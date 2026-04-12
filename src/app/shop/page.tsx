@@ -179,8 +179,8 @@ export default function ShopPage() {
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
               {/* Left: Collection Image with larger square frame */}
-              <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2]">
-                <div className="relative aspect-square w-full max-w-[650px] overflow-hidden shadow-2xl bg-white p-10 border border-primary/5">
+              <div className="p-8 md:p-16 lg:p-24 flex items-center justify-center bg-[#F9F7F2]">
+                <div className="relative aspect-square w-full max-w-[850px] overflow-hidden shadow-2xl bg-white p-10 border border-primary/5">
                   <Image 
                     src={PlaceHolderImages.find(img => img.id === "collection-ophidia")?.imageUrl || ""} 
                     alt="Gallery GDP 88"
@@ -234,8 +234,8 @@ export default function ShopPage() {
                 </div>
               </div>
               {/* Right: Collection Image with larger square frame */}
-              <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2] md:order-2">
-                <div className="relative aspect-square w-full max-w-[650px] overflow-hidden shadow-2xl bg-white p-10 border border-primary/5">
+              <div className="p-8 md:p-16 lg:p-24 flex items-center justify-center bg-[#F9F7F2] md:order-2">
+                <div className="relative aspect-square w-full max-w-[850px] overflow-hidden shadow-2xl bg-white p-10 border border-primary/5">
                   <Image 
                     src={PlaceHolderImages.find(img => img.id === "collection-papillion")?.imageUrl || ""} 
                     alt="Certificate of Authenticity"
