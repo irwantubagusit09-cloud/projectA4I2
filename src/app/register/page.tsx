@@ -8,7 +8,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { ArrowLeft, UserPlus, ShieldCheck, Eye, EyeOff } from "lucide-react";
+import { Alert, AlertDescription } from "@/components/ui/alert";
+import { ArrowLeft, UserPlus, ShieldCheck, Eye, EyeOff, AlertCircle } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
@@ -26,6 +27,8 @@ export default function RegisterPage() {
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [password, setPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
+  const [error, setError] = useState("");
 
   useEffect(() => {
     setMounted(true);
@@ -35,6 +38,20 @@ export default function RegisterPage() {
 
   const handleRegister = (e: React.FormEvent) => {
     e.preventDefault();
+    setError("");
+
+    // 1. Logic: Check if passwords match
+    if (password !== confirmPassword) {
+      setError(language === 'ID' ? "Kata sandi tidak cocok." : "Passwords do not match.");
+      return;
+    }
+
+    // 2. Logic: Validate password complexity (Regex)
+    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/;
+    if (!passwordRegex.test(password)) {
+      setError(t.register.passwordHint);
+      return;
+    }
     
     // Get existing accounts
     const existingAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
@@ -57,6 +74,8 @@ export default function RegisterPage() {
     // Redirect to login with info
     router.push("/login?registered=true");
   };
+
+  const language = t.nav.home === "Beranda" ? "ID" : "EN";
 
   return (
     <main className="min-h-screen bg-background flex flex-col">
@@ -99,6 +118,15 @@ export default function RegisterPage() {
               </CardHeader>
               <CardContent className="px-10 pb-12 space-y-6">
                 <form onSubmit={handleRegister} className="space-y-6">
+                  {error && (
+                    <Alert variant="destructive" className="rounded-2xl bg-destructive/5 border-destructive/20 text-destructive animate-in fade-in zoom-in-95">
+                      <AlertCircle className="h-4 w-4" />
+                      <AlertDescription className="text-[10px] font-bold uppercase tracking-wider leading-relaxed">
+                        {error}
+                      </AlertDescription>
+                    </Alert>
+                  )}
+
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.usernameLabel}
@@ -177,7 +205,6 @@ export default function RegisterPage() {
                         placeholder={t.register.passwordPlaceholder} 
                         className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
                         required
-                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$"
                       />
                       <button
                         type="button"
@@ -190,6 +217,29 @@ export default function RegisterPage() {
                     <p className="text-[9px] text-muted-foreground font-light leading-tight ml-1 mt-1">
                       {t.register.passwordHint}
                     </p>
+                  </div>
+
+                  <div className="space-y-2">
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.register.confirmPasswordLabel}
+                    </Label>
+                    <div className="relative group">
+                      <Input 
+                        type={showConfirmPassword ? "text" : "password"} 
+                        value={confirmPassword}
+                        onChange={(e) => setConfirmPassword(e.target.value)}
+                        placeholder={t.register.confirmPasswordPlaceholder} 
+                        className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
+                        required
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowConfirmPassword(!showConfirmPassword)}
+                        className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
+                      >
+                        {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                      </button>
+                    </div>
                   </div>
                   
                   <div className="pt-2">
