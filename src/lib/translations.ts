@@ -671,7 +671,7 @@ export const translations = {
         button: "SHOP THE COLLECTION"
       },
       inquiry: {
-        title: "Exclusive Inquiry",
+        title: "Authenticity Certificate – Genesis Digital Pearl (GDP)",
         subtitle: "Apply for Private Certification",
         conciergeLabel: "Elite Concierge Service",
         conciergeSub: "Exclusively for Private Collectors",
@@ -920,7 +920,7 @@ export const translations = {
       description: "Join the exclusive Genesis Digital Pearl ecosystem",
       usernameLabel: "User Name",
       usernamePlaceholder: "alex_sterling",
-      nameLabel: "Full Name",
+      nameLabel: "Name Label",
       namePlaceholder: "Alexander Sterling",
       emailLabel: "Email Address",
       emailPlaceholder: "name@company.com",
@@ -1632,7 +1632,7 @@ export const translations = {
         button: "SHOP THE COLLECTION"
       },
       inquiry: {
-        title: "Pertanyaan Eksklusif",
+        title: "Sertifikat Keaslian – Genesis Digital Pearl (GDP)",
         subtitle: "Ajukan Sertifikat Pribadi",
         conciergeLabel: "Layanan Concierge Elit",
         conciergeSub: "Eksklusif untuk Kolektor Pribadi",
