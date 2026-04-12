@@ -3,7 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Languages, ChevronDown, Clock, User, LogIn, LogOut, Settings } from "lucide-react";
@@ -90,6 +90,7 @@ export function Navbar() {
   const [currentTime, setCurrentTime] = React.useState<Date | null>(null);
   const { language, setLanguage, t } = useLanguage();
   const pathname = usePathname();
+  const router = useRouter();
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -127,6 +128,12 @@ export function Navbar() {
     month: 'short',
     day: 'numeric'
   }) : '';
+
+  const handleLogout = () => {
+    // Simulasi logout: arahkan ke beranda
+    setIsMobileMenuOpen(false);
+    router.push("/");
+  };
 
   return (
     <nav
@@ -235,7 +242,10 @@ export function Navbar() {
                   </Link>
                 </DropdownMenuItem>
                 <DropdownMenuSeparator className="bg-primary/5 my-1" />
-                <DropdownMenuItem className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all text-destructive hover:bg-destructive/5 hover:text-destructive focus:bg-destructive/5 focus:text-destructive outline-none">
+                <DropdownMenuItem 
+                  onClick={handleLogout}
+                  className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all text-destructive hover:bg-destructive/5 hover:text-destructive focus:bg-destructive/5 focus:text-destructive outline-none"
+                >
                   <div className="flex items-center gap-3 w-full">
                     <LogOut className="w-4 h-4" />
                     {t.nav.logout}
@@ -307,7 +317,10 @@ export function Navbar() {
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuSeparator />
-              <DropdownMenuItem className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl text-destructive">
+              <DropdownMenuItem 
+                onClick={handleLogout}
+                className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl text-destructive"
+              >
                 <div className="flex items-center gap-3">
                   <LogOut className="w-5 h-5" />
                   {t.nav.logout}
