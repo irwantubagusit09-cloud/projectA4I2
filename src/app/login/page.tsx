@@ -27,10 +27,14 @@ function LoginContent() {
 
   useEffect(() => {
     setMounted(true);
+    // Menampilkan pesan sukses jika baru saja mendaftar
     if (searchParams.get("registered") === "true") {
-      setSuccess("Pendaftaran berhasil! Akun Anda sedang menunggu verifikasi dari Admin.");
+      const isID = t.nav.home === "Beranda";
+      setSuccess(isID 
+        ? "Pendaftaran berhasil! Akun Anda sedang menunggu verifikasi dari Admin." 
+        : "Registration successful! Your account is awaiting Admin verification.");
     }
-  }, [searchParams]);
+  }, [searchParams, t.nav.home]);
 
   if (!mounted) return null;
 
@@ -39,7 +43,9 @@ function LoginContent() {
     setError("");
     setSuccess("");
 
-    // 1. Check for Unified Admin Access
+    const isID = t.nav.home === "Beranda";
+
+    // 1. Cek Akses Admin Utama (Kredensial Statis)
     if (userOrEmail === "Admin" && password === "Adminauthority") {
       localStorage.setItem("admin_auth", "true");
       localStorage.setItem("user_auth", "true");
@@ -49,7 +55,7 @@ function LoginContent() {
       return;
     }
 
-    // 2. Check for Standard Registered Users in localStorage
+    // 2. Cek Akses Pengguna yang Terdaftar di localStorage
     const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
     const user = accounts.find((acc: any) => 
       (acc.username === userOrEmail || acc.email === userOrEmail) && acc.password === password
@@ -57,16 +63,19 @@ function LoginContent() {
 
     if (user) {
       if (user.status === "pending") {
-        setError("Akses ditolak: Akun Anda masih dalam proses verifikasi oleh Admin.");
+        setError(isID 
+          ? "Akses ditolak: Akun Anda masih dalam proses verifikasi oleh Admin." 
+          : "Access denied: Your account is still in the Admin verification process.");
         return;
       }
       
-      // Approved User Login
+      // Login Berhasil untuk Pengguna yang Sudah Disetujui
       localStorage.setItem("user_auth", "true");
       localStorage.setItem("username", user.username);
       window.dispatchEvent(new Event("storage"));
       router.push("/profile");
     } else {
+      // Kredensial Salah
       setError(t.admin.login.invalid);
     }
   };

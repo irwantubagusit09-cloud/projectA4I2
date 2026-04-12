@@ -44,30 +44,36 @@ export default function RegisterPage() {
 
     const isID = t.nav.home === "Beranda";
 
-    // 1. Logic: Check if passwords match
+    // 1. Logika: Cek apakah kata sandi cocok
     if (password !== confirmPassword) {
       setError(isID ? "Kata sandi tidak cocok." : "Passwords do not match.");
       return;
     }
 
-    // 2. Logic: Validate password length (Minimal 8 digits)
+    // 2. Logika: Validasi panjang kata sandi (Minimal 8 karakter)
     if (password.length < 8) {
-      setError(isID ? "Pendaftaran Gagal: Kata sandi minimal harus 8 digit." : "Registration Failed: Password must be at least 8 characters.");
+      setError(isID ? "Pendaftaran Gagal: Kata sandi minimal harus 8 karakter." : "Registration Failed: Password must be at least 8 characters.");
       return;
     }
 
-    // 3. Logic: Validate password complexity
-    // Minimal 8 characters, must include Uppercase, Lowercase, and Number. 
-    // Allowing special characters but not requiring them.
+    // 3. Logika: Validasi kompleksitas kata sandi
+    // Harus mengandung Huruf Besar, Huruf Kecil, dan Angka. 
     const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
     if (!passwordRegex.test(password)) {
       setError(t.register.passwordHint);
       return;
     }
     
-    // Logic: Success - Proceed with registration
+    // Logika: Berhasil - Simpan ke localStorage
     const existingAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
     
+    // Cek apakah username atau email sudah ada
+    const isDuplicate = existingAccounts.some((acc: any) => acc.username === username || acc.email === email);
+    if (isDuplicate) {
+      setError(isID ? "Nama pengguna atau email sudah terdaftar." : "Username or email already registered.");
+      return;
+    }
+
     const newAccount = {
       id: Date.now(),
       username,
@@ -81,7 +87,7 @@ export default function RegisterPage() {
 
     localStorage.setItem("gdp_accounts", JSON.stringify([...existingAccounts, newAccount]));
     
-    // Show Pop-up Notification
+    // Menampilkan Notifikasi Berhasil
     toast({
       title: isID ? "Pendaftaran Berhasil!" : "Registration Successful!",
       description: isID 
@@ -90,7 +96,7 @@ export default function RegisterPage() {
       className: "bg-white border-secondary text-primary rounded-2xl shadow-2xl",
     });
 
-    // Redirect to login
+    // Arahkan ke halaman login
     setTimeout(() => {
       router.push("/login?registered=true");
     }, 1500);
@@ -195,18 +201,6 @@ export default function RegisterPage() {
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder={t.register.tlpPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
-                      required
-                    />
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
-                      {t.register.idPhotoLabel}
-                    </Label>
-                    <Input 
-                      type="file" 
-                      accept="image/*"
-                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent cursor-pointer file:bg-transparent file:border-0 file:text-[10px] file:font-bold file:uppercase file:tracking-widest file:text-secondary hover:file:text-primary file:cursor-pointer"
                       required
                     />
                   </div>
