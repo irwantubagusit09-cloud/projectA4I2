@@ -27,19 +27,31 @@ export default function ShopPage() {
   const [mounted, setMounted] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [isShopAllOpen, setIsShopAllOpen] = useState(false);
+  const [displayItems, setDisplayItems] = useState<any[]>([]);
 
   useEffect(() => {
     setMounted(true);
-  }, []);
+    // Load products from Admin Inventory
+    const adminProducts = JSON.parse(localStorage.getItem("gdp_shop_products") || "[]");
+    
+    // Combine Admin products with translated defaults
+    const defaultItems = t.shop.items.map((item, i) => ({
+      id: `default-${i}`,
+      name: item.name,
+      price: item.price,
+      description: item.desc,
+      imageUrl: PlaceHolderImages[i % PlaceHolderImages.length].imageUrl,
+      category: "Default"
+    }));
+
+    if (adminProducts.length > 0) {
+      setDisplayItems([...adminProducts, ...defaultItems]);
+    } else {
+      setDisplayItems(defaultItems);
+    }
+  }, [t.shop.items]);
 
   if (!mounted) return null;
-
-  const productImages = [
-    PlaceHolderImages.find(img => img.id === "product-genesis-core"),
-    PlaceHolderImages.find(img => img.id === "product-nft-cert"),
-    PlaceHolderImages.find(img => img.id === "product-obsidian-wallet"),
-    PlaceHolderImages.find(img => img.id === "product-heritage-asset"),
-  ];
 
   const handleInquirySubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -123,32 +135,39 @@ export default function ShopPage() {
             </Link>
           </div>
 
-          {/* 4R Portrait Grid - Larger images with tighter gap */}
+          {/* 4R Portrait Grid - Larger images with dynamic content */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-12 max-w-[1900px] mx-auto px-4">
-            {t.shop.items.slice(0, 4).map((product: any, i: number) => {
-              const productImage = productImages[i];
+            {displayItems.slice(0, 8).map((product: any, i: number) => {
               return (
-                <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 150}ms` }}>
-                  {/* Portrait Container - Borderless Larger Image */}
-                  <div className="relative aspect-[2/3] overflow-hidden transition-all duration-700">
+                <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
+                  {/* Portrait Container */}
+                  <div className="relative aspect-[2/3] overflow-hidden transition-all duration-700 shadow-lg hover:shadow-2xl">
                     <div className="relative w-full h-full overflow-hidden">
-                      {productImage && (
-                        <Image 
-                          src={productImage.imageUrl} 
-                          alt={product.name} 
-                          fill 
-                          className="object-cover transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
-                          priority={i < 4} 
-                        />
-                      )}
+                      <Image 
+                        src={product.imageUrl} 
+                        alt={product.name} 
+                        fill 
+                        className="object-cover transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
+                        priority={i < 4} 
+                      />
                     </div>
-                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-700 pointer-events-none" />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-700 pointer-events-none" />
+                    
+                    {/* Hover Quick Buy Overlay */}
+                    <div className="absolute bottom-6 left-0 right-0 flex justify-center opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                      <Button className="bg-white/90 backdrop-blur-md text-primary hover:bg-secondary hover:text-white rounded-full px-8 py-6 shadow-2xl font-bold uppercase tracking-widest text-[10px]">
+                        {t.shop.buyNow}
+                      </Button>
+                    </div>
                   </div>
 
                   {/* Centered Minimalist Text below image */}
-                  <div className="text-center px-2">
-                    <p className="text-[10px] md:text-[11px] font-medium text-primary/70 uppercase tracking-[0.15em] leading-relaxed">
-                      {product.name} | {product.price}
+                  <div className="text-center px-2 space-y-1">
+                    <p className="text-[10px] md:text-[11px] font-bold text-primary uppercase tracking-[0.15em] leading-relaxed">
+                      {product.name}
+                    </p>
+                    <p className="text-[9px] md:text-[10px] font-medium text-secondary/80 uppercase tracking-[0.2em]">
+                      {product.price}
                     </p>
                   </div>
                 </div>
@@ -156,7 +175,7 @@ export default function ShopPage() {
             })}
           </div>
 
-          {/* Ophidia Collection Featured Section - Image Left, Text Right */}
+          {/* Ophidia Collection Featured Section */}
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
               {/* Left: Collection Image */}
@@ -192,7 +211,7 @@ export default function ShopPage() {
             </div>
           </section>
 
-          {/* Papillion Collection Featured Section - Text Left, Image Right */}
+          {/* Papillion Collection Featured Section */}
           <section className="bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24 border-t border-primary/5">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
               {/* Left: Elegant Typography */}

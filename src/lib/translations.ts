@@ -38,7 +38,24 @@ export const translations = {
       tabs: {
         verifications: "User Verifications",
         inquiries: "Customer Inquiries",
-        inventory: "Asset Inventory"
+        inventory: "Inventory Management"
+      },
+      inventory: {
+        title: "Product Inventory",
+        addItem: "Add New Product",
+        name: "Product Name",
+        price: "Price (IDR/USD)",
+        category: "Category",
+        description: "Short Description",
+        imageUrl: "Image URL / Select",
+        submit: "Upload Product",
+        table: {
+          product: "Product",
+          price: "Price",
+          category: "Category",
+          actions: "Actions"
+        },
+        success: "Product successfully uploaded to the shop."
       },
       verificationTable: {
         user: "User / Email",
@@ -984,7 +1001,24 @@ export const translations = {
       tabs: {
         verifications: "Verifikasi Pengguna",
         inquiries: "Pertanyaan Pelanggan",
-        inventory: "Inventaris Aset"
+        inventory: "Kelola Inventaris Shop"
+      },
+      inventory: {
+        title: "Inventaris Produk Toko",
+        addItem: "Tambah Produk Baru",
+        name: "Nama Produk",
+        price: "Harga (IDR/USD)",
+        category: "Kategori",
+        description: "Deskripsi Singkat",
+        imageUrl: "URL Gambar / Pilih",
+        submit: "Unggah Produk",
+        table: {
+          product: "Produk",
+          price: "Harga",
+          category: "Kategori",
+          actions: "Tindakan"
+        },
+        success: "Produk berhasil diunggah ke halaman shop."
       },
       verificationTable: {
         user: "Pengguna / Email",
@@ -1302,7 +1336,7 @@ export const translations = {
       visionTitle: "Visi Dan Misi",
       integrationTitle: "Integrasi RFID dan Blockchain",
       rfidText: "- RFID sebagai jembatan fisik-digital. Setiap product diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi.",
-      visionText: " Vision:\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMission:\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, and integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, dan aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, dan pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
+      visionText: " Vision:\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMission:\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, and integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, and aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, and pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
           title: "Apa Itu Mutiara", 

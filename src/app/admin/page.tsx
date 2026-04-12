@@ -19,9 +19,15 @@ import {
   EyeOff,
   ArrowRight,
   Clock,
-  FileImage
+  FileImage,
+  Package,
+  Plus,
+  Trash2,
+  Image as ImageIcon
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
   Table,
@@ -42,36 +48,54 @@ import {
 import { useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
+import { useToast } from "@/hooks/use-toast";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function AdminDashboard() {
   const { t } = useLanguage();
   const router = useRouter();
+  const { toast } = useToast();
   const [mounted, setMounted] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [visiblePasswords, setVisiblePasswords] = useState<Record<number, boolean>>({});
   
-  // Real Account States
+  // States
   const [verifications, setVerifications] = useState<any[]>([]);
+  const [shopProducts, setShopProducts] = useState<any[]>([]);
   const [inquiries, setInquiries] = useState([
     { id: 1, name: "Budi Hartono", product: "Genesis Core Emerald", date: "2024-02-12", type: "Custom Order" },
     { id: 2, name: "Sarah Jenkins", product: "Heritage Digital Asset", date: "2024-02-11", type: "Certification" },
   ]);
+
+  // Form State for New Product
+  const [newProduct, setNewProduct] = useState({
+    name: "",
+    price: "",
+    category: "LOOSE PEARL",
+    description: "",
+    imageUrl: PlaceHolderImages[0].imageUrl
+  });
 
   useEffect(() => {
     setMounted(true);
     const auth = localStorage.getItem("admin_auth");
     if (auth === "true") {
       setIsAuthenticated(true);
-      loadAccounts();
+      loadData();
     } else {
       router.push("/login");
     }
   }, [router]);
 
-  const loadAccounts = () => {
+  const loadData = () => {
+    // Load Verifications
     const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
     setVerifications([...accounts].reverse());
+
+    // Load Shop Products
+    const products = JSON.parse(localStorage.getItem("gdp_shop_products") || "[]");
+    setShopProducts(products);
   };
 
   const handleApprove = (id: number) => {
@@ -81,7 +105,11 @@ export default function AdminDashboard() {
     );
     localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
     window.dispatchEvent(new Event("storage")); 
-    loadAccounts();
+    loadData();
+    toast({
+      title: "User Approved",
+      description: "The user has been verified successfully.",
+    });
   };
 
   const handleReject = (id: number) => {
@@ -89,7 +117,36 @@ export default function AdminDashboard() {
     const updatedAccounts = allAccounts.filter((acc: any) => acc.id !== id);
     localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
     window.dispatchEvent(new Event("storage"));
-    loadAccounts();
+    loadData();
+  };
+
+  const handleAddProduct = (e: React.FormEvent) => {
+    e.preventDefault();
+    const product = {
+      ...newProduct,
+      id: Date.now(),
+      dateAdded: new Date().toISOString().split('T')[0]
+    };
+    const updatedProducts = [...shopProducts, product];
+    localStorage.setItem("gdp_shop_products", JSON.stringify(updatedProducts));
+    setShopProducts(updatedProducts);
+    setNewProduct({
+      name: "",
+      price: "",
+      category: "LOOSE PEARL",
+      description: "",
+      imageUrl: PlaceHolderImages[0].imageUrl
+    });
+    toast({
+      title: t.admin.inventory.success,
+      className: "bg-emerald-50 border-emerald-200 text-emerald-800"
+    });
+  };
+
+  const handleDeleteProduct = (id: number) => {
+    const updatedProducts = shopProducts.filter(p => p.id !== id);
+    localStorage.setItem("gdp_shop_products", JSON.stringify(updatedProducts));
+    setShopProducts(updatedProducts);
   };
 
   const togglePasswordVisibility = (id: number) => {
@@ -141,7 +198,7 @@ export default function AdminDashboard() {
             {[
               { label: adminData.stats.totalInvestors, value: verifications.length.toString(), icon: Users, color: "text-blue-600" },
               { label: adminData.stats.pendingVerifications, value: verifications.filter(v => v.status === 'pending').length.toString(), icon: ShieldCheck, color: "text-secondary" },
-              { label: adminData.stats.activeInquiries, value: inquiries.length.toString(), icon: MessageSquare, color: "text-emerald-600" },
+              { label: "Active Products", value: shopProducts.length.toString(), icon: Package, color: "text-emerald-600" },
               { label: adminData.stats.revenueVolume, value: "$4.2M", icon: TrendingUp, color: "text-primary" },
             ].map((stat, i) => (
               <Card key={i} className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden group hover:-translate-y-1 transition-all">
@@ -164,15 +221,19 @@ export default function AdminDashboard() {
           </div>
 
           <Tabs defaultValue="verifications" className="space-y-8">
-            <TabsList className="bg-white/50 backdrop-blur-sm p-1 rounded-full border border-primary/5 inline-flex">
+            <TabsList className="bg-white/50 backdrop-blur-sm p-1 rounded-full border border-primary/5 inline-flex flex-wrap h-auto">
               <TabsTrigger value="verifications" className="rounded-full px-8 py-2.5 data-[state=active]:bg-primary data-[state=active]:text-white font-bold text-xs uppercase tracking-widest transition-all">
                 {adminData.tabs.verifications}
               </TabsTrigger>
               <TabsTrigger value="inquiries" className="rounded-full px-8 py-2.5 data-[state=active]:bg-primary data-[state=active]:text-white font-bold text-xs uppercase tracking-widest transition-all">
                 {adminData.tabs.inquiries}
               </TabsTrigger>
+              <TabsTrigger value="inventory" className="rounded-full px-8 py-2.5 data-[state=active]:bg-primary data-[state=active]:text-white font-bold text-xs uppercase tracking-widest transition-all">
+                {adminData.tabs.inventory}
+              </TabsTrigger>
             </TabsList>
 
+            {/* Verification Tab */}
             <TabsContent value="verifications" className="animate-in fade-in slide-in-from-bottom-4 duration-500">
               <Card className="border-none shadow-2xl bg-white rounded-[2.5rem] overflow-hidden">
                 <Table>
@@ -296,6 +357,7 @@ export default function AdminDashboard() {
               </Card>
             </TabsContent>
 
+            {/* Inquiries Tab */}
             <TabsContent value="inquiries" className="animate-in fade-in slide-in-from-bottom-4 duration-500">
               <Card className="border-none shadow-2xl bg-white rounded-[2.5rem] overflow-hidden">
                 <Table>
@@ -328,6 +390,147 @@ export default function AdminDashboard() {
                   </TableBody>
                 </Table>
               </Card>
+            </TabsContent>
+
+            {/* Inventory Management Tab */}
+            <TabsContent value="inventory" className="animate-in fade-in slide-in-from-bottom-4 duration-500 space-y-8">
+              <div className="grid lg:grid-cols-3 gap-8">
+                {/* Add Product Form */}
+                <Card className="lg:col-span-1 border-none shadow-2xl bg-white rounded-[2.5rem] h-fit">
+                  <CardHeader className="p-8 pb-0">
+                    <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-2">
+                      <Plus className="w-5 h-5 text-secondary" />
+                      {adminData.inventory.addItem}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="p-8">
+                    <form onSubmit={handleAddProduct} className="space-y-6">
+                      <div className="space-y-2">
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{adminData.inventory.name}</Label>
+                        <Input 
+                          value={newProduct.name}
+                          onChange={(e) => setNewProduct({...newProduct, name: e.target.value})}
+                          required
+                          className="rounded-xl border-primary/10"
+                        />
+                      </div>
+                      <div className="grid grid-cols-2 gap-4">
+                        <div className="space-y-2">
+                          <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{adminData.inventory.price}</Label>
+                          <Input 
+                            value={newProduct.price}
+                            onChange={(e) => setNewProduct({...newProduct, price: e.target.value})}
+                            placeholder="e.g. $1,200"
+                            required
+                            className="rounded-xl border-primary/10"
+                          />
+                        </div>
+                        <div className="space-y-2">
+                          <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{adminData.inventory.category}</Label>
+                          <select 
+                            className="w-full h-10 rounded-xl border border-primary/10 bg-background px-3 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+                            value={newProduct.category}
+                            onChange={(e) => setNewProduct({...newProduct, category: e.target.value})}
+                          >
+                            {t.shop.categories.shopAllItems.map((cat, i) => (
+                              <option key={i} value={cat}>{cat}</option>
+                            ))}
+                          </select>
+                        </div>
+                      </div>
+                      <div className="space-y-2">
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{adminData.inventory.description}</Label>
+                        <Textarea 
+                          value={newProduct.description}
+                          onChange={(e) => setNewProduct({...newProduct, description: e.target.value})}
+                          className="rounded-xl border-primary/10 resize-none h-24"
+                        />
+                      </div>
+                      <div className="space-y-4">
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Product Preview</Label>
+                        <div className="relative aspect-square rounded-2xl overflow-hidden bg-primary/5 border border-dashed border-primary/20 flex items-center justify-center">
+                          {newProduct.imageUrl ? (
+                            <Image src={newProduct.imageUrl} alt="Preview" fill className="object-cover" />
+                          ) : (
+                            <ImageIcon className="w-10 h-10 text-primary/10" />
+                          )}
+                        </div>
+                        <div className="grid grid-cols-4 gap-2">
+                          {PlaceHolderImages.slice(0, 4).map((img, i) => (
+                            <button
+                              key={i}
+                              type="button"
+                              onClick={() => setNewProduct({...newProduct, imageUrl: img.imageUrl})}
+                              className={cn(
+                                "relative aspect-square rounded-lg overflow-hidden border-2 transition-all",
+                                newProduct.imageUrl === img.imageUrl ? "border-secondary scale-95" : "border-transparent opacity-50 hover:opacity-100"
+                              )}
+                            >
+                              <Image src={img.imageUrl} alt="Option" fill className="object-cover" />
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                      <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 font-bold uppercase tracking-widest">
+                        {adminData.inventory.submit}
+                      </Button>
+                    </form>
+                  </CardContent>
+                </Card>
+
+                {/* Inventory List */}
+                <Card className="lg:col-span-2 border-none shadow-2xl bg-white rounded-[2.5rem] overflow-hidden h-fit">
+                  <TableHeader className="bg-primary/5">
+                    <TableRow>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.product}</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.category}</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.inventory.table.price}</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-right">{adminData.inventory.table.actions}</TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
+                    {shopProducts.length === 0 ? (
+                      <TableRow>
+                        <TableCell colSpan={4} className="p-20 text-center text-muted-foreground font-light italic">
+                          No products uploaded yet.
+                        </TableCell>
+                      </TableRow>
+                    ) : (
+                      shopProducts.map((product) => (
+                        <TableRow key={product.id} className="hover:bg-primary/5 transition-colors border-b border-primary/5">
+                          <TableCell className="p-6">
+                            <div className="flex items-center gap-4">
+                              <div className="relative w-12 h-12 rounded-lg overflow-hidden bg-muted shrink-0 shadow-sm">
+                                <Image src={product.imageUrl} alt={product.name} fill className="object-cover" />
+                              </div>
+                              <div className="flex flex-col">
+                                <span className="font-bold text-primary">{product.name}</span>
+                                <span className="text-[10px] text-muted-foreground line-clamp-1">{product.description}</span>
+                              </div>
+                            </div>
+                          </TableCell>
+                          <TableCell className="p-6">
+                            <Badge variant="outline" className="text-[10px] uppercase font-bold tracking-tighter bg-primary/5 border-none">
+                              {product.category}
+                            </Badge>
+                          </TableCell>
+                          <TableCell className="p-6 font-mono text-secondary font-bold text-xs">{product.price}</TableCell>
+                          <TableCell className="p-6 text-right">
+                            <Button 
+                              variant="ghost" 
+                              size="sm" 
+                              onClick={() => handleDeleteProduct(product.id)}
+                              className="text-destructive hover:bg-destructive/10 rounded-full h-10 w-10 p-0"
+                            >
+                              <Trash2 className="w-4 h-4" />
+                            </Button>
+                          </TableCell>
+                        </TableRow>
+                      ))
+                    )}
+                  </TableBody>
+                </Card>
+              </div>
             </TabsContent>
           </Tabs>
         </div>
