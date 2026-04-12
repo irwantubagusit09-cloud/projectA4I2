@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -6,7 +5,7 @@ import Link from "next/link";
 import { useLanguage } from "@/context/language-context";
 import { cn } from "@/lib/utils";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import Autoplay from "autoplay-carousel-react";
+import AutoplayPlugin from "embla-carousel-autoplay";
 import {
   Carousel,
   CarouselContent,
@@ -14,7 +13,6 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import AutoplayPlugin from "embla-carousel-autoplay";
 
 interface AboutProps {
   isHomePage?: boolean;
@@ -34,7 +32,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: !isHomePage ? t.about.legalCompany : t.about.values.excellence.title,
       desc: t.about.values.excellence.desc,
-      href: isHomePage ? "/farmer" : "/news",
+      href: !isHomePage ? "/legal-company" : "/farmer",
       imageUrl: PlaceHolderImages.find(img => img.id === (isHomePage ? "farmer-main" : "digital-pearl"))?.imageUrl,
       imageHint: isHomePage ? "pearl farmer" : "luxury jewelry"
     },

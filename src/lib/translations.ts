@@ -408,6 +408,25 @@ export const translations = {
         association: "Association: Member of Pearl Traders Association NTB"
       }
     },
+    legalCompany: {
+      backToAbout: "Back to About Us",
+      title: "Legal Company",
+      subtitle: "Certifications & Business Legality",
+      sections: [
+        {
+          title: "Business Registration",
+          content: "PT. Genesis Digital Pearl is officially registered as a corporate entity in Indonesia, specializing in marine agriculture and luxury goods trade. We maintain all necessary permits for international export and import of South Sea Pearls."
+        },
+        {
+          title: "Industry Association",
+          content: "As a proud member of the Pearl Traders Association of West Nusa Tenggara, we adhere to strict industry standards and ethical trading practices, ensuring the highest level of professionalism."
+        },
+        {
+          title: "Tax & Compliance",
+          content: "Our operations are fully compliant with Indonesian tax regulations and international financial reporting standards, providing a transparent foundation for our global investors."
+        }
+      ]
+    },
     governance: {
       badge: "Governance",
       title: "Corporate Governance",
@@ -1198,6 +1217,25 @@ export const translations = {
         location: "Lokasi: Mataram, Nusa Tenggara Barat",
         association: "Asosiasi: Anggota Himpunan Pedagang Mutiara NTB"
       }
+    },
+    legalCompany: {
+      backToAbout: "Kembali ke Tentang Kami",
+      title: "Legalitas Perusahaan",
+      subtitle: "Sertifikasi & Legalitas Bisnis",
+      sections: [
+        {
+          title: "Registrasi Bisnis",
+          content: "PT. Genesis Digital Pearl terdaftar secara resmi sebagai entitas korporasi di Indonesia, berspesialisasi dalam agrikultur laut dan perdagangan barang mewah. Kami menjaga semua izin yang diperlukan untuk ekspor dan impor internasional Mutiara Laut Selatan."
+        },
+        {
+          title: "Asosiasi Industri",
+          content: "Sebagai anggota terhormat dari Himpunan Pedagang Mutiara NTB, kami mematuhi standar industri yang ketat dan praktik perdagangan yang etis, memastikan tingkat profesionalisme tertinggi."
+        },
+        {
+          title: "Pajak & Kepatuhan",
+          content: "Operasi kami sepenuhnya patuh terhadap regulasi pajak Indonesia dan standar pelaporan keuangan internasional, memberikan landasan yang transparan bagi investor global kami."
+        }
+      ]
     },
     governance: {
       badge: "Tata Kelola",
