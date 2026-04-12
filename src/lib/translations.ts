@@ -470,6 +470,7 @@ export const translations = {
         { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
         { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
         { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
+        { title: "Digital Currency Integration", desc: "Implementing our native utility token to facilitate seamless global transactions and loyalty rewards within the pearl ecosystem." },
         { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
       ]
     },
@@ -801,10 +802,10 @@ export const translations = {
         { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature deep blue luster." },
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." },
         { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Iconic 18mm White South Sea Pearl." },
-        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature deep blue luster." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature Seni Luster." },
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." },
         { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Iconic 18mm White South Sea Pearl." },
-        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature deep blue luster." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature Seni Luster." },
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Elite collector's edition." }
       ]
     },
@@ -1362,6 +1363,7 @@ export const translations = {
         { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
         { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT and pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
         { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
+        { title: "Integrasi Mata Uang Digital", desc: "Mengimplementasikan token utilitas asli kami untuk memfasilitasi transaksi global yang lancar dan program loyalitas dalam ekosistem mutiara." },
         { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
       ]
     },

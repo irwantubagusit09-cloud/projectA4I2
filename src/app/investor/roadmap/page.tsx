@@ -3,7 +3,7 @@
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
-import { Milestone, ArrowLeft, Calendar, Rocket, Globe, Zap, Shield } from "lucide-react";
+import { Milestone, ArrowLeft, Calendar, Rocket, Globe, Zap, Shield, Coins } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { useState, useEffect } from "react";
@@ -39,9 +39,15 @@ export default function RoadmapPage() {
       icon: Globe
     },
     {
+      year: "2025 - 2026",
+      title: t.roadmap?.items?.[3]?.title || "Digital Currency Integration",
+      desc: t.roadmap?.items?.[3]?.desc || "Implementing our native utility token to facilitate seamless global transactions and loyalty rewards within the pearl ecosystem.",
+      icon: Coins
+    },
+    {
       year: "2026 & Beyond",
-      title: t.roadmap?.items?.[3]?.title || "Future Innovation",
-      desc: t.roadmap?.items?.[3]?.desc || "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance.",
+      title: t.roadmap?.items?.[4]?.title || "Future Innovation",
+      desc: t.roadmap?.items?.[4]?.desc || "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance.",
       icon: Rocket
     }
   ];
