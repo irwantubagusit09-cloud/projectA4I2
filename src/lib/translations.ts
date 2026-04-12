@@ -661,7 +661,7 @@ export const translations = {
       collectionSection: {
         label: "NEW COLLECTION",
         title: "GALLERY GDP 88",
-        description: "To celebrate The Year of The Snake, AUTORE's Ophidia Collection of jewelled Serpents, draw inspiration from the historical and ancient mythological symbolism of fertility, rebirth, transformation, healing and protection.",
+        description: "GENESIS DIGITAL PEARL proudly presents its latest product, a masterpiece merging physical luxury with future digital value. This product is not just jewelry or a collection, but a symbol of transforming digital assets into world-class artwork. Packaged in a deep green presentation box with gold accents, every detail is designed to reflect prestige, exclusivity, and timeless value.",
         button: "SHOP THE COLLECTION"
       },
       papillionSection: {
@@ -1622,7 +1622,7 @@ export const translations = {
       collectionSection: {
         label: "KOLEKSI BARU",
         title: "GALLERY GDP 88",
-        description: "Untuk merayakan Tahun Ular, Koleksi Ophidia dari AUTORE menampilkan ular-ular bertahtakan permata, mengambil inspirasi dari simbolisme mitologi kuno dan sejarah tentang kesuburan, kelahiran kembali, transformasi, penyembuhan, dan perlindungan.",
+        description: "GENESIS DIGITAL PEARL dengan bangga mempersembahkan produk terbaru sebuah mahakarya yang memadukan kemewahan fisik dengan nilai digital masa depan. Produk ini bukan sekadar perhiasan atau koleksi, melainkan simbol transformasi aset digital menjadi karya seni berkelas dunia. Dikemas dalam presentation box berwarna hijau tua dengan aksen emas, setiap detail dirancang untuk mencerminkan prestise, eksklusivitas, dan keabadian nilai. ",
         button: "SHOP THE COLLECTION"
       },
       papillionSection: {
