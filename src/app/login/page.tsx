@@ -31,8 +31,8 @@ function LoginContent() {
     if (searchParams.get("registered") === "true") {
       const isID = t.nav.home === "Beranda";
       setSuccess(isID 
-        ? "Pendaftaran berhasil! Akun Anda sedang menunggu verifikasi dari Admin." 
-        : "Registration successful! Your account is awaiting Admin verification.");
+        ? "Pendaftaran berhasil! Akun Anda telah aktif, silakan masuk." 
+        : "Registration successful! Your account is active, please sign in.");
     }
   }, [searchParams, t.nav.home]);
 
@@ -42,8 +42,6 @@ function LoginContent() {
     e.preventDefault();
     setError("");
     setSuccess("");
-
-    const isID = t.nav.home === "Beranda";
 
     // 1. Cek Akses Admin Utama (Kredensial Statis)
     if (userOrEmail === "Admin" && password === "Adminauthority") {
@@ -62,14 +60,7 @@ function LoginContent() {
     );
 
     if (user) {
-      if (user.status === "pending") {
-        setError(isID 
-          ? "Akses ditolak: Akun Anda masih dalam proses verifikasi oleh Admin." 
-          : "Access denied: Your account is still in the Admin verification process.");
-        return;
-      }
-      
-      // Login Berhasil untuk Pengguna yang Sudah Disetujui
+      // Akses langsung diberikan karena status disetel 'approved' saat daftar
       localStorage.setItem("user_auth", "true");
       localStorage.setItem("username", user.username);
       window.dispatchEvent(new Event("storage"));

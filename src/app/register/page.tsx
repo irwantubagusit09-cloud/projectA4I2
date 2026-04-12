@@ -57,7 +57,7 @@ export default function RegisterPage() {
     }
 
     // 3. Logika: Validasi kompleksitas kata sandi
-    // Harus mengandung Huruf Besar, Huruf Kecil, dan Angka. 
+    // Minimal 8 karakter, Huruf Besar, Huruf Kecil, dan Angka.
     const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
     if (!passwordRegex.test(password)) {
       setError(t.register.passwordHint);
@@ -81,7 +81,7 @@ export default function RegisterPage() {
       email,
       phone,
       password,
-      status: "pending",
+      status: "approved", // Langsung aktif tanpa persetujuan admin
       date: new Date().toISOString().split('T')[0]
     };
 
@@ -91,8 +91,8 @@ export default function RegisterPage() {
     toast({
       title: isID ? "Pendaftaran Berhasil!" : "Registration Successful!",
       description: isID 
-        ? "Akun Anda telah dibuat dan sedang menunggu verifikasi admin." 
-        : "Your account has been created and is awaiting admin verification.",
+        ? "Akun Anda telah aktif. Silakan masuk." 
+        : "Your account is now active. Please sign in.",
       className: "bg-white border-secondary text-primary rounded-2xl shadow-2xl",
     });
 
