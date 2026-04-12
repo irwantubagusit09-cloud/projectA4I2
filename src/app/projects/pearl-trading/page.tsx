@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -23,7 +22,6 @@ export default function PearlTradingDetail() {
   if (!mounted) return null;
 
   const tradingData = t.projectDetails.pearlTrading;
-  // Updated image ID to "product-genesis-core" which corresponds to /asset%20foto/WhatsApp%20Image%202026-02-10%20at%2014.08.08.jpeg
   const showcaseImage = PlaceHolderImages.find(img => img.id === "product-genesis-core")!;
 
   return (
@@ -79,14 +77,12 @@ export default function PearlTradingDetail() {
                   <p>{tradingData.narrative}</p>
                 </div>
                 <div className="flex gap-4 pt-6">
-                  <div className="p-4 bg-white rounded-2xl shadow-md border border-border flex items-center gap-3">
-                    <Globe className="w-6 h-6 text-secondary" />
-                    <span className="text-xs uppercase tracking-widest font-bold text-primary">Global Reach</span>
-                  </div>
-                  <div className="p-4 bg-white rounded-2xl shadow-md border border-border flex items-center gap-3">
-                    <BarChart3 className="w-6 h-6 text-secondary" />
-                    <span className="text-xs uppercase tracking-widest font-bold text-primary">Real-time Data</span>
-                  </div>
+                  {tradingData.narrativeBadges.map((badgeText: string, idx: number) => (
+                    <div key={idx} className="p-4 bg-white rounded-2xl shadow-md border border-border flex items-center gap-3">
+                      {idx === 0 ? <Globe className="w-6 h-6 text-secondary" /> : <BarChart3 className="w-6 h-6 text-secondary" />}
+                      <span className="text-xs uppercase tracking-widest font-bold text-primary">{badgeText}</span>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>

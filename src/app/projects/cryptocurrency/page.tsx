@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -78,14 +77,12 @@ export default function CryptocurrencyDetail() {
                   <p>{cryptoData.narrative}</p>
                 </div>
                 <div className="flex gap-4 pt-6">
-                  <div className="p-4 bg-white rounded-2xl shadow-md border border-border flex items-center gap-3">
-                    <ShieldCheck className="w-6 h-6 text-secondary" />
-                    <span className="text-xs uppercase tracking-widest font-bold text-primary">Immutable Ledger</span>
-                  </div>
-                  <div className="p-4 bg-white rounded-2xl shadow-md border border-border flex items-center gap-3">
-                    <Zap className="w-6 h-6 text-secondary" />
-                    <span className="text-xs uppercase tracking-widest font-bold text-primary">Instant Settle</span>
-                  </div>
+                  {cryptoData.narrativeBadges.map((badgeText: string, idx: number) => (
+                    <div key={idx} className="p-4 bg-white rounded-2xl shadow-md border border-border flex items-center gap-3">
+                      {idx === 0 ? <ShieldCheck className="w-6 h-6 text-secondary" /> : <Zap className="w-6 h-6 text-secondary" />}
+                      <span className="text-xs uppercase tracking-widest font-bold text-primary">{badgeText}</span>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>
@@ -150,10 +147,10 @@ export default function CryptocurrencyDetail() {
             <div className="mt-32 text-center animate-fade-in [animation-delay:800ms]">
               <div className="bg-primary rounded-[4rem] p-16 text-white relative overflow-hidden shadow-2xl">
                 <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                <h2 className="text-3xl md:text-4xl font-light mb-8 text-secondary tracking-widest uppercase">Empower the Economy</h2>
+                <h2 className="text-3xl md:text-4xl font-light mb-8 text-secondary tracking-widest uppercase">{cryptoData.ctaTitle}</h2>
                 <Button asChild size="lg" variant="secondary" className="rounded-full px-12 py-8 h-auto text-xl gap-3 font-light">
                   <Link href="/investor">
-                    Join the Digital Transformation
+                    {cryptoData.ctaButton}
                   </Link>
                 </Button>
               </div>
