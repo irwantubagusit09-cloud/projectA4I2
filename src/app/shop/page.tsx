@@ -135,8 +135,8 @@ export default function ShopPage() {
             </Link>
           </div>
 
-          {/* Large Square Grid - Displaying top 4 items with whole image visibility */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12 max-w-[1900px] mx-auto px-4">
+          {/* Large Square Grid - Displaying top 4 items with edge-to-edge compact layout */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2 mt-12 max-w-[2200px] mx-auto">
             {displayItems.slice(0, 4).map((product: any, i: number) => {
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
@@ -160,7 +160,7 @@ export default function ShopPage() {
                   </div>
 
                   {/* Centered Minimalist Text below image */}
-                  <div className="text-center px-2 space-y-1">
+                  <div className="text-center px-4 space-y-1 pb-6">
                     <p className="text-[10px] md:text-[11px] font-bold text-primary uppercase tracking-[0.15em] leading-relaxed">
                       {product.name}
                     </p>
