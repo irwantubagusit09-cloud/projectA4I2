@@ -135,7 +135,7 @@ export default function ShopPage() {
             </Link>
           </div>
 
-          {/* 4R Portrait Grid - Displaying only top 4 items as requested */}
+          {/* 4R Portrait Grid - Displaying only top 4 items */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-12 max-w-[1900px] mx-auto px-4">
             {displayItems.slice(0, 4).map((product: any, i: number) => {
               return (
@@ -175,7 +175,7 @@ export default function ShopPage() {
             })}
           </div>
 
-          {/* Ophidia Collection Featured Section */}
+          {/* GALLERY GDP 88 Featured Section */}
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
               {/* Left: Collection Image */}
@@ -183,7 +183,7 @@ export default function ShopPage() {
                 <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
                   <Image 
                     src={PlaceHolderImages.find(img => img.id === "collection-ophidia")?.imageUrl || ""} 
-                    alt="Ophidia Collection"
+                    alt="Gallery GDP 88"
                     fill
                     className="object-cover"
                   />
@@ -195,7 +195,7 @@ export default function ShopPage() {
                   <p className="text-[11px] font-bold tracking-[0.4em] text-primary/40 uppercase">
                     {t.shop.collectionSection.label}
                   </p>
-                  <h2 className="text-5xl md:text-6xl lg:text-7xl font-light text-primary tracking-tight leading-tight italic">
+                  <h2 className="text-3xl md:text-5xl lg:text-6xl font-light text-primary tracking-wide leading-tight italic">
                     {t.shop.collectionSection.title}
                   </h2>
                 </div>
@@ -211,7 +211,7 @@ export default function ShopPage() {
             </div>
           </section>
 
-          {/* Papillion Collection Featured Section */}
+          {/* CERTIFICATE OF AUTHENTICITY Featured Section */}
           <section className="bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24 border-t border-primary/5">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
               {/* Left: Elegant Typography */}
@@ -220,7 +220,7 @@ export default function ShopPage() {
                   <p className="text-[11px] font-bold tracking-[0.4em] text-primary/40 uppercase">
                     {t.shop.papillionSection.label}
                   </p>
-                  <h2 className="text-5xl md:text-6xl lg:text-7xl font-light text-primary tracking-tight leading-tight italic">
+                  <h2 className="text-3xl md:text-5xl lg:text-6xl font-light text-primary tracking-wide leading-tight italic">
                     {t.shop.papillionSection.title}
                   </h2>
                 </div>
@@ -238,7 +238,7 @@ export default function ShopPage() {
                 <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
                   <Image 
                     src={PlaceHolderImages.find(img => img.id === "collection-papillion")?.imageUrl || ""} 
-                    alt="Papillion Collection"
+                    alt="Certificate of Authenticity"
                     fill
                     className="object-cover"
                   />
