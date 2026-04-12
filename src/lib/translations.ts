@@ -167,7 +167,7 @@ export const translations = {
           content: "All data generated via RFID is permanently recorded on a decentralized blockchain. This ensures that provenance, grade, and ownership history are tamper-proof and accessible globally."
         },
         {
-          title: "NFT Provenance & Ownership",
+          title: "Asal-usul & Kepemilikan NFT",
           content: "Our pearls are paired with exclusive NFTs (Non-Fungible Tokens) that represent a secure digital certificate of authenticity, providing a modern way to manage luxury assets."
         },
         {
@@ -914,7 +914,7 @@ export const translations = {
       passwordPlaceholder: "••••••••",
       confirmPasswordLabel: "Confirm Password",
       confirmPasswordPlaceholder: "••••••••",
-      passwordHint: "Password must be at least 6 characters including uppercase, lowercase, and numbers.",
+      passwordHint: "Password must be at least 8 characters including uppercase, lowercase, and numbers.",
       signUp: "Create Account",
       hasAccount: "Already have an account?",
       signIn: "Sign In",
@@ -1459,6 +1459,7 @@ export const translations = {
       description: "Perjalanan kami dari warisan Indonesia menuju ekosistem digital global yang mewah dan terpercaya.",
       items: [
         { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
+        { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
         { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT and pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
         { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
         { title: "Integrasi Mata Uang Digital", desc: "Mengimplementasikan token utilitas asli kami untuk memfasilitasi transaksi global yang lancar dan program loyalitas dalam ekosistem mutiara." },
@@ -1856,7 +1857,7 @@ export const translations = {
       passwordPlaceholder: "••••••••",
       confirmPasswordLabel: "Konfirmasi Kata Sandi",
       confirmPasswordPlaceholder: "••••••••",
-      passwordHint: "Password harus terdiri minimal 6 digit terdiri dari Huruf Besar, Huruf kecil, dan Angka.",
+      passwordHint: "Password harus terdiri minimal 8 digit terdiri dari Huruf Besar, Huruf kecil, dan Angka.",
       signUp: "Daftar Sekarang",
       hasAccount: "Sudah memiliki akun?",
       signIn: "Masuk",

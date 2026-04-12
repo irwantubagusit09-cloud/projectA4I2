@@ -50,15 +50,15 @@ export default function RegisterPage() {
       return;
     }
 
-    // 2. Logic: Validate password length (Minimal 6 digits)
-    if (password.length < 6) {
-      setError(isID ? "Pendaftaran Gagal: Kata sandi minimal harus 6 digit." : "Registration Failed: Password must be at least 6 characters.");
+    // 2. Logic: Validate password length (Minimal 8 digits)
+    if (password.length < 8) {
+      setError(isID ? "Pendaftaran Gagal: Kata sandi minimal harus 8 digit." : "Registration Failed: Password must be at least 8 characters.");
       return;
     }
 
     // 3. Logic: Validate password complexity (Regex)
-    // Minimal 6 characters, must include Uppercase, Lowercase, and Number
-    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{6,}$/;
+    // Minimal 8 characters, must include Uppercase, Lowercase, and Number
+    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$/;
     if (!passwordRegex.test(password)) {
       setError(t.register.passwordHint);
       return;
