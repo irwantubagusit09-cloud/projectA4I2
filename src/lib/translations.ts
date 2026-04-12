@@ -41,7 +41,7 @@ export const translations = {
       },
       verificationTable: {
         user: "User / Email",
-        idNumber: "ID Number",
+        tlpNumber: "Tlp Number",
         idPhoto: "Document",
         date: "Applied Date",
         actions: "Actions"
@@ -984,7 +984,7 @@ export const translations = {
       },
       verificationTable: {
         user: "Pengguna / Email",
-        idNumber: "Nomor ID",
+        tlpNumber: "Nomor Tlp",
         idPhoto: "Dokumen",
         date: "Tanggal Daftar",
         actions: "Tindakan"
@@ -1308,7 +1308,7 @@ export const translations = {
         stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
         businessPartner: { title: "Masa Depan", desc: "Strategis aliansi dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
-        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatan definitif antara kemewahan warisan and infrastruktur digital masa depan, menetapkan standar global untuk teknologi ekosistem mutiara." },
+        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatif definitif antara kemewahan warisan and infrastruktur digital masa depan, menetapkan standar global untuk teknologi ekosistem mutiara." },
         digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutiara mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
         museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya Mutiara Laut Selatan." }
       },

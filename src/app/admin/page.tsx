@@ -36,9 +36,9 @@ import { useRouter } from "next/navigation";
 
 // Mock data for the dashboard
 const mockVerifications = [
-  { id: 1, name: "Ahmad Subarjo", email: "ahmad.s@email.com", idNumber: "GDP-10293", date: "2024-02-10", status: "pending" },
-  { id: 2, name: "Clara Wijaya", email: "clara.w@luxury.id", idNumber: "GDP-88271", date: "2024-02-11", status: "pending" },
-  { id: 3, name: "David Sterling", email: "d.sterling@private.com", idNumber: "GDP-00912", date: "2024-02-12", status: "pending" },
+  { id: 1, name: "Ahmad Subarjo", email: "ahmad.s@email.com", tlpNumber: "081299887712", date: "2024-02-10", status: "pending" },
+  { id: 2, name: "Clara Wijaya", email: "clara.w@luxury.id", tlpNumber: "081922334455", date: "2024-02-11", status: "pending" },
+  { id: 3, name: "David Sterling", email: "d.sterling@private.com", tlpNumber: "087711223344", date: "2024-02-12", status: "pending" },
 ];
 
 const mockInquiries = [
@@ -151,7 +151,7 @@ export default function AdminDashboard() {
                   <TableHeader className="bg-primary/5">
                     <TableRow>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.user}</TableHead>
-                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.idNumber}</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.tlpNumber}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.idPhoto}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.date}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-right">{adminData.verificationTable.actions}</TableHead>
@@ -168,7 +168,7 @@ export default function AdminDashboard() {
                         </TableCell>
                         <TableCell className="p-6">
                           <code className="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded-md font-bold">
-                            {user.idNumber}
+                            {user.tlpNumber}
                           </code>
                         </TableCell>
                         <TableCell className="p-6">
