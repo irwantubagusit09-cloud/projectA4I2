@@ -867,6 +867,20 @@ export const translations = {
       signIn: "Sign In",
       terms: "By registering, you agree to our Terms of Service and Privacy Policy."
     },
+    profile: {
+      title: "Investor Profile",
+      badge: "Elite Portal",
+      description: "Manage your luxury digital assets and personal credentials.",
+      personalInfo: "Personal Information",
+      name: "Full Name",
+      email: "Email Address",
+      idNumber: "ID Number",
+      status: "Account Status",
+      statusActive: "Verified Elite",
+      assetsTitle: "Asset Portfolio",
+      assetsEmpty: "No assets currently in portfolio.",
+      backToHome: "Back to Home",
+    },
     footer: {
       rights: "All rights reserved. Crafted with precision and elegance.",
       links: {
@@ -1744,6 +1758,20 @@ export const translations = {
       hasAccount: "Sudah memiliki akun?",
       signIn: "Masuk",
       terms: "Dengan mendaftar, Anda menyetujui Ketentuan Layanan dan Kebijakan Privasi kami."
+    },
+    profile: {
+      title: "Profil Investor",
+      badge: "Portal Elit",
+      description: "Kelola aset digital mewah dan kredensial pribadi Anda.",
+      personalInfo: "Informasi Pribadi",
+      name: "Nama Lengkap",
+      email: "Alamat Email",
+      idNumber: "Nomor ID",
+      status: "Status Akun",
+      statusActive: "Elit Terverifikasi",
+      assetsTitle: "Portofolio Aset",
+      assetsEmpty: "Belum ada aset dalam portofolio.",
+      backToHome: "Kembali ke Beranda",
     },
     footer: {
       rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi dan keanggunan.",

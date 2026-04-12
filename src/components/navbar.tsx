@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -217,7 +216,7 @@ export function Navbar() {
                 className="w-56 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100]"
               >
                 <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
-                  <Link href="/investor" className="flex items-center gap-3 w-full">
+                  <Link href="/profile" className="flex items-center gap-3 w-full">
                     <User className="w-4 h-4 text-secondary" />
                     {t.nav.profile}
                   </Link>
@@ -283,7 +282,7 @@ export function Navbar() {
               className="w-[calc(100vw-2rem)] rounded-2xl p-2 shadow-2xl border-primary/5 bg-white mt-2"
             >
               <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
-                <Link href="/investor" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
+                <Link href="/profile" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
                   <User className="w-5 h-5 text-secondary" />
                   {t.nav.profile}
                 </Link>

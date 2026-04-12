@@ -1,0 +1,148 @@
+"use client";
+
+import { useState, useEffect } from "react";
+import { Navbar } from "@/components/navbar";
+import { Footer } from "@/components/footer";
+import { useLanguage } from "@/context/language-context";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { User, Mail, IdCard, ShieldCheck, ArrowLeft, Gem } from "lucide-react";
+import Link from "next/link";
+import Image from "next/image";
+
+export default function ProfilePage() {
+  const { t } = useLanguage();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
+  const profileData = t.profile;
+
+  // Placeholder data for demo purposes
+  const user = {
+    name: "Alexander Sterling",
+    email: "a.sterling@private.com",
+    id: "GDP-88291-LX",
+    joinDate: "January 2024"
+  };
+
+  return (
+    <main className="min-h-screen bg-background">
+      <Navbar />
+      
+      <section className="pt-40 pb-24 relative overflow-hidden">
+        {/* Background Decor */}
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20 pointer-events-none" />
+        <div className="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl pointer-events-none" />
+        
+        <div className="container mx-auto px-6 relative z-10">
+          <div className="max-w-5xl mx-auto space-y-12">
+            <Button asChild variant="ghost" className="gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
+              <Link href="/">
+                <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                {profileData.backToHome}
+              </Link>
+            </Button>
+
+            <div className="text-center space-y-6 animate-fade-in">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-light uppercase tracking-widest">
+                <ShieldCheck className="w-4 h-4" />
+                <span>{profileData.badge}</span>
+              </div>
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-wider">
+                {profileData.title}
+              </h1>
+              <p className="text-lg text-muted-foreground font-light italic max-w-2xl mx-auto">
+                {profileData.description}
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-8 items-start">
+              {/* Profile Sidebar */}
+              <Card className="md:col-span-1 border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
+                <CardHeader className="p-8 text-center space-y-6">
+                  <div className="relative w-32 h-32 mx-auto">
+                    <div className="w-full h-full rounded-full bg-primary/5 border-2 border-secondary p-1">
+                      <div className="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden relative">
+                        <Image 
+                          src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                          alt="Profile Avatar" 
+                          fill
+                          className="object-cover opacity-20 grayscale"
+                        />
+                        <User className="w-12 h-12 text-primary relative z-10" />
+                      </div>
+                    </div>
+                    <div className="absolute bottom-0 right-0 w-8 h-8 bg-secondary rounded-full border-4 border-white flex items-center justify-center">
+                      <ShieldCheck className="w-4 h-4 text-primary" />
+                    </div>
+                  </div>
+                  <div>
+                    <h2 className="text-xl font-bold text-primary uppercase tracking-wide">{user.name}</h2>
+                    <p className="text-xs text-secondary font-bold uppercase tracking-widest mt-1">{profileData.statusActive}</p>
+                  </div>
+                </CardHeader>
+                <CardContent className="px-8 pb-8 space-y-6">
+                  <div className="pt-6 border-t border-primary/5 space-y-4">
+                    <div className="flex items-center gap-3">
+                      <div className="w-8 h-8 rounded-lg bg-primary/5 flex items-center justify-center">
+                        <Mail className="w-4 h-4 text-secondary" />
+                      </div>
+                      <div className="text-xs">
+                        <p className="text-primary/40 font-bold uppercase tracking-widest">{profileData.email}</p>
+                        <p className="text-primary font-medium">{user.email}</p>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-8 h-8 rounded-lg bg-primary/5 flex items-center justify-center">
+                        <IdCard className="w-4 h-4 text-secondary" />
+                      </div>
+                      <div className="text-xs">
+                        <p className="text-primary/40 font-bold uppercase tracking-widest">{profileData.idNumber}</p>
+                        <p className="text-primary font-medium">{user.id}</p>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              {/* Assets Section */}
+              <div className="md:col-span-2 space-y-8">
+                <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden h-full">
+                  <CardHeader className="p-10 border-b border-primary/5 flex flex-row items-center justify-between">
+                    <CardTitle className="text-2xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
+                      <Gem className="w-6 h-6 text-secondary" />
+                      {profileData.assetsTitle}
+                    </CardTitle>
+                    <div className="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center">
+                      <span className="text-primary font-bold">0</span>
+                    </div>
+                  </CardHeader>
+                  <CardContent className="p-20 text-center flex flex-col items-center justify-center space-y-6">
+                    <div className="w-20 h-20 rounded-3xl bg-primary/5 flex items-center justify-center mb-2">
+                      <Gem className="w-10 h-10 text-primary/10" />
+                    </div>
+                    <p className="text-muted-foreground font-light italic text-lg">
+                      {profileData.assetsEmpty}
+                    </p>
+                    <Button asChild variant="outline" className="rounded-full px-10 border-primary/20 hover:bg-primary hover:text-white transition-all">
+                      <Link href="/shop">
+                        {t.nav.shop}
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}
