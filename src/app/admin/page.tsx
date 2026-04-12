@@ -35,19 +35,6 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { useRouter } from "next/navigation";
 
-// Mock data for the dashboard
-const mockVerifications = [
-  { id: 1, name: "Ahmad Subarjo", email: "ahmad.s@email.com", tlpNumber: "081299887712", date: "2024-02-10", password: "Password123!", status: "pending" },
-  { id: 2, name: "Clara Wijaya", email: "clara.w@luxury.id", tlpNumber: "081922334455", date: "2024-02-11", password: "SecurePass@2024", status: "pending" },
-  { id: 3, name: "David Sterling", email: "d.sterling@private.com", tlpNumber: "087711223344", date: "2024-02-12", password: "EliteVault#88", status: "pending" },
-];
-
-const mockInquiries = [
-  { id: 1, name: "Budi Hartono", product: "Genesis Core Emerald", date: "2024-02-12", type: "Custom Order" },
-  { id: 2, name: "Sarah Jenkins", product: "Heritage Digital Asset", date: "2024-02-11", type: "Certification" },
-  { id: 3, name: "Liem Sioe", product: "Loose Pearl Grade A", date: "2024-02-10", type: "Wholesale" },
-];
-
 export default function AdminDashboard() {
   const { t } = useLanguage();
   const router = useRouter();
@@ -55,6 +42,13 @@ export default function AdminDashboard() {
   const [searchTerm, setSearchTerm] = useState("");
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [visiblePasswords, setVisiblePasswords] = useState<Record<number, boolean>>({});
+  
+  // Real Account States
+  const [verifications, setVerifications] = useState<any[]>([]);
+  const [inquiries, setInquiries] = useState([
+    { id: 1, name: "Budi Hartono", product: "Genesis Core Emerald", date: "2024-02-12", type: "Custom Order" },
+    { id: 2, name: "Sarah Jenkins", product: "Heritage Digital Asset", date: "2024-02-11", type: "Certification" },
+  ]);
 
   useEffect(() => {
     setMounted(true);
@@ -62,10 +56,37 @@ export default function AdminDashboard() {
     const auth = localStorage.getItem("admin_auth");
     if (auth === "true") {
       setIsAuthenticated(true);
+      loadAccounts();
     } else {
       router.push("/login");
     }
   }, [router]);
+
+  const loadAccounts = () => {
+    const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
+    // Only show pending verifications
+    setVerifications(accounts.filter((acc: any) => acc.status === "pending"));
+  };
+
+  const handleApprove = (id: number) => {
+    const allAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
+    const updatedAccounts = allAccounts.map((acc: any) => 
+      acc.id === id ? { ...acc, status: "approved" } : acc
+    );
+    localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
+    
+    // Refresh UI
+    loadAccounts();
+  };
+
+  const handleReject = (id: number) => {
+    const allAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
+    const updatedAccounts = allAccounts.filter((acc: any) => acc.id !== id);
+    localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
+    
+    // Refresh UI
+    loadAccounts();
+  };
 
   const togglePasswordVisibility = (id: number) => {
     setVisiblePasswords(prev => ({
@@ -117,8 +138,8 @@ export default function AdminDashboard() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {[
               { label: adminData.stats.totalInvestors, value: "1,284", icon: Users, color: "text-blue-600" },
-              { label: adminData.stats.pendingVerifications, value: "42", icon: ShieldCheck, color: "text-secondary" },
-              { label: adminData.stats.activeInquiries, value: "18", icon: MessageSquare, color: "text-emerald-600" },
+              { label: adminData.stats.pendingVerifications, value: verifications.length.toString(), icon: ShieldCheck, color: "text-secondary" },
+              { label: adminData.stats.activeInquiries, value: inquiries.length.toString(), icon: MessageSquare, color: "text-emerald-600" },
               { label: adminData.stats.revenueVolume, value: "$4.2M", icon: TrendingUp, color: "text-primary" },
             ].map((stat, i) => (
               <Card key={i} className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden group hover:-translate-y-1 transition-all">
@@ -149,9 +170,6 @@ export default function AdminDashboard() {
               <TabsTrigger value="inquiries" className="rounded-full px-8 py-2.5 data-[state=active]:bg-primary data-[state=active]:text-white font-bold text-xs uppercase tracking-widest transition-all">
                 {adminData.tabs.inquiries}
               </TabsTrigger>
-              <TabsTrigger value="inventory" className="rounded-full px-8 py-2.5 data-[state=active]:bg-primary data-[state=active]:text-white font-bold text-xs uppercase tracking-widest transition-all">
-                {adminData.tabs.inventory}
-              </TabsTrigger>
             </TabsList>
 
             <TabsContent value="verifications" className="animate-in fade-in slide-in-from-bottom-4 duration-500">
@@ -168,54 +186,69 @@ export default function AdminDashboard() {
                     </TableRow>
                   </TableHeader>
                   <TableBody>
-                    {mockVerifications.map((user) => (
-                      <TableRow key={user.id} className="hover:bg-primary/5 transition-colors border-b border-primary/5">
-                        <TableCell className="p-6">
-                          <div className="flex flex-col">
-                            <span className="font-bold text-primary">{user.name}</span>
-                            <span className="text-xs text-muted-foreground">{user.email}</span>
-                          </div>
-                        </TableCell>
-                        <TableCell className="p-6">
-                          <code className="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded-md font-bold">
-                            {user.tlpNumber}
-                          </code>
-                        </TableCell>
-                        <TableCell className="p-6">
-                          <Button variant="ghost" size="sm" className="text-secondary gap-2 hover:bg-secondary/10 hover:text-secondary rounded-full">
-                            <Eye className="w-4 h-4" />
-                            {t.common.view}
-                          </Button>
-                        </TableCell>
-                        <TableCell className="p-6 text-muted-foreground text-sm italic">{user.date}</TableCell>
-                        <TableCell className="p-6">
-                          <div className="flex items-center gap-2">
-                            <code className="text-xs bg-muted px-2 py-1 rounded">
-                              {visiblePasswords[user.id] ? user.password : "••••••••"}
-                            </code>
-                            <Button 
-                              variant="ghost" 
-                              size="icon" 
-                              className="h-8 w-8 hover:bg-primary/5 text-muted-foreground hover:text-secondary"
-                              onClick={() => togglePasswordVisibility(user.id)}
-                            >
-                              {visiblePasswords[user.id] ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
-                            </Button>
-                          </div>
-                        </TableCell>
-                        <TableCell className="p-6 text-right">
-                          <div className="flex justify-end gap-2">
-                            <Button size="sm" variant="ghost" className="text-destructive hover:bg-destructive/10 rounded-full">
-                              <XCircle className="w-4 h-4" />
-                            </Button>
-                            <Button size="sm" className="bg-primary hover:bg-primary/90 text-white rounded-full gap-2 px-4 shadow-md shadow-primary/10">
-                              <CheckCircle2 className="w-4 h-4 text-secondary" />
-                              {t.common.approve}
-                            </Button>
-                          </div>
+                    {verifications.length === 0 ? (
+                      <TableRow>
+                        <TableCell colSpan={6} className="p-20 text-center text-muted-foreground font-light italic">
+                          {adminData.empty}
                         </TableCell>
                       </TableRow>
-                    ))}
+                    ) : (
+                      verifications.map((user) => (
+                        <TableRow key={user.id} className="hover:bg-primary/5 transition-colors border-b border-primary/5">
+                          <TableCell className="p-6">
+                            <div className="flex flex-col">
+                              <span className="font-bold text-primary">{user.name}</span>
+                              <span className="text-xs text-muted-foreground">@{user.username} · {user.email}</span>
+                            </div>
+                          </TableCell>
+                          <TableCell className="p-6">
+                            <code className="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded-md font-bold">
+                              {user.phone}
+                            </code>
+                          </TableCell>
+                          <TableCell className="p-6">
+                            <Button variant="ghost" size="sm" className="text-secondary gap-2 hover:bg-secondary/10 hover:text-secondary rounded-full">
+                              <Eye className="w-4 h-4" />
+                              {t.common.view}
+                            </Button>
+                          </TableCell>
+                          <TableCell className="p-6 text-muted-foreground text-sm italic">{user.date}</TableCell>
+                          <TableCell className="p-6">
+                            <div className="flex items-center gap-2">
+                              <code className="text-xs bg-muted px-2 py-1 rounded">
+                                {visiblePasswords[user.id] ? user.password : "••••••••"}
+                              </code>
+                              <button 
+                                className="h-8 w-8 hover:bg-primary/5 text-muted-foreground hover:text-secondary flex items-center justify-center rounded-full transition-colors"
+                                onClick={() => togglePasswordVisibility(user.id)}
+                              >
+                                {visiblePasswords[user.id] ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                              </button>
+                            </div>
+                          </TableCell>
+                          <TableCell className="p-6 text-right">
+                            <div className="flex justify-end gap-2">
+                              <Button 
+                                size="sm" 
+                                variant="ghost" 
+                                onClick={() => handleReject(user.id)}
+                                className="text-destructive hover:bg-destructive/10 rounded-full"
+                              >
+                                <XCircle className="w-4 h-4" />
+                              </Button>
+                              <Button 
+                                size="sm" 
+                                onClick={() => handleApprove(user.id)}
+                                className="bg-primary hover:bg-primary/90 text-white rounded-full gap-2 px-4 shadow-md shadow-primary/10"
+                              >
+                                <CheckCircle2 className="w-4 h-4 text-secondary" />
+                                {t.common.approve}
+                              </Button>
+                            </div>
+                          </TableCell>
+                        </TableRow>
+                      ))
+                    )}
                   </TableBody>
                 </Table>
               </Card>
@@ -233,7 +266,7 @@ export default function AdminDashboard() {
                     </TableRow>
                   </TableHeader>
                   <TableBody>
-                    {mockInquiries.map((inquiry) => (
+                    {inquiries.map((inquiry) => (
                       <TableRow key={inquiry.id} className="hover:bg-primary/5 transition-colors border-b border-primary/5">
                         <TableCell className="p-6 font-bold text-primary">{inquiry.name}</TableCell>
                         <TableCell className="p-6">

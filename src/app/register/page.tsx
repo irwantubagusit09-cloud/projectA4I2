@@ -19,6 +19,13 @@ export default function RegisterPage() {
   const [mounted, setMounted] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+  
+  // Form States
+  const [username, setUsername] = useState("");
+  const [fullName, setFullName] = useState("");
+  const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
+  const [password, setPassword] = useState("");
 
   useEffect(() => {
     setMounted(true);
@@ -28,9 +35,27 @@ export default function RegisterPage() {
 
   const handleRegister = (e: React.FormEvent) => {
     e.preventDefault();
-    // Simplified registration logic for prototype
-    // In a real app, you would handle validation and server calls here
-    router.push("/login");
+    
+    // Get existing accounts
+    const existingAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
+    
+    // Create new account with pending status
+    const newAccount = {
+      id: Date.now(),
+      username,
+      name: fullName,
+      email,
+      phone,
+      password,
+      status: "pending",
+      date: new Date().toISOString().split('T')[0]
+    };
+
+    // Save to local database
+    localStorage.setItem("gdp_accounts", JSON.stringify([...existingAccounts, newAccount]));
+    
+    // Redirect to login with info
+    router.push("/login?registered=true");
   };
 
   return (
@@ -80,6 +105,8 @@ export default function RegisterPage() {
                     </Label>
                     <Input 
                       type="text" 
+                      value={username}
+                      onChange={(e) => setUsername(e.target.value)}
                       placeholder={t.register.usernamePlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                       required
@@ -91,6 +118,8 @@ export default function RegisterPage() {
                     </Label>
                     <Input 
                       type="text" 
+                      value={fullName}
+                      onChange={(e) => setFullName(e.target.value)}
                       placeholder={t.register.namePlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                       required
@@ -102,6 +131,8 @@ export default function RegisterPage() {
                     </Label>
                     <Input 
                       type="email" 
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
                       placeholder={t.register.emailPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                       required
@@ -114,6 +145,8 @@ export default function RegisterPage() {
                     </Label>
                     <Input 
                       type="tel" 
+                      value={phone}
+                      onChange={(e) => setPhone(e.target.value)}
                       placeholder={t.register.tlpPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                       required
@@ -139,6 +172,8 @@ export default function RegisterPage() {
                     <div className="relative group">
                       <Input 
                         type={showPassword ? "text" : "password"} 
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
                         placeholder={t.register.passwordPlaceholder} 
                         className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
                         required
@@ -155,26 +190,6 @@ export default function RegisterPage() {
                     <p className="text-[9px] text-muted-foreground font-light leading-tight ml-1 mt-1">
                       {t.register.passwordHint}
                     </p>
-                  </div>
-                  <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
-                      {t.register.confirmPasswordLabel}
-                    </Label>
-                    <div className="relative group">
-                      <Input 
-                        type={showConfirmPassword ? "text" : "password"} 
-                        placeholder={t.register.confirmPasswordPlaceholder} 
-                        className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
-                        required
-                      />
-                      <button
-                        type="button"
-                        onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                        className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
-                      >
-                        {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-                      </button>
-                    </div>
                   </div>
                   
                   <div className="pt-2">
