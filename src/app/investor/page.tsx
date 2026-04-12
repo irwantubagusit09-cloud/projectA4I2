@@ -37,7 +37,7 @@ export default function InvestorPage() {
   const ecosystemItems = [
     { 
       name: "Blockchain", 
-      image: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
+      image: PlaceHolderImages.find(img => img.id === "ecosystem-blockchain")?.imageUrl,
       desc: t.investor.ecosystem?.blockchain || "Secure digital ledger technology."
     },
     { 

@@ -89,6 +89,12 @@
       "description": "Papillion Collection Image",
       "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-01-27%20at%2013.39.25.jpeg",
       "imageHint": "luxury jewelry"
+    },
+    {
+      "id": "ecosystem-blockchain",
+      "description": "Blockchain ecosystem visualization",
+      "imageUrl": "/asset%20foto/Screenshot%202026-04-12%20165909.png",
+      "imageHint": "blockchain technology"
     }
   ]
 }
