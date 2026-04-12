@@ -418,8 +418,8 @@ export const translations = {
           content: "Here is a deeper explanation of what defines a natural pearl:"
         },
         {
-          title: "Farmer",
-          content: "A single natural South Sea Pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
+          title: "Pembudidaya",
+          content: "Sanya natural South Sea Pearl can take a decade to form and is thousands of times rarer than a cultured pearl, making it one of the most sought-after treasures in the world."
         },
         {
           title: "Digital Transformation",
@@ -633,7 +633,7 @@ export const translations = {
           desc: "An exquisite strand of authentic Indonesian South Sea Pearls, selected for their exceptional luster and size."
         },
         {
-          name: "RING SOUTH SEA PEARL",
+          name: "SOUTH SEA PEARL RINGS",
           price: "$4,200",
           desc: "An elegant handcrafted ring with a 14mm silver-white South Sea pearl set in 18k white gold."
         },
@@ -889,7 +889,7 @@ export const translations = {
       visitContent: "Jalan Banda Seraya Nomor 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, Provinsi Nusa Tenggara Barat.",
       form: {
         nameLabel: "Full Name",
-        namePlaceholder: "e.g. Alexander Sterling",
+        namePlaceholder: "Contoh: Alexander Sterling",
         emailLabel: "Work Email",
         emailPlaceholder: "alexander@perusahaan.com",
         photoLabel: "Attach Photo",
@@ -1594,7 +1594,7 @@ export const translations = {
           desc: "Untaian indah Mutiara Laut Selatan Indonesia asli, dipilih karena kilau dan ukurannya yang luar biasa."
         },
         {
-          name: "RING SOUTH SEA PEARL",
+          name: "SOUTH SEA PEARL RINGS",
           price: "$4,200",
           desc: "Cincin buatan tangan yang elegan dengan mutiara Laut Selatan putih-perak 14mm dalam emas putih 18k."
         },
