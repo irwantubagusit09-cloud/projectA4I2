@@ -130,7 +130,9 @@ export function Navbar() {
   }) : '';
 
   const handleLogout = () => {
-    // Simulasi logout: arahkan ke beranda
+    // Clear simulated auth sessions
+    localStorage.removeItem("admin_auth");
+    localStorage.removeItem("user_auth");
     setIsMobileMenuOpen(false);
     router.push("/");
   };

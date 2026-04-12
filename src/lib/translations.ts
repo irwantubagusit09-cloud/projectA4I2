@@ -61,7 +61,8 @@ export const translations = {
         userLabel: "Admin Username",
         passLabel: "Authority Key",
         button: "Authorize Access",
-        secureNote: "Secure encrypted channel established"
+        secureNote: "Secure encrypted channel established",
+        invalid: "Invalid credentials. Access denied."
       }
     },
     hero: {
@@ -884,7 +885,7 @@ export const translations = {
     login: {
       title: "Sign In",
       description: "Access your exclusive GDP portal",
-      emailLabel: "Email Address",
+      emailLabel: "Email or Username",
       emailPlaceholder: "name@company.com",
       passwordLabel: "Password",
       passwordPlaceholder: "••••••••",
@@ -999,7 +1000,8 @@ export const translations = {
         userLabel: "Username Admin",
         passLabel: "Kunci Otoritas",
         button: "Otorisasi Akses",
-        secureNote: "Saluran enkripsi aman diaktifkan"
+        secureNote: "Saluran enkripsi aman diaktifkan",
+        invalid: "Kredensial tidak valid. Akses ditolak."
       }
     },
     hero: {
@@ -1341,9 +1343,7 @@ export const translations = {
         },
         {
           title: "Transformasi Digital",
-          content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutiara mutlak untuk setiap harta karun alami.",
-          subTitle: "Integrasi RFID dan Blockchain",
-          subContent: "- RFID sebagai jembatan fisik-digital. Setiap produk diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi."
+          content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutiara mutlak untuk setiap harta karun alami."
         },
         {
           title: "Produk",
@@ -1807,7 +1807,7 @@ export const translations = {
       form: {
         nameLabel: "Nama Lengkap",
         namePlaceholder: "Contoh: Alexander Sterling",
-        emailLabel: "Email Kerja",
+        emailLabel: "Email / Username",
         emailPlaceholder: "alexander@perusahaan.com",
         photoLabel: "Lampirkan Foto",
         projectLabel: "Detail Proyek",
@@ -1816,13 +1816,13 @@ export const translations = {
         successTitle: "Pesan Berhasil Teririm!",
         successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
         another: "Pesan Lain",
-        terms: "By submitting this form, you agree to our privacy policy and data terms.",
+        terms: "Dengan mendaftar, Anda menyetujui kebijakan privasi dan ketentuan data kami.",
       }
     },
     login: {
       title: "Masuk",
       description: "Akses portal GDP eksklusif Anda",
-      emailLabel: "Alamat Email",
+      emailLabel: "Email atau Username",
       emailPlaceholder: "nama@perusahaan.com",
       passwordLabel: "Kata Sandi",
       passwordPlaceholder: "••••••••",

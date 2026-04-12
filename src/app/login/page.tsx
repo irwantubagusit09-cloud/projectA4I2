@@ -8,19 +8,48 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { ArrowLeft, LogIn, ShieldCheck } from "lucide-react";
+import { Alert, AlertDescription } from "@/components/ui/alert";
+import { ArrowLeft, LogIn, ShieldCheck, AlertCircle } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 
 export default function LoginPage() {
   const { t } = useLanguage();
+  const router = useRouter();
   const [mounted, setMounted] = useState(false);
+  const [userOrEmail, setUserOrEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
 
   useEffect(() => {
     setMounted(true);
   }, []);
 
   if (!mounted) return null;
+
+  const handleLogin = (e: React.FormEvent) => {
+    e.preventDefault();
+    setError("");
+
+    // Unified Admin Access Logic: Exact credentials as requested
+    if (userOrEmail === "Admin" && password === "Adminauthority") {
+      // Set simple auth flag for demo/MVP purposes
+      localStorage.setItem("admin_auth", "true");
+      router.push("/admin");
+      return;
+    }
+
+    // Standard User Logic (Placeholder/Simulated)
+    // In a real app, this would verify against Firebase/DB
+    if (userOrEmail && password) {
+      // Simulate successful login for users
+      localStorage.setItem("user_auth", "true");
+      router.push("/profile");
+    } else {
+      setError(t.admin.login.invalid);
+    }
+  };
 
   return (
     <main className="min-h-screen bg-background flex flex-col">
@@ -62,15 +91,25 @@ export default function LoginPage() {
                 </div>
               </CardHeader>
               <CardContent className="px-10 pb-12 space-y-6">
-                <form className="space-y-6">
+                <form onSubmit={handleLogin} className="space-y-6">
+                  {error && (
+                    <Alert variant="destructive" className="rounded-2xl bg-destructive/5 border-destructive/20 text-destructive">
+                      <AlertCircle className="h-4 w-4" />
+                      <AlertDescription className="text-xs font-bold uppercase tracking-widest">
+                        {error}
+                      </AlertDescription>
+                    </Alert>
+                  )}
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.login.emailLabel}
                     </Label>
                     <Input 
-                      type="email" 
+                      value={userOrEmail}
+                      onChange={(e) => setUserOrEmail(e.target.value)}
                       placeholder={t.login.emailPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                      required
                     />
                   </div>
 
@@ -80,8 +119,11 @@ export default function LoginPage() {
                     </Label>
                     <Input 
                       type="password" 
+                      value={password}
+                      onChange={(e) => setPassword(e.target.value)}
                       placeholder={t.login.passwordPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                      required
                     />
                   </div>
                   <div className="flex justify-end">
@@ -89,7 +131,7 @@ export default function LoginPage() {
                       {t.login.forgotPassword}
                     </button>
                   </div>
-                  <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 h-auto font-bold text-sm uppercase tracking-[0.2em] shadow-xl shadow-primary/20 group">
+                  <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 h-auto font-bold text-sm uppercase tracking-[0.2em] shadow-xl shadow-primary/20 group">
                     {t.login.signIn}
                     <LogIn className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </Button>
