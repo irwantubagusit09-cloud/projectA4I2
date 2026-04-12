@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "digital-pearl",
+      "description": "Genesis Digital Pearl luxury jewelry detail",
+      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2011.02.12.jpeg",
+      "imageHint": "luxury jewelry"
+    },
+    {
       "id": "hero-abstract",
       "description": "Genesis Digital Pearl Hero Image",
       "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg",
@@ -17,12 +23,6 @@
       "description": "Future vision of global expansion and luxury digital ecosystem",
       "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2010.38.22.jpeg",
       "imageHint": "future innovation"
-    },
-    {
-      "id": "digital-pearl",
-      "description": "Genesis Digital Pearl luxury jewelry detail",
-      "imageUrl": "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2011.02.12.jpeg",
-      "imageHint": "luxury jewelry"
     },
     {
       "id": "pearl-formation-detail",

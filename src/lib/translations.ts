@@ -628,9 +628,9 @@ export const translations = {
       },
       items: [
         {
-          name: "Genesis Core - Emerald Edition",
+          name: "NECKLACE SOUTH SEA PEARL",
           price: "$12,500",
-          desc: "Premium governance token integrated with physical emerald hardware access."
+          desc: "An exquisite strand of authentic Indonesian South Sea Pearls, selected for their exceptional luster and size."
         },
         {
           name: "NFT Provenance Certificate",
@@ -1589,9 +1589,9 @@ export const translations = {
       },
       items: [
         {
-          name: "Genesis Core - Emerald Edition",
+          name: "NECKLACE SOUTH SEA PEARL",
           price: "$12,500",
-          desc: "Token tata kelola premium yang terintegrasi dengan akses perangkat keras zamrud fisik."
+          desc: "Untaian indah Mutiara Laut Selatan Indonesia asli, dipilih karena kilau dan ukurannya yang luar biasa."
         },
         {
           name: "Sertifikat NFT Provenans",
