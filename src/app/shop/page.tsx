@@ -190,16 +190,16 @@ export default function ShopPage() {
                 </div>
               </div>
               {/* Right: Elegant Typography */}
-              <div className="p-12 md:p-20 lg:p-32 space-y-10 flex flex-col justify-center bg-[#F9F7F2]">
+              <div className="p-12 md:p-20 lg:p-32 space-y-10 flex flex-col justify-center items-center text-center bg-[#F9F7F2]">
                 <div className="space-y-6">
                   <p className="text-[11px] font-bold tracking-[0.4em] text-primary/40 uppercase">
                     {t.shop.collectionSection.label}
                   </p>
-                  <h2 className="text-2xl md:text-4xl lg:text-5xl font-light text-primary tracking-wide leading-tight italic">
+                  <h2 className="text-xl md:text-2xl lg:text-3xl font-light text-primary tracking-wide leading-tight italic">
                     {t.shop.collectionSection.title}
                   </h2>
                 </div>
-                <p className="text-primary/70 text-sm md:text-base leading-relaxed font-light max-w-xl text-justify">
+                <p className="text-primary/70 text-sm md:text-base leading-relaxed font-light max-w-xl text-center">
                   {t.shop.collectionSection.description}
                 </p>
                 <div className="pt-6">
@@ -215,16 +215,16 @@ export default function ShopPage() {
           <section className="bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24 border-t border-primary/5">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
               {/* Left: Elegant Typography */}
-              <div className="p-12 md:p-20 lg:p-32 space-y-10 flex flex-col justify-center bg-[#F9F7F2] md:order-1">
+              <div className="p-12 md:p-20 lg:p-32 space-y-10 flex flex-col justify-center items-center text-center bg-[#F9F7F2] md:order-1">
                 <div className="space-y-6">
                   <p className="text-[11px] font-bold tracking-[0.4em] text-primary/40 uppercase">
                     {t.shop.papillionSection.label}
                   </p>
-                  <h2 className="text-2xl md:text-4xl lg:text-5xl font-light text-primary tracking-wide leading-tight italic">
+                  <h2 className="text-xl md:text-2xl lg:text-3xl font-light text-primary tracking-wide leading-tight italic">
                     {t.shop.papillionSection.title}
                   </h2>
                 </div>
-                <p className="text-primary/70 text-sm md:text-base leading-relaxed font-light max-w-xl text-justify">
+                <p className="text-primary/70 text-sm md:text-base leading-relaxed font-light max-w-xl text-center">
                   {t.shop.papillionSection.description}
                 </p>
                 <div className="pt-6">
