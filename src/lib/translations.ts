@@ -571,6 +571,11 @@ export const translations = {
           desc: "Blockchain-based authentication for rare South Sea Pearl yields."
         },
         {
+          name: "NFT Provenance Certificate",
+          price: "$2,800",
+          desc: "Blockchain-based authentication for rare South Sea Pearl yields."
+        },
+        {
           name: "Obsidian Node Secure Wallet",
           price: "$4,900",
           desc: "The ultimate cold-storage solution for high-value pearl assets."
@@ -835,6 +840,8 @@ export const translations = {
       description: "Access your exclusive GDP portal",
       emailLabel: "Email Address",
       emailPlaceholder: "name@company.com",
+      idLabel: "ID Number",
+      idPlaceholder: "GDP-XXXXX",
       passwordLabel: "Password",
       passwordPlaceholder: "••••••••",
       forgotPassword: "Forgot Password?",
@@ -1101,7 +1108,7 @@ export const translations = {
         benefitsList: [
           { title: "Akses Pasar Langsung", desc: "Hilangkan perantara untuk margin yang lebih baik dan hubungan langsung dengan produsen." },
           { title: "Transparansi Harga", desc: "Real-time global pasar valuas berdasarkan metrik kualitas mutiara standar." },
-          { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dibatalkan didukung oleh infrastruktur digital kami." },
+          { title: "Escrow yang Aman", desc: "Transaksi keuangan yang aman dan tidak dapat dikembalikan didukung oleh infrastruktur digital kami." },
           { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
         ],
         ctaTitle: "Perluas Jaringan Anda",
@@ -1303,7 +1310,7 @@ export const translations = {
           content: "Sebagai anggota terhormat dari Himpunan Pedagang Mutiara NTB, kami mematuhi standar industri yang ketat dan praktik perdagangan yang etis, memastikan tingkat profesionalisme tertinggi."
         },
         {
-          title: "Pajak & Kepatuhan",
+          title: "Tax & Compliance",
           content: "Operasi kami sepenuhnya patuh terhadap regulasi pajak Indonesia dan standar pelaporan keuangan internasional, memberikan landasan yang transparan bagi investor global kami."
         }
       ]
@@ -1439,6 +1446,11 @@ export const translations = {
           name: "Sertifikat NFT Provenans",
           price: "$2,800",
           desc: "Otentikasi berbasis blockchain for hasil Mutiara Laut Selatan yang langka."
+        },
+        {
+          name: "NFT Provenance Certificate",
+          price: "$2,800",
+          desc: "Blockchain-based authentication for rare South Sea Pearl yields."
         },
         {
           name: "Dompet Aman Obsidian Node",
@@ -1705,6 +1717,8 @@ export const translations = {
       description: "Akses portal GDP eksklusif Anda",
       emailLabel: "Alamat Email",
       emailPlaceholder: "nama@perusahaan.com",
+      idLabel: "Nomor ID",
+      idPlaceholder: "GDP-XXXXX",
       passwordLabel: "Kata Sandi",
       passwordPlaceholder: "••••••••",
       forgotPassword: "Lupa Kata Sandi?",
