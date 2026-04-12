@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -19,7 +20,8 @@ import {
   ArrowRight,
   Lock,
   LogIn,
-  AlertCircle
+  AlertCircle,
+  Clock
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -34,6 +36,7 @@ import {
 } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
 import { useRouter } from "next/navigation";
+import { cn } from "@/lib/utils";
 
 export default function AdminDashboard() {
   const { t } = useLanguage();
@@ -64,8 +67,8 @@ export default function AdminDashboard() {
 
   const loadAccounts = () => {
     const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
-    // Only show pending verifications
-    setVerifications(accounts.filter((acc: any) => acc.status === "pending"));
+    // Show ALL accounts as requested, sorted by newest first
+    setVerifications([...accounts].reverse());
   };
 
   const handleApprove = (id: number) => {
@@ -75,7 +78,7 @@ export default function AdminDashboard() {
     );
     localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
     
-    // Refresh UI
+    // Refresh UI - Data will stay but status will change
     loadAccounts();
   };
 
@@ -137,8 +140,8 @@ export default function AdminDashboard() {
           {/* Stats Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {[
-              { label: adminData.stats.totalInvestors, value: "1,284", icon: Users, color: "text-blue-600" },
-              { label: adminData.stats.pendingVerifications, value: verifications.length.toString(), icon: ShieldCheck, color: "text-secondary" },
+              { label: adminData.stats.totalInvestors, value: verifications.length.toString(), icon: Users, color: "text-blue-600" },
+              { label: adminData.stats.pendingVerifications, value: verifications.filter(v => v.status === 'pending').length.toString(), icon: ShieldCheck, color: "text-secondary" },
               { label: adminData.stats.activeInquiries, value: inquiries.length.toString(), icon: MessageSquare, color: "text-emerald-600" },
               { label: adminData.stats.revenueVolume, value: "$4.2M", icon: TrendingUp, color: "text-primary" },
             ].map((stat, i) => (
@@ -179,9 +182,9 @@ export default function AdminDashboard() {
                     <TableRow>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.user}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.tlpNumber}</TableHead>
-                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.idPhoto}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.date}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.password}</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-center">{t.common.status}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-right">{adminData.verificationTable.actions}</TableHead>
                     </TableRow>
                   </TableHeader>
@@ -206,12 +209,6 @@ export default function AdminDashboard() {
                               {user.phone}
                             </code>
                           </TableCell>
-                          <TableCell className="p-6">
-                            <Button variant="ghost" size="sm" className="text-secondary gap-2 hover:bg-secondary/10 hover:text-secondary rounded-full">
-                              <Eye className="w-4 h-4" />
-                              {t.common.view}
-                            </Button>
-                          </TableCell>
                           <TableCell className="p-6 text-muted-foreground text-sm italic">{user.date}</TableCell>
                           <TableCell className="p-6">
                             <div className="flex items-center gap-2">
@@ -226,24 +223,49 @@ export default function AdminDashboard() {
                               </button>
                             </div>
                           </TableCell>
+                          <TableCell className="p-6 text-center">
+                            <Badge 
+                              variant={user.status === 'approved' ? 'default' : 'outline'} 
+                              className={cn(
+                                "text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full",
+                                user.status === 'approved' 
+                                  ? "bg-emerald-500 hover:bg-emerald-600 text-white border-none" 
+                                  : "text-amber-600 border-amber-200 bg-amber-50 animate-pulse"
+                              )}
+                            >
+                              {user.status === 'approved' ? (
+                                <span className="flex items-center gap-1"><ShieldCheck className="w-3 h-3" /> {t.profile.statusActive}</span>
+                              ) : (
+                                <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> {t.profile.statusPending}</span>
+                              )}
+                            </Badge>
+                          </TableCell>
                           <TableCell className="p-6 text-right">
                             <div className="flex justify-end gap-2">
-                              <Button 
-                                size="sm" 
-                                variant="ghost" 
-                                onClick={() => handleReject(user.id)}
-                                className="text-destructive hover:bg-destructive/10 rounded-full"
-                              >
-                                <XCircle className="w-4 h-4" />
-                              </Button>
-                              <Button 
-                                size="sm" 
-                                onClick={() => handleApprove(user.id)}
-                                className="bg-primary hover:bg-primary/90 text-white rounded-full gap-2 px-4 shadow-md shadow-primary/10"
-                              >
-                                <CheckCircle2 className="w-4 h-4 text-secondary" />
-                                {t.common.approve}
-                              </Button>
+                              {user.status === 'pending' ? (
+                                <>
+                                  <Button 
+                                    size="sm" 
+                                    variant="ghost" 
+                                    onClick={() => handleReject(user.id)}
+                                    className="text-destructive hover:bg-destructive/10 rounded-full"
+                                  >
+                                    <XCircle className="w-4 h-4" />
+                                  </Button>
+                                  <Button 
+                                    size="sm" 
+                                    onClick={() => handleApprove(user.id)}
+                                    className="bg-primary hover:bg-primary/90 text-white rounded-full gap-2 px-4 shadow-md shadow-primary/10"
+                                  >
+                                    <CheckCircle2 className="w-4 h-4 text-secondary" />
+                                    {t.common.approve}
+                                  </Button>
+                                </>
+                              ) : (
+                                <span className="text-[10px] font-bold text-emerald-600 flex items-center gap-1 px-4 py-2 bg-emerald-50 rounded-full">
+                                  <CheckCircle2 className="w-3 h-3" /> COMPLETED
+                                </span>
+                              )}
                             </div>
                           </TableCell>
                         </TableRow>
