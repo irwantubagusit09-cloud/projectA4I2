@@ -506,7 +506,7 @@ export const translations = {
         returnsVal: "22% Annual",
         returnsDesc: "Strong historical and projected performance.",
       },
-      cta: "Request Prospectus",
+      cta: "GDP Ecosystem",
       backToHome: "Back to Home",
       transparency: {
         title: "Transparency & Trust",
@@ -1016,7 +1016,7 @@ export const translations = {
         badge: "Proyek Edukasi",
         title: "Pembuatan Museum GDP",
         subtitle: "Melestarikan Warisan, Menginspirasi Masa Depan",
-        narrativeHeader: "Narasi Visioner",
+        narrativeHeader: "Visionary Narrative",
         narrativeBadges: ["Melestarikan Sejarah", "Warisan Autentik"],
         narrative: "Pembangunan Museum GDP adalah inisiatif utama untuk menghormati warisan 17 tahun Genesis Digital Pearl and sejarah berabad-abad Mutiara Laut Selatan Indonesia. Proyek dengan kehadiran ganda ini melibatkan pembangunan museum fisik mutakhir di Mataram dan Museum Digital canggih di Metaverse. Tujuan kami adalah menciptakan pengalaman edukasi dan kemewahan yang imersif yang menampilkan mutiara alam langka, artefak maritim kuno, dan evolusi teknologi mutiara. Ini berfungsi sebagai jangkar fisik bagi kepercayaan merek kami dan portal digital bagi penggemar global.",
         budgetTitle: "FRAME WORK",
@@ -1042,7 +1042,7 @@ export const translations = {
         badge: "Proyek Pasar",
         title: "Ekosistem Perdagangan Mutiara",
         subtitle: "Akses Global ke Mutiara Laut Selatan Terbaik DI Indonesia",
-        narrativeHeader: "Narasi Visioner",
+        narrativeHeader: "Visioner Narrative",
         narrativeBadges: ["Jangkauan Global", "Data Real-time"],
         narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, and integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
         budgetTitle: "FRAME WORK",
@@ -1069,7 +1069,7 @@ export const translations = {
         badge: "Proyek Keamanan",
         title: "Sertifikasi & Standarisasi Mutiara",
         subtitle: "Tolok Ukur Global untuk Kepercayaan Mutlak",
-        narrativeHeader: "Narasi Visioner",
+        narrativeHeader: "Visioner Narrative",
         narrativeBadges: ["Paspor Abadi", "Standar Global"],
         narrative: "Proyek Sertifikasi dan Standarisasi oleh Genesis Digital Pearl menetapkan kerangka kerja kelas dunia untuk penilaian dan otentikasi Mutiara Laut Selatan. Dengan mengintegrasikan keahlian gemologi tradisional dengan identitas digital berbasis blockchain (NFT), kami menciptakan sebuah catatan permanen yang tidak dapat diubah untuk setiap permata. Proyek ini bertujuan untuk menetapkan 'Standar Emas' bagi industri, memastikan bahwa setiap pembeli—dari kolektor pribadi hingga rumah mode mewah internasional—dan dapat verifikasi ukuran, kilau, warna, dan asal etis aset mereka dengan kepastian 100%. Sistem ini menghilangkan risiko pemalsuan dan memberikan fondasi yang kokoh bagi perdagangan mutiara global.",
         budgetTitle: "FRAME WORK",
@@ -1102,7 +1102,7 @@ export const translations = {
       sections: [
         {
           title: "Keahlian Lintas Generasi",
-          content: "Tim kami terdiri dari para ahli yang telah hidup berdampingan dengan laut selama beberapa generasi. Mereka memahami ritme pasang surut yang halus, kesehatan kerang Pinctada maxima, dan seni nukleasi mutiara yang sensitif."
+          content: "Tim kami terdiri dari para ahli yang telah hidup berdampingan dengan laut selama beberapa generasi. Mereka memahami ritme pasang surut yang halus, kesehatan kerang Pinctada maxima, and seni nukleasi mutiara yang sensitif."
         },
         {
           title: "Praktik Berkelanjutan",
@@ -1337,7 +1337,7 @@ export const translations = {
         returnsVal: "22% Tahunan",
         returnsDesc: "Performa historis dan proyeksi yang kuat.",
       },
-      cta: "Minta Prospektus",
+      cta: "Ekosistim GDP",
       backToHome: "Beranda",
       transparency: {
         title: "Transparency & Trust",
