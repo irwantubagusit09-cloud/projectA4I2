@@ -643,9 +643,9 @@ export const translations = {
           desc: "Sophisticated drop earrings featuring matched 11mm South Sea pearls with diamond accents."
         },
         {
-          name: "Obsidian Node Secure Wallet",
+          name: "SOUTH SEA PEARL BRACELETS",
           price: "$4,900",
-          desc: "The ultimate cold-storage solution for high-value pearl assets."
+          desc: "A stunning 18k gold bracelet featuring hand-selected South Sea Pearls, blending traditional craftsmanship with modern elegance."
         },
         {
           name: "Heritage Digital Asset",
@@ -1233,7 +1233,7 @@ export const translations = {
           { title: "Otoritas Merek", desc: "Memperkuat Genesis Digital Pearl sebagai pemimpin pemikiran global dan penjaga warisan mutiara." },
           { title: "Pusat Edukasi", desc: "Menarik peneliti, pelajar, dan kolektor, menumbuhkan apresiasi yang lebih dalam terhadap mutiara alami." },
           { title: "Utilitas NFT", desc: "Pengunjung dan pendukung museum menerima 'Legacy NFT' eksklusif dengan keuntungan ekosistem nyata." },
-          { title: "Pariwisata & Prestise", desc: "Menjadi destinasi wajib dikunjungi di NTB, mendorong keterlibatan lokal dan visibilitas internasional." }
+          { title: "Tourism & Prestise", desc: "Menjadi destinasi wajib dikunjungi di NTB, mendorong keterlibatan lokal dan visibilitas internasional." }
         ],
         ctaTitle: "Rasakan Warisannya",
         ctaButton: "Bergabung dalam Perjalanan"
@@ -1604,9 +1604,9 @@ export const translations = {
           desc: "Anting drop yang canggih menampilkan mutiara Laut Selatan 11mm yang serasi dengan aksen berlian."
         },
         {
-          name: "Dompet Aman Obsidian Node",
+          name: "SOUTH SEA PEARL BRACELETS",
           price: "$4,900",
-          desc: "Dompet dingin utama untuk aset mutiara bernilai tinggi."
+          desc: "Gelang emas 18k yang menawan menampilkan Mutiara Laut Selatan pilihan tangan, memadukan keahlian tradisional dengan keanggunan modern."
         },
         {
           name: "Aset Digital Warisan",
