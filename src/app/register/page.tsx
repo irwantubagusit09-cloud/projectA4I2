@@ -110,11 +110,11 @@ export default function RegisterPage() {
                   
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
-                      {t.register.idLabel}
+                      {t.register.tlpLabel}
                     </Label>
                     <Input 
-                      type="text" 
-                      placeholder={t.register.idPlaceholder} 
+                      type="tel" 
+                      placeholder={t.register.tlpPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                       required
                     />
