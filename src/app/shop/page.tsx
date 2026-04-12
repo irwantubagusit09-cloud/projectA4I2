@@ -6,17 +6,22 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent } from "@/components/ui/card";
-import { ShoppingBag, Gem, ArrowRight, Send, CheckCircle2 } from "lucide-react";
+import { ShoppingBag, Gem, ArrowRight, Search, MapPin, ChevronDown, Navigation } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -25,7 +30,6 @@ import { cn } from "@/lib/utils";
 export default function ShopPage() {
   const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
   const [isShopAllOpen, setIsShopAllOpen] = useState(false);
   const [displayItems, setDisplayItems] = useState<any[]>([]);
 
@@ -52,12 +56,6 @@ export default function ShopPage() {
   }, [t.shop.items]);
 
   if (!mounted) return null;
-
-  const handleInquirySubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 5000);
-  };
 
   return (
     <main className="min-h-screen bg-background">
@@ -140,7 +138,6 @@ export default function ShopPage() {
             {displayItems.slice(0, 4).map((product: any, i: number) => {
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
-                  {/* Square Container without padding and border to make image fill the space entirely */}
                   <div className="relative aspect-square overflow-hidden bg-white transition-all duration-700 hover:shadow-2xl">
                     <Image 
                       src={product.imageUrl} 
@@ -245,60 +242,106 @@ export default function ShopPage() {
             </div>
           </section>
 
-          {/* Concierge Section */}
+          {/* STORE LOCATOR SECTION - Inspired by User Request Image */}
+          <section className="mt-48 max-w-[1400px] mx-auto animate-fade-in">
+            <div className="space-y-12">
+              <h2 className="text-3xl font-light italic font-headline text-primary mb-10">
+                {t.shop.storeLocator.title}
+              </h2>
+
+              {/* Filter Bar */}
+              <div className="flex flex-wrap items-center gap-4 bg-white/50 p-6 rounded-2xl border border-primary/5 backdrop-blur-sm">
+                <div className="flex-1 min-w-[200px]">
+                  <Select>
+                    <SelectTrigger className="rounded-none border-primary/20 h-12 bg-white">
+                      <SelectValue placeholder={t.shop.storeLocator.countryPlaceholder} />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="id">Indonesia</SelectItem>
+                      <SelectItem value="us">United States</SelectItem>
+                      <SelectItem value="sg">Singapore</SelectItem>
+                      <SelectItem value="fr">France</SelectItem>
+                      <SelectItem value="it">Italy</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div className="flex-1 min-w-[200px]">
+                  <Select>
+                    <SelectTrigger className="rounded-none border-primary/20 h-12 bg-white">
+                      <SelectValue placeholder={t.shop.storeLocator.regionPlaceholder} />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="west">Lombok / NTB</SelectItem>
+                      <SelectItem value="jkt">Jakarta</SelectItem>
+                      <SelectItem value="ny">New York</SelectItem>
+                      <SelectItem value="paris">Paris</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div className="w-40 min-w-[120px]">
+                  <Input 
+                    placeholder={t.shop.storeLocator.zipPlaceholder} 
+                    className="rounded-none border-primary/20 h-12 bg-white"
+                  />
+                </div>
+                <Button className="rounded-none bg-white border border-primary/20 text-primary hover:bg-primary hover:text-white px-10 h-12 font-bold tracking-widest transition-all">
+                  {t.shop.storeLocator.search}
+                </Button>
+                <div className="w-px h-12 bg-primary/10 hidden md:block mx-2" />
+                <Button variant="ghost" className="rounded-none border border-primary/20 text-primary hover:bg-primary/5 h-12 gap-3 px-6 font-bold tracking-widest">
+                  <Navigation className="w-4 h-4" />
+                  {t.shop.storeLocator.currentLocation}
+                </Button>
+              </div>
+
+              {/* Stores Grid */}
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+                {t.shop.storeLocator.stores.map((store, idx) => (
+                  <Card key={idx} className="rounded-none border-none shadow-[0_15px_40px_-10px_rgba(0,0,0,0.05)] bg-white group hover:shadow-xl transition-all duration-500">
+                    <CardContent className="p-10 space-y-6">
+                      <h3 className="text-xl font-headline font-light tracking-widest text-primary uppercase">
+                        {store.name}
+                      </h3>
+                      <div className="space-y-4 text-muted-foreground font-light leading-relaxed">
+                        <p className="text-sm">
+                          {store.address}
+                        </p>
+                        <p className="text-sm font-medium text-primary">
+                          {t.shop.storeLocator.tel} : {store.phone}
+                        </p>
+                      </div>
+                      <div className="pt-4">
+                        <Link 
+                          href="#" 
+                          className="inline-block text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60 border-b border-primary/20 pb-1 hover:text-primary hover:border-primary transition-all"
+                        >
+                          {t.shop.storeLocator.directions}
+                        </Link>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          {/* Concierge Inquiry Info (Simplified) */}
           <div className="mt-48 max-w-5xl mx-auto">
             <Card className="border-none shadow-[0_50px_100px_-20px_rgba(0,0,0,0.1)] bg-white rounded-[4rem] overflow-hidden">
-              <div className="grid lg:grid-cols-2">
-                <div className="p-16 bg-primary text-white flex flex-col justify-center space-y-8 relative overflow-hidden">
-                  <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                  <h2 className="text-3xl md:text-4xl font-light text-secondary uppercase tracking-widest">{t.shop.inquiry.title}</h2>
-                  <p className="text-white/80 text-xl font-light italic">{t.shop.inquiry.subtitle}</p>
-                  <div className="pt-12 flex items-center space-x-6">
-                    <div className="w-16 h-16 rounded-2xl bg-white/5 flex items-center justify-center border border-white/10">
-                      <Gem className="w-8 h-8 text-secondary" />
-                    </div>
-                    <div>
-                      <p className="text-sm font-bold uppercase tracking-widest text-secondary">{t.shop.inquiry.conciergeLabel}</p>
-                      <p className="text-white/40 text-xs tracking-wide">{t.shop.inquiry.conciergeSub}</p>
-                    </div>
-                  </div>
+              <div className="p-16 bg-primary text-white flex flex-col items-center text-center space-y-8 relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
+                <div className="w-16 h-16 rounded-2xl bg-white/5 flex items-center justify-center border border-white/10 mb-4">
+                  <Gem className="w-8 h-8 text-secondary" />
                 </div>
-                
-                <div className="p-16">
-                  {submitted ? (
-                    <div className="h-full flex flex-col items-center justify-center space-y-8 text-center animate-in zoom-in-95">
-                      <CheckCircle2 className="w-14 h-14 text-secondary" />
-                      <div className="space-y-4">
-                        <p className="text-primary font-light text-2xl uppercase tracking-widest">{t.shop.inquiry.success}</p>
-                        <p className="text-muted-foreground font-light italic">{t.shop.inquiry.successSub}</p>
-                      </div>
-                    </div>
-                  ) : (
-                    <form onSubmit={handleInquirySubmit} className="space-y-8">
-                      <div className="grid md:grid-cols-2 gap-8">
-                        <div className="space-y-3">
-                          <Label className="text-[10px] font-bold uppercase tracking-widest text-primary/40">{t.shop.inquiry.name}</Label>
-                          <Input required className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent" />
-                        </div>
-                        <div className="space-y-3">
-                          <Label className="text-[10px] font-bold uppercase tracking-widest text-primary/40">{t.shop.inquiry.email}</Label>
-                          <Input type="email" required className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent" />
-                        </div>
-                      </div>
-                      <div className="space-y-3">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-primary/40">{t.shop.inquiry.product}</Label>
-                        <Input className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent" />
-                      </div>
-                      <div className="space-y-3">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-primary/40">{t.shop.inquiry.message}</Label>
-                        <Textarea required className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors min-h-[100px] px-0 bg-transparent resize-none" />
-                      </div>
-                      <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-8 h-auto font-light text-lg uppercase tracking-[0.2em] group shadow-xl transition-all active:scale-95">
-                        {t.shop.inquiry.submit} <Send className="ml-3 w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                      </Button>
-                    </form>
-                  )}
+                <h2 className="text-3xl md:text-4xl font-light text-secondary uppercase tracking-widest">{t.shop.inquiry.title}</h2>
+                <p className="text-white/80 text-xl font-light italic max-w-2xl">{t.shop.inquiry.subtitle}</p>
+                <div className="pt-8">
+                  <p className="text-sm font-bold uppercase tracking-widest text-secondary">{t.shop.inquiry.conciergeLabel}</p>
+                  <p className="text-white/40 text-xs tracking-wide">{t.shop.inquiry.conciergeSub}</p>
                 </div>
+                <Button asChild variant="outline" className="rounded-full border-white/20 text-white hover:bg-white hover:text-primary px-12 py-8 h-auto font-light text-lg uppercase tracking-widest transition-all">
+                  <Link href="/investor">{t.nav.getStarted}</Link>
+                </Button>
               </div>
             </Card>
           </div>

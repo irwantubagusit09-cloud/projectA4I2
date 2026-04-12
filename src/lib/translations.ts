@@ -670,6 +670,24 @@ export const translations = {
         description: "This certificate is the official authentication guarantee for every GENESIS DIGITAL PEARL product. Designed with elegant green tones and gold accents, this certificate is not just a document, but a symbol of trust and legitimacy for both owners and investors. This certificate is proof of legal ownership as well as a guarantee of investment value. With an official certificate, investors not only own world-class products, but also a guarantee of legality and digital authentication that strengthens market trust.",
         button: "SHOP THE COLLECTION"
       },
+      storeLocator: {
+        title: "Search by area",
+        countryPlaceholder: "Select Country",
+        regionPlaceholder: "Select Region/State",
+        zipPlaceholder: "Zip Code",
+        search: "SEARCH",
+        currentLocation: "CURRENT LOCATION",
+        directions: "DIRECTIONS",
+        tel: "TEL",
+        stores: [
+          { name: "GDP FLAGSHIP - LOMBOK", address: "Jl. Banda Seraya No. 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, NTB, Indonesia", phone: "081977637368" },
+          { name: "GDP BOUTIQUE - JAKARTA", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin Kav. 28-30, Jakarta, Indonesia", phone: "(021) 987-654" },
+          { name: "GDP EXCLUSIVE - SINGAPORE", address: "Marina Bay Sands Shoppes, 10 Bayfront Ave, Singapore", phone: "+65 6789 0123" },
+          { name: "GDP LUXURY - PARIS", address: "15 Place Vendôme, 75001 Paris, France", phone: "+33 1 23 45 67 89" },
+          { name: "GDP ELITE - NEW YORK", address: "712 5th Ave, Manhattan, NY 10019, United States", phone: "+1 (212) 555-0199" },
+          { name: "GDP HERITAGE - MILAN", address: "Via Montenapoleone, 20121 Milano MI, Italy", phone: "+39 02 1234 5678" }
+        ]
+      },
       inquiry: {
         title: "Authenticity Certificate – Genesis Digital Pearl (GDP)",
         subtitle: "Apply for Private Certification",
@@ -1630,6 +1648,24 @@ export const translations = {
         title: "SERTIFIKAT KEASLIAN",
         description: "Sertifikat ini adalah jaminan autentikasi resmi dari setiap produk GENESIS DIGITAL PEARL. Dirancang dengan nuansa hijau elegan dan aksen emas, sertifikat ini bukan sekadar dokumen, melainkan simbol kepercayaan dan legitimasi bagi para pemilik maupun investor. Sertifikat ini adalah bukti kepemilikan sah sekaligus jaminan nilai investasi. Dengan adanya sertifikat resmi, investor tidak hanya memiliki produk berkelas dunia, tetapi juga jaminan legalitas dan autentikasi digital yang memperkuat kepercayaan pasar.",
         button: "SHOP THE COLLECTION"
+      },
+      storeLocator: {
+        title: "Cari di wilayah",
+        countryPlaceholder: "Pilih Negara",
+        regionPlaceholder: "Pilih Wilayah/Negara Bagian",
+        zipPlaceholder: "Kode Pos",
+        search: "CARI",
+        currentLocation: "LOKASI SAAT INI",
+        directions: "PETUNJUK ARAH",
+        tel: "TEL",
+        stores: [
+          { name: "GDP FLAGSHIP - LOMBOK", address: "Jl. Banda Seraya Nomor 88X Presak Barat, Desa/Kelurahan Pagutan, Kec. Mataram, Kota Mataram, NTB, Indonesia", phone: "081977637368" },
+          { name: "GDP BOUTIQUE - JAKARTA", address: "Plaza Indonesia, Lantai 1, Jl. M.H. Thamrin Kav. 28-30, Jakarta, Indonesia", phone: "(021) 987-654" },
+          { name: "GDP EXCLUSIVE - SINGAPORE", address: "Marina Bay Sands Shoppes, 10 Bayfront Ave, Singapura", phone: "+65 6789 0123" },
+          { name: "GDP LUXURY - PARIS", address: "15 Place Vendôme, 75001 Paris, Prancis", phone: "+33 1 23 45 67 89" },
+          { name: "GDP ELITE - NEW YORK", address: "712 5th Ave, Manhattan, NY 10019, Amerika Serikat", phone: "+1 (212) 555-0199" },
+          { name: "GDP HERITAGE - MILAN", address: "Via Montenapoleone, 20121 Milano MI, Italia", phone: "+39 02 1234 5678" }
+        ]
       },
       inquiry: {
         title: "Sertifikat Keaslian – Genesis Digital Pearl (GDP)",
