@@ -1,3 +1,4 @@
+
 "use client";
 
 import * as React from "react";
@@ -88,9 +89,22 @@ export function Navbar() {
   const [isScrolled, setIsScrolled] = React.useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
   const [currentTime, setCurrentTime] = React.useState<Date | null>(null);
+  const [loggedInUser, setLoggedInUser] = React.useState<string | null>(null);
   const { language, setLanguage, t } = useLanguage();
   const pathname = usePathname();
   const router = useRouter();
+
+  const checkAuth = React.useCallback(() => {
+    if (typeof window !== "undefined") {
+      const auth = localStorage.getItem("user_auth");
+      const user = localStorage.getItem("username");
+      if (auth === "true" && user) {
+        setLoggedInUser(user);
+      } else {
+        setLoggedInUser(null);
+      }
+    }
+  }, []);
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -98,14 +112,26 @@ export function Navbar() {
     };
     window.addEventListener("scroll", handleScroll);
     
+    // Check initial auth
+    checkAuth();
+    
+    // Listen for storage changes (login/logout in other tabs/pages)
+    window.addEventListener("storage", checkAuth);
+    
     setCurrentTime(new Date());
     const timer = setInterval(() => setCurrentTime(new Date()), 1000);
     
     return () => {
       window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("storage", checkAuth);
       clearInterval(timer);
     };
-  }, []);
+  }, [checkAuth]);
+
+  // Re-check auth when path changes (navigation)
+  React.useEffect(() => {
+    checkAuth();
+  }, [pathname, checkAuth]);
 
   const navLinks = [
     { name: t.nav.home, href: "/#home" },
@@ -133,6 +159,8 @@ export function Navbar() {
     // Clear simulated auth sessions
     localStorage.removeItem("admin_auth");
     localStorage.removeItem("user_auth");
+    localStorage.removeItem("username");
+    setLoggedInUser(null);
     setIsMobileMenuOpen(false);
     router.push("/");
   };
@@ -214,8 +242,8 @@ export function Navbar() {
             {/* INVESTOR Dropdown */}
             <DropdownMenu modal={false}>
               <DropdownMenuTrigger asChild>
-                <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-5 xl:px-10 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-11 font-bold whitespace-nowrap min-w-fit gap-2">
-                  {t.nav.getStarted}
+                <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-5 xl:px-10 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-11 font-bold whitespace-nowrap min-w-fit gap-2 uppercase">
+                  {loggedInUser || t.nav.getStarted}
                   <ChevronDown className="w-4 h-4 opacity-50" />
                 </Button>
               </DropdownMenuTrigger>
@@ -230,12 +258,14 @@ export function Navbar() {
                     {t.nav.profile}
                   </Link>
                 </DropdownMenuItem>
-                <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
-                  <Link href="/login" className="flex items-center gap-3 w-full">
-                    <LogIn className="w-4 h-4 text-secondary" />
-                    {t.nav.login}
-                  </Link>
-                </DropdownMenuItem>
+                {!loggedInUser && (
+                  <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
+                    <Link href="/login" className="flex items-center gap-3 w-full">
+                      <LogIn className="w-4 h-4 text-secondary" />
+                      {t.nav.login}
+                    </Link>
+                  </DropdownMenuItem>
+                )}
                 <DropdownMenuSeparator className="bg-primary/5 my-1" />
                 <DropdownMenuItem 
                   onClick={handleLogout}
@@ -284,8 +314,8 @@ export function Navbar() {
           
           <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild>
-              <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-bold shadow-lg mt-2 gap-2">
-                {t.nav.getStarted}
+              <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-bold shadow-lg mt-2 gap-2 uppercase">
+                {loggedInUser || t.nav.getStarted}
                 <ChevronDown className="w-4 h-4 opacity-50" />
               </Button>
             </DropdownMenuTrigger>
@@ -299,12 +329,14 @@ export function Navbar() {
                   {t.nav.profile}
                 </Link>
               </DropdownMenuItem>
-              <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
-                <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
-                  <LogIn className="w-5 h-5 text-secondary" />
-                  {t.nav.login}
-                </Link>
-              </DropdownMenuItem>
+              {!loggedInUser && (
+                <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
+                  <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
+                    <LogIn className="w-5 h-5 text-secondary" />
+                    {t.nav.login}
+                  </Link>
+                </DropdownMenuItem>
+              )}
               <DropdownMenuSeparator />
               <DropdownMenuItem 
                 onClick={handleLogout}

@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -45,6 +46,11 @@ export default function LoginPage() {
     if (userOrEmail && password) {
       // Simulate successful login for users
       localStorage.setItem("user_auth", "true");
+      localStorage.setItem("username", userOrEmail);
+      
+      // Force a custom event to notify navbar of the login change
+      window.dispatchEvent(new Event("storage"));
+      
       router.push("/profile");
     } else {
       setError(t.admin.login.invalid);
