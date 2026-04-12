@@ -914,7 +914,7 @@ export const translations = {
       passwordPlaceholder: "••••••••",
       confirmPasswordLabel: "Confirm Password",
       confirmPasswordPlaceholder: "••••••••",
-      passwordHint: "Password must be at least 6 characters including uppercase, lowercase, numbers, and symbols.",
+      passwordHint: "Password must be at least 6 characters including uppercase, lowercase, and numbers.",
       signUp: "Create Account",
       hasAccount: "Already have an account?",
       signIn: "Sign In",
@@ -1481,7 +1481,7 @@ export const translations = {
       },
       strategy: {
         title: "Outlook Investasi Strategis",
-        content: "Strategi alokasi modal kami memprioritaskan perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
+        content: "Strategi alokasi modal kami mempriorititas perluasan pusat budidaya berbasis AI dan penskalaan infrastruktur perdagangan digital global. Kami menjaga rasio leverage yang konservatif untuk memastikan stabilitas panjang sambil mengejar peluang pasar dengan pertumbuhan tinggi di Asia dan Eropa.",
         tags: ["Leverage Rendah", "ROI Tinggi", "Pertumbuhan Berkelanjutan"]
       },
       backToIRDeck: "Kembali ke Tentang Kami"
@@ -1856,7 +1856,7 @@ export const translations = {
       passwordPlaceholder: "••••••••",
       confirmPasswordLabel: "Konfirmasi Kata Sandi",
       confirmPasswordPlaceholder: "••••••••",
-      passwordHint: "Password harus terdiri minimal 6 digit terdiri dari Huruf Besar, Huruf kecil, Angka, Dan Karakter.",
+      passwordHint: "Password harus terdiri minimal 6 digit terdiri dari Huruf Besar, Huruf kecil, dan Angka.",
       signUp: "Daftar Sekarang",
       hasAccount: "Sudah memiliki akun?",
       signIn: "Masuk",
