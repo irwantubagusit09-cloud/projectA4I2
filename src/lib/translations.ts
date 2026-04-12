@@ -628,7 +628,7 @@ export const translations = {
       },
       items: [
         {
-          name: "NECKLACE SOUTH SEA PEARL",
+          name: "SOUTH SEA PEARL NECKLACES",
           price: "$12,500",
           desc: "An exquisite strand of authentic Indonesian South Sea Pearls, selected for their exceptional luster and size."
         },
@@ -1332,7 +1332,7 @@ export const translations = {
       historyTitle2: "2018 - 2020",
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
       teamTitle: "Sejarah Kami",
-      teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, dan pemikir strategis yang berbagi gairah umum untuk keunggulan.",
+      teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, and pemikir strategis yang berbagi gairah umum untuk keunggulan.",
       visionTitle: "Visi Dan Misi",
       integrationTitle: "Integrasi RFID dan Blockchain",
       rfidText: "- RFID sebagai jembatan fisik-digital. Setiap product diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi.",
@@ -1589,7 +1589,7 @@ export const translations = {
       },
       items: [
         {
-          name: "NECKLACE SOUTH SEA PEARL",
+          name: "SOUTH SEA PEARL NECKLACES",
           price: "$12,500",
           desc: "Untaian indah Mutiara Laut Selatan Indonesia asli, dipilih karena kilau dan ukurannya yang luar biasa."
         },
