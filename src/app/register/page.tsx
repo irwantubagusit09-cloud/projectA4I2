@@ -13,10 +13,12 @@ import { ArrowLeft, UserPlus, ShieldCheck, Eye, EyeOff, AlertCircle } from "luci
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import { useToast } from "@/hooks/use-toast";
 
 export default function RegisterPage() {
   const { t } = useLanguage();
   const router = useRouter();
+  const { toast } = useToast();
   const [mounted, setMounted] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
@@ -55,7 +57,7 @@ export default function RegisterPage() {
     }
 
     // 3. Logic: Validate password complexity (Regex)
-    // Minimal 6 characters, must include Uppercase, Lowercase, and Number (Symbols removed per request)
+    // Minimal 6 characters, must include Uppercase, Lowercase, and Number
     const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{6,}$/;
     if (!passwordRegex.test(password)) {
       setError(t.register.passwordHint);
@@ -63,10 +65,8 @@ export default function RegisterPage() {
     }
     
     // Logic: Success - Proceed with registration
-    // Get existing accounts
     const existingAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
     
-    // Create new account with pending status
     const newAccount = {
       id: Date.now(),
       username,
@@ -78,11 +78,21 @@ export default function RegisterPage() {
       date: new Date().toISOString().split('T')[0]
     };
 
-    // Save to local database
     localStorage.setItem("gdp_accounts", JSON.stringify([...existingAccounts, newAccount]));
     
-    // Redirect to login with success info
-    router.push("/login?registered=true");
+    // Show Pop-up Notification
+    toast({
+      title: isID ? "Pendaftaran Berhasil!" : "Registration Successful!",
+      description: isID 
+        ? "Akun Anda telah dibuat dan sedang menunggu verifikasi admin." 
+        : "Your account has been created and is awaiting admin verification.",
+      className: "bg-white border-secondary text-primary rounded-2xl shadow-2xl",
+    });
+
+    // Redirect to login
+    setTimeout(() => {
+      router.push("/login?registered=true");
+    }, 1500);
   };
 
   return (
@@ -90,7 +100,6 @@ export default function RegisterPage() {
       <Navbar />
       
       <section className="flex-1 pt-40 pb-24 relative overflow-hidden flex items-center justify-center">
-        {/* Background Decor */}
         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20 pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl pointer-events-none" />
         

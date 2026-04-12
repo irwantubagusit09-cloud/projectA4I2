@@ -2,6 +2,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 import { LanguageProvider } from '@/context/language-context';
 import { ScrollToTop } from '@/components/scroll-to-top';
+import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
   title: 'Genesis Digital Pearl | Luxury Digital Excellence',
@@ -24,6 +25,7 @@ export default function RootLayout({
         <LanguageProvider>
           {children}
           <ScrollToTop />
+          <Toaster />
         </LanguageProvider>
       </body>
     </html>
