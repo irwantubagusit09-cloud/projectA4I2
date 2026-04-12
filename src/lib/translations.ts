@@ -54,7 +54,15 @@ export const translations = {
       },
       empty: "No pending records found.",
       confirmAction: "Confirm Action",
-      confirmDesc: "Are you sure you want to process this request? This action will be recorded in the blockchain audit log."
+      confirmDesc: "Are you sure you want to process this request? This action will be recorded in the blockchain audit log.",
+      login: {
+        title: "Admin Access",
+        subtitle: "Secure Otority Authentication",
+        userLabel: "Admin Username",
+        passLabel: "Authority Key",
+        button: "Authorize Access",
+        secureNote: "Secure encrypted channel established"
+      }
     },
     hero: {
       badge: "Redefining Digital Elegance",
@@ -984,7 +992,15 @@ export const translations = {
       },
       empty: "Tidak ada catatan tertunda.",
       confirmAction: "Konfirmasi Tindakan",
-      confirmDesc: "Apakah Anda yakin ingin memproses permintaan ini? Tindakan ini akan dicatat dalam log audit blockchain."
+      confirmDesc: "Apakah Anda yakin ingin memproses permintaan ini? Tindakan ini akan dicatat dalam log audit blockchain.",
+      login: {
+        title: "Akses Admin",
+        subtitle: "Otentikasi Otoritas Aman",
+        userLabel: "Username Admin",
+        passLabel: "Kunci Otoritas",
+        button: "Otorisasi Akses",
+        secureNote: "Saluran enkripsi aman diaktifkan"
+      }
     },
     hero: {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
@@ -1349,7 +1365,7 @@ export const translations = {
     news: {
       badge: "Berita Korporat",
       title: "Pembaruan Strategis Terbaru",
-      description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, dan pengembangan ekosistem mewah kami.",
+      description: "Tetap terinformasi mengenai pencapaian global Genesis Digital Pearl, terobosan teknologi, and pengembangan ekosistem mewah kami.",
       backToHome: "Beranda",
       readMore: "Baca Selengkapnya",
       visitCaption: '"Kunjungan Kerjasama Dengan Badan Pengendalian Dan Pengawasan Mutu Hasil Kelautan Dan Perikanan (BPPMHKP)"',
