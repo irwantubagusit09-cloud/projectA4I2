@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -10,7 +9,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Alert, AlertDescription } from "@/components/ui/alert";
-import { ArrowLeft, LogIn, ShieldCheck, AlertCircle } from "lucide-react";
+import { ArrowLeft, LogIn, ShieldCheck, AlertCircle, Eye, EyeOff } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
@@ -21,6 +20,7 @@ export default function LoginPage() {
   const [mounted, setMounted] = useState(false);
   const [userOrEmail, setUserOrEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -35,22 +35,19 @@ export default function LoginPage() {
 
     // Unified Admin Access Logic: Exact credentials as requested
     if (userOrEmail === "Admin" && password === "Adminauthority") {
-      // Set simple auth flag for demo/MVP purposes
       localStorage.setItem("admin_auth", "true");
+      localStorage.setItem("user_auth", "true");
+      localStorage.setItem("username", "Admin");
+      window.dispatchEvent(new Event("storage"));
       router.push("/admin");
       return;
     }
 
     // Standard User Logic (Placeholder/Simulated)
-    // In a real app, this would verify against Firebase/DB
     if (userOrEmail && password) {
-      // Simulate successful login for users
       localStorage.setItem("user_auth", "true");
       localStorage.setItem("username", userOrEmail);
-      
-      // Force a custom event to notify navbar of the login change
       window.dispatchEvent(new Event("storage"));
-      
       router.push("/profile");
     } else {
       setError(t.admin.login.invalid);
@@ -123,14 +120,23 @@ export default function LoginPage() {
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.login.passwordLabel}
                     </Label>
-                    <Input 
-                      type="password" 
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
-                      placeholder={t.login.passwordPlaceholder} 
-                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
-                      required
-                    />
+                    <div className="relative group">
+                      <Input 
+                        type={showPassword ? "text" : "password"} 
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        placeholder={t.login.passwordPlaceholder} 
+                        className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
+                        required
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowPassword(!showPassword)}
+                        className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
+                      >
+                        {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                      </button>
+                    </div>
                   </div>
                   <div className="flex justify-end">
                     <button type="button" className="text-[10px] font-bold text-secondary uppercase tracking-widest hover:text-primary transition-colors">

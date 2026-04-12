@@ -8,13 +8,15 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { ArrowLeft, UserPlus, ShieldCheck } from "lucide-react";
+import { ArrowLeft, UserPlus, ShieldCheck, Eye, EyeOff } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
 export default function RegisterPage() {
   const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
   useEffect(() => {
     setMounted(true);
@@ -122,21 +124,39 @@ export default function RegisterPage() {
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.passwordLabel}
                     </Label>
-                    <Input 
-                      type="password" 
-                      placeholder={t.register.passwordPlaceholder} 
-                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
-                    />
+                    <div className="relative group">
+                      <Input 
+                        type={showPassword ? "text" : "password"} 
+                        placeholder={t.register.passwordPlaceholder} 
+                        className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowPassword(!showPassword)}
+                        className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
+                      >
+                        {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                      </button>
+                    </div>
                   </div>
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.confirmPasswordLabel}
                     </Label>
-                    <Input 
-                      type="password" 
-                      placeholder={t.register.confirmPasswordPlaceholder} 
-                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
-                    />
+                    <div className="relative group">
+                      <Input 
+                        type={showConfirmPassword ? "text" : "password"} 
+                        placeholder={t.register.confirmPasswordPlaceholder} 
+                        className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowConfirmPassword(!showConfirmPassword)}
+                        className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
+                      >
+                        {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                      </button>
+                    </div>
                   </div>
                   
                   <div className="pt-2">
