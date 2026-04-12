@@ -6,7 +6,7 @@ import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { TrendingUp, ShieldCheck, Globe, ArrowRight, ArrowLeft } from "lucide-react";
+import { TrendingUp, ShieldCheck, Globe, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -35,11 +35,31 @@ export default function InvestorPage() {
   }
 
   const ecosystemItems = [
-    { name: "Blockchain", image: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl },
-    { name: "RWA", image: PlaceHolderImages.find(img => img.id === "product-heritage-asset")?.imageUrl },
-    { name: "Cultivation", image: PlaceHolderImages.find(img => img.id === "farmer-main")?.imageUrl },
-    { name: "Museum", image: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl },
-    { name: "Marketplace", image: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl },
+    { 
+      name: "Blockchain", 
+      image: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
+      desc: t.investor.ecosystem?.blockchain || "Secure digital ledger technology."
+    },
+    { 
+      name: "RWA", 
+      image: PlaceHolderImages.find(img => img.id === "product-heritage-asset")?.imageUrl,
+      desc: t.investor.ecosystem?.rwa || "Physical asset tokenization."
+    },
+    { 
+      name: "Cultivation", 
+      image: PlaceHolderImages.find(img => img.id === "farmer-main")?.imageUrl,
+      desc: t.investor.ecosystem?.cultivation || "Elite pearl nurturing in Lombok."
+    },
+    { 
+      name: "Museum", 
+      image: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
+      desc: t.investor.ecosystem?.museum || "Preserving pearl history and heritage."
+    },
+    { 
+      name: "Marketplace", 
+      image: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
+      desc: t.investor.ecosystem?.marketplace || "Global luxury trade platform."
+    },
   ];
 
   return (
@@ -85,27 +105,34 @@ export default function InvestorPage() {
                 </Button>
               </div>
 
-              {/* Ecosystem Grid - The "bingkai-bingkai kecil" requested */}
-              <div className="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-6 mt-8 animate-fade-in [animation-delay:400ms]">
+              {/* Ecosystem Grid - The "bingkai-bingkai kecil" with descriptions below */}
+              <div className="grid grid-cols-2 md:grid-cols-5 gap-6 md:gap-8 mt-12 animate-fade-in [animation-delay:400ms]">
                 {ecosystemItems.map((item, idx) => (
-                  <div key={idx} className="group relative aspect-square bg-white rounded-2xl border border-primary/5 shadow-lg overflow-hidden hover:shadow-xl hover:shadow-primary/5 transition-all duration-700 hover:-translate-y-2">
-                    <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors z-10" />
-                    {item.image && (
-                      <Image 
-                        src={item.image} 
-                        alt={item.name} 
-                        fill 
-                        className="object-cover scale-105 group-hover:scale-110 transition-transform duration-[2000ms]"
-                      />
-                    )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-60 group-hover:opacity-90 transition-opacity z-20" />
-                    <div className="absolute inset-0 flex items-end justify-center p-4 z-30">
-                      <span className="text-[10px] font-bold text-white uppercase tracking-[0.2em] drop-shadow-md">
-                        {item.name}
-                      </span>
+                  <div key={idx} className="flex flex-col space-y-4 group">
+                    <div className="relative aspect-square bg-white rounded-2xl border border-primary/5 shadow-lg overflow-hidden hover:shadow-xl hover:shadow-primary/5 transition-all duration-700 hover:-translate-y-1">
+                      <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors z-10" />
+                      {item.image && (
+                        <Image 
+                          src={item.image} 
+                          alt={item.name} 
+                          fill 
+                          className="object-cover scale-105 group-hover:scale-110 transition-transform duration-[2000ms]"
+                        />
+                      )}
+                      <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-60 z-20" />
+                      {/* Decorative border line */}
+                      <div className="absolute inset-3 border border-white/10 rounded-xl z-20 pointer-events-none group-hover:border-white/30 transition-colors" />
                     </div>
-                    {/* Decorative border line */}
-                    <div className="absolute inset-3 border border-white/10 rounded-xl z-20 pointer-events-none group-hover:border-white/30 transition-colors" />
+                    
+                    {/* Caption / Keterangan Below Image */}
+                    <div className="text-center space-y-1.5 px-1">
+                      <h4 className="text-[10px] font-bold text-primary uppercase tracking-[0.2em]">
+                        {item.name}
+                      </h4>
+                      <p className="text-[9px] text-muted-foreground font-light leading-relaxed italic line-clamp-2">
+                        {item.desc}
+                      </p>
+                    </div>
                   </div>
                 ))}
               </div>

@@ -514,6 +514,13 @@ export const translations = {
         interestTitle: "Interested in more details?",
         interestDesc: "Download our latest Investor Relations summary for a comprehensive look at our financial roadmap.",
         downloadCta: "IR Deck",
+      },
+      ecosystem: {
+        blockchain: "Secure and immutable digital record-keeping.",
+        rwa: "Fractional ownership of high-value physical assets.",
+        cultivation: "Elite South Sea pearl nurturing in Lombok waters.",
+        museum: "A digital portal to 17 years of maritime history.",
+        marketplace: "Global bridge for transparent pearl commerce."
       }
     },
     irDeck: {
@@ -980,7 +987,7 @@ export const translations = {
         benefitsList: [
           { title: "Likuiditas yang Ditingkatkan", desc: "Perdagangkan aset mewah 24/7 di platform digital kami dengan penyelesaian instan." },
           { title: "Kepemilikan Fraksional", desc: "Hambatan masuk yang lebih rendah, memungkinkan investor beragam untuk memiliki bagian dari aset bernilai tinggi." },
-          { title: "Asal-usul Absolut", desc: "Riwayat yang dicatat secara permanen memastikan nilai dan asal etis aset tidak pernah diragukan." },
+          { title: "Asal-usul Absolut", desc: "Catatan riwayat yang permanen memastikan nilai dan asal etis aset tidak pernah diragukan." },
           { title: "Proyeksi ROI", desc: "Antisipasi kenaikan nilai 15-20% per tahun berdasarkan kelangkaan mutiara alami dan adopsi platform." }
         ],
         ctaTitle: "Berpartisipasi dalam Masa Depan",
@@ -1046,7 +1053,7 @@ export const translations = {
         narrativeBadges: ["Jangkauan Global", "Data Real-time"],
         narrative: "Proyek Perdagangan Mutiara (Pearl Trading) oleh Genesis Digital Pearl adalah pasar digital B2B dan B2C canggih yang dirancang untuk menghubungkan pembudidaya mutiara elit Indonesia secara langsung dengan rumah mode mewah internasional dan kolektor pribadi. Dengan memanfaatkan platform lelang transparan dan penjualan langsung, kami menghilangkan perantara yang tidak transparan, memastikan petani menerima nilai yang adil dan pembeli menerima permata yang autentik dan berkualitas tinggi. Platform ini memiliki pelacakan harga real-time, layanan escrow yang aman, and integrasi langsung dengan sistem asal-usul berbasis blockchain kami.",
         budgetTitle: "FRAME WORK",
-        budgetText: "Untuk menskalakan jejak perdagangan global kami, kami telah mengakomodasi anggaran strategis sebesar **$1,7 Juta USD**:",
+        budgetText: "Untuk menskalakan perdagangan global kami, kami telah menganggarkan sekitar **$1,7 Juta USD**:",
         budgetList: [
           { item: "Pengembangan & Keamanan Platform", cost: "$600,000", desc: "Membangun mesin perdagangan frekuensi tinggi dengan keamanan multi-tanda tangan." },
           { item: "Logistik & Pergudangan Global", cost: "$450,000", desc: "Membangun pusat distribusi yang aman di pasar internasional utama." },
@@ -1083,7 +1090,7 @@ export const translations = {
         benefitsTitle: "Manfaat Ekosistem",
         benefitsText: "Standardisasi adalah landasan pasar yang sehat dan berkembang:",
         benefitsList: [
-          { title: "Catatan Anti-Tanda Tangan", desc: "Setiap sertifikasi disimpan di buku besar terdesentralisasi, sehingga mustahil untuk diubah atau dipalsukan." },
+          { title: "Catatan Anti-Manipulasi", desc: "Setiap sertifikasi disimpan di buku besar terdesentralisasi, sehingga mustahil untuk diubah atau dipalsukan." },
           { title: "Kepercayaan Global", desc: "Metrik standar memungkinkan perdagangan lintas batas yang lebih mudah dan kepercayaan pasar yang lebih tinggi." },
           { title: "Apresiasi Nilai Aset", desc: "Mutiara bersertifikat secara konsisten mendapatkan harga yang lebih tinggi di pasar sekunder." },
           { title: "Keaslian Terjamin", desc: "Ketertelusuran penuh memastikan setiap permata bersumber secara bertanggung jawab dan berkelanjutan." }
@@ -1254,7 +1261,7 @@ export const translations = {
       sections: [
         {
           title: "Registrasi Bisnis",
-          content: "PT. Genesis Digital Pearl terdaftar secara resmi sebagai entitas korporasi di Indonesia, berspesialisasi dalam agrikultur laut dan perdagangan barang mewah. Kami menjaga semua izin yang diperlukan untuk ekspor dan impor internasional Mutiara Laut Selatan."
+          content: "PT. Genesis Digital Pearl terdaftar secara resmi sebagai entitas korporasi di Indonesia, berspesialisasi dalam agrikultur laut and perdagangan barang mewah. Kami menjaga semua izin yang diperlukan untuk ekspor dan impor internasional Mutiara Laut Selatan."
         },
         {
           title: "Asosiasi Industri",
@@ -1341,10 +1348,17 @@ export const translations = {
       backToHome: "Beranda",
       transparency: {
         title: "Transparency & Trust",
-        description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, dan akses langsung ke tim kemitraan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan dan integritas absolut.",
+        description: "Kami menyediakan laporan kinerja bulanan, pengarahan pemangku kepentingan triwulanan, and akses langsung ke tim kemitraan kami bagi para investor. Kami percaya bahwa kemewahan sejati dibangun di atas fondasi kejelasan dan integritas absolut.",
         interestTitle: "Tertarik dengan detail lebih lanjut?",
         interestDesc: "Unduh ringkasan Hubungan Investor terbaru kami untuk melihat peta jalan keuangan kami yang komprehensif.",
         downloadCta: "IR Deck",
+      },
+      ecosystem: {
+        blockchain: "Pencatatan digital yang aman dan tidak dapat diubah.",
+        rwa: "Kepemilikan fraksional aset fisik bernilai tinggi.",
+        cultivation: "Pemeliharaan mutiara laut selatan elit di Lombok.",
+        museum: "Portal digital untuk 17 tahun sejarah maritim.",
+        marketplace: "Jembatan global untuk perdagangan mutiara transparan."
       }
     },
     irDeck: {
@@ -1649,6 +1663,13 @@ export const translations = {
         successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
         another: "Pesan Lain",
         terms: "By submitting this form, you agree to our privacy policy and data terms.",
+      },
+      ecosystem: {
+        blockchain: "Pencatatan digital yang aman dan tidak dapat diubah.",
+        rwa: "Kepemilikan fraksional aset fisik bernilai tinggi.",
+        cultivation: "Pemeliharaan mutiara laut selatan elit di Lombok.",
+        museum: "Portal digital untuk 17 tahun sejarah maritim.",
+        marketplace: "Jembatan global untuk perdagangan mutiara transparan."
       }
     },
     footer: {
