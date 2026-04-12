@@ -70,7 +70,7 @@ export default function InvestorPage() {
             </p>
             
             <div className="flex justify-center pt-4">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-10 py-7 h-auto text-lg font-light">
+              <Button size="lg" variant="ghost" className="text-primary hover:bg-transparent hover:text-secondary h-auto text-xl font-bold tracking-[0.3em] uppercase cursor-default px-0">
                 {t.investor.cta}
               </Button>
             </div>
