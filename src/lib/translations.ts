@@ -468,7 +468,7 @@ export const translations = {
       description: "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust.",
       items: [
         { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
-        { title: "Digital Transformation", desc: "Meluncurkan sistem asal-usul berbasis NFT and pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
+        { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
         { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
         { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
       ]
@@ -829,6 +829,19 @@ export const translations = {
         another: "Send Another",
         terms: "By submitting this form, you agree to our privacy policy and data terms.",
       }
+    },
+    login: {
+      title: "Sign In",
+      description: "Access your exclusive GDP portal",
+      emailLabel: "Email Address",
+      emailPlaceholder: "name@company.com",
+      passwordLabel: "Password",
+      passwordPlaceholder: "••••••••",
+      forgotPassword: "Forgot Password?",
+      signIn: "Sign In",
+      noAccount: "Don't have an account?",
+      requestAccess: "Request Access",
+      securePortal: "Secure GDP Portal"
     },
     footer: {
       rights: "All rights reserved. Crafted with precision and elegance.",
@@ -1360,7 +1373,7 @@ export const translations = {
         downloadCta: "IR Deck",
       },
       ecosystem: {
-        blockchain: "Pencatatan digital yang aman dan tidak dapat diubah.",
+        blockchain: "Pencatatan digital yang aman and tidak dapat diubah.",
         rwa: "Kepemilikan fraksional aset fisik bernilai tinggi.",
         cultivation: "Pemeliharaan mutiara laut selatan elit di Lombok.",
         museum: "Portal digital untuk 17 tahun sejarah maritim.",
@@ -1669,14 +1682,20 @@ export const translations = {
         successDesc: "Konsultan kami akan menghubungi Anda dalam waktu 24 jam.",
         another: "Pesan Lain",
         terms: "By submitting this form, you agree to our privacy policy and data terms.",
-      },
-      ecosystem: {
-        blockchain: "Pencatatan digital yang aman and tidak dapat diubah.",
-        rwa: "Kepemilikan fraksional aset fisik bernilai tinggi.",
-        cultivation: "Pemeliharaan mutiara laut selatan elit di Lombok.",
-        museum: "Portal digital untuk 17 tahun sejarah maritim.",
-        marketplace: "Jembatan global untuk perdagangan mutiara transparan."
       }
+    },
+    login: {
+      title: "Masuk",
+      description: "Akses portal GDP eksklusif Anda",
+      emailLabel: "Alamat Email",
+      emailPlaceholder: "nama@perusahaan.com",
+      passwordLabel: "Kata Sandi",
+      passwordPlaceholder: "••••••••",
+      forgotPassword: "Lupa Kata Sandi?",
+      signIn: "Masuk",
+      noAccount: "Belum punya akun?",
+      requestAccess: "Ajukan Akses",
+      securePortal: "Portal GDP Aman"
     },
     footer: {
       rights: "Seluruh hak cipta dilindungi undang-undang. Dibuat dengan presisi dan keanggunan.",

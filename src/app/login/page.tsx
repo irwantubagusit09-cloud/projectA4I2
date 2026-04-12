@@ -55,52 +55,56 @@ export default function LoginPage() {
                 </div>
                 <div className="space-y-2">
                   <CardTitle className="text-2xl font-light text-primary uppercase tracking-widest">
-                    {t.nav.login}
+                    {t.login.title}
                   </CardTitle>
                   <CardDescription className="font-light italic">
-                    Access your exclusive GDP portal
+                    {t.login.description}
                   </CardDescription>
                 </div>
               </CardHeader>
               <CardContent className="px-10 pb-12 space-y-6">
                 <form className="space-y-6">
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">Email Address</Label>
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.login.emailLabel}
+                    </Label>
                     <Input 
                       type="email" 
-                      placeholder="name@company.com" 
+                      placeholder={t.login.emailPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">Password</Label>
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.login.passwordLabel}
+                    </Label>
                     <Input 
                       type="password" 
-                      placeholder="••••••••" 
+                      placeholder={t.login.passwordPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                     />
                   </div>
                   <div className="flex justify-end">
                     <button type="button" className="text-[10px] font-bold text-secondary uppercase tracking-widest hover:text-primary transition-colors">
-                      Forgot Password?
+                      {t.login.forgotPassword}
                     </button>
                   </div>
                   <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 h-auto font-bold text-sm uppercase tracking-[0.2em] shadow-xl shadow-primary/20 group">
-                    Sign In
+                    {t.login.signIn}
                     <LogIn className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </Button>
                 </form>
 
                 <div className="pt-8 border-t border-primary/5 text-center space-y-4">
                   <p className="text-xs text-muted-foreground font-light">
-                    Don't have an account?{" "}
+                    {t.login.noAccount}{" "}
                     <button className="text-secondary font-bold hover:underline underline-offset-4">
-                      Request Access
+                      {t.login.requestAccess}
                     </button>
                   </p>
                   <div className="flex items-center justify-center gap-2 text-[10px] text-primary/30 uppercase tracking-[0.2em] font-bold">
                     <ShieldCheck className="w-3 h-3" />
-                    Secure GDP Portal
+                    {t.login.securePortal}
                   </div>
                 </div>
               </CardContent>
