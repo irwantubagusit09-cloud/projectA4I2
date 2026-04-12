@@ -11,6 +11,9 @@ export const translations = {
       getStarted: "INVESTOR",
       shop: "SHOP",
       services: "Services",
+      profile: "Profile",
+      login: "Login",
+      logout: "Log out",
     },
     common: {
       backToTop: "TOP",
@@ -849,6 +852,9 @@ export const translations = {
       getStarted: "INVESTOR",
       shop: "PRODUK",
       services: "Layanan Kami",
+      profile: "Profil",
+      login: "Login",
+      logout: "Log out",
     },
     common: {
       backToTop: "KE ATAS",
@@ -866,7 +872,7 @@ export const translations = {
         performance: "Performa",
         quality: "Kualitas",
       },
-      description2: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) dan retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital Mutiara Laut Selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
+      description2: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) and retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital Mutiara Laut Selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
       missionLabel: "Core value",
       missionText: "• Komitmen kami produk aman dari produsen sampai kepada konsumen dengan teknologi autentic traceability.\n• Satu satunya industri mutiara yang bertansformasi menggunakan sertifikat digital NFT.\n• Mengelola nilai aset menjadi lebih transparan dan bernilai di masa depan.",
     },
@@ -1025,7 +1031,7 @@ export const translations = {
         subtitle: "Melestarikan Warisan, Menginspirasi Masa Depan",
         narrativeHeader: "Visionary Narrative",
         narrativeBadges: ["Melestarikan Sejarah", "Warisan Autentik"],
-        narrative: "Pembangunan Museum GDP adalah inisiatif utama untuk menghormati warisan 17 tahun Genesis Digital Pearl and sejarah berabad-abad Mutiara Laut Selatan Indonesia. Proyek dengan kehadiran ganda ini melibatkan pembangunan museum fisik mutakhir di Mataram dan Museum Digital canggih di Metaverse. Tujuan kami adalah menciptakan pengalaman edukasi dan kemewahan yang imersif yang menampilkan mutiara alam langka, artefak maritim kuno, dan evolusi teknologi mutiara. Ini berfungsi sebagai jangkar fisik bagi kepercayaan merek kami dan portal digital bagi penggemar global.",
+        narrative: "Pembangunan Museum GDP adalah inisiatif utama untuk menghormati warisan 17 tahun Genesis Digital Pearl and sejarah berabad-acid Mutiara Laut Selatan Indonesia. Proyek dengan kehadiran ganda ini melibatkan pembangunan museum fisik mutakhir di Mataram dan Museum Digital canggih di Metaverse. Tujuan kami adalah menciptakan pengalaman edukasi dan kemewahan yang imersif yang menampilkan mutiara alam langka, artefak maritim kuno, dan evolusi teknologi mutiara. Ini berfungsi sebagai jangkar fisik bagi kepercayaan merek kami dan portal digital bagi penggemar global.",
         budgetTitle: "FRAME WORK",
         budgetText: "Realisasi landmark budaya dan merek ini diperkirakan sebesar **$1,2 Juta USD**:",
         budgetList: [
@@ -1665,7 +1671,7 @@ export const translations = {
         terms: "By submitting this form, you agree to our privacy policy and data terms.",
       },
       ecosystem: {
-        blockchain: "Pencatatan digital yang aman dan tidak dapat diubah.",
+        blockchain: "Pencatatan digital yang aman and tidak dapat diubah.",
         rwa: "Kepemilikan fraksional aset fisik bernilai tinggi.",
         cultivation: "Pemeliharaan mutiara laut selatan elit di Lombok.",
         museum: "Portal digital untuk 17 tahun sejarah maritim.",

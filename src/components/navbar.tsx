@@ -7,13 +7,14 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Languages, ChevronDown, Clock } from "lucide-react";
+import { Menu, X, Languages, ChevronDown, Clock, User, LogIn, LogOut } from "lucide-react";
 import { useLanguage, type Language } from "@/context/language-context";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
+  DropdownMenuSeparator,
 } from "@/components/ui/dropdown-menu";
 
 interface LanguageSwitcherProps {
@@ -201,11 +202,41 @@ export function Navbar() {
               language={language} 
               setLanguage={setLanguage} 
             />
-            <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-5 xl:px-10 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-11 font-bold whitespace-nowrap min-w-fit">
-              <Link href="/investor">
-                {t.nav.getStarted}
-              </Link>
-            </Button>
+            
+            {/* INVESTOR Dropdown */}
+            <DropdownMenu modal={false}>
+              <DropdownMenuTrigger asChild>
+                <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-5 xl:px-10 border border-secondary/20 transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95 h-11 font-bold whitespace-nowrap min-w-fit gap-2">
+                  {t.nav.getStarted}
+                  <ChevronDown className="w-4 h-4 opacity-50" />
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent 
+                align="end" 
+                sideOffset={12}
+                className="w-56 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100]"
+              >
+                <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
+                  <Link href="/investor" className="flex items-center gap-3 w-full">
+                    <User className="w-4 h-4 text-secondary" />
+                    {t.nav.profile}
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
+                  <Link href="/login" className="flex items-center gap-3 w-full">
+                    <LogIn className="w-4 h-4 text-secondary" />
+                    {t.nav.login}
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuSeparator className="bg-primary/5 my-1" />
+                <DropdownMenuItem className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all text-destructive hover:bg-destructive/5 hover:text-destructive focus:bg-destructive/5 focus:text-destructive outline-none">
+                  <div className="flex items-center gap-3 w-full">
+                    <LogOut className="w-4 h-4" />
+                    {t.nav.logout}
+                  </div>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
           </div>
         </div>
 
@@ -239,11 +270,39 @@ export function Navbar() {
               </Link>
             );
           })}
-          <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-bold shadow-lg mt-2">
-            <Link href="/investor" onClick={() => setIsMobileMenuOpen(false)}>
-              {t.nav.getStarted}
-            </Link>
-          </Button>
+          
+          <DropdownMenu modal={false}>
+            <DropdownMenuTrigger asChild>
+              <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl py-4 h-auto text-base font-bold shadow-lg mt-2 gap-2">
+                {t.nav.getStarted}
+                <ChevronDown className="w-4 h-4 opacity-50" />
+              </Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent 
+              align="center" 
+              className="w-[calc(100vw-2rem)] rounded-2xl p-2 shadow-2xl border-primary/5 bg-white mt-2"
+            >
+              <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
+                <Link href="/investor" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
+                  <User className="w-5 h-5 text-secondary" />
+                  {t.nav.profile}
+                </Link>
+              </DropdownMenuItem>
+              <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
+                <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
+                  <LogIn className="w-5 h-5 text-secondary" />
+                  {t.nav.login}
+                </Link>
+              </DropdownMenuItem>
+              <DropdownMenuSeparator />
+              <DropdownMenuItem className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl text-destructive">
+                <div className="flex items-center gap-3">
+                  <LogOut className="w-5 h-5" />
+                  {t.nav.logout}
+                </div>
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
         </div>
       )}
     </nav>
