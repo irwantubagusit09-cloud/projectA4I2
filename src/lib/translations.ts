@@ -209,7 +209,7 @@ export const translations = {
         budgetList: [
           { item: "Blockchain Infrastructure Development", cost: "$850,000", desc: "Building secure smart contracts and a custom marketplace." },
           { item: "Legal & Compliance Framework", cost: "$500,000", desc: "Securing international licenses for digital asset trading." },
-          { item: "Asset Acquisition & Appraisal", cost: "$750,000", desc: "Initial inventory of investment-grade South Sea Pearls." },
+          { item: "Akuisisi & Penilaian Aset", cost: "$750,000", desc: "Initial inventory of investment-grade South Sea Pearls." },
           { item: "Marketing & Global Outreach", cost: "$400,000", desc: "Brand positioning in European and Asian luxury hubs." }
         ],
         benefitsTitle: "Investor Benefits & ROI",
@@ -667,7 +667,7 @@ export const translations = {
       papillionSection: {
         label: "NEW COLLECTION",
         title: "CERTIFICATE OF AUTHENTICITY",
-        description: "A Symbol of rebirth, freedom and love, the AUTORE Papillion collection is inspired by the beauty of butterflies. Intricate diamond and Mother of Pearl detail in the winged designs, The Papillion Collection represent joy and good fortune.",
+        description: "This certificate is the official authentication guarantee for every GENESIS DIGITAL PEARL product. Designed with elegant green tones and gold accents, this certificate is not just a document, but a symbol of trust and legitimacy for both owners and investors. This certificate is proof of legal ownership as well as a guarantee of investment value. With an official certificate, investors not only own world-class products, but also a guarantee of legality and digital authentication that strengthens market trust.",
         button: "SHOP THE COLLECTION"
       },
       inquiry: {
@@ -1198,7 +1198,7 @@ export const translations = {
         budgetList: [
           { item: "Audit Tokenomics & Smart Contract", cost: "$450.000", desc: "Mengembangkan model ekonomi yang kokoh dan mengamankan audit keamanan yang ketat." },
           { item: "Listing di Bursa & Likuiditas", cost: "$600.000", desc: "Memastikan ketersediaan token di bursa aset digital global utama." },
-          { item: "Dompet & Gerbang Pembayaran", cost: "$400.000", desc: "Mengintegrasikan dompet digital yang aman dan solusi pembayaran pedagang yang mulus." },
+          { item: "Dompet & Gerbang Pembayaran", cost: "$400.000", desc: "Mengintegrasikan dompet digital yang aman dan solusi pembayaran pedagant yang mulus." },
           { item: "Pertumbuhan Komunitas & Ekosistem", cost: "$350.000", desc: "Membangun komunitas global pedagang, kolektor, and investor." }
         ],
         benefitsTitle: "Keunggulan Strategis",
@@ -1628,7 +1628,7 @@ export const translations = {
       papillionSection: {
         label: "KOLEKSI BARU",
         title: "SERTIFIKAT KEASLIAN",
-        description: "Simbol kelahiran kembali, kebebasan dan cinta, koleksi AUTORE Papillion terinspirasi oleh keindahan kupu-pupu. Detail berlian dan Mother of Pearl yang rumit dalam desain bersayap, Koleksi Papillion melambangkan kegembiraan dan keberuntungan.",
+        description: "Sertifikat ini adalah jaminan autentikasi resmi dari setiap produk GENESIS DIGITAL PEARL. Dirancang dengan nuansa hijau elegan dan aksen emas, sertifikat ini bukan sekadar dokumen, melainkan simbol kepercayaan dan legitimasi bagi para pemilik maupun investor. Sertifikat ini adalah bukti kepemilikan sah sekaligus jaminan nilai investasi. Dengan adanya sertifikat resmi, investor tidak hanya memiliki produk berkelas dunia, tetapi juga jaminan legalitas dan autentikasi digital yang memperkuat kepercayaan pasar.",
         button: "SHOP THE COLLECTION"
       },
       inquiry: {
