@@ -638,7 +638,7 @@ export const translations = {
           desc: "An elegant handcrafted ring with a 14mm silver-white South Sea pearl set in 18k white gold."
         },
         {
-          name: "EARRINGS SOUTH SEA PEARL",
+          name: "SOUTH SEA PEARL EARRINGS",
           price: "$3,500",
           desc: "Sophisticated drop earrings featuring matched 11mm South Sea pearls with diamond accents."
         },
@@ -1347,7 +1347,7 @@ export const translations = {
         stability: { title: "Produk", desc: "Kami menyediakan fondasi yang kokoh untuk pertumbuhan digital yang bertahan lama dan kualitas luar biasa." },
         businessPartner: { title: "Masa Depan", desc: "Strategis aliansi dengan penyelam tradisional dan rumah mode mewah global untuk memastikan sumber yang etis." },
         whoWeAre: { title: "Siapa Kami", desc: "Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kesenjangan antara keindahan alam mentah dan teknologi digital yang murni." },
-        ourAuthority: { title: "Otoritas Kami (Mengapa Kami)", desc: "Kami adalah jembatif definitif antara kemewahan warisan and infrastruktur digital masa depan, menetapkan standar global untuk teknologi ekosistem mutiara." },
+        ourAuthority: { title: "Our Authority (Why Us)", desc: "We are the definitive bridge between heritage luxury and future digital infrastructure, setting the global standard for pearl ecosystem technology." },
         digitalCertificate: { title: "Sertifikat Digital", desc: "Sertifikasi berbasis blockchain yang tidak dapat diubah, menjamin asal-usul mutiara mutlak dan keaslian untuk setiap mutiara alami dalam ekosistem kami." },
         museumHeritage: { title: "Museum & Warisan", desc: "Perjalanan digital yang terkurasi melalui sejarah berabad-abad dan signifikansi budaya Mutiara Laut Selatan." }
       },
@@ -1527,7 +1527,7 @@ export const translations = {
       title: "Bentuk Masa Depan Aset Digital Mewah",
       description: "Genesis Digital Pearl sedang memperluas visinya untuk mengintegrasikan keunggulan fisik dengan kepercayaan digital. Kami mengundang mitra strategis untuk bergabung dalam perjalanan global kami.",
       stats: {
-        growth: "Jangkauan Global",
+        growth: "Global Berkembang",
         security: "Keamanan Aset",
         returns: "Proyeksi ROI",
         growthVal: "12+ Negara",
@@ -1599,7 +1599,7 @@ export const translations = {
           desc: "Cincin buatan tangan yang elegan dengan mutiara Laut Selatan putih-perak 14mm dalam emas putih 18k."
         },
         {
-          name: "EARRINGS SOUTH SEA PEARL",
+          name: "SOUTH SEA PEARL EARRINGS",
           price: "$3,500",
           desc: "Anting drop yang canggih menampilkan mutiara Laut Selatan 11mm yang serasi dengan aksen berlian."
         },
