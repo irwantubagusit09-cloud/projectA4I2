@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -9,7 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Alert, AlertDescription } from "@/components/ui/alert";
-import { ArrowLeft, UserPlus, ShieldCheck, Eye, EyeOff, AlertCircle } from "lucide-react";
+import { ArrowLeft, UserPlus, ShieldCheck, Eye, EyeOff, AlertCircle, FileImage } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
@@ -30,6 +31,7 @@ export default function RegisterPage() {
   const [phone, setPhone] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
+  const [idPhoto, setIdPhoto] = useState<string | null>(null);
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -38,37 +40,51 @@ export default function RegisterPage() {
 
   if (!mounted) return null;
 
+  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (file) {
+      if (file.size > 2 * 1024 * 1024) {
+        setError(t.nav.home === "Beranda" ? "Ukuran file terlalu besar (Maks 2MB)" : "File size too large (Max 2MB)");
+        return;
+      }
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        setIdPhoto(reader.result as string);
+      };
+      reader.readAsDataURL(file);
+    }
+  };
+
   const handleRegister = (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
 
     const isID = t.nav.home === "Beranda";
 
-    // 1. Logika: Cek apakah kata sandi cocok
     if (password !== confirmPassword) {
       setError(isID ? "Kata sandi tidak cocok." : "Passwords do not match.");
       return;
     }
 
-    // 2. Logika: Validasi panjang kata sandi (Minimal 8 karakter)
     if (password.length < 8) {
       setError(isID ? "Pendaftaran Gagal: Kata sandi minimal harus 8 karakter." : "Registration Failed: Password must be at least 8 characters.");
       return;
     }
 
-    // 3. Logika: Validasi kompleksitas kata sandi
-    // Minimal 8 karakter, Huruf Besar, Huruf Kecil, dan Angka.
     const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
     if (!passwordRegex.test(password)) {
       setError(t.register.passwordHint);
       return;
     }
+
+    if (!idPhoto) {
+      setError(isID ? "Mohon lampirkan Foto ID Anda." : "Please attach your ID Photo.");
+      return;
+    }
     
-    // Logika: Berhasil - Simpan ke localStorage
     const existingAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
-    
-    // Cek apakah username atau email sudah ada
     const isDuplicate = existingAccounts.some((acc: any) => acc.username === username || acc.email === email);
+    
     if (isDuplicate) {
       setError(isID ? "Nama pengguna atau email sudah terdaftar." : "Username or email already registered.");
       return;
@@ -81,13 +97,13 @@ export default function RegisterPage() {
       email,
       phone,
       password,
-      status: "pending", // Default status is pending
+      idPhoto,
+      status: "pending",
       date: new Date().toISOString().split('T')[0]
     };
 
     localStorage.setItem("gdp_accounts", JSON.stringify([...existingAccounts, newAccount]));
     
-    // Menampilkan Notifikasi Berhasil
     toast({
       title: isID ? "Pendaftaran Berhasil!" : "Registration Successful!",
       description: isID 
@@ -96,7 +112,6 @@ export default function RegisterPage() {
       className: "bg-white border-secondary text-primary rounded-2xl shadow-2xl",
     });
 
-    // Arahkan ke halaman login
     setTimeout(() => {
       router.push("/login?registered=true");
     }, 1500);
@@ -203,6 +218,29 @@ export default function RegisterPage() {
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                       required
                     />
+                  </div>
+
+                  <div className="space-y-2">
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.register.idPhotoLabel}
+                    </Label>
+                    <div className="relative">
+                      <Input 
+                        type="file" 
+                        accept="image/*"
+                        onChange={handleFileChange}
+                        className="hidden"
+                        id="id-photo-upload"
+                        required={!idPhoto}
+                      />
+                      <label 
+                        htmlFor="id-photo-upload"
+                        className="flex items-center justify-between gap-4 w-full h-12 border-b border-primary/10 cursor-pointer hover:border-secondary transition-colors text-xs text-muted-foreground italic"
+                      >
+                        <span className="truncate">{idPhoto ? (t.nav.home === "Beranda" ? "Foto Terpilih" : "Photo Selected") : (t.nav.home === "Beranda" ? "Klik untuk unggah foto ID" : "Click to upload ID photo")}</span>
+                        <FileImage className={cn("w-5 h-5", idPhoto ? "text-emerald-500" : "text-primary/30")} />
+                      </label>
+                    </div>
                   </div>
 
                   <div className="space-y-2">

@@ -18,7 +18,8 @@ import {
   Eye,
   EyeOff,
   ArrowRight,
-  Clock
+  Clock,
+  FileImage
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
@@ -31,8 +32,16 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
+import { 
+  Dialog, 
+  DialogContent, 
+  DialogHeader, 
+  DialogTitle, 
+  DialogTrigger 
+} from "@/components/ui/dialog";
 import { useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 export default function AdminDashboard() {
   const { t } = useLanguage();
@@ -62,7 +71,6 @@ export default function AdminDashboard() {
 
   const loadAccounts = () => {
     const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
-    // Show ALL accounts, sorted by newest first
     setVerifications([...accounts].reverse());
   };
 
@@ -72,7 +80,7 @@ export default function AdminDashboard() {
       acc.id === id ? { ...acc, status: "approved" } : acc
     );
     localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
-    window.dispatchEvent(new Event("storage")); // Trigger sync
+    window.dispatchEvent(new Event("storage")); 
     loadAccounts();
   };
 
@@ -80,7 +88,7 @@ export default function AdminDashboard() {
     const allAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
     const updatedAccounts = allAccounts.filter((acc: any) => acc.id !== id);
     localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
-    window.dispatchEvent(new Event("storage")); // Trigger sync
+    window.dispatchEvent(new Event("storage"));
     loadAccounts();
   };
 
@@ -172,6 +180,7 @@ export default function AdminDashboard() {
                     <TableRow>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.user}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.tlpNumber}</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.idPhoto}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.date}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">{adminData.verificationTable.password}</TableHead>
                       <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-center">{t.common.status}</TableHead>
@@ -181,7 +190,7 @@ export default function AdminDashboard() {
                   <TableBody>
                     {verifications.length === 0 ? (
                       <TableRow>
-                        <TableCell colSpan={6} className="p-20 text-center text-muted-foreground font-light italic">
+                        <TableCell colSpan={7} className="p-20 text-center text-muted-foreground font-light italic">
                           {adminData.empty}
                         </TableCell>
                       </TableRow>
@@ -198,6 +207,24 @@ export default function AdminDashboard() {
                             <code className="text-xs bg-secondary/10 text-secondary px-2 py-1 rounded-md font-bold">
                               {user.phone}
                             </code>
+                          </TableCell>
+                          <TableCell className="p-6">
+                            <Dialog>
+                              <DialogTrigger asChild>
+                                <Button variant="ghost" size="sm" className="h-10 w-10 p-0 rounded-xl bg-primary/5 text-secondary hover:bg-secondary hover:text-white">
+                                  <FileImage className="w-5 h-5" />
+                                </Button>
+                              </DialogTrigger>
+                              <DialogContent className="max-w-2xl p-0 bg-transparent border-none overflow-hidden shadow-none">
+                                <div className="relative aspect-video w-full bg-white rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                                  {user.idPhoto ? (
+                                    <Image src={user.idPhoto} alt="ID Document" fill className="object-contain" />
+                                  ) : (
+                                    <div className="flex items-center justify-center h-full text-muted-foreground italic">No document attached</div>
+                                  )}
+                                </div>
+                              </DialogContent>
+                            </Dialog>
                           </TableCell>
                           <TableCell className="p-6 text-muted-foreground text-sm italic">{user.date}</TableCell>
                           <TableCell className="p-6">

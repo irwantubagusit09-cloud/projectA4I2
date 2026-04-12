@@ -7,7 +7,7 @@ import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { User, Mail, IdCard, ShieldCheck, ArrowLeft, Gem, Clock } from "lucide-react";
+import { User, Mail, IdCard, ShieldCheck, ArrowLeft, Gem, Clock, FileImage } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
@@ -42,7 +42,6 @@ export default function ProfilePage() {
     setMounted(true);
     loadUserData();
     
-    // Sinkronisasi otomatis jika data di localStorage berubah (misal: di tab Admin)
     window.addEventListener("storage", loadUserData);
     return () => window.removeEventListener("storage", loadUserData);
   }, [loadUserData]);
@@ -142,6 +141,17 @@ export default function ProfilePage() {
                         <p className="text-primary font-medium">@{userData?.username || "-"}</p>
                       </div>
                     </div>
+                    {userData?.idPhoto && (
+                      <div className="flex items-center gap-3 pt-2">
+                        <div className="w-8 h-8 rounded-lg bg-primary/5 flex items-center justify-center">
+                          <FileImage className="w-4 h-4 text-secondary" />
+                        </div>
+                        <div className="text-xs">
+                          <p className="text-primary/40 font-bold uppercase tracking-widest">{t.register.idPhotoLabel}</p>
+                          <p className="text-emerald-600 font-bold uppercase tracking-tighter">Document Attached</p>
+                        </div>
+                      </div>
+                    )}
                   </div>
                 </CardContent>
               </Card>
