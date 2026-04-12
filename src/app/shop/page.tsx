@@ -218,7 +218,7 @@ export default function ShopPage() {
               <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2] md:order-2">
                 <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
                   <Image 
-                    src={PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl || ""} 
+                    src={PlaceHolderImages.find(img => img.id === "collection-papillion")?.imageUrl || ""} 
                     alt="Papillion Collection"
                     fill
                     className="object-cover"
