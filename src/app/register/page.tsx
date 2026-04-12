@@ -40,19 +40,29 @@ export default function RegisterPage() {
     e.preventDefault();
     setError("");
 
+    const isID = t.nav.home === "Beranda";
+
     // 1. Logic: Check if passwords match
     if (password !== confirmPassword) {
-      setError(language === 'ID' ? "Kata sandi tidak cocok." : "Passwords do not match.");
+      setError(isID ? "Kata sandi tidak cocok." : "Passwords do not match.");
       return;
     }
 
-    // 2. Logic: Validate password complexity (Regex)
+    // 2. Logic: Validate password length (Minimal 6 digits)
+    if (password.length < 6) {
+      setError(isID ? "Pendaftaran Gagal: Kata sandi minimal harus 6 digit." : "Registration Failed: Password must be at least 6 characters.");
+      return;
+    }
+
+    // 3. Logic: Validate password complexity (Regex)
+    // Minimal 6 characters, must include Uppercase, Lowercase, Number, and Special Char
     const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/;
     if (!passwordRegex.test(password)) {
       setError(t.register.passwordHint);
       return;
     }
     
+    // Logic: Success - Proceed with registration
     // Get existing accounts
     const existingAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
     
@@ -71,11 +81,9 @@ export default function RegisterPage() {
     // Save to local database
     localStorage.setItem("gdp_accounts", JSON.stringify([...existingAccounts, newAccount]));
     
-    // Redirect to login with info
+    // Redirect to login with success info
     router.push("/login?registered=true");
   };
-
-  const language = t.nav.home === "Beranda" ? "ID" : "EN";
 
   return (
     <main className="min-h-screen bg-background flex flex-col">
