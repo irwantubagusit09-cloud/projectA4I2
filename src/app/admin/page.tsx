@@ -17,7 +17,8 @@ import {
   Eye,
   ArrowRight,
   Lock,
-  LogIn
+  LogIn,
+  AlertCircle
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -31,6 +32,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
+import { Alert, AlertDescription } from "@/components/ui/alert";
 import Image from "next/image";
 
 // Mock data for the dashboard
@@ -53,6 +55,7 @@ export default function AdminDashboard() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [adminUser, setAdminUser] = useState("");
   const [adminPass, setAdminPass] = useState("");
+  const [error, setError] = useState("");
 
   useEffect(() => {
     setMounted(true);
@@ -64,9 +67,13 @@ export default function AdminDashboard() {
 
   const handleAdminLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    // Simulated authentication for prototype
-    if (adminUser === "admin" && adminPass === "gdp2024") {
+    setError("");
+    
+    // Exact credentials as requested: Admin / Adminauthority
+    if (adminUser === "Admin" && adminPass === "Adminauthority") {
       setIsAuthenticated(true);
+    } else {
+      setError(t.language === 'ID' ? "Kredensial tidak valid. Akses ditolak." : "Invalid credentials. Access denied.");
     }
   };
 
@@ -96,6 +103,14 @@ export default function AdminDashboard() {
                 </CardHeader>
                 <CardContent className="px-10 py-12 space-y-8">
                   <form onSubmit={handleAdminLogin} className="space-y-6">
+                    {error && (
+                      <Alert variant="destructive" className="rounded-2xl bg-destructive/5 border-destructive/20 text-destructive">
+                        <AlertCircle className="h-4 w-4" />
+                        <AlertDescription className="text-xs font-bold uppercase tracking-widest">
+                          {error}
+                        </AlertDescription>
+                      </Alert>
+                    )}
                     <div className="space-y-2">
                       <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                         {adminData.login.userLabel}
@@ -105,6 +120,7 @@ export default function AdminDashboard() {
                         onChange={(e) => setAdminUser(e.target.value)}
                         placeholder="Authorized User"
                         className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                        required
                       />
                     </div>
                     <div className="space-y-2">
@@ -117,6 +133,7 @@ export default function AdminDashboard() {
                         onChange={(e) => setAdminPass(e.target.value)}
                         placeholder="••••••••"
                         className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                        required
                       />
                     </div>
                     <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 h-auto font-bold text-sm uppercase tracking-[0.2em] shadow-xl shadow-primary/20 group">
