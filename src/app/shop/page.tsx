@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -37,7 +38,7 @@ export default function ShopPage() {
     PlaceHolderImages.find(img => img.id === "product-genesis-core"),
     PlaceHolderImages.find(img => img.id === "product-nft-cert"),
     PlaceHolderImages.find(img => img.id === "product-obsidian-wallet"),
-    PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase"),
+    PlaceHolderImages.find(img => img.id === "product-heritage-asset"),
   ];
 
   const handleInquirySubmit = (e: React.FormEvent) => {
