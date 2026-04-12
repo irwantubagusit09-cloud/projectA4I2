@@ -18,13 +18,9 @@ import {
   Eye,
   EyeOff,
   ArrowRight,
-  Lock,
-  LogIn,
-  AlertCircle,
   Clock
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
   Table,
@@ -55,7 +51,6 @@ export default function AdminDashboard() {
 
   useEffect(() => {
     setMounted(true);
-    // Secure check: only access if authenticated via unified login
     const auth = localStorage.getItem("admin_auth");
     if (auth === "true") {
       setIsAuthenticated(true);
@@ -67,7 +62,7 @@ export default function AdminDashboard() {
 
   const loadAccounts = () => {
     const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
-    // Show ALL accounts as requested, sorted by newest first
+    // Show ALL accounts, sorted by newest first
     setVerifications([...accounts].reverse());
   };
 
@@ -77,8 +72,7 @@ export default function AdminDashboard() {
       acc.id === id ? { ...acc, status: "approved" } : acc
     );
     localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
-    
-    // Refresh UI - Data will stay but status will change
+    window.dispatchEvent(new Event("storage")); // Trigger sync
     loadAccounts();
   };
 
@@ -86,8 +80,7 @@ export default function AdminDashboard() {
     const allAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
     const updatedAccounts = allAccounts.filter((acc: any) => acc.id !== id);
     localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
-    
-    // Refresh UI
+    window.dispatchEvent(new Event("storage")); // Trigger sync
     loadAccounts();
   };
 
@@ -110,7 +103,6 @@ export default function AdminDashboard() {
         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20 pointer-events-none" />
         
         <div className="container mx-auto px-6 relative z-10">
-          {/* Header Section */}
           <div className="mb-12 space-y-6 animate-fade-in">
             <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-bold uppercase tracking-widest">
               <ShieldCheck className="w-4 h-4" />
@@ -137,7 +129,6 @@ export default function AdminDashboard() {
             </div>
           </div>
 
-          {/* Stats Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {[
               { label: adminData.stats.totalInvestors, value: verifications.length.toString(), icon: Users, color: "text-blue-600" },
@@ -164,7 +155,6 @@ export default function AdminDashboard() {
             ))}
           </div>
 
-          {/* Main Content Tabs */}
           <Tabs defaultValue="verifications" className="space-y-8">
             <TabsList className="bg-white/50 backdrop-blur-sm p-1 rounded-full border border-primary/5 inline-flex">
               <TabsTrigger value="verifications" className="rounded-full px-8 py-2.5 data-[state=active]:bg-primary data-[state=active]:text-white font-bold text-xs uppercase tracking-widest transition-all">

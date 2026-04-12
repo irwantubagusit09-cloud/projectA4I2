@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect, Suspense } from "react";
@@ -27,7 +28,6 @@ function LoginContent() {
 
   useEffect(() => {
     setMounted(true);
-    // Menampilkan pesan sukses jika baru saja mendaftar
     if (searchParams.get("registered") === "true") {
       const isID = t.nav.home === "Beranda";
       setSuccess(isID 
@@ -60,13 +60,12 @@ function LoginContent() {
     );
 
     if (user) {
-      // Akses langsung diberikan karena status disetel 'approved' saat daftar
+      // Pengguna bisa login meskipun status pending (untuk melihat status di profil)
       localStorage.setItem("user_auth", "true");
       localStorage.setItem("username", user.username);
       window.dispatchEvent(new Event("storage"));
       router.push("/profile");
     } else {
-      // Kredensial Salah
       setError(t.admin.login.invalid);
     }
   };
@@ -150,7 +149,7 @@ function LoginContent() {
                   onClick={() => setShowPassword(!showPassword)}
                   className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
                 >
-                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="h-4 v-4" />}
                 </button>
               </div>
             </div>

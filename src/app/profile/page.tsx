@@ -1,6 +1,7 @@
+
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -16,9 +17,7 @@ export default function ProfilePage() {
   const [mounted, setMounted] = useState(false);
   const [userData, setUserData] = useState<any>(null);
 
-  useEffect(() => {
-    setMounted(true);
-    // Fetch actual user data from localStorage
+  const loadUserData = useCallback(() => {
     if (typeof window !== "undefined") {
       const loggedInUsername = localStorage.getItem("username");
       if (loggedInUsername) {
@@ -39,6 +38,15 @@ export default function ProfilePage() {
     }
   }, []);
 
+  useEffect(() => {
+    setMounted(true);
+    loadUserData();
+    
+    // Sinkronisasi otomatis jika data di localStorage berubah (misal: di tab Admin)
+    window.addEventListener("storage", loadUserData);
+    return () => window.removeEventListener("storage", loadUserData);
+  }, [loadUserData]);
+
   if (!mounted) return null;
 
   const profileData = t.profile;
@@ -48,7 +56,6 @@ export default function ProfilePage() {
       <Navbar />
       
       <section className="pt-40 pb-24 relative overflow-hidden">
-        {/* Background Decor */}
         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20 pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl pointer-events-none" />
         
