@@ -140,17 +140,15 @@ export default function ShopPage() {
             {displayItems.slice(0, 4).map((product: any, i: number) => {
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
-                  {/* Square Container with Padding for Whole Image */}
-                  <div className="relative aspect-square overflow-hidden bg-white transition-all duration-700 shadow-lg hover:shadow-2xl border border-primary/5 p-6">
-                    <div className="relative w-full h-full">
-                      <Image 
-                        src={product.imageUrl} 
-                        alt={product.name} 
-                        fill 
-                        className="object-contain transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
-                        priority={i < 4} 
-                      />
-                    </div>
+                  {/* Square Container without padding and border to make image fill the space entirely */}
+                  <div className="relative aspect-square overflow-hidden bg-white transition-all duration-700 hover:shadow-2xl">
+                    <Image 
+                      src={product.imageUrl} 
+                      alt={product.name} 
+                      fill 
+                      className="object-cover transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
+                      priority={i < 4} 
+                    />
                     <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-700 pointer-events-none" />
                     
                     {/* Hover Quick Buy Overlay */}
