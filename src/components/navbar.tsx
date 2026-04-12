@@ -138,7 +138,7 @@ export function Navbar() {
           : "bg-transparent py-6"
       )}
     >
-      <div className="max-w-[1750px] mx-auto flex items-center justify-between gap-3 md:gap-6">
+      <div className="max-w-[1750px] mx-auto flex items-center justify-between gap-2 md:gap-6">
         <Link href="/" className="flex items-center group shrink-0">
           <div className="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
             <Image 
@@ -151,14 +151,14 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Clock Section - Visible on Tablet and Desktop */}
-        <div className="flex items-center gap-2 shrink-0">
-          <div className="flex items-center space-x-2 md:space-x-4 text-[9px] sm:text-[10px] md:text-xs font-bold uppercase tracking-tight md:tracking-[0.15em] text-primary-foreground bg-primary px-3 sm:px-4 md:px-5 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
-            <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
-            <div className="flex items-center space-x-2 md:space-x-3 whitespace-nowrap">
+        {/* Clock Section - Ramping/Optimized for space */}
+        <div className="flex items-center gap-1.5 md:gap-2 shrink-0">
+          <div className="flex items-center space-x-1.5 md:space-x-3 text-[8px] sm:text-[9px] md:text-[10px] font-bold uppercase tracking-tight text-primary-foreground bg-primary px-2.5 sm:px-3 md:px-4 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
+            <Clock className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
+            <div className="flex items-center space-x-1.5 md:space-x-3 whitespace-nowrap">
               <span className="text-primary-foreground/90 font-bold">{formattedDate}</span>
-              <span className="text-secondary/50 font-thin">|</span>
-              <span className="text-secondary font-mono font-bold text-[11px] sm:text-xs md:text-sm tracking-normal">
+              <span className="text-secondary/40 font-thin">|</span>
+              <span className="text-secondary font-mono font-bold text-[10px] sm:text-[11px] md:text-sm tracking-tighter sm:tracking-normal">
                 {formattedTime}
               </span>
             </div>
@@ -169,7 +169,7 @@ export function Navbar() {
             <LanguageSwitcher 
               language={language} 
               setLanguage={setLanguage}
-              className="h-8 md:h-9 px-2.5 md:px-3 text-[10px]"
+              className="h-8 md:h-9 px-2 md:px-3 text-[10px]"
             />
           </div>
         </div>
