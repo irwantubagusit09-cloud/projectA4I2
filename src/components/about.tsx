@@ -40,7 +40,7 @@ export function About({ isHomePage = false }: AboutProps) {
     {
       title: !isHomePage ? t.about.boardOfDirectors : t.about.values.digitalTransformation.title,
       desc: t.about.values.digitalTransformation.desc,
-      href: "/direksi",
+      href: !isHomePage ? "/direksi" : "/digital-transformation",
       imageUrl: PlaceHolderImages.find(img => img.id === (isHomePage ? "digital-pearl" : "product-nft-cert"))?.imageUrl,
       imageHint: isHomePage ? "luxury jewelry" : "digital innovation"
     },
