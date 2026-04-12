@@ -81,7 +81,7 @@ export default function RegisterPage() {
       email,
       phone,
       password,
-      status: "approved", // Langsung aktif tanpa persetujuan admin
+      status: "pending", // Default status is pending
       date: new Date().toISOString().split('T')[0]
     };
 
@@ -91,8 +91,8 @@ export default function RegisterPage() {
     toast({
       title: isID ? "Pendaftaran Berhasil!" : "Registration Successful!",
       description: isID 
-        ? "Akun Anda telah aktif. Silakan masuk." 
-        : "Your account is now active. Please sign in.",
+        ? "Akun Anda sedang menunggu verifikasi. Silakan masuk." 
+        : "Your account is awaiting verification. Please sign in.",
       className: "bg-white border-secondary text-primary rounded-2xl shadow-2xl",
     });
 

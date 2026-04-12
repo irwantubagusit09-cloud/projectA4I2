@@ -556,7 +556,7 @@ export const translations = {
         growthDesc: "Strategic presence in key global luxury markets.",
         securityVal: "A+ Rating",
         securityDesc: "Unwavering commitment to digital asset protection.",
-        returnsVal: "22% Tahunan",
+        returnsVal: "22% Yearly",
         returnsDesc: "Strong historical and projected performance.",
       },
       cta: "GDP Ecosystem",
@@ -930,6 +930,7 @@ export const translations = {
       idNumber: "ID Number",
       status: "Account Status",
       statusActive: "Verified Elite",
+      statusPending: "Waiting for Admin Approval",
       assetsTitle: "Asset Portfolio",
       assetsEmpty: "No assets currently in portfolio.",
       backToHome: "Back to Home",
@@ -1146,7 +1147,7 @@ export const translations = {
           { title: "Likuiditas yang Ditingkatkan", desc: "Perdagangkan aset mewah 24/7 di platform digital kami dengan penyelesaian instan." },
           { title: "Kepemilikan Fraksional", desc: "Hambatan masuk yang lebih rendah, memungkinkan investor beragam untuk memiliki bagian dari aset bernilai tinggi." },
           { title: "Asal-usul Absolut", desc: "Catatan riwayat yang permanen memastikan nilai dan asal etis aset tidak pernah diragukan." },
-          { title: "Proyeksi ROI", desc: "Antisipasi kenaikan nilai 15-20% per tahun berdasarkan kelangkaan mutiara alami dan adopsi platform." }
+          { title: "Proyeksi ROI", desc: "Anticipasi kenaikan nilai 15-20% per tahun berdasarkan kelangkaan mutiara alami dan adopsi platform." }
         ],
         ctaTitle: "Berpartisipasi dalam Masa Depan",
         ctaButton: "Konsultasi dengan Ahli"
@@ -1462,7 +1463,7 @@ export const translations = {
         { title: "Fondasi & Budidaya", desc: "Membangun pusat budidaya mutiara kami di Lombok dan mengembangkan jaringan kemitraan inti di seluruh nusantara." },
         { title: "Transformasi Digital", desc: "Meluncurkan sistem asal-usul berbasis NFT and pemantauan berbasis AI untuk manajemen pertanian yang berkelanjutan." },
         { title: "Ekspansi Ekosistem Global", desc: "Memperluas platform perdagangan digital kami ke pasar Eropa dan meluncurkan layanan concierge elit di Singapura." },
-        { title: "Integrasi Mata Uang Digital", desc: "Mengimplementasikan token utilitas asli kami untuk memfasilitasi transaksi global yang lancar dan program loyalitas dalam ekosistem mutiara." },
+        { title: "Integrasi Mata Uang Digital", desc: "Mengimplementasikan token utilitas asli kami untuk memfacilitasi transaksi global yang lancar dan program loyalitas dalam ekosistem mutiara." },
         { title: "Inovasi Masa Depan", desc: "Merintis aset digital mewah generasi berikutnya dan mengintegrasikan teknologi kelautan berkelanjutan dengan keuangan global secara penuh." }
       ]
     },
@@ -1873,6 +1874,7 @@ export const translations = {
       idNumber: "Nomor ID",
       status: "Account Status",
       statusActive: "Elit Terverifikasi",
+      statusPending: "Menunggu Persetujuan Admin",
       assetsTitle: "Portofolio Aset",
       assetsEmpty: "Belum ada aset dalam portofolio.",
       backToHome: "Kembali ke Beranda",

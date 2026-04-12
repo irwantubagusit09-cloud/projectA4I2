@@ -6,29 +6,42 @@ import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { User, Mail, IdCard, ShieldCheck, ArrowLeft, Gem } from "lucide-react";
+import { User, Mail, IdCard, ShieldCheck, ArrowLeft, Gem, Clock } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { cn } from "@/lib/utils";
 
 export default function ProfilePage() {
   const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
+  const [userData, setUserData] = useState<any>(null);
 
   useEffect(() => {
     setMounted(true);
+    // Fetch actual user data from localStorage
+    if (typeof window !== "undefined") {
+      const loggedInUsername = localStorage.getItem("username");
+      if (loggedInUsername) {
+        if (loggedInUsername === "Admin") {
+          setUserData({
+            name: "System Administrator",
+            email: "admin@genesisdigitalpearl.com",
+            id: "GDP-ADMIN-001",
+            status: "approved",
+            username: "Admin"
+          });
+        } else {
+          const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
+          const found = accounts.find((acc: any) => acc.username === loggedInUsername);
+          setUserData(found);
+        }
+      }
+    }
   }, []);
 
   if (!mounted) return null;
 
   const profileData = t.profile;
-
-  // Placeholder data for demo purposes
-  const user = {
-    name: "Alexander Sterling",
-    email: "a.sterling@private.com",
-    id: "GDP-88291-LX",
-    joinDate: "January 2024"
-  };
 
   return (
     <main className="min-h-screen bg-background">
@@ -77,13 +90,29 @@ export default function ProfilePage() {
                         <User className="w-12 h-12 text-primary relative z-10" />
                       </div>
                     </div>
-                    <div className="absolute bottom-0 right-0 w-8 h-8 bg-secondary rounded-full border-4 border-white flex items-center justify-center">
-                      <ShieldCheck className="w-4 h-4 text-primary" />
+                    <div className={cn(
+                      "absolute bottom-0 right-0 w-8 h-8 rounded-full border-4 border-white flex items-center justify-center transition-colors",
+                      userData?.status === 'approved' ? "bg-secondary" : "bg-amber-500 animate-pulse"
+                    )}>
+                      {userData?.status === 'approved' ? (
+                        <ShieldCheck className="w-4 h-4 text-primary" />
+                      ) : (
+                        <Clock className="w-4 h-4 text-white" />
+                      )}
                     </div>
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold text-primary uppercase tracking-wide">{user.name}</h2>
-                    <p className="text-xs text-secondary font-bold uppercase tracking-widest mt-1">{profileData.statusActive}</p>
+                    <h2 className="text-xl font-bold text-primary uppercase tracking-wide">
+                      {userData?.name || "Guest User"}
+                    </h2>
+                    <p className={cn(
+                      "text-[10px] font-bold uppercase tracking-widest mt-2 px-3 py-1 rounded-full inline-block",
+                      userData?.status === 'approved' 
+                        ? "text-secondary bg-primary/5" 
+                        : "text-amber-600 bg-amber-50 animate-pulse border border-amber-100"
+                    )}>
+                      {userData?.status === 'approved' ? profileData.statusActive : profileData.statusPending}
+                    </p>
                   </div>
                 </CardHeader>
                 <CardContent className="px-8 pb-8 space-y-6">
@@ -94,7 +123,7 @@ export default function ProfilePage() {
                       </div>
                       <div className="text-xs">
                         <p className="text-primary/40 font-bold uppercase tracking-widest">{profileData.email}</p>
-                        <p className="text-primary font-medium">{user.email}</p>
+                        <p className="text-primary font-medium">{userData?.email || "-"}</p>
                       </div>
                     </div>
                     <div className="flex items-center gap-3">
@@ -102,8 +131,8 @@ export default function ProfilePage() {
                         <IdCard className="w-4 h-4 text-secondary" />
                       </div>
                       <div className="text-xs">
-                        <p className="text-primary/40 font-bold uppercase tracking-widest">{profileData.idNumber}</p>
-                        <p className="text-primary font-medium">{user.id}</p>
+                        <p className="text-primary/40 font-bold uppercase tracking-widest">Username</p>
+                        <p className="text-primary font-medium">@{userData?.username || "-"}</p>
                       </div>
                     </div>
                   </div>
