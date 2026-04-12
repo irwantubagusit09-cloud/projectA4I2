@@ -514,6 +514,7 @@ export const translations = {
       description: "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust.",
       items: [
         { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
+        { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
         { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
         { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
         { title: "Digital Currency Integration", desc: "Implementing our native utility token to facilitate seamless global transactions and loyalty rewards within the pearl ecosystem." },
@@ -553,7 +554,7 @@ export const translations = {
         growthDesc: "Strategic presence in key global luxury markets.",
         securityVal: "A+ Rating",
         securityDesc: "Unwavering commitment to digital asset protection.",
-        returnsVal: "22% Annual",
+        returnsVal: "22% Tahunan",
         returnsDesc: "Strong historical and projected performance.",
       },
       cta: "GDP Ecosystem",
@@ -898,6 +899,8 @@ export const translations = {
     register: {
       title: "Create Account",
       description: "Join the exclusive Genesis Digital Pearl ecosystem",
+      usernameLabel: "User Name",
+      usernamePlaceholder: "alex_sterling",
       nameLabel: "Full Name",
       namePlaceholder: "Alexander Sterling",
       emailLabel: "Email Address",
@@ -1008,7 +1011,7 @@ export const translations = {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, dan benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Seiring dengan perkembangan zaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, and berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
+      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, dan benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Seiring dengan perkembangan zaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, and berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, and berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
       ctaPrimary: "Terlaris",
       ctaSecondary: "Proyek",
       stats: {
@@ -1835,6 +1838,8 @@ export const translations = {
     register: {
       title: "Buat Akun",
       description: "Bergabunglah dengan ekosistem eksklusif Genesis Digital Pearl",
+      usernameLabel: "User Name",
+      usernamePlaceholder: "alex_sterling",
       nameLabel: "Nama Lengkap",
       namePlaceholder: "Alexander Sterling",
       emailLabel: "Alamat Email",
