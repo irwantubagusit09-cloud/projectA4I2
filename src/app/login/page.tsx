@@ -73,18 +73,6 @@ export default function LoginPage() {
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
                     />
                   </div>
-                  
-                  {/* Kolom ID Baru */}
-                  <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
-                      {t.login.idLabel}
-                    </Label>
-                    <Input 
-                      type="text" 
-                      placeholder={t.login.idPlaceholder} 
-                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
-                    />
-                  </div>
 
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
