@@ -912,6 +912,7 @@ export const translations = {
       passwordPlaceholder: "••••••••",
       confirmPasswordLabel: "Confirm Password",
       confirmPasswordPlaceholder: "••••••••",
+      passwordHint: "Password must be at least 6 characters including uppercase, lowercase, numbers, and symbols.",
       signUp: "Create Account",
       hasAccount: "Already have an account?",
       signIn: "Sign In",
@@ -1135,7 +1136,7 @@ export const translations = {
           { item: "Akuisisi & Penilaian Aset", cost: "$750.000", desc: "Inventaris awal Mutiara Laut Selatan kelas investasi." },
           { item: "Pemasaran & Jangkauan Global", cost: "$400.000", desc: "Positioning merek di pusat kemewahan Eropa dan Asia." }
         ],
-        benefitsTitle: "Manfaat Investor & ROI",
+        benefitsTitle: "Keunggulan Strategis",
         benefitsText: "Investor yang berpartisipasi dalam ekosistem RWA akan mendapatkan keuntungan signifikan:",
         benefitsList: [
           { title: "Likuiditas yang Ditingkatkan", desc: "Perdagangkan aset mewah 24/7 di platform digital kami dengan penyelesaian instan." },
@@ -1791,7 +1792,7 @@ export const translations = {
         { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Kilau biru laut yang khas." },
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Edisi kolektor elit." },
         { title: "Royal Crown Ring", price: "Rp 210.500.000,00 IDR", desc: "Mutiara Laut Selatan Putih 18mm ikonik." },
-        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Kilau biru laut yang khas." },
+        { title: "Oceania Drop Necklace", price: "Rp 185.000.000,00 IDR", desc: "Signature Seni Luster." },
         { title: "Empire Diamond Set", price: "Rp 450.000.000,00 IDR", desc: "Edisi kolektor elit." }
       ]
     },
@@ -1851,6 +1852,7 @@ export const translations = {
       passwordPlaceholder: "••••••••",
       confirmPasswordLabel: "Konfirmasi Kata Sandi",
       confirmPasswordPlaceholder: "••••••••",
+      passwordHint: "Password harus terdiri minimal 6 digit terdiri dari Huruf Besar, Huruf kecil, Angka, Dan Karakter.",
       signUp: "Daftar Sekarang",
       hasAccount: "Sudah memiliki akun?",
       signIn: "Masuk",
@@ -1864,7 +1866,7 @@ export const translations = {
       name: "Nama Lengkap",
       email: "Alamat Email",
       idNumber: "Nomor ID",
-      status: "Status Akun",
+      status: "Account Status",
       statusActive: "Elit Terverifikasi",
       assetsTitle: "Portofolio Aset",
       assetsEmpty: "Belum ada aset dalam portofolio.",
@@ -1876,7 +1878,7 @@ export const translations = {
         home: "Beranda",
         about: "Tentang Kami",
         contact: "ROAD MAP",
-        directors: "Direksi",
+        directors: "Board of Directors",
       }
     }
   }

@@ -11,9 +11,11 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { ArrowLeft, UserPlus, ShieldCheck, Eye, EyeOff } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 
 export default function RegisterPage() {
   const { t } = useLanguage();
+  const router = useRouter();
   const [mounted, setMounted] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
@@ -23,6 +25,13 @@ export default function RegisterPage() {
   }, []);
 
   if (!mounted) return null;
+
+  const handleRegister = (e: React.FormEvent) => {
+    e.preventDefault();
+    // Simplified registration logic for prototype
+    // In a real app, you would handle validation and server calls here
+    router.push("/login");
+  };
 
   return (
     <main className="min-h-screen bg-background flex flex-col">
@@ -64,7 +73,7 @@ export default function RegisterPage() {
                 </div>
               </CardHeader>
               <CardContent className="px-10 pb-12 space-y-6">
-                <form className="space-y-6">
+                <form onSubmit={handleRegister} className="space-y-6">
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.usernameLabel}
@@ -73,6 +82,7 @@ export default function RegisterPage() {
                       type="text" 
                       placeholder={t.register.usernamePlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                      required
                     />
                   </div>
                   <div className="space-y-2">
@@ -83,6 +93,7 @@ export default function RegisterPage() {
                       type="text" 
                       placeholder={t.register.namePlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                      required
                     />
                   </div>
                   <div className="space-y-2">
@@ -93,10 +104,10 @@ export default function RegisterPage() {
                       type="email" 
                       placeholder={t.register.emailPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                      required
                     />
                   </div>
                   
-                  {/* Kolom ID Pindahan dari Login */}
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.idLabel}
@@ -105,10 +116,10 @@ export default function RegisterPage() {
                       type="text" 
                       placeholder={t.register.idPlaceholder} 
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                      required
                     />
                   </div>
 
-                  {/* Kolom Foto ID Baru */}
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.idPhotoLabel}
@@ -117,6 +128,7 @@ export default function RegisterPage() {
                       type="file" 
                       accept="image/*"
                       className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent cursor-pointer file:bg-transparent file:border-0 file:text-[10px] file:font-bold file:uppercase file:tracking-widest file:text-secondary hover:file:text-primary file:cursor-pointer"
+                      required
                     />
                   </div>
 
@@ -129,6 +141,8 @@ export default function RegisterPage() {
                         type={showPassword ? "text" : "password"} 
                         placeholder={t.register.passwordPlaceholder} 
                         className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
+                        required
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$"
                       />
                       <button
                         type="button"
@@ -138,6 +152,9 @@ export default function RegisterPage() {
                         {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                       </button>
                     </div>
+                    <p className="text-[9px] text-muted-foreground font-light leading-tight ml-1 mt-1">
+                      {t.register.passwordHint}
+                    </p>
                   </div>
                   <div className="space-y-2">
                     <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
@@ -148,6 +165,7 @@ export default function RegisterPage() {
                         type={showConfirmPassword ? "text" : "password"} 
                         placeholder={t.register.confirmPasswordPlaceholder} 
                         className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 pl-0 pr-10 bg-transparent"
+                        required
                       />
                       <button
                         type="button"
@@ -165,7 +183,7 @@ export default function RegisterPage() {
                     </p>
                   </div>
 
-                  <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 h-auto font-bold text-sm uppercase tracking-[0.2em] shadow-xl shadow-primary/20 group">
+                  <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 h-auto font-bold text-sm uppercase tracking-[0.2em] shadow-xl shadow-primary/20 group">
                     {t.register.signUp}
                     <UserPlus className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </Button>
