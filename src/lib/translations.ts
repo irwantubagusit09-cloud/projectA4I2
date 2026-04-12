@@ -716,6 +716,19 @@ export const translations = {
             { title: "Minimalist Threader Earrings", price: "Rp 7.500.000,00 IDR" },
             { title: "Royal Cluster Earrings", price: "Rp 48.000.000,00 IDR" }
           ]
+        },
+        "custom-orders": {
+          title: "CUSTOM ORDERS | GENESIS DIGITAL PEARL",
+          backToShop: "Back to Shop",
+          quickBuy: "INQUIRE",
+          items: [
+            { title: "Bespoke South Sea Pearl Suite", price: "Contact for Pricing" },
+            { title: "Custom Anniversary Set", price: "Contact for Pricing" },
+            { title: "Designer Engagement Collection", price: "Contact for Pricing" },
+            { title: "Handcrafted Heritage Brooch", price: "Contact for Pricing" },
+            { title: "Exotic Pearl Custom Cuff", price: "Contact for Pricing" },
+            { title: "Exclusive Royal Gala Tiara", price: "Contact for Pricing" }
+          ]
         }
       }
     },
@@ -1528,6 +1541,19 @@ export const translations = {
             { title: "Anting Drop Chandelier", price: "Rp 55.000.000,00 IDR" },
             { title: "Anting Threader Minimalis", price: "Rp 7.500.000,00 IDR" },
             { title: "Anting Royal Cluster", price: "Rp 48.000.000,00 IDR" }
+          ]
+        },
+        "custom-orders": {
+          title: "PESANAN KHUSUS | GENESIS DIGITAL PEARL",
+          backToShop: "Kembali ke Toko",
+          quickBuy: "TANYA HARGA",
+          items: [
+            { title: "Set Mutiara Laut Selatan Kustom", price: "Hubungi Kami" },
+            { title: "Set Ulang Tahun Kustom", price: "Hubungi Kami" },
+            { title: "Koleksi Tunangan Desainer", price: "Hubungi Kami" },
+            { title: "Bros Warisan Buatan Tangan", price: "Hubungi Kami" },
+            { title: "Cuff Mutiara Eksotis Kustom", price: "Hubungi Kami" },
+            { title: "Tiara Royal Gala Eksklusif", price: "Hubungi Kami" }
           ]
         }
       }

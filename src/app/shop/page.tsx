@@ -82,7 +82,7 @@ export default function ShopPage() {
             <DropdownMenu open={isShopAllOpen} onOpenChange={setIsShopAllOpen}>
               <DropdownMenuTrigger asChild>
                 <button 
-                  className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase outline-none"
+                  className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase outline-none cursor-pointer"
                   onMouseEnter={() => setIsShopAllOpen(true)}
                   onMouseLeave={() => setIsShopAllOpen(false)}
                 >
@@ -113,9 +113,9 @@ export default function ShopPage() {
               </DropdownMenuContent>
             </DropdownMenu>
 
-            <button className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+            <Link href="/shop/custom-orders" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
               {t.shop.categories.collections}
-            </button>
+            </Link>
 
             <Link href="/shop/best-seller" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
               {t.shop.categories.bestSeller}
