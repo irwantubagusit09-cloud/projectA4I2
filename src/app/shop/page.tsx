@@ -135,27 +135,27 @@ export default function ShopPage() {
             </Link>
           </div>
 
-          {/* 4R Portrait Grid - Displaying only top 4 items */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-12 max-w-[1900px] mx-auto px-4">
+          {/* Large Square Grid - Displaying top 4 items with whole image visibility */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12 max-w-[1900px] mx-auto px-4">
             {displayItems.slice(0, 4).map((product: any, i: number) => {
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
-                  {/* Portrait Container */}
-                  <div className="relative aspect-[2/3] overflow-hidden transition-all duration-700 shadow-lg hover:shadow-2xl">
-                    <div className="relative w-full h-full overflow-hidden">
+                  {/* Square Container with Padding for Whole Image */}
+                  <div className="relative aspect-square overflow-hidden bg-white transition-all duration-700 shadow-lg hover:shadow-2xl border border-primary/5 p-6">
+                    <div className="relative w-full h-full">
                       <Image 
                         src={product.imageUrl} 
                         alt={product.name} 
                         fill 
-                        className="object-cover transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
+                        className="object-contain transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
                         priority={i < 4} 
                       />
                     </div>
-                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-700 pointer-events-none" />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-700 pointer-events-none" />
                     
                     {/* Hover Quick Buy Overlay */}
                     <div className="absolute bottom-6 left-0 right-0 flex justify-center opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
-                      <Button className="bg-white/90 backdrop-blur-md text-primary hover:bg-secondary hover:text-white rounded-full px-8 py-6 shadow-2xl font-bold uppercase tracking-widest text-[10px]">
+                      <Button className="bg-white/95 backdrop-blur-md text-primary hover:bg-secondary hover:text-white rounded-full px-8 py-6 shadow-2xl font-bold uppercase tracking-widest text-[10px]">
                         {t.shop.buyNow}
                       </Button>
                     </div>
@@ -175,17 +175,17 @@ export default function ShopPage() {
             })}
           </div>
 
-          {/* GALLERY GDP 88 Featured Section */}
+          {/* GALLERY GDP 88 Featured Section - Larger Frame */}
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
-              {/* Left: Collection Image */}
+              {/* Left: Collection Image with larger square frame */}
               <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2]">
-                <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
+                <div className="relative aspect-square w-full max-w-[650px] overflow-hidden shadow-2xl bg-white p-10 border border-primary/5">
                   <Image 
                     src={PlaceHolderImages.find(img => img.id === "collection-ophidia")?.imageUrl || ""} 
                     alt="Gallery GDP 88"
                     fill
-                    className="object-cover"
+                    className="object-contain transition-transform duration-[2000ms] hover:scale-105"
                   />
                 </div>
               </div>
@@ -211,7 +211,7 @@ export default function ShopPage() {
             </div>
           </section>
 
-          {/* CERTIFICATE OF AUTHENTICITY Featured Section */}
+          {/* CERTIFICATE OF AUTHENTICITY Featured Section - Larger Frame */}
           <section className="bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24 border-t border-primary/5">
             <div className="max-w-[1900px] mx-auto grid md:grid-cols-2 items-center">
               {/* Left: Elegant Typography */}
@@ -233,14 +233,14 @@ export default function ShopPage() {
                   </Button>
                 </div>
               </div>
-              {/* Right: Collection Image */}
+              {/* Right: Collection Image with larger square frame */}
               <div className="p-12 md:p-20 lg:p-32 flex items-center justify-center bg-[#F9F7F2] md:order-2">
-                <div className="relative aspect-[3/4] w-full max-w-[550px] overflow-hidden shadow-2xl bg-white">
+                <div className="relative aspect-square w-full max-w-[650px] overflow-hidden shadow-2xl bg-white p-10 border border-primary/5">
                   <Image 
                     src={PlaceHolderImages.find(img => img.id === "collection-papillion")?.imageUrl || ""} 
                     alt="Certificate of Authenticity"
                     fill
-                    className="object-cover"
+                    className="object-contain transition-transform duration-[2000ms] hover:scale-105"
                   />
                 </div>
               </div>
