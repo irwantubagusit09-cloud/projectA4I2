@@ -9,6 +9,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { TrendingUp, ShieldCheck, Globe, ArrowRight, ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function InvestorPage() {
   const { t } = useLanguage();
@@ -33,6 +34,14 @@ export default function InvestorPage() {
     );
   }
 
+  const ecosystemItems = [
+    { name: "Blockchain", image: PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl },
+    { name: "RWA", image: PlaceHolderImages.find(img => img.id === "product-heritage-asset")?.imageUrl },
+    { name: "Cultivation", image: PlaceHolderImages.find(img => img.id === "farmer-main")?.imageUrl },
+    { name: "Museum", image: PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl },
+    { name: "Marketplace", image: PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl },
+  ];
+
   return (
     <main className="min-h-screen bg-background">
       <Navbar />
@@ -42,7 +51,7 @@ export default function InvestorPage() {
         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20" />
         
         <div className="container mx-auto px-6 relative z-10">
-          <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
+          <div className="max-w-5xl mx-auto text-center space-y-12 animate-fade-in">
             {/* Corporate Logo Header */}
             <div className="flex justify-center mb-4 animate-scale-in">
               <div className="w-56 h-56 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
@@ -56,23 +65,50 @@ export default function InvestorPage() {
               </div>
             </div>
 
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-light uppercase tracking-widest">
-              <TrendingUp className="w-4 h-4 text-secondary" />
-              <span>{t.investor.badge}</span>
-            </div>
-            
-            <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight">
-              {t.investor.title}
-            </h1>
-            
-            <p className="text-xl text-muted-foreground leading-relaxed font-light italic">
-              {t.investor.description}
-            </p>
-            
-            <div className="flex justify-center pt-4">
-              <Button size="lg" variant="ghost" className="text-primary hover:bg-transparent hover:text-secondary h-auto text-xl font-bold tracking-[0.3em] uppercase cursor-default px-0">
-                {t.investor.cta}
-              </Button>
+            <div className="space-y-8">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-light uppercase tracking-widest">
+                <TrendingUp className="w-4 h-4 text-secondary" />
+                <span>{t.investor.badge}</span>
+              </div>
+              
+              <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight">
+                {t.investor.title}
+              </h1>
+              
+              <p className="text-xl text-muted-foreground leading-relaxed font-light italic max-w-3xl mx-auto">
+                {t.investor.description}
+              </p>
+              
+              <div className="flex justify-center pt-4">
+                <Button size="lg" variant="ghost" className="text-primary hover:bg-transparent hover:text-secondary h-auto text-xl font-bold tracking-[0.3em] uppercase cursor-default px-0">
+                  {t.investor.cta}
+                </Button>
+              </div>
+
+              {/* Ecosystem Grid - The "bingkai-bingkai kecil" requested */}
+              <div className="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-6 mt-8 animate-fade-in [animation-delay:400ms]">
+                {ecosystemItems.map((item, idx) => (
+                  <div key={idx} className="group relative aspect-square bg-white rounded-2xl border border-primary/5 shadow-lg overflow-hidden hover:shadow-xl hover:shadow-primary/5 transition-all duration-700 hover:-translate-y-2">
+                    <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors z-10" />
+                    {item.image && (
+                      <Image 
+                        src={item.image} 
+                        alt={item.name} 
+                        fill 
+                        className="object-cover scale-105 group-hover:scale-110 transition-transform duration-[2000ms]"
+                      />
+                    )}
+                    <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-60 group-hover:opacity-90 transition-opacity z-20" />
+                    <div className="absolute inset-0 flex items-end justify-center p-4 z-30">
+                      <span className="text-[10px] font-bold text-white uppercase tracking-[0.2em] drop-shadow-md">
+                        {item.name}
+                      </span>
+                    </div>
+                    {/* Decorative border line */}
+                    <div className="absolute inset-3 border border-white/10 rounded-xl z-20 pointer-events-none group-hover:border-white/30 transition-colors" />
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
