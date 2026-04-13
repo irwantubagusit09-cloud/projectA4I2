@@ -88,7 +88,7 @@ export const translations = {
       badge: "Redefining Digital Elegance",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From simple voyages on small boats to interactions with traditional divers and local communities, we discovered natural pearls, ancient pearls, and rare artifacts that became the foundation of our grand vision.\\n\\nIn mid-2010, we established pearl cultivation partnerships in Lombok waters and expanded our strategic network to become part of the largest pearl trade association in Indonesia. Since then, we have continued to be tempered by industry challenges, strengthening our commitment to providing authentic, transparent, and world-class pearl trade.\\n\\nNow, **Genesis Digital Pearl** has transformed into a digital ecosystem, connecting Indonesia's natural luxury with global markets and investors. We are not just a pearl company, but a movement towards the future of integrated, sustainable, and technology-based luxury goods trade—opening opportunities for investors to be part of a new history on the world stage.",
+      description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From simple voyages on small boats to interactions with traditional divers and local communities, we discovered natural pearls, ancient pearls, and rare artifacts that became the foundation of our grand vision.\n\nIn mid-2010, we established pearl cultivation partnerships in Lombok waters and expanded our strategic network to become part of the largest pearl trade association in Indonesia. Since then, we have continued to be tempered by industry challenges, strengthening our commitment to providing authentic, transparent, and world-class pearl trade.\n\nNow, **Genesis Digital Pearl** has transformed into a digital ecosystem, connecting Indonesia's natural luxury with global markets and investors. We are not just a pearl company, but a movement towards the future of integrated, sustainable, and technology-based luxury goods trade—opening opportunities for investors to be part of a new history on the world stage.",
       ctaPrimary: "Best Selling",
       ctaSecondary: "Projects",
       stats: {
@@ -98,7 +98,7 @@ export const translations = {
       },
       description2: "PT. Genesis Digital Pearl was intended for marine agriculture, wholesale pearl trade (export/import) and pearl jewelry retail located on the island of Lombok, West Nusa Tenggara. Over time, PT. Genesis Digital Pearl transformed into a South Sea Pearl digital ecosystem, certificate services, NFT digital authentic certificates specifically for natural pearls and making the governance of the Real World Assets we own so that they can be enjoyed by all ages as a forum for exploring natural wealth and education through the Genesis Digital Pearl Museum.",
       missionLabel: "Core value",
-      missionText: "• Our commitment: products are safe from producer to consumer with authentic traceability technology.\\n•利益 the only pearl industry transforming using NFT digital certificates.\\n• Managing asset value to be more transparent and valuable in the future.",
+      missionText: "• Our commitment: products are safe from producer to consumer with authentic traceability technology.\n• The only pearl industry transforming using NFT digital certificates.\n• Managing asset value to be more transparent and valuable in the future.",
     },
     projects: {
       badge: "Our Portfolio",
@@ -145,27 +145,27 @@ export const translations = {
         { 
           title: "Professional & Trusted", 
           desc: "Exclusive Assistance",
-          subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\\n\\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
+          subDesc: "Our team consists of dedicated experts, ready to assist you with international service standards.\n\nEvery client of ours is a special partner. We give full attention, ensuring every need is met with a classy personal touch."
         },
         { 
           title: "Innovation & Creativity", 
           desc: "Masterpieces That Speak",
-          subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\\n\\nWe always present fresh ideas and creative solutions that are relevant to current developments."
+          subDesc: "Our services deliver results that are not only functional but also possess a captivating aesthetic that becomes a symbol of quality and prestige.\n\nWe always present fresh ideas and creative solutions that are relevant to current developments."
         },
         { 
           title: "Premium Quality", 
           desc: "Premium Quality",
-          subDesc: "We combine international standards with local cultural richness, creating a unique and incomparable harmony.\\n\\nEvery one of our services is high-quality oriented, as we believe your satisfaction is the top priority."
+          subDesc: "We combine international standards with local cultural richness, creating a unique and incomparable harmony.\n\nEvery one of our services is high-quality oriented, as we believe your satisfaction is the top priority."
         },
         { 
           title: "Commitment to Excellence", 
           desc: "Personal Approach",
-          subDesc: "We understand that every client has unique needs. Therefore, our services are always personally tailored to provide on-target results.\\n\\nWe never stop innovating. Every service is a reflection of our dedication to delivering the best, without compromise."
+          subDesc: "We understand that every client has unique needs. Therefore, our services are always personally tailored to provide on-target results.\n\nWe never stop innovating. Every service is a reflection of our dedication to delivering the best, without compromise."
         },
         { 
           title: "Asset Security", 
           desc: "Premium Protection",
-          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\\n\\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security.\\n\\nEvery client has unique needs. We tailor our protection systems to match the character and value of your assets.\\n\\nSecurity is not just about today, but about the future. We ensure your assets remain protected, verified, and valuable across generations.\\n\\n**Entrust your valuable assets to us, and feel the peace in the palm of premium technology.**"
+          subDesc: "We understand that your assets are not merely material value, but a symbol of trust, prestige, and heritage that must be guarded with extreme care. Therefore, we present a security system designed to provide peace of mind while affirming the standards of exclusivity.\n\nEvery asset is guarded with cutting-edge technology and layered procedures, ensuring uncompromising security.\n\nEvery client has unique needs. We tailor our protection systems to match the character and value of your assets.\n\nSecurity is not just about today, but about the future. We ensure your assets remain protected, verified, and valuable across generations.\n\n**Entrust your valuable assets to us, and feel the peace in the palm of premium technology.**"
         }
       ]
     },
@@ -246,7 +246,7 @@ export const translations = {
           { title: "Utility & Governance", desc: "Tokens provide voting rights on future ecosystem developments and farm expansions." },
           { title: "Market Adoption", desc: "As the primary medium for our global trade, token utility is directly tied to ecosystem growth." }
         ],
-        ctaTitle: "Empower the Economy",
+        ctaTitle: "Berdayakan Ekonomi",
         ctaButton: "Join the Digital Transformation"
       },
       museum: {
@@ -372,8 +372,8 @@ export const translations = {
       teamText: "Our team consists of senior architects, award-winning designers, and strategic thinkers who share a common passion for excellence.",
       visionTitle: "Vision & Mission",
       integrationTitle: "RFID and Blockchain Integration",
-      rfidText: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\\n\\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated.",
-      visionText: "Vision:\\nTo be the pioneer of a transparent, sustainable, and trusted South Sea Pearl digital ecosystem for the world.\\n\\nMission:\\n1. Building a transparent and integrated South Sea Pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\\n4. To set new industry standards for technology-based pearls and good governance, to increase market trust and international competitiveness.\\n5. To encourage sustainable and ethical pearl industry growth, emphasizing innovation, regulatory compliance, and positive impact for the environment and society.",
+      rfidText: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated.",
+      visionText: "Vision:\nTo be the pioneer of a transparent, sustainable, and trusted South Sea Pearl digital ecosystem for the world.\n\nMission:\n1. Building a transparent and integrated South Sea Pearl digital ecosystem, ensuring traceability, authenticity, and product integrity from upstream to downstream.\n2. Responsibly integrating RFID, blockchain, and digital asset technologies to create a reliable and tamper-proof verification system, data security, and value recording.\n3. Delivering fair and sustainable economic value for all stakeholders, including pearl farmers, industry partners, investors, and global consumers.\n4. To set new industry standards for technology-based pearls and good governance, to increase market trust and international competitiveness.\n5. To encourage sustainable and ethical pearl industry growth, emphasizing innovation, regulatory compliance, and positive impact for the environment and society.",
       values: {
         integrity: { 
           title: "What Is a Pearl", 
@@ -425,15 +425,15 @@ export const translations = {
           title: "Digital Transformation",
           content: "Genesis Digital Pearl is pioneering the shift from traditional trade to a transparent digital ecosystem powered by blockchain, ensuring absolute provenance for every natural treasure.",
           subTitle: "RFID and Blockchain Integration",
-          subContent: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\\n\\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated."
+          subContent: "- RFID as a physical-digital bridge. Each product is given an RFID chip that stores unique data: origin, materials, to distribution history. This chip functions like an 'electronic passport' attached to the item, allowing fast scanning without physical contact.\n\n- Blockchain as an immutable ledger. Information from RFID doesn't just stop at the chip, but is directly recorded in the blockchain. This means every transaction, movement, or change in status is recorded permanently, transparently, and cannot be manipulated."
         },
         {
           title: "Products",
-          content: "Our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation yields in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\\n\\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\\n\\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investors not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
+          content: "Our products are born from the marine wealth of the Indonesian archipelago—natural pearls, ancient pearls, and exclusive cultivation yields in Lombok waters. Every pearl is not just jewelry, but a symbol of beauty, history, and Indonesian cultural authenticity.\n\nWith international standards, we present premium pearl collections combined with elegant designs, luxury packaging, and RFID-blockchain technology certification. This guarantees authenticity, transparency, and sustainable investment value for the global market.\n\nMore than just products, Genesis Digital Pearl offers a digitally integrated luxury goods experience—connecting Nusantara traditions with modern innovation. Investors not only gain access to world-class commodities but also become part of a sustainable and visionary pearl trade ecosystem."
         },
         {
           title: "Business Partners",
-          content: "Since the beginning of the journey, Genesis Digital Pearl has built a strategic partnership network with traditional divers, local communities, and pearl industry players in various regions of the archipelago. This collaboration has become a strong foundation in maintaining the authenticity and sustainability of every product we produce.\\n\\nIn mid-2010, we expanded our cooperation with pearl cultivation partners in Lombok waters. This partnership developed into an integrated business ecosystem, involving craftsmen, designers, and the largest pearl trade association in Indonesia. This synergy ensures premium quality while strengthening our position in the international market.\\n\\nNow, our business partners not only play a role in production, but also in digital transformation. Together with them, we present a trade system based on RFID-blockchain technology that guarantees transparency, authenticity, and investment value. With the support of solid partners, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl network."
+          content: "Since the beginning of the journey, Genesis Digital Pearl has built a strategic partnership network with traditional divers, local communities, and pearl industry players in various regions of the archipelago. This collaboration has become a strong foundation in maintaining the authenticity and sustainability of every product we produce.\n\nIn mid-2010, we expanded our cooperation with pearl cultivation partners in Lombok waters. This partnership developed into an integrated business ecosystem, involving craftsmen, designers, and the largest pearl trade association in Indonesia. This synergy ensures premium quality while strengthening our position in the international market.\n\nNow, our business partners not only play a role in production, but also in digital transformation. Together with them, we present a trade system based on RFID-blockchain technology that guarantees transparency, authenticity, and investment value. With the support of solid partners, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl network."
         }
       ],
       characteristicsList: [
@@ -534,7 +534,7 @@ export const translations = {
       items: [
         { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
         { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
-        { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
+        { title: "Transformasi Digital", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
         { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
         { title: "Digital Currency Integration", desc: "Implementing our native utility token to facilitate seamless global transactions and loyalty rewards within the pearl ecosystem." },
         { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
@@ -689,7 +689,7 @@ export const translations = {
         ]
       },
       inquiry: {
-        title: "Authenticity Certificate – Genesis Digital Pearl (GDP)",
+        title: "Sertifikat Keaslian – Genesis Digital Pearl (GDP)",
         subtitle: "Apply for Private Certification",
         conciergeLabel: "Elite Concierge Service",
         conciergeSub: "Exclusively for Private Collectors",
@@ -1069,7 +1069,7 @@ export const translations = {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, and benda langka yang menjadi fondasi lahirnya visi besar kami.\\n\\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Seiring dengan perkembangan zaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, and berkelas dunia.\\n\\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, and berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
+      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan kapal kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara purba, and benda langka yang menjadi fondasi lahirnya visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Seiring dengan perkembangan zaman, kami terus ditempa oleh tantangan industri, memperkuat komitmen menghadirkan perdagangan mutiara yang autentik, transparan, and berkelas dunia.\n\nKini, **Genesis Digital Pearl** bertransformasi ke dalam ekosistem digital, menghubungkan kemewahan alami Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan gerakan menuju masa depan perdagangan luxury goods yang terintegrasi, berkelanjutan, and berbasis teknologi—membuka peluang bagi investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
       ctaPrimary: "Terlaris",
       ctaSecondary: "Proyek",
       stats: {
@@ -1079,7 +1079,7 @@ export const translations = {
       },
       description2: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) and retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital Mutiara Laut Selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
       missionLabel: "Core value",
-      missionText: "• Komitmen kami produk aman dari produsen sampai kepada konsumen dengan teknologi autentic traceability.\\n• Satu satunya industri mutiara yang bertansformasi menggunakan sertifikat digital NFT.\\n• Mengelola nilai aset menjadi lebih transparan dan bernilai di masa depan.",
+      missionText: "• Komitmen kami produk aman dari produsen sampai kepada konsumen dengan teknologi autentic traceability.\n• Satu satunya industri mutiara yang bertansformasi menggunakan sertifikat digital NFT.\n• Mengelola nilai aset menjadi lebih transparan dan bernilai di masa depan.",
     },
     projects: {
       badge: "Portofolio Kami",
@@ -1126,27 +1126,27 @@ export const translations = {
         { 
           title: "Profesional & Terpercaya", 
           desc: "Pendampingan Eksklusif",
-          subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\\n\\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
+          subDesc: "Tim kami terdiri dari para ahli yang berdedikasi, siap mendampingi Anda dengan standar layanan internasional.\n\nSetiap klien kami adalah mitra istimewa. Kami memberikan perhatian penuh, memastikan setiap kebutuhan terpenuhi dengan sentuhan personal yang berkelas."
         },
         { 
-          title: "Inovasi & Kreativitas", 
+          title: "Innovation & Creativity", 
           desc: "Karya yang Berbicara",
-          subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise.\\n\\nKami selalu menghadirkan ide-ide segar dan solusi kreatif yang relevan dengan perkembangan zaman."
+          subDesc: "Layanan kami menghadirkan hasil yang tidak hanya fungsional, tetapi juga memiliki estetika yang memikat menjadi simbol kualitas dan prestise.\n\nKami selalu menghadirkan ide-ide segar dan solusi kreatif yang relevan dengan perkembangan zaman."
         },
         { 
           title: "Premium Quality", 
           desc: "Kualitas Premium",
-          subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\\n\\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
+          subDesc: "Kami menggabungkan standar internasional dengan kekayaan budaya lokal, menciptakan harmoni yang unik dan tak tertandingi.\n\nSetiap layanan kami berorientasi pada kualitas tinggi, karena kami percaya bahwa kepuasan Anda adalah prioritas utama."
         },
         { 
           title: "Komitmen Pada Keunggulan", 
           desc: "Pendekatan Personal",
-          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran.\\n\\nKami tidak pernah berhenti berinnovasi. Setiap layanan adalah refleksi dari dedikasi kami untuk menghadirkan yang terbaik, tanpa kompromi."
+          subDesc: "Kami memahami bahwa setiap klien memiliki kebutuhan unik. Oleh karena itu, layanan kami selalu disesuaikan secara personal untuk memberikan hasil yang tepat sasaran.\n\nKami tidak pernah berhenti berinnovasi. Setiap layanan adalah refleksi dari dedikasi kami untuk menghadirkan yang terbaik, tanpa kompromi."
         },
         { 
           title: "Keamanan Aset", 
           desc: "Perlindungan Premium",
-          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, and warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\\n\\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\\n\\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\\n\\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi.\\n\\n**Entrust your valuable assets to us, and feel the peace in the palm of premium technology.**\\n\\n**Percayakan aset berharga Anda pada kami, dan rasakan ketenangan dalam genggaman teknologi premium.**"
+          subDesc: "Kami memahami bahwa aset Anda bukan sekadar nilai material, melainkan simbol kepercayaan, prestise, and warisan yang harus dijaga dengan penuh kehati-hatian. Karena itu, kami menghadirkan sistem keamanan yang dirancang untuk memberikan ketenangan pikiran sekaligus menegaskan standar eksklusivitas.\n\nSetiap aset dijaga dengan teknologi mutakhir dan prosedur berlapis, memastikan keamanan tanpa kompromi.\n\nSetiap klien memiliki kebutuhan unik. Kami menyesuaikan sistem perlindungan agar sesuai dengan karakter dan nilai aset Anda.\n\nKeamanan bukan hanya tentang hari ini, tetapi tentang masa depan. Kami memastikan aset Anda tetap terlindungi, terverifikasi, dan bernilai lintas generasi.\n\n**Entrust your valuable assets to us, and feel the peace in the palm of premium technology.**\n\n**Percayakan aset berharga Anda pada kami, dan rasakan ketenangan dalam genggaman teknologi premium.**"
         }
       ]
     },
@@ -1281,7 +1281,7 @@ export const translations = {
           { title: "Ekosistem Terukur", desc: "Jaringan pembeli global terverifikasi dan produsen premium yang berkembang pesat." }
         ],
         ctaTitle: "Perluas Jaringan Anda",
-        ctaButton: "Hubungi Meja Dagang Kami"
+        ctaButton: "Hubungi Kami"
       },
       pearlCertification: {
         badge: "Proyek Keamanan",
@@ -1293,7 +1293,7 @@ export const translations = {
         budgetTitle: "FRAME WORK",
         budgetText: "Pengembangan standar global ini memerlukan investasi strategis sebesar **$1,2 Juta USD**:",
         budgetList: [
-          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun lapisan blockchain inti untuk paspor mutiara yang tidak dapat diubah." },
+          { item: "Pengembangan Lab Identitas Digital & NFT", cost: "$450,000", desc: "Membangun smart contract yang aman dan pasar kustom." },
           { item: "Rekrutmen & Pelatihan Ahli Gemologi", cost: "$350,000", desc: "Merekrut profesional papan atas untuk mengasi proses penilaian fisik." },
           { item: "Registri Global & Integrasi API", cost: "$250,000", desc: "Menghubungkan basis data kami dengan platform perdagangan mewah internasional." },
           { item: "Kualitas Dasar & Standarisasi", cost: "$150,000", desc: "Menjamin kepatuhan terhadap peraturan perhiasan dan perdagangan internasional." }
@@ -1345,16 +1345,16 @@ export const translations = {
       description: "PT. Genesis Digital Pearl Tahun 2010 dimaksudkan untuk agrikultur laut, perdagangan grosir mutiara (ekspor/impor) and retail perhiasan mutiara yang berada di pulau Lombok, Nusa tenggara Barat. Seiring dengan perkembangan zaman, PT. Genesis Digital Pearl bertransformasi menjadi ekosistem digital Mutiara Laut Selatan, layanan jasa sertifikat, sertifikat autentik digital NFT khusus mutiara alam serta menjadikan tata kelola Real World Aset yang kami miliki agar dapat dinikmati seluruh kalangan usia sebagai wadah eksplorasi kekayaan alam dan edukasi melalui Museum Genesis Digital Pearl.",
       description2: "Kami telah menjadi bagian dari anggota Asosiasi Himpunan Pedagang Mutiara di Nusa Tenggara Barat menempatkan tenaga ahli gemologi profesional guna mencapai hasil pekerjaan yang optimal. PT. Genesis Digital Pearl dalam melaksanakan pekerjaan telah berkolaborasi dengan Konsultan lainnya baik Nasional maupun Internasional, baik sebagai Lead Firm atau Associate. Sebagai mitra atau rekanan Pemerintah maupun Swasta PT. Genesis Digital Pearl dalam menangani suatu pekerjaan akan selalu mematuhi peraturan perundang-undangan yang berlaku baik secara Nasional maupun Internasional. Dengan berbagai informasi yang disajikan pada bagian ini, diharapkan dapat memberikan gambaran mengenai PT. Genesis Digital Pearl secara utuh dan menyeluruh. Serta besar harapan PT. Genesis Digital Pearl pada akhirnya dapat menjembatani terciptanya kesepahaman untuk menjalin kemitraan yang saling menguntungkan antara PT. Genesis Digital Pearl sebagai Pionir Ekosistem Digital yang aman, transparan dan terpercaya.",
       profileTitle: "Profil Perusahaan",
-      profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemira yang menjembatani kemewahan alam dengan teknologi tinggi.",
+      profileText: "PT. Genesis Digital Pearl adalah firma arsitektur digital terkemuka yang menjembatani kemewahan alam dengan teknologi tinggi.",
       historyTitle: "Sejarah Kami",
       historyTitle2: "2018 - 2020",
       historyText: "Didirikan pada tahun 2018, kami memulai dengan visi sederhana: membawa perhatian cermat terhadap detail yang ditemukan dalam pemanenan mutiara halus ke dunia perangkat lunak perusahaan.",
-      teamTitle: "Sejarah Kami",
+      teamTitle: "Tim Elit",
       teamText: "Tim kami terdiri dari arsitek senior, desainer pemenang penghargaan, and pemikir strategis yang berbagi gairah umum untuk keunggulan.",
       visionTitle: "Visi Dan Misi",
       integrationTitle: "Integrasi RFID dan Blockchain",
-      rfidText: "- RFID sebagai jembatan fisik-digital. Setiap product diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\\n\\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi.",
-      visionText: " Vision:\\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\\n\\nMission:\\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, and integritas produk dari hulu hingga hilir.\\n2. Mengintegrasikan teknologi RFID, blockchain, and aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, and pencatatan nilai yang andal serta tidak dapat dimanipulasi.\\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
+      rfidText: "- RFID sebagai jembatan fisik-digital. Setiap product diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi.",
+      visionText: " Vision:\nMenjadi pelopor ekosistem digital Mutiara Laut Selatan yang transparan, berkelanjutan, dan tepercaya bagi dunia.\n\nMission:\n1. Membangun ekosistem digital Mutiara Laut Selatan yang transparan dan terintegrasi, dengan menjamin ketertelusuran, keaslian, and integritas produk dari hulu hingga hilir.\n2. Mengintegrasikan teknologi RFID, blockchain, and aset digital secara bertanggung jawab, untuk menciptakan sistem verifikasi, keamanan data, and pencatatan nilai yang andal serta tidak dapat dimanipulasi.\n3. Menghadirkan nilai ekonomi yang adil dan berkelanjutan bagi seluruh pemangku kepentingan, termasuk petani mutiara, mitra industri, investor, dan konsumen global.\n4. Menetapkan standar baru industri mutiara berbasis teknologi dan tata kelola yang baik, guna meningkatkan kepercayaan pasar dan daya saing di tingkat internasional.\n5. Mendorong pertumbuhan industri mutiara yang berkelanjutan dan beretika, dengan mengedepankan inovasi, kepatuhan regulasi, dan dampak positif bagi lingkungan serta masyarakat.",
       values: {
         integrity: { 
           title: "Apa Itu Mutiara", 
@@ -1404,15 +1404,17 @@ export const translations = {
         },
         {
           title: "Transformasi Digital",
-          content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutiara mutlak untuk setiap harta karun alami."
+          content: "Genesis Digital Pearl mempelopori peralihan dari perdagangan tradisional ke ekosistem digital yang transparan yang didukung oleh blockchain, memastikan asal-usul mutiara mutlak untuk setiap harta karun alami.",
+          subTitle: "Integrasi RFID dan Blockchain",
+          subContent: "- RFID sebagai jembatan fisik-digital. Setiap product diberi chip RFID yang menyimpan data unik: asal-usul, bahan, hingga riwayat distribusi. Chip ini berfungsi seperti “paspor elektronik” yang melekat pada barang, memungkinkan pemindaian cepat tanpa kontak fisik.\n\n- Blockchain sebagai buku besar abadi. Informasi dari RFID tidak hanya berhenti di chip, tetapi langsung dicatat ke dalam blockchain. Artinya, setiap transaksi, perpindahan, atau perubahan status barang tercatat secara permanen, transparan, and tidak bisa dimanipulasi."
         },
         {
           title: "Produk",
-          content: "produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya exclusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\\n\\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, and nilai investasi yang berkelanjutan bagi pasar global.\\n\\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
+          content: "produk kami lahir dari kekayaan laut Nusantara—mutiara alam, mutiara purba, dan hasil budidaya exclusif di perairan Lombok. Setiap butir mutiara bukan sekadar perhiasan, melainkan simbol keindahan, sejarah, dan autentisitas budaya Indonesia.\n\nDengan standar internasional, kami menghadirkan koleksi mutiara premium yang dipadukan dengan desain elegan, kemasan mewah, serta sertifikasi berbasis teknologi RFID-blockchain. Hal ini menjamin keaslian, transparansi, and nilai investasi yang berkelanjutan bagi pasar global.\n\nLebih dari sekadar produk, Genesis Digital Pearl menawarkan pengalaman luxury goods yang terintegrasi secara digital—menghubungkan tradisi Nusantara dengan inovasi modern. Investor tidak hanya memperoleh akses ke komoditas berkelas dunia, tetapi juga menjadi bagian dari ekosistem perdagangan mutiara yang berkelanjutan dan visioner."
         },
         {
           title: "Mitra Bisnis",
-          content: "Sejak awal perjalanan, Genesis Digital Pearl telah membangun jaringan kemitraan strategis dengan penyelam tradisional, komunitas lokal, serta pelaku industri mutiara di berbagai wilayah Nusantara. Kolaborasi ini menjadi fondasi kuat dalam menjaga autentisitas dan keberlanjutan setiap product yang kami hasilkan.\\n\\nPada pertengahan 2010, kami memperluas kerja sama dengan mitra budidaya mutiara di perairan Lombok. Kemitraan ini berkembang menjadi ekosistem bisnis yang terintegrasi, melibatkan pengrajin, desainer, dan asosiasi perdagangan mutiara terbesar di Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\\n\\nKini, mitra bisnis kami tidak hanya berperan dalam produksi, tetapi juga dalam transformasi digital. Bersama mereka, kami menghadirkan sistem perdagangan berbasis teknologi RFID-blockchain yang menjamin transparansi, keaslian, dan nilai investasi. Dengan dukungan mitra yang solid, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl network."
+          content: "Sejak awal perjalanan, Genesis Digital Pearl telah membangun jaringan kemitraan strategis dengan penyelam tradisional, komunitas lokal, serta pelaku industri mutiara di berbagai wilayah Nusantara. Kolaborasi ini menjadi fondasi kuat dalam menjaga autentisitas dan keberlanjutan setiap product yang kami hasilkan.\n\nPada pertengahan 2010, kami memperluas kerja sama dengan mitra budidaya mutiara di perairan Lombok. Kemitraan ini berkembang menjadi ekosistem bisnis yang terintegrasi, melibatkan pengrajin, desainer, dan asosiasi perdagangan mutiara terbesar di Indonesia. Sinergi ini memastikan kualitas premium sekaligus memperkuat posisi kami di pasar internasional.\n\nKini, mitra bisnis kami tidak hanya berperan dalam produksi, tetapi juga dalam transformasi digital. Bersama mereka, kami menghadirkan sistem perdagangan berbasis teknologi RFID-blockchain yang menjamin transparansi, keaslian, dan nilai investasi. Dengan dukungan mitra yang solid, Genesis Digital Pearl opens opportunities for global investors to join a visionary and world-class pearl network."
         }
       ],
       characteristicsList: [
