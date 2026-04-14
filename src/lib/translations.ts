@@ -140,6 +140,19 @@ export const translations = {
         { title: "Provenance Tracking", desc: "Full lifecycle transparency using RFID and blockchain.", subDesc: "From the **Lombok waters** to your collection, every touchpoint is verified and recorded." }
       ]
     },
+    projects: {
+      badge: "Our Initiatives",
+      title: "Current Projects",
+      description: "Discover how we are transforming the luxury pearl industry through innovative technology and sustainable practices.",
+      viewDetails: "View Details",
+      items: [
+        { title: "Asset Tokenization (RWA)", desc: "Converting physical stock into digital assets.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "Facilitating global luxury trade.", slug: "cryptocurrency" },
+        { title: "GDP Pearl Museum", desc: "Preserving maritime heritage.", slug: "gdp-museum-creation" },
+        { title: "NFT Certification", desc: "Digital provenance for physical gems.", slug: "pearl-certification" },
+        { title: "Global Trading Platform", desc: "Connecting Lombok to the world.", slug: "pearl-trading" }
+      ]
+    },
     pearlDetails: {
       backToHome: "Back to Home",
       title: "PEARL ORIGIN & CRAFT",
@@ -226,6 +239,18 @@ export const translations = {
         subtitle: "A digital identification for your high-value assets.",
         conciergeLabel: "Concierge Status",
         conciergeSub: "Elite Account Holder Required"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "Loose Pearls", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Unset South Sea Pearl", price: "$800 - $3,500" }) },
+        "south-sea-pearl-baracelets": { title: "Pearl Bracelets", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }) },
+        "south-sea-pearl-earring": { title: "Pearl Earrings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }) },
+        "south-sea-pearl-necklace": { title: "Pearl Necklaces", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Statement Pearl Strand", price: "$4,500 - $15,000" }) },
+        "south-sea-pearl-ring": { title: "Pearl Rings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Royal Pearl Ring", price: "$1,500 - $5,500" }) },
+        "custom-orders": { title: "Custom Masterpieces", backToShop: "Back to Shop", quickBuy: "Inquire", items: [
+          { title: "Bespoke Royal Tiara", price: "Upon Request" },
+          { title: "Custom Anniversary Strand", price: "Upon Request" },
+          { title: "Artisan Heritage Brooch", price: "Upon Request" }
+        ]}
       }
     },
     bestSellerPage: {
@@ -244,24 +269,6 @@ export const translations = {
       sortBy: "Sort By",
       quickBuy: "Quick View",
       items: Array(24).fill({ title: "New South Sea Gem", price: "$1,200 - $8,000" })
-    },
-    shopAll: {
-      title: "The Vault",
-      backToShop: "Back to Shop",
-      quickBuy: "Details",
-      items: Array(24).fill({ title: "Archipelago Masterpiece", price: "$3,000" })
-    },
-    categoryPages: {
-      "loose-pearl": { title: "Loose Pearls", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Unset South Sea Pearl", price: "$800 - $3,500" }) },
-      "south-sea-pearl-baracelets": { title: "Pearl Bracelets", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }) },
-      "south-sea-pearl-earring": { title: "Pearl Earrings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }) },
-      "south-sea-pearl-necklace": { title: "Pearl Necklaces", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Statement Pearl Strand", price: "$4,500 - $15,000" }) },
-      "south-sea-pearl-ring": { title: "Pearl Rings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Royal Pearl Ring", price: "$1,500 - $5,500" }) },
-      "custom-orders": { title: "Custom Masterpieces", backToShop: "Back to Shop", quickBuy: "Inquire", items: [
-        { title: "Bespoke Royal Tiara", price: "Upon Request" },
-        { title: "Custom Anniversary Strand", price: "Upon Request" },
-        { title: "Artisan Heritage Brooch", price: "Upon Request" }
-      ]}
     },
     investor: {
       badge: "Wealth Management",
@@ -738,6 +745,19 @@ export const translations = {
         { title: "Pelacakan Provenans", desc: "Transparansi siklus hidup penuh menggunakan RFID dan blockchain.", subDesc: "Dari **perairan Lombok** hingga koleksi Anda, setiap titik sentuh diverifikasi dan dicatat." }
       ]
     },
+    projects: {
+      badge: "Inisiatif Kami",
+      title: "Proyek Berjalan",
+      description: "Temukan bagaimana kami mentransformasi industri mutiara mewah melalui teknologi inovatif dan praktik berkelanjutan.",
+      viewDetails: "Lihat Detail",
+      items: [
+        { title: "Tokenisasi Aset (RWA)", desc: "Mengonversi stok fisik menjadi aset digital.", slug: "real-world-asset" },
+        { title: "Token Utilitas GDP", desc: "Memfasilitasi perdagangan mewah global.", slug: "cryptocurrency" },
+        { title: "Museum Mutiara GDP", desc: "Melestarikan warisan maritim.", slug: "gdp-museum-creation" },
+        { title: "Sertifikasi NFT", desc: "Provenans digital untuk permata fisik.", slug: "pearl-certification" },
+        { title: "Platform Perdagangan Global", desc: "Menghubungkan Lombok ke dunia.", slug: "pearl-trading" }
+      ]
+    },
     pearlDetails: {
       backToHome: "Kembali ke Beranda",
       title: "ASAL & KEAHLIAN MUTIARA",
@@ -824,6 +844,18 @@ export const translations = {
         subtitle: "Identifikasi digital untuk aset bernilai tinggi Anda.",
         conciergeLabel: "Status Concierge",
         conciergeSub: "Diperlukan Pemegang Akun Elit"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "Loose Pearls", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Unset South Sea Pearl", price: "$800 - $3,500" }) },
+        "south-sea-pearl-baracelets": { title: "Pearl Bracelets", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }) },
+        "south-sea-pearl-earring": { title: "Pearl Earrings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }) },
+        "south-sea-pearl-necklace": { title: "Pearl Necklaces", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Statement Pearl Strand", price: "$4,500 - $15,000" }) },
+        "south-sea-pearl-ring": { title: "Pearl Rings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Royal Pearl Ring", price: "$1,500 - $5,500" }) },
+        "custom-orders": { title: "Custom Masterpieces", backToShop: "Back to Shop", quickBuy: "Inquire", items: [
+          { title: "Bespoke Royal Tiara", price: "Upon Request" },
+          { title: "Custom Anniversary Strand", price: "Upon Request" },
+          { title: "Artisan Heritage Brooch", price: "Upon Request" }
+        ]}
       }
     },
     direksi: {
@@ -920,24 +952,24 @@ export const translations = {
       }
     }
   },
-  ZH: { nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", shop: "商店" }, common: { back: "返回" }, footer: { rights: "版权所有。" } },
-  ES: { nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", shop: "Tienda" }, common: { back: "Volver" }, footer: { rights: "Todos los derechos reservados." } },
-  FR: { nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", shop: "Boutique" }, common: { back: "Retour" }, footer: { rights: "Tous droits réservés." } },
-  JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", shop: "ショップ" }, common: { back: "戻る" }, footer: { rights: "All rights reserved." } },
-  DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", shop: "Shop" }, common: { back: "Zurück" }, footer: { rights: "Alle Rechte vorbehalten." } },
-  AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", shop: "المتجر" }, common: { back: "رجوع" }, footer: { rights: "جميع الحقوق محفوظة." } },
-  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "Пلان развития", shop: "Магазин" }, common: { back: "Назад" }, footer: { rights: "Все права защищены." } },
-  KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", shop: "쇼핑" }, common: { back: "뒤로" }, footer: { rights: "All rights reserved." } },
-  IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", shop: "Negozio" }, common: { back: "Indietro" }, footer: { rights: "Tutti i diritti riservati." } },
-  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", shop: "Loja" }, common: { back: "Voltar" }, footer: { rights: "Todos los derechos reservados." } },
-  HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", shop: "दुकान" }, common: { back: "पीछे" }, footer: { rights: "सर्वाधिकार सुरक्षित।" } },
-  TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", shop: "Mağaza" }, common: { back: "Geri" }, footer: { rights: "Tüm hakları saklıdır." } },
-  VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", shop: "Cửa hàng" }, common: { back: "Quay lại" }, footer: { rights: "Đã đăng ký bản quyền." } },
-  TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", shop: "ร้านค้า" }, common: { back: "กลับ" }, footer: { rights: "สงวนลิขสิทธิ์ทั้งหมด" } },
-  NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", shop: "Winkel" }, common: { back: "Terug" }, footer: { rights: "Alle rechten voorbehouden." } },
-  SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", shop: "Butik" }, common: { back: "Tillbaka" }, footer: { rights: "Alla rättigheter förbehållna." } },
-  PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", shop: "Sklep" }, common: { back: "Wstecz" }, footer: { rights: "Wszelkie prawa zastrzeżone." } },
-  MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", shop: "Produk" }, common: { back: "Kembali" }, footer: { rights: "Hak cipta terpelihara." } },
-  UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", shop: "Магазин" }, common: { back: "Назад" }, footer: { rights: "Усі права захищені." } },
-  EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", shop: "Κατάστημα" }, common: { back: "Πίσω" }, footer: { rights: "Με επιφύλαξη παντός δικαιώματος." } }
+  ZH: { nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册" }, common: { back: "返回" }, footer: { rights: "版权所有。" } },
+  ES: { nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro" }, common: { back: "Volver" }, footer: { rights: "Todos los derechos reservados." } },
+  FR: { nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire" }, common: { back: "Retour" }, footer: { rights: "Tous droits réservés." } },
+  JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録" }, common: { back: "戻る" }, footer: { rights: "All rights reserved." } },
+  DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren" }, common: { back: "Zurück" }, footer: { rights: "Alle Rechte vorbehalten." } },
+  AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل" }, common: { back: "رجوع" }, footer: { rights: "جميع الحقوق محفوظة." } },
+  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация" }, common: { back: "Назад" }, footer: { rights: "Все права защищены." } },
+  KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입" }, common: { back: "뒤로" }, footer: { rights: "All rights reserved." } },
+  IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati" }, common: { back: "Indietro" }, footer: { rights: "Tutti i diritti riservati." } },
+  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar" }, common: { back: "Voltar" }, footer: { rights: "Todos los derechos reservados." } },
+  HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण" }, common: { back: "पीछे" }, footer: { rights: "सर्वाधिकार सुरक्षित।" } },
+  TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol" }, common: { back: "Geri" }, footer: { rights: "Tüm hakları saklıdır." } },
+  VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký" }, common: { back: "Quay lại" }, footer: { rights: "Đã đăng ký bản quyền." } },
+  TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน" }, common: { back: "กลับ" }, footer: { rights: "สงวนลิขสิทธิ์ทั้งหมด" } },
+  NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren" }, common: { back: "Terug" }, footer: { rights: "Alle rechten voorbehouden." } },
+  SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera" }, common: { back: "Tillbaka" }, footer: { rights: "Alla rättigheter förbehållna." } },
+  PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj" }, common: { back: "Wstecz" }, footer: { rights: "Wszelkie prawa zastrzeżone." } },
+  MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar" }, common: { back: "Kembali" }, footer: { rights: "Hak cipta terpelihara." } },
+  UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проекти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація" }, common: { back: "Назад" }, footer: { rights: "Усі права захищені." } },
+  EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή" }, common: { back: "Πίσω" }, footer: { rights: "Με επιφύλαξη παντός δικαιώματος." } }
 };

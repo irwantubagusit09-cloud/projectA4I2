@@ -122,7 +122,7 @@ export default function RegisterPage() {
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl pointer-events-none" />
         
         <div className="container mx-auto px-6 relative z-10">
-          <div className="max-md mx-auto space-y-8">
+          <div className="max-w-md mx-auto space-y-8">
             <Button asChild variant="ghost" className="gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
               <Link href="/login">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
