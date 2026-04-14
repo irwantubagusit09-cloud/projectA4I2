@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -16,6 +15,7 @@ import {
   DropdownMenuTrigger,
   DropdownMenuSeparator,
 } from "@/components/ui/dropdown-menu";
+import { ScrollArea } from "@/components/ui/scroll-area";
 
 interface LanguageSwitcherProps {
   className?: string;
@@ -35,6 +35,26 @@ const LanguageSwitcher = ({
   const languages: { code: Language; name: string }[] = [
     { code: "EN", name: "English" },
     { code: "ID", name: "Indonesia" },
+    { code: "ZH", name: "简体中文" },
+    { code: "ES", name: "Español" },
+    { code: "FR", name: "Français" },
+    { code: "JA", name: "日本語" },
+    { code: "DE", name: "Deutsch" },
+    { code: "AR", name: "العربية" },
+    { code: "RU", name: "Русский" },
+    { code: "KO", name: "한국어" },
+    { code: "IT", name: "Italiano" },
+    { code: "PT", name: "Português" },
+    { code: "HI", name: "हिन्दी" },
+    { code: "TR", name: "Türkçe" },
+    { code: "VI", name: "Tiếng Việt" },
+    { code: "TH", name: "ไทย" },
+    { code: "NL", name: "Nederlands" },
+    { code: "SV", name: "Svenska" },
+    { code: "PL", name: "Polski" },
+    { code: "MS", name: "Bahasa Melayu" },
+    { code: "UK", name: "Українська" },
+    { code: "EL", name: "Ελληνικά" },
   ];
 
   return (
@@ -58,28 +78,30 @@ const LanguageSwitcher = ({
       <DropdownMenuContent 
         align="end" 
         sideOffset={8}
-        className="w-48 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100]"
+        className="w-56 rounded-[1.25rem] p-0 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100] overflow-hidden"
       >
-        {languages.map((lang) => (
-          <DropdownMenuItem
-            key={lang.code}
-            onSelect={() => {
-              setLanguage(lang.code);
-              if (setIsMobileMenuOpen) setIsMobileMenuOpen(false);
-            }}
-            className={cn(
-              "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none",
-              language === lang.code 
-                ? "text-secondary bg-primary shadow-inner focus:bg-primary focus:text-secondary hover:bg-primary hover:text-secondary" 
-                : "text-primary hover:text-secondary focus:text-secondary focus:bg-primary/5 hover:bg-primary/5"
-            )}
-          >
-            <div className="flex items-center justify-between w-full">
-              {lang.name}
-              {language === lang.code && <div className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />}
-            </div>
-          </DropdownMenuItem>
-        ))}
+        <ScrollArea className="h-[300px] w-full p-2">
+          {languages.map((lang) => (
+            <DropdownMenuItem
+              key={lang.code}
+              onSelect={() => {
+                setLanguage(lang.code);
+                if (setIsMobileMenuOpen) setIsMobileMenuOpen(false);
+              }}
+              className={cn(
+                "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all outline-none",
+                language === lang.code 
+                  ? "text-secondary bg-primary shadow-inner focus:bg-primary focus:text-secondary hover:bg-primary hover:text-secondary" 
+                  : "text-primary hover:text-secondary focus:text-secondary focus:bg-primary/5 hover:bg-primary/5"
+              )}
+            >
+              <div className="flex items-center justify-between w-full">
+                {lang.name}
+                {language === lang.code && <div className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />}
+              </div>
+            </DropdownMenuItem>
+          ))}
+        </ScrollArea>
       </DropdownMenuContent>
     </DropdownMenu>
   );
