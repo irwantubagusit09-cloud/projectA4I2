@@ -12,6 +12,7 @@ export function Hero() {
   const heroImageData = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
 
   const renderDescription = (text: string) => {
+    if (!text) return null;
     return text.split('\n\n').map((paragraph, i) => (
       <p key={i} className="mb-4 text-justify">
         {paragraph.split('**').map((part, j) => 
@@ -27,9 +28,8 @@ export function Hero() {
       <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 -skew-x-12 transform translate-x-20 hidden lg:block" />
       <div className="absolute bottom-10 left-10 w-64 h-64 bg-secondary/10 rounded-full blur-3xl" />
 
-      {/* Full Width Image Container - Reduced margin bottom on mobile */}
+      {/* Full Width Image Container */}
       <div className="w-full relative group animate-scale-in [animation-delay:200ms] mb-12 md:mb-16">
-        {/* Luxury Frame Decoration - subtle glow */}
         <div className="absolute -inset-2 bg-secondary/5 blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
         
         <div className="relative w-full aspect-[16/9] md:aspect-[21/10] overflow-hidden bg-muted shadow-2xl">
@@ -42,22 +42,19 @@ export function Hero() {
             priority
             data-ai-hint={heroImageData.imageHint}
           />
-          {/* Subtle Overlay for better blending */}
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background/20 pointer-events-none" />
-          
-          {/* Luxury Border Lines */}
           <div className="absolute inset-0 border-y border-white/10 pointer-events-none" />
         </div>
         
-        {/* Floating Mission Badge - Desktop/Tablet Only */}
+        {/* Floating Mission Badge - Desktop/Tablet */}
         <div className="absolute md:-bottom-10 lg:-bottom-6 left-12 z-20 animate-fade-in [animation-delay:1000ms] hidden md:block">
           <div className="animate-float">
             <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-2xl border border-secondary/20 w-fit">
               <div className="flex flex-col space-y-1">
                 <p className="text-secondary font-bold text-[9px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
-                <p className="text-primary/80 text-[10px] rounded-sm italic whitespace-pre-line font-light">
+                <div className="text-primary/80 text-[10px] rounded-sm italic whitespace-pre-line font-light">
                   {t.hero.missionText}
-                </p>
+                </div>
               </div>
             </div>
           </div>
@@ -65,18 +62,17 @@ export function Hero() {
       </div>
 
       <div className="container mx-auto px-6 relative z-10 flex flex-col items-center">
-        {/* Text Content Below */}
         <div className="space-y-10 animate-fade-in flex flex-col items-center text-center max-w-4xl pt-8 md:pt-0">
           
-          {/* Mobile Mission Badge - Pulled up with negative margin to be closer to image */}
+          {/* Mobile Mission Badge */}
           <div className="md:hidden w-full max-w-[300px] mb-4 -mt-24 relative z-20">
             <div className="animate-float">
               <div className="bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-secondary/20">
                 <div className="flex flex-col space-y-1 text-left">
                   <p className="text-secondary font-bold text-[8px] uppercase tracking-[0.2em]">{t.hero.missionLabel}</p>
-                  <p className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
+                  <div className="text-primary/80 text-[10px] leading-tight italic whitespace-pre-line font-light">
                     {t.hero.missionText}
-                  </p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -90,7 +86,7 @@ export function Hero() {
             {t.hero.title1} {t.hero.title2}
           </h1>
           
-          <div className="text-sm md:text-base text-muted-foreground max-w-4xl leading-relaxed font-light whitespace-pre-line">
+          <div className="text-sm md:text-base text-muted-foreground max-w-4xl leading-relaxed font-light">
             {renderDescription(t.hero.description)}
           </div>
           

@@ -606,7 +606,7 @@ export const translations = {
         bespoke: "Layanan Perhiasan Pesanan Khusus"
       },
       items: [
-        { name: "Kalung Mutiara Laut Selatan", price: "$4,500", desc: "Mahakarya mutiara 12-14mm." },
+        { name: "South Sea Pearl Necklace", price: "$4,500", desc: "Mahakarya mutiara 12-14mm." },
         { name: "Obsidian Node Pearl", price: "$1,200", desc: "Mutiara aset digital terintegrasi." },
         { name: "Anting Asal Lombok", price: "$2,800", desc: "Kesesuaian kilau dan bentuk yang luar biasa." },
         { name: "Digital Twin Gem", price: "$850", desc: "Kepemilikan fraksional dari stok cadangan." }
@@ -744,24 +744,284 @@ export const translations = {
       }
     }
   },
-  ZH: { nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销" }, common: { back: "返回", status: "状态", completed: "已完成" } },
-  ES: { nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión" }, common: { back: "Volver", status: "Estado", completed: "COMPLETADO" } },
-  FR: { nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion" }, common: { back: "Retour", status: "Statut", completed: "TERMINÉ" } },
-  JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト" }, common: { back: "戻る", status: "ステータス", completed: "完了" } },
-  DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden" }, common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" } },
-  AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج" }, common: { back: "رجوع", status: "الحالة", completed: "مكتمل" } },
-  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти" }, common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" } },
-  KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃" }, common: { back: "뒤로", status: "상태", completed: "완료" } },
-  IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci" }, common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" } },
-  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair" }, common: { back: "Voltar", status: "Status", completed: "CONCLUÍDO" } },
-  HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट" }, common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" } },
-  TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap" }, common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" } },
-  VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất" }, common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" } },
-  TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ" }, common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" } },
-  NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen" }, common: { back: "Terug", status: "Status", completed: "VOLTOOID" } },
-  SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut" }, common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" } },
-  PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj" }, common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" } },
-  MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar" }, common: { back: "Kembali", status: "Status", completed: "SELESAI" } },
-  UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти" }, common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" } },
-  EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση" }, common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" } }
+  ZH: { 
+    nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资" }, 
+    common: { back: "返回", status: "状态", completed: "已完成" },
+    hero: {
+      badge: "重新定义数字优雅",
+      title1: "创世纪",
+      title2: "数字珍珠",
+      description: "PT. Genesis Digital Pearl 开始于17年前，是揭开印度尼西亚群岛海洋财富的先驱。从在小船上的简单航行到与传统潜水员和当地社区的互动，我们发现了天然珍珠、古代珍珠和稀有文物，这些都成为了我们宏伟愿景的基础。",
+      ctaPrimary: "最畅销",
+      ctaSecondary: "项目",
+      missionLabel: "核心价值",
+      missionText: "• 我们的承诺：产品从生产者到消费者都具有真实的溯源技术。\n• 唯一使用NFT数字证书转型的珍珠产业。\n• 管理资产价值，使其在未来更加透明和有价值。",
+    }
+  },
+  ES: { 
+    nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "INVERSOR" }, 
+    common: { back: "Volver", status: "Estado", completed: "COMPLETADO" },
+    hero: {
+      badge: "Redefiniendo la Elegancia Digital",
+      title1: "GENESIS",
+      title2: "PERLA DIGITAL",
+      description: "PT. Genesis Digital Pearl comenzó su viaje hace 17 años como pionera en el descubrimiento de la riqueza marina del archipiélago indonesio. Desde simples viajes en barcos pequeños hasta interacciones con buceadores tradicionales, descubrimos perlas naturales que se convirtieron en la base de nuestra gran visión.",
+      ctaPrimary: "Más Vendidos",
+      ctaSecondary: "Proyectos",
+      missionLabel: "Valor central",
+      missionText: "• Nuestro compromiso: productos seguros con tecnología de trazabilidad auténtica.\n• La única industria de perlas que se transforma usando certificados digitales NFT.\n• Gestión de activos más transparente y valiosa para el futuro.",
+    }
+  },
+  FR: { 
+    nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "INVESTISSEUR" }, 
+    common: { back: "Retour", status: "Statut", completed: "TERMINÉ" },
+    hero: {
+      badge: "Redéfinir l'Élégance Numérique",
+      title1: "GENESIS",
+      title2: "PERLE NUMÉRIQUE",
+      description: "PT. Genesis Digital Pearl a commencé son voyage il y a 17 ans en tant que pionnier dans la découverte des richesses marines de l'archipel indonésien.",
+      ctaPrimary: "Meilleures Ventes",
+      ctaSecondary: "Projets",
+      missionLabel: "Valeur clé",
+      missionText: "• Notre engagement : produits sécurisés avec technologie de traçabilité authentique.\n• Seule industrie perlière utilisant des certificats numériques NFT.\n• Gestion d'actifs transparente pour l'avenir.",
+    }
+  },
+  JA: { 
+    nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
+    common: { back: "戻る", status: "ステータス", completed: "完了" },
+    hero: {
+      badge: "デジタル・エレガンスの再定義",
+      title1: "ジェネシス",
+      title2: "デジタル・パール",
+      description: "PT. Genesis Digital Pearlは17年前にインドネシア諸島の海洋の富を明らかにするパイオニアとして旅を始めました。",
+      ctaPrimary: "ベストセラー",
+      ctaSecondary: "プロジェクト",
+      missionLabel: "コアバリュー",
+      missionText: "• 私たちの約束：本物のトレーサビリティ技術による安全な製品供給。\n• NFTデジタル証明書を使用する唯一の真珠産業。\n• 将来に向けてより透明性が高く価値のある資産管理。",
+    }
+  },
+  DE: { 
+    nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "INVESTOR" }, 
+    common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" },
+    hero: {
+      badge: "Digitale Eleganz neu definiert",
+      title1: "GENESIS",
+      title2: "DIGITALE PERLE",
+      description: "PT. Genesis Digital Pearl begann seine Reise vor 17 Jahren als Pionier bei der Entdeckung des Reichtums des indonesischen Archipels.",
+      ctaPrimary: "Bestseller",
+      ctaSecondary: "Projekte",
+      missionLabel: "Grundwert",
+      missionText: "• Unser Versprechen: sichere Produkte durch authentische Rückverfolgbarkeit.\n• Die einzige Perlenindustrie mit NFT-Zertifikaten.\n• Transparente und wertvolle Vermögensverwaltung für die Zukunft.",
+    }
+  },
+  AR: { 
+    nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج", getStarted: "مستثمر" }, 
+    common: { back: "رجوع", status: "الحالة", completed: "مكتمل" },
+    hero: {
+      badge: "إعادة تعريف الأناقة الرقمية",
+      title1: "جينيسيس",
+      title2: "لؤلؤة رقمية",
+      description: "بدأت شركة جينيسيس لؤلؤة رقمية رحلتها قبل 17 عاماً كشركة رائدة في الكشف عن الثروة البحرية للأرخبيل الإندونيسي.",
+      ctaPrimary: "الأكثر مبيعاً",
+      ctaSecondary: "المشاريع",
+      missionLabel: "القيمة الأساسية",
+      missionText: "• التزامنا: منتجات آمنة بتقنية تتبع أصيلة.\n• صناعة اللؤلؤ الوحيدة التي تتحول باستخدام شهادات NFT.\n• إدارة أصول شفافة وقيمة في المستقبل.",
+    }
+  },
+  RU: { 
+    nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "ИНВЕСТОР" }, 
+    common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
+    hero: {
+      badge: "Новое определение цифровой элегантности",
+      title1: "ГЕНЕЗИС",
+      title2: "ЦИФРОВОЙ ЖЕМЧУГ",
+      description: "PT. Genesis Digital Pearl начала свой путь 17 лет назад как пионер в открытии морских богатств индонезийского архипелага.",
+      ctaPrimary: "Бестселлеры",
+      ctaSecondary: "Проекты",
+      missionLabel: "Ценность",
+      missionText: "• Наши обязательства: безопасные продукты с технологией отслеживания.\n• Единственная жемчужная индустрия, использующая NFT сертификаты.\n• Прозрачное управление активами в будущем.",
+    }
+  },
+  KO: { 
+    nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃", getStarted: "투자자" }, 
+    common: { back: "뒤로", status: "상태", completed: "완료" },
+    hero: {
+      badge: "디지털 우아함의 재정의",
+      title1: "제네시스",
+      title2: "디지털 진주",
+      description: "PT. Genesis Digital Pearl은 17년 전 인도네시아 군도의 해양 자원을 발굴하는 선구자로 여정을 시작했습니다.",
+      ctaPrimary: "베스트셀러",
+      ctaSecondary: "프로젝트",
+      missionLabel: "핵심 가치",
+      missionText: "• 우리의 약속: 정품 추적 기술을 통한 안전한 제품.\n• NFT 디지털 인증서를 사용하는 유일한 진주 산업.\n• 미래를 위한 투명하고 가치 있는 자산 관리.",
+    }
+  },
+  IT: { 
+    nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "INVESTITORE" }, 
+    common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" },
+    hero: {
+      badge: "Ridefinire l'Eleganza Digitale",
+      title1: "GENESIS",
+      title2: "PERLA DIGITALE",
+      description: "PT. Genesis Digital Pearl ha iniziato il suo viaggio 17 anni fa come pioniera nello scoprire la ricchezza marina dell'arcipelago indonesiano.",
+      ctaPrimary: "I più venduti",
+      ctaSecondary: "Progetti",
+      missionLabel: "Valore core",
+      missionText: "• Il nostro impegno: prodotti sicuri con tecnologia di tracciabilità autentica.\n• L'unica industria di perle che si trasforma usando certificati NFT.\n• Gestione degli asset trasparente per il futuro.",
+    }
+  },
+  PT: { 
+    nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "INVESTIDOR" }, 
+    common: { back: "Voltar", status: "Status", completed: "CONCLUÍDO" },
+    hero: {
+      badge: "Redefinindo a Elegância Digital",
+      title1: "GENESIS",
+      title2: "PÉROLA DIGITAL",
+      description: "PT. Genesis Digital Pearl começou sua jornada há 17 anos como pioneira na descoberta da riqueza marinha do arquipélago indonésio.",
+      ctaPrimary: "Mais vendidos",
+      ctaSecondary: "Projetos",
+      missionLabel: "Valor central",
+      missionText: "• Nosso compromisso: produtos seguros com tecnologia de rastreabilidade autêntica.\n• A única indústria perlífera que se transforma usando certificados NFT.\n• Gestão de ativos transparente e valiosa no futuro.",
+    }
+  },
+  HI: { 
+    nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
+    common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" },
+    hero: {
+      badge: "डिजिटल लालित्य को पुनर्परिभाषित करना",
+      title1: "जेनेसिस",
+      title2: "डिजिटल मोती",
+      description: "PT. Genesis Digital Pearl ने 17 साल पहले इंडोनेशियाई द्वीप समूह की समुद्री संपत्ति को उजागर करने में एक अग्रणी के रूप में अपनी यात्रा शुरू की थी।",
+      ctaPrimary: "सबसे अधिक बिकने वाला",
+      ctaSecondary: "परियोजनाएं",
+      missionLabel: "मुख्य मूल्य",
+      missionText: "• हमारी प्रतिबद्धता: प्रामाणिक पता लगाने की क्षमता वाली तकनीक के साथ सुरक्षित उत्पाद।\n• एनएफटी डिजिटल प्रमाणपत्रों का उपयोग करने वाला एकमात्र मोती उद्योग।\n• भविष्य में पारदर्शी और मूल्यवान संपत्ति प्रबंधन।",
+    }
+  },
+  TR: { 
+    nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "YATIRIMCI" }, 
+    common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
+    hero: {
+      badge: "Dijital Zarafeti Yeniden Tanımlıyoruz",
+      title1: "GENESIS",
+      title2: "DİJİTAL İNCİ",
+      description: "PT. Genesis Digital Pearl, yolculuğuna 17 yıl önce Endonezya takımadalarının deniz zenginliğini ortaya çıkarmada öncü olarak başladı.",
+      ctaPrimary: "En Çok Satanlar",
+      ctaSecondary: "Projeler",
+      missionLabel: "Temel değer",
+      missionText: "• Taahhüdümüz: otantik izlenebilirlik teknolojisi ile güvenli ürünler.\n• NFT dijital sertifikalarıyla dönüşen tek inci endüstrisi.\n• Gelecekte daha şeffaf ve değerli varlık yönetimi.",
+    }
+  },
+  VI: { 
+    nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "NHÀ ĐẦU TƯ" }, 
+    common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" },
+    hero: {
+      badge: "Định nghĩa lại sự sang trọng kỹ thuật số",
+      title1: "GENESIS",
+      title2: "NGỌC TRAI KỸ THUẬT SỐ",
+      description: "PT. Genesis Digital Pearl bắt đầu hành trình của mình từ 17 năm trước với tư cách là người tiên phong trong việc khám phá sự giàu có của biển đảo Indonesia.",
+      ctaPrimary: "Bán chạy nhất",
+      ctaSecondary: "Dự án",
+      missionLabel: "Giá trị cốt lõi",
+      missionText: "• Cam kết của chúng tôi: sản phẩm an toàn với công nghệ truy xuất nguồn gốc.\n• Ngành công nghiệp ngọc trai duy nhất chuyển đổi bằng chứng chỉ số NFT.\n• Quản lý giá trị tài sản minh bạch và có giá trị trong tương lai.",
+    }
+  },
+  TH: { 
+    nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
+    common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
+    hero: {
+      badge: "นิยามใหม่ของความสง่างามแบบดิจิทัล",
+      title1: "เจเนซิส",
+      title2: "ไข่มุกดิจิทัล",
+      description: "PT. Genesis Digital Pearl เริ่มต้นการเดินทางเมื่อ 17 ปีก่อนในฐานะผู้บุกเบิกในการค้นพบความมั่งคั่งทางทะเลของหมู่เกาะอินโดนีเซีย",
+      ctaPrimary: "สินค้าขายดี",
+      ctaSecondary: "โครงการ",
+      missionLabel: "ค่านิยมหลัก",
+      missionText: "• ความมุ่งมั่นของเรา: ผลิตภัณฑ์ที่ปลอดภัยด้วยเทคโนโลยีการตรวจสอบย้อนกลับที่แท้จริง\n• อุตสาหกรรมไข่มุกเพียงแห่งเดียวที่เปลี่ยนแปลงโดยใช้ใบรับรองดิจิทัล NFT\n• การจัดการมูลค่าสินทรัพย์ให้โปร่งใสและมีมูลค่ามากขึ้นในอนาคต",
+    }
+  },
+  NL: { 
+    nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "INVESTEERDER" }, 
+    common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
+    hero: {
+      badge: "Digitale elegantie opnieuw gedefinieerd",
+      title1: "GENESIS",
+      title2: "DIGITALE PAREL",
+      description: "PT. Genesis Digital Pearl begon zijn reis 17 jaar geleden als pionier in het ontdekken van de maritieme rijkdom van de Indonesische archipel.",
+      ctaPrimary: "Bestsellers",
+      ctaSecondary: "Projecten",
+      missionLabel: "Kernwaarde",
+      missionText: "• Onze belofte: veilige producten met authentieke traceerbaarheidstechnologie.\n• De enige parelindustrie die transformeert met NFT-certificaten.\n• Transparant vermogensbeheer voor de toekomst.",
+    }
+  },
+  SV: { 
+    nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "INVESTERARE" }, 
+    common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
+    hero: {
+      badge: "Definierar om digital elegans",
+      title1: "GENESIS",
+      title2: "DIGITAL PÄRLA",
+      description: "PT. Genesis Digital Pearl började sin resa för 17 år sedan som en pionjär i att upptäcka de maritima rikedomarna i den indonesiska skärgården.",
+      ctaPrimary: "Bästsäljare",
+      ctaSecondary: "Projekt",
+      missionLabel: "Kärnvärde",
+      missionText: "• Vårt åtagande: säkra produkter med autentisk spårbarhetsteknik.\n• Den enda pärlindustrin som omvandlas med NFT-certifikat.\n• Transparent kapitalförvaltning för framtiden.",
+    }
+  },
+  PL: { 
+    nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "INWESTOR" }, 
+    common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
+    hero: {
+      badge: "Cyfrowa elegancja na nowo",
+      title1: "GENESIS",
+      title2: "CYFROWA PERŁA",
+      description: "PT. Genesis Digital Pearl rozpoczęło swoją podróż 17 lat temu jako pionier w odkrywaniu bogactw morskich archipelagu indonezyjskiego.",
+      ctaPrimary: "Bestsellery",
+      ctaSecondary: "Projekty",
+      missionLabel: "Wartość",
+      missionText: "• Nasze zobowiązanie: bezpieczne produkty z autentyczną technologią śledzenia.\n• Jedyny przemysł perłowy przekształcony za pomocą certyfikatów NFT.\n• Transparentne zarządzanie aktywami w przyszłości.",
+    }
+  },
+  MS: { 
+    nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "PELABUR" }, 
+    common: { back: "Kembali", status: "Status", completed: "SELESAI" },
+    hero: {
+      badge: "Mentakrif Semula Keanggunan Digital",
+      title1: "GENESIS",
+      title2: "MUTIARA DIGITAL",
+      description: "PT. Genesis Digital Pearl memulakan perjalanannya 17 tahun lalu sebagai perintis dalam mendedahkan kekayaan laut kepulauan Indonesia.",
+      ctaPrimary: "Terlaris",
+      ctaSecondary: "Projek",
+      missionLabel: "Nilai teras",
+      missionText: "• Komitmen kami: produk selamat dengan teknologi pengesanan tulen.\n• Satu-satunya industri mutiara yang berubah menggunakan sijil digital NFT.\n• Menguruskan nilai aset secara telus untuk masa depan.",
+    }
+  },
+  UK: { 
+    nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "ІНВЕСТОР" }, 
+    common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
+    hero: {
+      badge: "Нове визначення цифрової елегантності",
+      title1: "ГЕНЕЗИС",
+      title2: "ЦИФРОВА ПЕРЛИНА",
+      description: "PT. Genesis Digital Pearl розпочала свій шлях 17 років тому як піонер у відкритті морських багатств індонезійського архіпелагу.",
+      ctaPrimary: "Бестселери",
+      ctaSecondary: "Проєкти",
+      missionLabel: "Цінність",
+      missionText: "• Наше зобов'язання: безпечні продукти з технологією відстеження.\n• Єдина перлова індустрія, що використовує NFT сертифікати.\n• Прозоре управління активами в майбутньому.",
+    }
+  },
+  EL: { 
+    nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "ΕΠΕΝΔΥΤΗΣ" }, 
+    common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
+    hero: {
+      badge: "Επαναπροσδιορίζοντας την Ψηφιακή Κομψότητα",
+      title1: "GENESIS",
+      title2: "ΨΗΦΙΑΚΟ ΜΑΡΓΑΡΙΤΑΡΙ",
+      description: "Η PT. Genesis Digital Pearl ξεκίνησε το ταξίδι της πριν από 17 χρόνια ως πρωτοπόρος στην αποκάλυψη του θαλάσσιου πλούτου του ινδονησιακού αρχιπελάγους.",
+      ctaPrimary: "Best Sellers",
+      ctaSecondary: "Έργα",
+      missionLabel: "Αξία",
+      missionText: "• Η δέσμευσή μας: ασφαλή προϊόντα με τεχνολογία ιχνηλασιμότητας.\n• Η μόνη βιομηχανία μαργαριταριών που μετασχηματίζεται με πιστοποιητικά NFT.\n• Διαφανής διαχείριση περιουσιακών στοιχείων για το μέλλον.",
+    }
+  }
 };
