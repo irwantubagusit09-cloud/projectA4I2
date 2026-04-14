@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -20,25 +21,11 @@ export default function DirectorsPage() {
 
   if (!mounted) return null;
 
-  const directors = [
-    {
-      name: "Alex Sterling",
-      role: "Chief Executive Officer",
-      desc: "Visionary leader with 20 years of experience in the luxury pearl industry and digital transformation.",
-      image: "https://picsum.photos/seed/director1/400/400"
-    },
-    {
-      name: "Sarah Jenkins",
-      role: "Chief Technology Officer",
-      desc: "Expert in blockchain architecture and sustainable ocean-tech integration.",
-      image: "https://picsum.photos/seed/director2/400/400"
-    },
-    {
-      name: "Budi Santoso",
-      role: "Operations Director",
-      desc: "Veteran cultivator ensuring the highest standards across our Lombok pearl farms.",
-      image: "https://picsum.photos/seed/director3/400/400"
-    }
+  // Directors data images mapping
+  const directorImages = [
+    "https://picsum.photos/seed/director1/400/400",
+    "https://picsum.photos/seed/director2/400/400",
+    "https://picsum.photos/seed/director3/400/400"
   ];
 
   return (
@@ -54,7 +41,7 @@ export default function DirectorsPage() {
             <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
               <Link href="/about">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-                {t.legalCompany.backToAbout}
+                {t.direksi.backToAbout}
               </Link>
             </Button>
             
@@ -73,11 +60,11 @@ export default function DirectorsPage() {
                 </div>
 
                 <div className="grid md:grid-cols-3 gap-8">
-                  {directors.map((director, i) => (
+                  {t.direksi.items.map((director: any, i: number) => (
                     <Card key={i} className="border-none bg-primary/5 rounded-[2rem] overflow-hidden group hover:bg-primary/10 transition-all duration-500">
                       <div className="relative aspect-square overflow-hidden">
                         <Image 
-                          src={director.image} 
+                          src={directorImages[i % directorImages.length]} 
                           alt={director.name} 
                           fill 
                           className="object-cover transition-transform duration-700 group-hover:scale-110"

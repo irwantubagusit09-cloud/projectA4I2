@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -59,15 +60,13 @@ export default function RegisterPage() {
     e.preventDefault();
     setError("");
 
-    const isID = t.nav.home === "Beranda";
-
     if (password !== confirmPassword) {
-      setError(isID ? "Kata sandi tidak cocok." : "Passwords do not match.");
+      setError(t.register.passwordMismatch);
       return;
     }
 
     if (password.length < 8) {
-      setError(isID ? "Pendaftaran Gagal: Kata sandi minimal harus 8 karakter." : "Registration Failed: Password must be at least 8 characters.");
+      setError(t.register.passwordTooShort);
       return;
     }
 
@@ -78,7 +77,7 @@ export default function RegisterPage() {
     }
 
     if (!idPhoto) {
-      setError(isID ? "Mohon lampirkan Foto ID Anda." : "Please attach your ID Photo.");
+      setError(t.register.idPhotoMissing);
       return;
     }
     
@@ -86,7 +85,7 @@ export default function RegisterPage() {
     const isDuplicate = existingAccounts.some((acc: any) => acc.username === username || acc.email === email);
     
     if (isDuplicate) {
-      setError(isID ? "Nama pengguna atau email sudah terdaftar." : "Username or email already registered.");
+      setError(t.register.duplicateAccount);
       return;
     }
 
@@ -105,10 +104,8 @@ export default function RegisterPage() {
     localStorage.setItem("gdp_accounts", JSON.stringify([...existingAccounts, newAccount]));
     
     toast({
-      title: isID ? "Pendaftaran Berhasil!" : "Registration Successful!",
-      description: isID 
-        ? "Akun Anda sedang menunggu verifikasi. Silakan masuk." 
-        : "Your account is awaiting verification. Please sign in.",
+      title: t.register.successTitle,
+      description: t.register.successDesc,
       className: "bg-white border-secondary text-primary rounded-2xl shadow-2xl",
     });
 

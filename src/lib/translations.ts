@@ -368,7 +368,12 @@ export const translations = {
     },
     direksi: {
       subtitle: "Visionary Leadership",
-      backToAbout: "Back to About"
+      backToAbout: "Back to About",
+      items: [
+        { name: "Alex Sterling", role: "Chief Executive Officer", desc: "Visionary leader with 20 years of experience in the luxury pearl industry." },
+        { name: "Sarah Jenkins", role: "Chief Technology Officer", desc: "Expert in blockchain architecture and sustainable ocean-tech." },
+        { name: "Budi Santoso", role: "Operations Director", desc: "Veteran cultivator ensuring highest standards across Lombok farms." }
+      ]
     },
     farmer: {
       backToHome: "Back to Home",
@@ -383,143 +388,6 @@ export const translations = {
       ],
       quote: "We don't just grow pearls; we nurture the natural wealth of the archipelago for the world to see."
     },
-    digitalTransformation: {
-      backToHome: "Back to Home",
-      badge: "The Future of Luxury",
-      title: "Digital Transformation",
-      subtitle: "Luxury Assets in the Blockchain Age",
-      intro: "PT. Genesis Digital Pearl is leading the charge in converting high-value physical assets into liquid, transparent digital commodities.",
-      sections: [
-        { title: "RWA Integration", content: "Our Real World Asset framework allows for the seamless connection between physical gems and digital markets." },
-        { title: "Blockchain Provenance", content: "Utilizing immutable ledgers to record every step of a pearl's journey, from ocean to owner." },
-        { title: "Smart Contracts", content: "Facilitating secure, instant trades without the need for traditional intermediaries." },
-        { title: "Digital Twin Tech", content: "Every physical masterpiece is accompanied by a unique digital identity, providing proof of ownership and authenticity." }
-      ],
-      ctaTitle: "Ready to Explore the Future?",
-      ctaButton: "Join the Ecosystem"
-    },
-    projectDetails: {
-      rwa: {
-        badge: "Financial Infrastructure",
-        title: "Real World Asset (RWA)",
-        subtitle: "The Liquidity of Luxury",
-        narrativeHeader: "Bridging the Physical and Digital Divide",
-        narrative: "Our RWA project creates a robust framework where physical South Sea Pearls are tokenized on the blockchain. This allows for unprecedented liquidity, fractional ownership, and absolute transparency in the luxury gem market.",
-        narrativeBadges: ["Secure Tokenization", "Market Liquidity"],
-        budgetTitle: "Resource Allocation",
-        budgetText: "Strategic investment into infrastructure and security to ensure asset integrity.",
-        budgetList: [
-          { cost: "$1.2M", item: "Smart Contract Development", desc: "Custom ERC-based contracts for luxury asset fractionalization." },
-          { cost: "$850k", item: "Physical Vaulting", desc: "High-security climate-controlled storage for reserve stock." }
-        ],
-        benefitsTitle: "Ecosystem Benefits",
-        benefitsText: "Why tokenization is the future of luxury gems.",
-        benefitsList: [
-          { title: "Instant Trade", desc: "No more waiting for physical appraisals; trade assets in seconds." },
-          { title: "Lower Entry", desc: "Fractional ownership allows more investors to access high-value gems." },
-          { title: "Global Reach", desc: "Access international luxury markets without geographical barriers." },
-          { title: "Yield Potential", desc: "Participate in the appreciation of rare pearl harvests." }
-        ],
-        ctaTitle: "Join the RWA Movement",
-        ctaButton: "Contact Relations"
-      },
-      crypto: {
-        badge: "Native Economy",
-        title: "Cryptocurrency",
-        subtitle: "The GDP Utility Token",
-        narrativeHeader: "Empowering the Pearl Economy",
-        narrative: "Our native cryptocurrency serves as the utility backbone of the GDP ecosystem, facilitating seamless transactions, staking rewards, and governance participation for all community members.",
-        narrativeBadges: ["Ecosystem Utility", "Fast Settlement"],
-        budgetTitle: "Protocol Funding",
-        budgetText: "Developing a stable and scalable tokenomics model.",
-        budgetList: [
-          { cost: "$2.5M", item: "Liquidity Reserves", desc: "Ensuring stable trade volume and market depth." },
-          { cost: "$500k", item: "Security Audits", desc: "Third-party validation of protocol integrity." }
-        ],
-        benefitsTitle: "Token Holder Benefits",
-        benefitsText: "Exclusive advantages for GDP token holders.",
-        benefitsList: [
-          { title: "Discounted Trade", desc: "Lower transaction fees on the GDP marketplace." },
-          { title: "Staking Yield", desc: "Earn rewards by supporting the network's liquidity." },
-          { title: "Governance", desc: "Vote on future cultivation projects and expansion sites." },
-          { title: "Early Access", desc: "Priority access to new pearl harvests and NFT drops." }
-        ],
-        ctaTitle: "Explore GDP Tokenomics",
-        ctaButton: "View Whitepaper"
-      },
-      museum: {
-        badge: "Cultural Heritage",
-        title: "GDP Museum Creation",
-        subtitle: "Preserving the South Sea Legacy",
-        narrativeHeader: "Educating the World on Pearl Excellence",
-        narrative: "The GDP Museum is a dual-presence project, featuring a physical flagship in Lombok and a virtual metaverse experience. We aim to document the 17-year history of our exploration and the centuries-old heritage of Indonesian pearls.",
-        narrativeBadges: ["Public Education", "Heritage Archive"],
-        budgetTitle: "Exhibition Development",
-        budgetText: "Funding the preservation of rare artifacts and digital rendering.",
-        budgetList: [
-          { cost: "$1.8M", item: "Lombok Flagship", desc: "Architecture and exhibition design for the physical museum." },
-          { cost: "$400k", item: "Metaverse Experience", desc: "Developing the VR-ready virtual museum space." }
-        ],
-        benefitsTitle: "Cultural Impact",
-        benefitsText: "Building a legacy beyond the marketplace.",
-        benefitsList: [
-          { title: "Tourism Growth", desc: "Driving elite tourism to the Lombok region." },
-          { title: "Artisan Pride", desc: "Showcasing the work of local pearl technicians to the world." },
-          { title: "Provenance", desc: "Providing a deeper understanding of 'The Pearl Journey'." },
-          { title: "Education", desc: "School programs focused on marine ecology and sustainable trade." }
-        ],
-        ctaTitle: "Visit the Museum",
-        ctaButton: "Book Virtual Tour"
-      },
-      pearlTrading: {
-        badge: "Global Marketplace",
-        title: "GDP WORKS",
-        subtitle: "Elite Digital Trade Platform",
-        narrativeHeader: "Reinventing Luxury Commodity Trade",
-        narrative: "GDP WORKS is our proprietary B2B and B2C marketplace. It leverages our blockchain infrastructure to connect elite cultivators directly with global buyers, ensuring fair pricing and absolute authenticity.",
-        narrativeBadges: ["Direct Trade", "AI Valuation"],
-        budgetTitle: "Platform Engineering",
-        budgetText: "Creating a secure and intuitive trade interface.",
-        budgetList: [
-          { cost: "$3.2M", item: "Trading Engine", desc: "High-frequency trade architecture for digital assets." },
-          { cost: "$1.5M", item: "AI Valuation", desc: "Machine learning models for pearl quality appraisal." }
-        ],
-        benefitsTitle: "Platform Advantage",
-        benefitsText: "The GDP WORKS difference.",
-        benefitsList: [
-          { title: "Zero Fraud", desc: "Blockchain-verified sellers and items." },
-          { title: "Global Logistics", desc: "Integrated secure shipping for high-value items." },
-          { title: "Market Data", desc: "Real-time pricing trends for luxury pearls." },
-          { title: "Concierge", desc: "Dedicated support for large-scale enterprise trades." }
-        ],
-        ctaTitle: "Start Trading",
-        ctaButton: "Open Account"
-      },
-      pearlCertification: {
-        badge: "Security Standard",
-        title: "PEARL CERTIFICATION",
-        subtitle: "Immutable Proof of Authenticity",
-        narrativeHeader: "The New Gold Standard for Gems",
-        narrative: "Our certification project replaces traditional paper certificates with NFT-based digital IDs. Each certificate contains high-resolution imagery, water quality data from the time of cultivation, and full ownership history.",
-        narrativeBadges: ["NFT Verified", "Anti-Counterfeit"],
-        budgetTitle: "Certification Tech",
-        budgetText: "Investing in the security of asset identification.",
-        budgetList: [
-          { cost: "$1.1M", item: "RFID Integration", desc: "Hardware and software for seed-to-sale tracking." },
-          { cost: "$600k", item: "DApp Development", desc: "User interface for verification and history tracking." }
-        ],
-        benefitsTitle: "Ownership Confidence",
-        benefitsText: "Ensuring your gem's value is protected.",
-        benefitsList: [
-          { title: "Immutable", desc: "Ownership records that cannot be changed or destroyed." },
-          { title: "Detailed", desc: "Includes data that paper certificates cannot store." },
-          { title: "Resale Value", desc: "Easier to prove authenticity during secondary sales." },
-          { title: "Eco-Verified", desc: "Proof of sustainable cultivation practices." }
-        ],
-        ctaTitle: "Verify a Pearl",
-        ctaButton: "Launch Verifier"
-      }
-    },
     login: {
       title: "Exclusive Access",
       description: "Sign in to your private investor portal.",
@@ -531,7 +399,9 @@ export const translations = {
       forgotPassword: "Reset Key?",
       noAccount: "New partner?",
       requestAccess: "Request Entry",
-      securePortal: "256-bit Encrypted Session"
+      securePortal: "256-bit Encrypted Session",
+      registeredSuccess: "Registration successful! Your account is active, please sign in.",
+      invalid: "Invalid credentials. Access denied."
     },
     register: {
       title: "Partner Registration",
@@ -553,7 +423,13 @@ export const translations = {
       terms: "By applying, you agree to our terms of service and business ethics protocols.",
       signUp: "Submit Application",
       hasAccount: "Already a partner?",
-      signIn: "Sign in here"
+      signIn: "Sign in here",
+      passwordMismatch: "Passwords do not match.",
+      passwordTooShort: "Registration Failed: Password must be at least 8 characters.",
+      idPhotoMissing: "Please attach your ID Photo.",
+      duplicateAccount: "Username or email already registered.",
+      successTitle: "Registration Successful!",
+      successDesc: "Your account is awaiting verification. Please sign in."
     },
     profile: {
       backToHome: "Back to Dashboard",
@@ -810,18 +686,57 @@ export const translations = {
         conciergeSub: "Diperlukan Pemegang Akun Elit"
       }
     },
-    contact: {
-      badge: "Hubungi Kami",
-      title: "Kontak",
-      description: "Tim concierge kami siap membantu Anda dengan verifikasi aset, akuisisi pribadi, dan pertanyaan perdagangan global.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      labels: {
-        email: "Pertanyaan Resmi",
-        phone: "Layanan Concierge",
-        visit: "Kantor Pusat"
-      }
+    direksi: {
+      subtitle: "Kepemimpinan Visioner",
+      backToAbout: "Kembali ke Tentang Kami",
+      items: [
+        { name: "Alex Sterling", role: "Chief Executive Officer", desc: "Pemimpin visioner dengan pengalaman 20 tahun di industri mutiara mewah." },
+        { name: "Sarah Jenkins", role: "Chief Technology Officer", desc: "Pakar dalam arsitektur blockchain dan teknologi laut berkelanjutan." },
+        { name: "Budi Santoso", role: "Direktur Operasional", desc: "Pembudidaya veteran yang memastikan standar tertinggi di peternakan Lombok." }
+      ]
+    },
+    login: {
+      title: "Akses Eksklusif",
+      description: "Masuk ke portal investor pribadi Anda.",
+      emailLabel: "Username atau Email",
+      emailPlaceholder: "Masukkan kredensial",
+      passwordLabel: "Kunci Keamanan",
+      passwordPlaceholder: "••••••••",
+      signIn: "Otentikasi Akses",
+      forgotPassword: "Lupa Kunci?",
+      noAccount: "Mitra baru?",
+      requestAccess: "Ajukan Akses",
+      securePortal: "Sesi Terenkripsi 256-bit",
+      registeredSuccess: "Pendaftaran berhasil! Akun Anda telah aktif, silakan masuk.",
+      invalid: "Kredensial tidak valid. Akses ditolak."
+    },
+    register: {
+      title: "Pendaftaran Mitra",
+      description: "Ajukan akses ke ekosistem mewah GDP.",
+      usernameLabel: "Username Unik",
+      usernamePlaceholder: "contoh: Sterling_Asset",
+      nameLabel: "Nama Lengkap Sesuai Hukum",
+      namePlaceholder: "Sesuai dokumen identitas",
+      emailLabel: "Email Korporat",
+      emailPlaceholder: "nama@perusahaan.com",
+      tlpLabel: "Nomor Kontak",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "Verifikasi Identitas (KTP/Paspor)",
+      passwordLabel: "Kunci Keamanan",
+      passwordPlaceholder: "Buat kata sandi kuat",
+      passwordHint: "Min 8 karakter, dengan huruf besar dan angka.",
+      confirmPasswordLabel: "Konfirmasi Kunci",
+      confirmPasswordPlaceholder: "Ulangi kata sandi",
+      terms: "Dengan mengajukan, Anda menyetujui ketentuan layanan dan protokol etika bisnis kami.",
+      signUp: "Kirim Aplikasi",
+      hasAccount: "Sudah menjadi mitra?",
+      signIn: "Masuk di sini",
+      passwordMismatch: "Kata sandi tidak cocok.",
+      passwordTooShort: "Pendaftaran Gagal: Kata sandi minimal harus 8 karakter.",
+      idPhotoMissing: "Mohon lampirkan Foto ID Anda.",
+      duplicateAccount: "Nama pengguna atau email sudah terdaftar.",
+      successTitle: "Pendaftaran Berhasil!",
+      successDesc: "Akun Anda sedang menunggu verifikasi. Silakan masuk."
     },
     investor: {
       badge: "Manajemen Kekayaan",
@@ -848,65 +763,38 @@ export const translations = {
         marketplace: "Platform perdagangan mewah global."
       }
     },
-    HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", shop: "दुकान" }, common: { back: "पीछे" }, footer: { rights: "सर्वाधिकार सुरक्षित।" } },
-    TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", shop: "Mağaza" }, common: { back: "Geri" }, footer: { rights: "Tüm hakları saklıdır." } },
-    VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", shop: "Cửa hàng" }, common: { back: "Quay lại" }, footer: { rights: "Đã đăng ký bản quyền." } },
-    TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", shop: "ร้านค้า" }, common: { back: "กลับ" }, footer: { rights: "สงวนลิขสิทธิ์ทั้งหมด" } },
-    NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", shop: "Winkel" }, common: { back: "Terug" }, footer: { rights: "Alle rechten voorbehouden." } },
-    SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", shop: "Butik" }, common: { back: "Tillbaka" }, footer: { rights: "Alla rättigheter förbehållna." } },
-    PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", shop: "Sklep" }, common: { back: "Wstecz" }, footer: { rights: "Wszelkie prawa zastrzeżone." } },
-    MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", shop: "Produk" }, common: { back: "Kembali" }, footer: { rights: "Hak cipta terpelihara." } },
-    UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", shop: "Магазин" }, common: { back: "Назад" }, footer: { rights: "Усі права захищені." } },
-    EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", shop: "Κατάστημα" }, common: { back: "Πίσω" }, footer: { rights: "Με επιφύλαξη παντός δικαιώματος." } },
-    ZH: {
-      nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "合作伙伴", projects: "项目", governance: "治理", getStarted: "投资人", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "登出", admin: "管理员门户" },
-      common: { backToTop: "回到顶部", back: "返回", approve: "批准", reject: "拒绝", view: "查看", status: "状态" },
-      footer: { rights: "版权所有。精准与优雅的结晶。", links: { home: "首页", about: "关于我们", contact: "路线图", directors: "董事会" } }
-    },
-    ES: {
-      nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", governance: "Gobernanza", getStarted: "INVERSOR", shop: "TIENDA", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registrarse", logout: "Salir", admin: "Portal Admin" },
-      common: { backToTop: "ARRIBA", back: "Volver", approve: "Aprobar", reject: "Rechazar", view: "Ver", status: "Estado" },
-      footer: { rights: "Todos los derechos reservados. Creado con precisión y elegancia.", links: { home: "Inicio", about: "Nosotros", contact: "Hoja de Ruta", directors: "Junta Directiva" } }
-    },
-    FR: {
-      nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", governance: "Gouvernance", getStarted: "INVESTISSEUR", shop: "BOUTIQUE", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", admin: "Portail Admin" },
-      common: { backToTop: "HAUT", back: "Retour", approve: "Approuver", reject: "Refuser", view: "Voir", status: "Statut" },
-      footer: { rights: "Tous droits réservés. Créé dengan précision et élégance.", links: { home: "Accueil", about: "À Propos", contact: "Feuille de Route", directors: "Conseil d'administration" } }
-    },
-    JA: {
-      nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", governance: "ガバナンス", getStarted: "投資家", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", admin: "管理ポータル" },
-      common: { backToTop: "トップへ", back: "戻る", approve: "承認", reject: "却下", view: "表示", status: "ステータス" },
-      footer: { rights: "All rights reserved. 精密さと優雅さを込めて。", links: { home: "ホーム", about: "会社概要", contact: "ロードマップ", directors: "取締役会" } }
-    },
-    DE: {
-      nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", governance: "Governance", getStarted: "INVESTOR", shop: "SHOP", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", admin: "Admin-Portal" },
-      common: { backToTop: "OBEN", back: "Zurück", approve: "Genehmigen", reject: "Ablehnen", view: "Ansehen", status: "Status" },
-      footer: { rights: "Alle Rechte vorbehalten. Mit Präzision und Eleganz gefertigt.", links: { home: "Startseite", about: "Über uns", contact: "Roadmap", directors: "Vorstand" } }
-    },
-    AR: {
-      nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "الشركاء", projects: "المشاريع", governance: "الحوكمة", getStarted: "مستثمر", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "تسجيل الدخول", register: "تسجيل", logout: "خروج", admin: "بوابة المسؤول" },
-      common: { backToTop: "الأعلى", back: "رجوع", approve: "موافقة", reject: "رفض", view: "عرض", status: "الحالة" },
-      footer: { rights: "جميع الحقوق محفوظة. صنع بدقة وأناقة.", links: { home: "الرئيسية", about: "عنا", contact: "خارطة الطريق", directors: "مجلس الإدارة" } }
-    },
-    RU: {
-      nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", governance: "Управление", getStarted: "ИНВЕСТОР", shop: "МАГАЗИН", services: "Услуги", profile: "Профиль", login: "Вход", register: "Регистрация", logout: "Выход", admin: "Админ-панель" },
-      common: { backToTop: "ВВЕРХ", back: "Назад", approve: "Одобрить", reject: "Отклонить", view: "Просмотр", status: "Статус" },
-      footer: { rights: "Все права защищены. Создано с точностью и элегантностью.", links: { home: "Главная", about: "О нас", contact: "План развития", directors: "Совет директоров" } }
-    },
-    KO: {
-      nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", governance: "거버넌스", getStarted: "투자자", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "회원가입", logout: "로그아웃", admin: "관리자 포털" },
-      common: { backToTop: "맨위로", back: "뒤로", approve: "승인", reject: "거절", view: "보기", status: "상태" },
-      footer: { rights: "All rights reserved. 정밀함과 우아함으로 제작되었습니다.", links: { home: "홈", about: "소개", contact: "로드맵", directors: "이사회" } }
-    },
-    IT: {
-      nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", governance: "Governance", getStarted: "INVESTITORE", shop: "NEGOZIO", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", admin: "Portale Admin" },
-      common: { backToTop: "SU", back: "Indietro", approve: "Approva", reject: "Rifiuta", view: "Vedi", status: "Stato" },
-      footer: { rights: "Tutti i diritti riservati. Creato con precisione ed eleganza.", links: { home: "Home", about: "Chi Siamo", contact: "Roadmap", directors: "Consiglio di Amministrazione" } }
-    },
-    PT: {
-      nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", governance: "Governança", getStarted: "INVESTIDOR", shop: "LOJA", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", admin: "Portal Admin" },
-      common: { backToTop: "TOPO", back: "Voltar", approve: "Aprovar", reject: "Rejeitar", view: "Ver", status: "Status" },
-      footer: { rights: "Todos os derechos reservados. Criado com precisão e elegância.", links: { home: "Início", about: "Sobre", contact: "Roteiro", directors: "Conselho de Administração" } }
+    contact: {
+      badge: "Hubungi Kami",
+      title: "Kontak",
+      description: "Tim concierge kami siap membantu Anda dengan verifikasi aset, akuisisi pribadi, dan pertanyaan perdagangan global.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      labels: {
+        email: "Pertanyaan Resmi",
+        phone: "Layanan Concierge",
+        visit: "Kantor Pusat"
+      }
     }
-  }
+  },
+  ZH: { nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", shop: "商店" }, common: { back: "返回" }, footer: { rights: "版权所有。" } },
+  ES: { nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", shop: "Tienda" }, common: { back: "Volver" }, footer: { rights: "Todos los derechos reservados." } },
+  FR: { nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", shop: "Boutique" }, common: { back: "Retour" }, footer: { rights: "Tous droits réservés." } },
+  JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", shop: "ショップ" }, common: { back: "戻る" }, footer: { rights: "All rights reserved." } },
+  DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", shop: "Shop" }, common: { back: "Zurück" }, footer: { rights: "Alle Rechte vorbehalten." } },
+  AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", shop: "المتجر" }, common: { back: "رجوع" }, footer: { rights: "جميع الحقوق محفوظة." } },
+  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", shop: "Магазин" }, common: { back: "Назад" }, footer: { rights: "Все права защищены." } },
+  KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", shop: "쇼핑" }, common: { back: "뒤로" }, footer: { rights: "All rights reserved." } },
+  IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", shop: "Negozio" }, common: { back: "Indietro" }, footer: { rights: "Tutti i diritti riservati." } },
+  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", shop: "Loja" }, common: { back: "Voltar" }, footer: { rights: "Todos os direitos reservados." } },
+  HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", shop: "दुकान" }, common: { back: "पीछे" }, footer: { rights: "सर्वाधिकार सुरक्षित।" } },
+  TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", shop: "Mağaza" }, common: { back: "Geri" }, footer: { rights: "Tüm hakları saklıdır." } },
+  VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", shop: "Cửa hàng" }, common: { back: "Quay lại" }, footer: { rights: "Đã đăng ký bản quyền." } },
+  TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", shop: "ร้านค้า" }, common: { back: "กลับ" }, footer: { rights: "สงวนลิขสิทธิ์ทั้งหมด" } },
+  NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", shop: "Winkel" }, common: { back: "Terug" }, footer: { rights: "Alle rechten voorbehouden." } },
+  SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", shop: "Butik" }, common: { back: "Tillbaka" }, footer: { rights: "Alla rättigheter förbehållna." } },
+  PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", shop: "Sklep" }, common: { back: "Wstecz" }, footer: { rights: "Wszelkie prawa zastrzeżone." } },
+  MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", shop: "Produk" }, common: { back: "Kembali" }, footer: { rights: "Hak cipta terpelihara." } },
+  UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", shop: "Магазин" }, common: { back: "Назад" }, footer: { rights: "Усі права захищені." } },
+  EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", shop: "Κατάστημα" }, common: { back: "Πίσω" }, footer: { rights: "Με επιφύλαξη παντός δικαιώματος." } }
 };

@@ -29,12 +29,9 @@ function LoginContent() {
   useEffect(() => {
     setMounted(true);
     if (searchParams.get("registered") === "true") {
-      const isID = t.nav.home === "Beranda";
-      setSuccess(isID 
-        ? "Pendaftaran berhasil! Akun Anda telah aktif, silakan masuk." 
-        : "Registration successful! Your account is active, please sign in.");
+      setSuccess(t.login.registeredSuccess);
     }
-  }, [searchParams, t.nav.home]);
+  }, [searchParams, t.login.registeredSuccess]);
 
   if (!mounted) return null;
 
@@ -66,7 +63,7 @@ function LoginContent() {
       window.dispatchEvent(new Event("storage"));
       router.push("/profile");
     } else {
-      setError(t.admin.login.invalid);
+      setError(t.login.invalid);
     }
   };
 
