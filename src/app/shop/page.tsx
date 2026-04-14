@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -6,7 +5,7 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent } from "@/components/ui/card";
-import { ShoppingBag, Gem, ArrowRight, Search, MapPin, ChevronDown, Navigation } from "lucide-react";
+import { ShoppingBag, Gem, Search, MapPin, ChevronDown, Navigation } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -242,7 +241,7 @@ export default function ShopPage() {
             </div>
           </section>
 
-          {/* STORE LOCATOR SECTION - Inspired by User Request Image */}
+          {/* STORE LOCATOR SECTION */}
           <section className="mt-48 max-w-[1400px] mx-auto animate-fade-in">
             <div className="space-y-12">
               <h2 className="text-3xl font-light italic font-headline text-primary mb-10">
@@ -257,11 +256,9 @@ export default function ShopPage() {
                       <SelectValue placeholder={t.shop.storeLocator.countryPlaceholder} />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="id">Indonesia</SelectItem>
-                      <SelectItem value="us">United States</SelectItem>
-                      <SelectItem value="sg">Singapore</SelectItem>
-                      <SelectItem value="fr">France</SelectItem>
-                      <SelectItem value="it">Italy</SelectItem>
+                      {t.shop.storeLocator.countries.map((c: any) => (
+                        <SelectItem key={c.value} value={c.value}>{c.label}</SelectItem>
+                      ))}
                     </SelectContent>
                   </Select>
                 </div>
@@ -271,10 +268,9 @@ export default function ShopPage() {
                       <SelectValue placeholder={t.shop.storeLocator.regionPlaceholder} />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="west">Lombok / NTB</SelectItem>
-                      <SelectItem value="jkt">Jakarta</SelectItem>
-                      <SelectItem value="ny">New York</SelectItem>
-                      <SelectItem value="paris">Paris</SelectItem>
+                      {t.shop.storeLocator.regions.map((r: any) => (
+                        <SelectItem key={r.value} value={r.value}>{r.label}</SelectItem>
+                      ))}
                     </SelectContent>
                   </Select>
                 </div>
@@ -296,7 +292,7 @@ export default function ShopPage() {
 
               {/* Stores Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-                {t.shop.storeLocator.stores.map((store, idx) => (
+                {t.shop.storeLocator.stores.map((store: any, idx: number) => (
                   <Card key={idx} className="rounded-none border-none shadow-[0_15px_40px_-10px_rgba(0,0,0,0.05)] bg-white group hover:shadow-xl transition-all duration-500">
                     <CardContent className="p-10 space-y-6">
                       <h3 className="text-xl font-headline font-light tracking-widest text-primary uppercase">

@@ -71,7 +71,7 @@ export default function LegalCompanyPage() {
                 <div className="bg-primary rounded-[3rem] p-12 text-white relative overflow-hidden shadow-xl text-center">
                   <div className="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
                   <p className="text-lg font-light italic leading-relaxed max-w-2xl mx-auto">
-                    "Operasi kami sepenuhnya mematuhi hukum nasional dan internasional demi keamanan aset dan kepercayaan mitra bisnis kami."
+                    "{t.legalCompany.quote}"
                   </p>
                 </div>
               </div>

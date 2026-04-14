@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Navbar } from "@/components/navbar";
@@ -20,15 +19,9 @@ export default function AboutPage() {
   if (!mounted) return null;
 
   const renderRfidText = (text: string) => {
-    return text.split('\n\n').map((para, idx) => {
-      const parts = para.split('. ');
-      return (
-        <span key={idx} className={idx > 0 ? "block mt-6 text-justify" : "block text-justify"}>
-          <strong className="font-bold not-italic">{parts[0]}. </strong>
-          {parts.slice(1).join('. ')}
-        </span>
-      );
-    });
+    return text.split('**').map((part, i) => 
+      i % 2 === 1 ? <strong key={i} className="font-bold not-italic">{part}</strong> : part
+    );
   };
 
   const backgroundImage = "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2016.05.24.jpeg";
@@ -96,7 +89,7 @@ export default function AboutPage() {
             <div className="grid md:grid-cols-2 gap-16 items-center">
               <div className="space-y-8 animate-fade-in">
                 <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
-                <div className="text-primary-foreground/90 text-lg leading-relaxed font-light italic text-justify">
+                <div className="text-primary-foreground/90 text-lg leading-relaxed font-light italic text-justify whitespace-pre-line">
                   {renderRfidText(t.about.rfidText)}
                 </div>
                 <div className="grid grid-cols-2 gap-8 pt-8">

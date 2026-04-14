@@ -119,7 +119,7 @@ export const translations = {
       visionTitle: "Vision & Mission",
       visionText: "Vision:\nTo be the world's leading ecosystem for integrated luxury digital assets, redefined through Indonesian heritage.\n\nMission:\n• To provide uncompromised authenticity through blockchain integration.\n• To empower local cultivators through global market access.\n• To create sustainable value for long-term investors.",
       integrationTitle: "RFID Technology Integration",
-      rfidText: "Genesis Digital Pearl (GDP) incorporates advanced **RFID technology** to revolutionize pearl traceability.\n\nEach pearl is embedded with a micro-RFID chip during the early stages of its lifecycle. This secure digital identity enables seamless monitoring of the cultivation process, ensures absolute authentication at the point of trade, and provides a tamper-proof link between the physical gem and its digital provenance on the blockchain.",
+      rfidText: "**Genesis Digital Pearl (GDP)** incorporates advanced RFID technology to revolutionize pearl traceability.\n\nEach pearl is embedded with a micro-RFID chip during the early stages of its lifecycle. This secure digital identity enables seamless monitoring of the cultivation process, ensures absolute authentication at the point of trade, and provides a tamper-proof link between the physical gem and its digital provenance on the blockchain.",
       historyTitle: "Established",
       teamTitle: "Network",
       features: {
@@ -225,6 +225,19 @@ export const translations = {
         currentLocation: "USE MY LOCATION",
         tel: "Tel",
         directions: "DIRECTIONS",
+        countries: [
+          { value: "id", label: "Indonesia" },
+          { value: "us", label: "United States" },
+          { value: "sg", label: "Singapore" },
+          { value: "fr", label: "France" },
+          { value: "it", label: "Italy" }
+        ],
+        regions: [
+          { value: "west", label: "Lombok / NTB" },
+          { value: "jkt", label: "Jakarta" },
+          { value: "ny", label: "New York" },
+          { value: "paris", label: "Paris" }
+        ],
         stores: [
           { name: "GDP Lombok flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
           { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
@@ -371,7 +384,8 @@ export const translations = {
         { title: "Regulatory Compliance", content: "We strictly adhere to Indonesian maritime laws and international pearl trade standards, ensuring all exports are certified and legal." },
         { title: "Digital Asset Framework", content: "Our tokenization process follows the latest fintech guidelines, providing a secure and regulated path for digital luxury investment." },
         { title: "Security Protocols", content: "From physical vaulting to digital encryption, every asset is protected by industry-leading security measures." }
-      ]
+      ],
+      quote: "Our operations fully comply with national and international laws for asset security and the trust of our business partners."
     },
     direksi: {
       subtitle: "Visionary Leadership",
@@ -380,7 +394,8 @@ export const translations = {
         { name: "Alex Sterling", role: "Chief Executive Officer", desc: "Visionary leader with 20 years of experience in the luxury pearl industry." },
         { name: "Sarah Jenkins", role: "Chief Technology Officer", desc: "Expert in blockchain architecture and sustainable ocean-tech." },
         { name: "Budi Santoso", role: "Operations Director", desc: "Veteran cultivator ensuring highest standards across Lombok farms." }
-      ]
+      ],
+      quote: "Our leadership is based on integrity, innovation, and a deep commitment to the sustainability of the pearl ecosystem."
     },
     farmer: {
       backToHome: "Back to Home",
@@ -568,7 +583,7 @@ export const translations = {
         title: "GDP Trade Platform",
         subtitle: "Global Luxury Trade Reimagined",
         narrativeHeader: "Connecting Lombok to the World",
-        narrative: "The GDP Trade Platform is a B2B and B2C marketplace designed specifically for the elite pearl industry. It integrates logistics, insurance, and escrow into a single seamless experience.",
+        narrative: "The GDP Trade Platform is a B2B and B2C marketplace designed specifically for the elite pearl industry. It integrates logistics, intelligence, and escrow into a single seamless experience.",
         narrativeBadges: ["Global", "Efficient"],
         budgetTitle: "Platform Scaling",
         budgetText: "Optimizing for high-volume international trade.",
@@ -724,7 +739,7 @@ export const translations = {
       visionTitle: "Visi & Misi",
       visionText: "Visi:\nMenjadi ekosistem terkemuka di dunia untuk aset digital mewah terintegrasi, yang didefinisikan ulang melalui warisan Indonesia.\n\nMisi:\n• Menyediakan autentisitas tanpa kompromi melalui integrasi blockchain.\n• Memberdayakan pembudidaya lokal melalui akses pasar global.\n• Menciptakan nilai berkelanjutan bagi investor jangka panjang.",
       integrationTitle: "Integrasi Teknologi RFID",
-      rfidText: "Genesis Digital Pearl (GDP) menggabungkan **teknologi RFID** canggih untuk merevolusi penelusuran mutiara.\n\nSetiap mutiara ditanamkan dengan chip mikro-RFID pada tahap awal siklus hidupnya. Identitas digital yang aman ini memungkinkan pemantauan proses budidaya secara mulus, memastikan autentikasi absolut pada titik perdagangan, dan menyediakan hubungan yang tidak dapat dimanipulasi antara permata fisik dan provenans digitalnya di blockchain.",
+      rfidText: "**Genesis Digital Pearl (GDP)** menggabungkan teknologi RFID canggih untuk merevolusi penelusuran mutiara.\n\nSetiap mutiara ditanamkan dengan chip mikro-RFID pada tahap awal siklus hidupnya. Identitas digital yang aman ini memungkinkan pemantauan proses budidaya secara mulus, memastikan autentikasi absolut pada titik perdagangan, dan menyediakan hubungan yang tidak dapat dimanipulasi antara permata fisik dan provenans digitalnya di blockchain.",
       historyTitle: "Didirikan",
       teamTitle: "Jaringan",
       features: {
@@ -830,6 +845,19 @@ export const translations = {
         currentLocation: "GUNAKAN LOKASI SAYA",
         tel: "Tel",
         directions: "PETUNJUK ARAH",
+        countries: [
+          { value: "id", label: "Indonesia" },
+          { value: "us", label: "Amerika Serikat" },
+          { value: "sg", label: "Singapura" },
+          { value: "fr", label: "Prancis" },
+          { value: "it", label: "Italia" }
+        ],
+        regions: [
+          { value: "west", label: "Lombok / NTB" },
+          { value: "jkt", label: "Jakarta" },
+          { value: "ny", label: "New York" },
+          { value: "paris", label: "Paris" }
+        ],
         stores: [
           { name: "GDP Lombok flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
           { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
@@ -865,7 +893,8 @@ export const translations = {
         { name: "Alex Sterling", role: "Chief Executive Officer", desc: "Pemimpin visioner dengan pengalaman 20 tahun di industri mutiara mewah." },
         { name: "Sarah Jenkins", role: "Chief Technology Officer", desc: "Pakar dalam arsitektur blockchain dan teknologi laut berkelanjutan." },
         { name: "Budi Santoso", role: "Direktur Operasional", desc: "Pembudidaya veteran yang memastikan standar tertinggi di peternakan Lombok." }
-      ]
+      ],
+      quote: "Kepemimpinan kami didasarkan pada integritas, inovasi, dan komitmen mendalam terhadap kelestarian ekosistem mutiara."
     },
     login: {
       title: "Akses Eksklusif",
@@ -894,7 +923,7 @@ export const translations = {
       tlpLabel: "Nomor Kontak",
       tlpPlaceholder: "+62...",
       idPhotoLabel: "Verifikasi Identitas (KTP/Paspor)",
-      passwordLabel: "Kunci Keamanan",
+      passwordLabel: "Security Key",
       passwordPlaceholder: "Buat kata sandi kuat",
       passwordHint: "Min 8 karakter, dengan huruf besar dan angka.",
       confirmPasswordLabel: "Konfirmasi Kunci",
@@ -950,26 +979,37 @@ export const translations = {
         phone: "Layanan Concierge",
         visit: "Kantor Pusat"
       }
+    },
+    legalCompany: {
+      backToAbout: "Kembali ke Tentang Kami",
+      title: "Kepatuhan Hukum Perusahaan",
+      subtitle: "Standar Keunggulan Profesional",
+      sections: [
+        { title: "Kepatuhan Regulasi", content: "Kami mematuhi hukum maritim Indonesia dan standar perdagangan mutiara internasional, memastikan semua ekspor bersertifikat dan legal." },
+        { title: "Kerangka Kerja Aset Digital", content: "Proses tokenisasi kami mengikuti panduan fintech terbaru, menyediakan jalur investasi digital yang aman dan teregulasi." },
+        { title: "Protokol Keamanan", content: "Dari penyimpanan fisik hingga enkripsi digital, setiap aset dilindungi oleh langkah-langkah keamanan terkemuka di industri." }
+      ],
+      quote: "Operasi kami sepenuhnya mematuhi hukum nasional dan internasional demi keamanan aset dan kepercayaan mitra bisnis kami."
     }
   },
-  ZH: { nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册" }, common: { back: "返回" }, footer: { rights: "版权所有。" } },
-  ES: { nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro" }, common: { back: "Volver" }, footer: { rights: "Todos los derechos reservados." } },
-  FR: { nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire" }, common: { back: "Retour" }, footer: { rights: "Tous droits réservés." } },
-  JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録" }, common: { back: "戻る" }, footer: { rights: "All rights reserved." } },
-  DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren" }, common: { back: "Zurück" }, footer: { rights: "Alle Rechte vorbehalten." } },
-  AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل" }, common: { back: "رجوع" }, footer: { rights: "جميع الحقوق محفوظة." } },
-  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация" }, common: { back: "Назад" }, footer: { rights: "Все права защищены." } },
-  KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입" }, common: { back: "뒤로" }, footer: { rights: "All rights reserved." } },
-  IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati" }, common: { back: "Indietro" }, footer: { rights: "Tutti i diritti riservati." } },
-  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar" }, common: { back: "Voltar" }, footer: { rights: "Todos los derechos reservados." } },
-  HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण" }, common: { back: "पीछे" }, footer: { rights: "सर्वाधिकार सुरक्षित।" } },
-  TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol" }, common: { back: "Geri" }, footer: { rights: "Tüm hakları saklıdır." } },
-  VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký" }, common: { back: "Quay lại" }, footer: { rights: "Đã đăng ký bản quyền." } },
-  TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน" }, common: { back: "กลับ" }, footer: { rights: "สงวนลิขสิทธิ์ทั้งหมด" } },
-  NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren" }, common: { back: "Terug" }, footer: { rights: "Alle rechten voorbehouden." } },
-  SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera" }, common: { back: "Tillbaka" }, footer: { rights: "Alla rättigheter förbehållna." } },
-  PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj" }, common: { back: "Wstecz" }, footer: { rights: "Wszelkie prawa zastrzeżone." } },
-  MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar" }, common: { back: "Kembali" }, footer: { rights: "Hak cipta terpelihara." } },
-  UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проекти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація" }, common: { back: "Назад" }, footer: { rights: "Усі права захищені." } },
-  EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή" }, common: { back: "Πίσω" }, footer: { rights: "Με επιφύλαξη παντός δικαιώματος." } }
+  ZH: { nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册" }, common: { back: "返回" } },
+  ES: { nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro" }, common: { back: "Volver" } },
+  FR: { nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire" }, common: { back: "Retour" } },
+  JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録" }, common: { back: "戻る" } },
+  DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren" }, common: { back: "Zurück" } },
+  AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل" }, common: { back: "رجوع" } },
+  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация" }, common: { back: "Назад" } },
+  KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "プロジェクト", shop: "쇼핑", services: "サービス", profile: "프로필", login: "로그인", register: "가입" }, common: { back: "뒤로" } },
+  IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati" }, common: { back: "Indietro" } },
+  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar" }, common: { back: "Voltar" } },
+  HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण" }, common: { back: "पीछे" } },
+  TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol" }, common: { back: "Geri" } },
+  VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký" }, common: { back: "Quay lại" } },
+  TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน" }, common: { back: "กลับ" } },
+  NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren" }, common: { back: "Terug" } },
+  SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera" }, common: { back: "Tillbaka" } },
+  PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj" }, common: { back: "Wstecz" } },
+  MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar" }, common: { back: "Kembali" } },
+  UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проекти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація" }, common: { back: "Назад" } },
+  EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή" }, common: { back: "Πίσω" } }
 };
