@@ -23,7 +23,11 @@ export const translations = {
       approve: "Approve",
       reject: "Reject",
       view: "View",
-      status: "Status"
+      status: "Status",
+      searchPlaceholder: "Search assets or users...",
+      live: "Live",
+      completed: "COMPLETED",
+      respond: "Respond"
     },
     admin: {
       title: "Admin Control Center",
@@ -32,7 +36,7 @@ export const translations = {
       stats: {
         totalInvestors: "Total Investors",
         pendingVerifications: "Pending Verifications",
-        activeInquiries: "New Inquiries",
+        activeProducts: "Active Products",
         revenueVolume: "Ecosystem Volume"
       },
       tabs: {
@@ -49,6 +53,8 @@ export const translations = {
         description: "Short Description",
         imageUrl: "Image URL / Select",
         submit: "Upload Product",
+        preview: "Product Preview",
+        noProducts: "No products uploaded yet.",
         table: {
           product: "Product",
           price: "Price",
@@ -63,7 +69,8 @@ export const translations = {
         idPhoto: "Document",
         date: "Applied Date",
         password: "Password",
-        actions: "Actions"
+        actions: "Actions",
+        noDocument: "No document attached"
       },
       inquiryTable: {
         sender: "Sender",
@@ -73,16 +80,7 @@ export const translations = {
       },
       empty: "No pending records found.",
       confirmAction: "Confirm Action",
-      confirmDesc: "Are you sure you want to process this request? This action will be recorded in the blockchain audit log.",
-      login: {
-        title: "Admin Access",
-        subtitle: "Secure Authority Authentication",
-        userLabel: "Admin Username",
-        passLabel: "Authority Key",
-        button: "Authorize Access",
-        secureNote: "Secure encrypted channel established",
-        invalid: "Invalid credentials. Access denied."
-      }
+      confirmDesc: "Are you sure you want to process this request? This action will be recorded in the blockchain audit log."
     },
     hero: {
       badge: "Redefining Digital Elegance",
@@ -91,11 +89,6 @@ export const translations = {
       description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From simple voyages on small boats to interactions with traditional divers and local communities, we discovered natural pearls, ancient pearls, and rare artifacts that became the foundation of our grand vision.\n\nIn mid-2010, we established pearl cultivation partnerships in Lombok waters and expanded our strategic network to become part of the largest pearl trade association in Indonesia. Since then, we have continued to be tempered by industry challenges, strengthening our commitment to providing authentic, transparent, and world-class pearl trade.\n\nNow, **Genesis Digital Pearl** has transformed into a digital ecosystem, connecting Indonesia's natural luxury with global markets and investors. We are not just a pearl company, but a movement towards the future of integrated, sustainable, and technology-based luxury goods trade—opening opportunities for investors to be part of a new history on the world stage.",
       ctaPrimary: "Best Selling",
       ctaSecondary: "Projects",
-      stats: {
-        stability: "Partners",
-        performance: "Performance",
-        quality: "Quality",
-      },
       missionLabel: "Core value",
       missionText: "• Our commitment: products are safe from producer to consumer with authentic traceability technology.\n• The only pearl industry transforming using NFT digital certificates.\n• Managing asset value to be more transparent and valuable in the future.",
     },
@@ -140,51 +133,21 @@ export const translations = {
         { title: "Provenance Tracking", desc: "Full lifecycle transparency using RFID and blockchain.", subDesc: "From the **Lombok waters** to your collection, every touchpoint is verified and recorded." }
       ]
     },
-    projects: {
-      badge: "Our Initiatives",
-      title: "Current Projects",
-      description: "Discover how we are transforming the luxury pearl industry through innovative technology and sustainable practices.",
-      viewDetails: "View Details",
-      items: [
-        { title: "Asset Tokenization (RWA)", desc: "Converting physical stock into digital assets.", slug: "real-world-asset" },
-        { title: "GDP Utility Token", desc: "Facilitating global luxury trade.", slug: "cryptocurrency" },
-        { title: "GDP Pearl Museum", desc: "Preserving maritime heritage.", slug: "gdp-museum-creation" },
-        { title: "NFT Certification", desc: "Digital provenance for physical gems.", slug: "pearl-certification" },
-        { title: "Global Trading Platform", desc: "Connecting Lombok to the world.", slug: "pearl-trading" }
-      ]
-    },
-    pearlDetails: {
-      backToHome: "Back to Home",
-      title: "PEARL ORIGIN & CRAFT",
-      subtitle: "The Alchemy of Nature",
-      intro: "South Sea Pearls are known as the 'Queen of Pearls' for their exceptional size, thick nacre, and deep luster. At GDP, we document every step of this miraculous creation.",
-      karakteristikHeader: "Core Characteristics",
-      characteristicsList: [
-        { title: "Luster", desc: "The mirror-like reflection that defines a high-quality pearl." },
-        { title: "Nacre", desc: "Deep crystalline layers that provide durability and depth." },
-        { title: "Surface", desc: "The smoothness and purity of the pearl's outer skin." },
-        { title: "Shape", desc: "From perfect rounds to artistic baroques." }
-      ],
-      sections: [
-        { title: "The Cultivation Cycle", content: "Our pearls grow in the pristine, nutrient-rich waters of Lombok. For up to 3 years, the Pinctada Maxima oyster is carefully tended by master divers, ensuring optimal health and environment for nacre production." },
-        { 
-          title: "Technological Traceability", 
-          content: "Every GDP pearl is a 'Smart Gem'. By integrating RFID technology at the source, we can verify the exact oyster, farm, and technician responsible for its creation.",
-          subTitle: "Genesis Digital Authentication",
-          subContent: "Our proprietary certification system links the physical pearl to a unique NFT. This digital certificate contains all characteristic data and provenance records, eliminating the risk of counterfeits in the secondary market."
-        }
-      ]
-    },
-    news: {
-      title: "Ecosystem Updates",
-      description: "Stay informed about our latest developments in sustainable cultivation, blockchain milestones, and global luxury trade.",
-      readMore: "View Report",
-      visitCaption: "Official technical visit by BPPMHKP (Agency for Marine and Fisheries Product Quality Control and Security) to our South Sea Pearl processing facility.",
-      items: [
-        { date: "Oct 12, 2024", title: "Lombok Cultivation Milestone", desc: "Record harvest efficiency achieved through new AI-driven water quality monitoring systems." },
-        { date: "Sept 28, 2024", title: "RWA Expansion", desc: "Launch of the second series of tokenized high-jewelry assets for European markets." },
-        { date: "Sept 15, 2024", title: "Sustainability Award", desc: "GDP recognized for ocean-safe cultivation practices and local community empowerment." }
-      ]
+    contact: {
+      badge: "Get in Touch",
+      title: "Contact Us",
+      description: "Our concierge team is available to assist you with asset verification, private acquisitions, and global trade inquiries.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      labels: {
+        email: "Official Inquiry",
+        phone: "Concierge Line",
+        visit: "Headquarters",
+        headOffice: "HEAD OFFICE",
+        pearlFarm: "PEARL FARM",
+        whatsapp: "WHATSAPP"
+      }
     },
     shop: {
       badge: "The Collection",
@@ -196,7 +159,8 @@ export const translations = {
         shopAll: "Shop All",
         shopAllItems: ["LOOSE PEARL", "SOUTH SEA PEARL BARACELETS", "SOUTH SEA PEARL EARRING", "SOUTH SEA PEARL NECKLACE", "SOUTH SEA PEARL RING"],
         collections: "Collections",
-        bestSeller: "Best Seller"
+        bestSeller: "Best Seller",
+        bespoke: "Bespoke Jewelry Services"
       },
       items: [
         { name: "South Sea Pearl Necklace", price: "$4,500", desc: "A masterpiece of 12-14mm pearls." },
@@ -266,6 +230,76 @@ export const translations = {
         ]}
       }
     },
+    login: {
+      title: "Exclusive Access",
+      description: "Sign in to your private investor portal.",
+      emailLabel: "Username or Email",
+      emailPlaceholder: "Enter credentials",
+      passwordLabel: "Security Key",
+      passwordPlaceholder: "••••••••",
+      signIn: "Authenticate Access",
+      forgotPassword: "Reset Key?",
+      noAccount: "New partner?",
+      requestAccess: "Request Entry",
+      securePortal: "256-bit Encrypted Session",
+      registeredSuccess: "Registration successful! Your account is active, please sign in.",
+      invalid: "Invalid credentials. Access denied."
+    },
+    register: {
+      title: "Partner Registration",
+      description: "Apply for access to the GDP luxury ecosystem.",
+      usernameLabel: "Unique Username",
+      usernamePlaceholder: "e.g. Sterling_Asset",
+      nameLabel: "Legal Full Name",
+      namePlaceholder: "As per ID document",
+      emailLabel: "Corporate Email",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "Contact Number",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "Identity Verification (KTP/Passport)",
+      passwordLabel: "Security Key",
+      passwordPlaceholder: "Create strong password",
+      passwordHint: "Min 8 characters, with uppercase and numbers.",
+      confirmPasswordLabel: "Confirm Key",
+      confirmPasswordPlaceholder: "Repeat password",
+      terms: "By applying, you agree to our terms of service and business ethics protocols.",
+      signUp: "Submit Application",
+      hasAccount: "Already a partner?",
+      signIn: "Sign in here",
+      passwordMismatch: "Passwords do not match.",
+      passwordTooShort: "Registration Failed: Password must be at least 8 characters.",
+      idPhotoMissing: "Please attach your ID Photo.",
+      duplicateAccount: "Username or email already registered.",
+      successTitle: "Registration Successful!",
+      successDesc: "Your account is awaiting verification. Please sign in.",
+      fileSizeError: "File size too large (Max 2MB)",
+      photoSelected: "Photo Selected",
+      clickToUpload: "Click to upload ID photo"
+    },
+    profile: {
+      backToHome: "Back to Dashboard",
+      badge: "Account Identity",
+      title: "Partner Profile",
+      description: "Manage your credentials and view your asset holdings.",
+      statusActive: "Verified",
+      statusPending: "Awaiting Audit",
+      email: "Primary Contact",
+      username: "Username",
+      assetsTitle: "Digital Portfolio",
+      assetsEmpty: "No assets currently in custody.",
+      logout: "Terminate Session",
+      docAttached: "Document Attached",
+      guest: "Guest User"
+    },
+    footer: {
+      rights: "All rights reserved. Crafted with precision and elegance.",
+      links: {
+        home: "Home",
+        about: "About Us",
+        contact: "ROAD MAP",
+        directors: "Board of Directors",
+      }
+    },
     bestSellerPage: {
       title: "Most Coveted",
       backToShop: "Back to Shop",
@@ -283,54 +317,51 @@ export const translations = {
       quickBuy: "Quick View",
       items: Array(24).fill({ title: "New South Sea Gem", price: "$1,200 - $8,000" })
     },
-    investor: {
-      badge: "Wealth Management",
-      title: "Business Partnerships",
-      description: "Genesis Digital Pearl offers a sophisticated entry into the luxury commodity market through our integrated RWA ecosystem.",
-      cta: "Join the Network",
-      stats: {
-        growth: "Market Growth", growthVal: "+18%", growthDesc: "Annual luxury pearl demand",
-        security: "Asset Security", securityVal: "100%", securityDesc: "Blockchain-backed provenance",
-        returns: "Projected Returns", returnsVal: "12-15%", returnsDesc: "Annual portfolio growth"
-      },
-      transparency: {
-        title: "Transparency & Trust",
-        description: "We operate with total transparency, providing investors with real-time access to audit logs, cultivation data, and market valuation reports.",
-        interestTitle: "Interested in more details?",
-        interestDesc: "Download our latest Investor Relations summary to view our comprehensive financial roadmap.",
-        downloadCta: "IR Deck"
-      },
-      ecosystem: {
-        blockchain: "Secure digital ledger technology.",
-        rwa: "Physical asset tokenization.",
-        cultivation: "Elite pearl nurturing in Lombok.",
-        museum: "Preserving pearl history and heritage.",
-        marketplace: "Global luxury trade platform."
-      }
-    },
-    roadmap: {
-      badge: "Strategic Roadmap",
-      title: "Navigating the Future",
-      description: "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust.",
+    projects: {
+      badge: "Our Initiatives",
+      title: "Current Projects",
+      description: "Discover how we are transforming the luxury pearl industry through innovative technology and sustainable practices.",
+      viewDetails: "View Details",
       items: [
-        { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
-        { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
-        { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
-        { title: "Digital Currency Integration", desc: "Implementing our native utility token to facilitate seamless global transactions and loyalty rewards within the pearl ecosystem." },
-        { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
+        { title: "Asset Tokenization (RWA)", desc: "Converting physical stock into digital assets.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "Facilitating global luxury trade.", slug: "cryptocurrency" },
+        { title: "GDP Pearl Museum", desc: "Preserving maritime heritage.", slug: "gdp-museum-creation" },
+        { title: "NFT Certification", desc: "Digital provenance for physical gems.", slug: "pearl-certification" },
+        { title: "Global Trading Platform", desc: "Connecting Lombok to the world.", slug: "pearl-trading" }
       ]
     },
-    irDeck: {
-      backToInvestor: "Back to Investor Portal",
-      documentHub: "Investor Hub",
-      title: "Strategic IR Deck",
-      description: "Access our comprehensive financial forecasts, technological infrastructure blueprints, and global expansion strategy.",
-      downloadNotice: "Registration required for detailed financial audits and proprietary technological whitepapers.",
-      sections: {
-        financials: "Financial Performance", financialsDesc: "Audit-ready revenue models and projected asset growth for the next decade.",
-        roadmap: "Strategic Timeline", roadmapDesc: "Quarterly milestones for digital integration and global boutique expansion.",
-        governance: "Corporate Structure", governanceDesc: "Detailing our leadership, compliance frameworks, and business ethics."
-      }
+    pearlDetails: {
+      backToHome: "Back to Home",
+      title: "PEARL ORIGIN & CRAFT",
+      subtitle: "The Alchemy of Nature",
+      intro: "South Sea Pearls are known as the 'Queen of Pearls' for their exceptional size, thick nacre, and deep luster. At GDP, we document every step of this miraculous creation.",
+      karakteristikHeader: "Core Characteristics",
+      characteristicsList: [
+        { title: "Luster", desc: "The mirror-like reflection that defines a high-quality pearl." },
+        { title: "Nacre", desc: "Deep crystalline layers that provide durability and depth." },
+        { title: "Surface", desc: "The smoothness and purity of the pearl's outer skin." },
+        { title: "Shape", desc: "From perfect rounds to artistic baroques." }
+      ],
+      sections: [
+        { title: "The Cultivation Cycle", content: "Our pearls grow in the pristine, nutrient-rich waters of Lombok. For up to 3 years, the Pinctada Maxima oyster is carefully tended by master divers, ensuring optimal health and environment for nacre production." },
+        { 
+          title: "Technological Traceability", 
+          content: "Every GDP pearl is a 'Smart Gem'. By integrating RFID technology at the source, we can verify the exact oyster, farm, and technician responsible for its creation.",
+          subTitle: "Genesis Digital Authentication",
+          subContent: "Our proprietary certification system links the physical pearl to a unique NFT. This digital certificate contains all characteristic data and provenance records, eliminating the risk of counterfeits in the secondary market."
+        }
+      ]
+    },
+    news: {
+      title: "Ecosystem Updates",
+      description: "Stay informed about our latest developments in sustainable cultivation, blockchain milestones, and global luxury trade.",
+      readMore: "View Report",
+      visitCaption: "Official technical visit by BPPMHKP (Agency for Marine and Fisheries Product Quality Control and Security) to our South Sea Pearl processing facility.",
+      items: [
+        { date: "Oct 12, 2024", title: "Lombok Cultivation Milestone", desc: "Record harvest efficiency achieved through new AI-driven water quality monitoring systems." },
+        { date: "Sept 28, 2024", title: "RWA Expansion", desc: "Launch of the second series of tokenized high-jewelry assets for European markets." },
+        { date: "Sept 15, 2024", title: "Sustainability Award", desc: "GDP recognized for ocean-safe cultivation practices and local community empowerment." }
+      ]
     },
     financials: {
       backToIRDeck: "Back to IR Deck",
@@ -409,223 +440,6 @@ export const translations = {
         { title: "Community Impact", content: "We empower local communities by providing elite training and sustainable employment in the pearl industry." }
       ],
       quote: "We don't just grow pearls; we nurture the natural wealth of the archipelago for the world to see."
-    },
-    login: {
-      title: "Exclusive Access",
-      description: "Sign in to your private investor portal.",
-      emailLabel: "Username or Email",
-      emailPlaceholder: "Enter credentials",
-      passwordLabel: "Security Key",
-      passwordPlaceholder: "••••••••",
-      signIn: "Authenticate Access",
-      forgotPassword: "Reset Key?",
-      noAccount: "New partner?",
-      requestAccess: "Request Entry",
-      securePortal: "256-bit Encrypted Session",
-      registeredSuccess: "Registration successful! Your account is active, please sign in.",
-      invalid: "Invalid credentials. Access denied."
-    },
-    register: {
-      title: "Partner Registration",
-      description: "Apply for access to the GDP luxury ecosystem.",
-      usernameLabel: "Unique Username",
-      usernamePlaceholder: "e.g. Sterling_Asset",
-      nameLabel: "Legal Full Name",
-      namePlaceholder: "As per ID document",
-      emailLabel: "Corporate Email",
-      emailPlaceholder: "name@company.com",
-      tlpLabel: "Contact Number",
-      tlpPlaceholder: "+62...",
-      idPhotoLabel: "Identity Verification (KTP/Passport)",
-      passwordLabel: "Security Key",
-      passwordPlaceholder: "Create strong password",
-      passwordHint: "Min 8 characters, with uppercase and numbers.",
-      confirmPasswordLabel: "Confirm Key",
-      confirmPasswordPlaceholder: "Repeat password",
-      terms: "By applying, you agree to our terms of service and business ethics protocols.",
-      signUp: "Submit Application",
-      hasAccount: "Already a partner?",
-      signIn: "Sign in here",
-      passwordMismatch: "Passwords do not match.",
-      passwordTooShort: "Registration Failed: Password must be at least 8 characters.",
-      idPhotoMissing: "Please attach your ID Photo.",
-      duplicateAccount: "Username or email already registered.",
-      successTitle: "Registration Successful!",
-      successDesc: "Your account is awaiting verification. Please sign in.",
-      fileSizeError: "File size too large (Max 2MB)",
-      photoSelected: "Photo Selected",
-      clickToUpload: "Click to upload ID photo"
-    },
-    profile: {
-      backToHome: "Back to Dashboard",
-      badge: "Account Identity",
-      title: "Partner Profile",
-      description: "Manage your credentials and view your asset holdings.",
-      statusActive: "Verified",
-      statusPending: "Awaiting Audit",
-      email: "Primary Contact",
-      assetsTitle: "Digital Portfolio",
-      assetsEmpty: "No assets currently in custody.",
-      logout: "Terminate Session"
-    },
-    contact: {
-      badge: "Get in Touch",
-      title: "Contact Us",
-      description: "Our concierge team is available to assist you with asset verification, private acquisitions, and global trade inquiries.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      labels: {
-        email: "Official Inquiry",
-        phone: "Concierge Line",
-        visit: "Headquarters"
-      }
-    },
-    footer: {
-      rights: "All rights reserved. Crafted with precision and elegance.",
-      links: {
-        home: "Home",
-        about: "About Us",
-        contact: "ROAD MAP",
-        directors: "Board of Directors",
-      }
-    },
-    digitalTransformationPage: {
-      backToHome: "Back to Home",
-      badge: "Future Vision",
-      title: "Digital Transformation",
-      subtitle: "The Evolution of Luxury",
-      intro: "Genesis Digital Pearl is at the forefront of the Fourth Industrial Revolution, integrating the timeless value of South Sea pearls with the efficiency of modern digital ecosystems.",
-      sections: [
-        { title: "Blockchain Integration", content: "Our proprietary blockchain framework creates a secure, immutable ledger for every pearl in our collection, ensuring absolute provenance and ownership clarity." },
-        { title: "Fractional Asset Ownership", content: "Through tokenization, we enable a broader range of investors to participate in high-value pearl harvests, bringing liquidity to a traditionally illiquid market." },
-        { title: "AI-Driven Monitoring", content: "We employ advanced AI algorithms to monitor cultivation environments in real-time, ensuring optimal oyster health and nacre production efficiency." },
-        { title: "Smart Contract Execution", content: "Automated trade protocols ensure that transactions are transparent, secure, and executed without the need for traditional intermediaries." }
-      ],
-      ctaTitle: "Explore the Future of Finance",
-      ctaButton: "View Roadmap"
-    },
-    projectDetails: {
-      crypto: {
-        badge: "Ecosystem Utility",
-        title: "GDP Utility Token",
-        subtitle: "Fueling the Luxury Economy",
-        narrativeHeader: "A New Standard for Commodity Trade",
-        narrative: "The GDP Utility Token is designed to facilitate seamless transactions within our global trade network. Built on enterprise-grade infrastructure, it reduces friction, lowers cross-border fees, and powers our loyalty ecosystem.",
-        narrativeBadges: ["Secure", "Liquid"],
-        budgetTitle: "Development Allocation",
-        budgetText: "Strategic investment in robust financial infrastructure.",
-        budgetList: [
-          { cost: "$1.2M", item: "Smart Contract Audit", desc: "Comprehensive security testing by tier-one firms." },
-          { cost: "$800K", item: "Liquidity Pools", desc: "Ensuring stable exchange mechanisms for partners." }
-        ],
-        benefitsTitle: "Ecosystem Benefits",
-        benefitsText: "Value beyond simple transactions.",
-        benefitsList: [
-          { title: "Priority Access", desc: "Early access to limited edition harvests and custom jewelry pieces." },
-          { title: "Staking Rewards", desc: "Participation in the ecosystem's growth through automated yield mechanics." },
-          { title: "Governance Voting", desc: "Propose and vote on key community initiatives and sustainability projects." },
-          { title: "Trade Rebates", desc: "Significant fee reductions for transactions within the GDP marketplace." }
-        ],
-        ctaTitle: "Be Part of the Digital Revolution",
-        ctaButton: "Learn More"
-      },
-      museum: {
-        badge: "Cultural Heritage",
-        title: "GDP Pearl Museum",
-        subtitle: "Preserving History in the Digital Age",
-        narrativeHeader: "A Sanctuary for Maritime Legends",
-        narrative: "Our museum project in Lombok aims to showcase the rich history of pearl diving in Indonesia, from ancient traditions to modern sustainable practices.",
-        narrativeBadges: ["Educational", "Authentic"],
-        budgetTitle: "Construction Budget",
-        budgetText: "Creating a world-class architectural landmark.",
-        budgetList: [
-          { cost: "$2.5M", item: "Interactive Exhibits", desc: "Holographic history of the South Sea pearl." },
-          { cost: "$1.5M", item: "Sustainable Architecture", desc: "Eco-friendly design inspired by maritime forms." }
-        ],
-        benefitsTitle: "Project Impact",
-        benefitsText: "Enriching the local community and global knowledge.",
-        benefitsList: [
-          { title: "Tourism Growth", desc: "Attracting global travelers to experience Lombok's natural wealth." },
-          { title: "Education Hub", desc: "Workshops for students on marine biology and sustainable cultivation." },
-          { title: "Asset Showcase", desc: "Public display of rare artifacts and record-breaking South Sea pearls." },
-          { title: "Cultural Archive", desc: "Digital repository of traditional diving songs and maritime stories." }
-        ],
-        ctaTitle: "Experience Our Heritage",
-        ctaButton: "View Plans"
-      },
-      pearlCertification: {
-        badge: "Trust Engine",
-        title: "NFT Certification",
-        subtitle: "Immutable Proof of Value",
-        narrativeHeader: "Eliminating the Risk of Counterfeits",
-        narrative: "Every pearl from the GDP ecosystem is issued a unique digital certificate. This document is permanently etched into the blockchain, containing detailed grading data and high-resolution imaging.",
-        narrativeBadges: ["Transparent", "Secure"],
-        budgetTitle: "Infrastructure Investment",
-        budgetText: "High-security digital twin technology.",
-        budgetList: [
-          { cost: "$500K", item: "High-Res Imaging", desc: "Microscopic analysis for unique gem fingerprinting." },
-          { cost: "$300K", item: "Blockchain Gas Fees", desc: "Pre-paid allocation for permanent record etching." }
-        ],
-        benefitsTitle: "Owner Benefits",
-        benefitsText: "Security for your high-value acquisitions.",
-        benefitsList: [
-          { title: "Instant Verification", desc: "Scan a QR code to see the full history of your jewel." },
-          { title: "Transferable Rights", desc: "Easily transfer ownership records during resale or gifting." },
-          { title: "Authentic Records", desc: "Data includes size, luster, origin, and technician name." },
-          { title: "Digital Wallet", desc: "Manage your entire collection through a unified secure interface." }
-        ],
-        ctaTitle: "Secure Your Investment",
-        ctaButton: "View Samples"
-      },
-      pearlTrading: {
-        badge: "Market Hub",
-        title: "GDP Trade Platform",
-        subtitle: "Global Luxury Trade Reimagined",
-        narrativeHeader: "Connecting Lombok to the World",
-        narrative: "The GDP Trade Platform is a B2B and B2C marketplace designed specifically for the elite pearl industry. It integrates logistics, intelligence, and escrow into a single seamless experience.",
-        narrativeBadges: ["Global", "Efficient"],
-        budgetTitle: "Platform Scaling",
-        budgetText: "Optimizing for high-volume international trade.",
-        budgetList: [
-          { cost: "$900K", item: "Escrow Logic", desc: "Multi-sig smart contracts for large-value settlements." },
-          { cost: "$600K", item: "Logistics API", desc: "Real-time tracking with global luxury couriers." }
-        ],
-        benefitsTitle: "Platform Advantages",
-        benefitsText: "Efficiency for traders and collectors.",
-        benefitsList: [
-          { title: "24/7 Access", desc: "Trade pearls across timezones without middleman delays." },
-          { title: "Integrated Insurance", desc: "Automatic transit coverage for every high-value shipment." },
-          { title: "Direct Sourcing", desc: "Connect directly with the cultivation centers in Lombok." },
-          { title: "Market Analytics", desc: "Real-time pricing trends based on auction and trade data." }
-        ],
-        ctaTitle: "Start Trading Elite Assets",
-        ctaButton: "Register Now"
-      },
-      rwa: {
-        badge: "Asset Tokenization",
-        title: "Real World Assets (RWA)",
-        subtitle: "The Convergence of Physical and Digital",
-        narrativeHeader: "Tangible Value, Digital Speed",
-        narrative: "Our RWA framework enables the representation of physical pearl stock as digital tokens. This allows for fractional ownership, providing a stable, asset-backed alternative to volatile digital currencies.",
-        narrativeBadges: ["Stable", "Regulated"],
-        budgetTitle: "Compliance & Vaulting",
-        budgetText: "Ensuring the physical security matches digital safety.",
-        budgetList: [
-          { cost: "$1.5M", item: "Security Vaults", desc: "Class-3 high-security storage for tokenized stock." },
-          { cost: "$400K", item: "Legal Audits", desc: "Regulatory alignment across multiple jurisdictions." }
-        ],
-        benefitsTitle: "Investor Benefits",
-        benefitsText: "A stable anchor for your digital portfolio.",
-        benefitsList: [
-          { title: "Asset Backing", desc: "Every token is represented by a physical pearl in our secure vaults." },
-          { title: "Lower Barriers", desc: "Invest in elite South Sea pearls without needing full item capital." },
-          { title: "Portfolio Stability", desc: "Low correlation with traditional stock and crypto markets." },
-          { title: "Redeemability", desc: "Consolidate tokens to redeem physical pearls from the vault." }
-        ],
-        ctaTitle: "Diversify into Stable Assets",
-        ctaButton: "View Offerings"
-      }
     }
   },
   ID: {
@@ -652,7 +466,11 @@ export const translations = {
       approve: "Setujui",
       reject: "Tolak",
       view: "Lihat",
-      status: "Status"
+      status: "Status",
+      searchPlaceholder: "Cari aset atau pengguna...",
+      live: "Live",
+      completed: "SELESAI",
+      respond: "Balas"
     },
     admin: {
       title: "Pusat Kontrol Admin",
@@ -661,16 +479,16 @@ export const translations = {
       stats: {
         totalInvestors: "Total Investor",
         pendingVerifications: "Verifikasi Tertunda",
-        activeInquiries: "Pertanyaan Baru",
+        activeProducts: "Produk Aktif",
         revenueVolume: "Volume Ekosistem"
       },
       tabs: {
         verifications: "Verifikasi Pengguna",
         inquiries: "Pertanyaan Pelanggan",
-        inventory: "Kelola Inventaris Shop"
+        inventory: "Manajemen Inventaris"
       },
       inventory: {
-        title: "Inventaris Produk Toko",
+        title: "Inventaris Produk",
         addItem: "Tambah Produk Baru",
         name: "Nama Produk",
         price: "Harga (IDR/USD)",
@@ -678,8 +496,15 @@ export const translations = {
         description: "Deskripsi Singkat",
         imageUrl: "URL Gambar / Pilih",
         submit: "Unggah Produk",
-        table: { product: "Produk", price: "Harga", category: "Kategori", actions: "Tindakan" },
-        success: "Produk berhasil diunggah ke halaman shop."
+        preview: "Pratinjau Produk",
+        noProducts: "Belum ada produk yang diunggah.",
+        table: {
+          product: "Produk",
+          price: "Harga",
+          category: "Kategori",
+          actions: "Tindakan"
+        },
+        success: "Produk berhasil diunggah ke toko."
       },
       verificationTable: {
         user: "Pengguna / Email",
@@ -687,7 +512,8 @@ export const translations = {
         idPhoto: "Dokumen",
         date: "Tanggal Daftar",
         password: "Kata Sandi",
-        actions: "Tindakan"
+        actions: "Tindakan",
+        noDocument: "Tidak ada dokumen terlampir"
       },
       inquiryTable: {
         sender: "Pengirim",
@@ -697,16 +523,7 @@ export const translations = {
       },
       empty: "Tidak ada catatan tertunda.",
       confirmAction: "Konfirmasi Tindakan",
-      confirmDesc: "Apakah Anda yakin ingin memproses permintaan ini?",
-      login: {
-        title: "Akses Admin",
-        subtitle: "Otentikasi Otoritas Aman",
-        userLabel: "Username Admin",
-        passLabel: "Kunci Otoritas",
-        button: "Otorisasi Akses",
-        secureNote: "Saluran enkripsi aman diaktifkan",
-        invalid: "Kredensial tidak valid. Akses ditolak."
-      }
+      confirmDesc: "Apakah Anda yakin ingin memproses permintaan ini? Tindakan ini akan dicatat dalam audit log blockchain."
     },
     hero: {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
@@ -715,14 +532,13 @@ export const translations = {
       description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan perahu kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara kuno, dan artefak langka yang menjadi landasan visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sejak saat itu, kami terus ditempa oleh tantangan industri, memperkuat komitmen kami untuk menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** telah bertransformasi menjadi ekosistem digital, menghubungkan kemewahan alam Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan sebuah gerakan menuju masa depan perdagangan barang mewah yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi para investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
       ctaPrimary: "Terlaris",
       ctaSecondary: "Proyek",
-      stats: { stability: "Mitra", performance: "Performa", quality: "Kualitas" },
-      missionLabel: "Core value",
+      missionLabel: "Nilai Inti",
       missionText: "• Komitmen kami: produk aman dari produsen sampai kepada konsumen dengan teknologi autentic traceability.\n• Satu-satunya industri mutiara yang bertansformasi menggunakan sertifikat digital NFT.\n• Mengelola nilai aset menjadi lebih transparan dan bernilai di masa depan.",
     },
     about: {
       legacy: "Profil Perusahaan",
       title: "Genesis Digital Pearl",
-      description: "PT. Genesis Digital Pearl adalah pelopor dalam ekosistem aset mewah, berdedikasi untuk melestarikan warisan mutiara Indonesia sambil mengintegrasikan keaslian blockchain mutakhir.",
+      description: "PT. Genesis Digital Pearl adalah kekuatan pionir dalam ekosistem aset mewah, berdedikasi untuk melestarikan warisan mutiara Indonesia sambil mengintegrasikan provenans blockchain mutakhir.",
       description2: "Misi kami adalah menetapkan standar global baru untuk autentisitas dan nilai dalam industri mutiara, menciptakan jembatan antara keahlian tradisional dan keuangan digital modern.",
       values: {
         integrity: { title: "Provenans", desc: "Setiap permata dalam koleksi kami didukung oleh kembaran digital yang tidak dapat diubah, memastikan perjalanannya dari laut ke pemilik terdokumentasi sepenuhnya." },
@@ -760,51 +576,21 @@ export const translations = {
         { title: "Pelacakan Provenans", desc: "Transparansi siklus hidup penuh menggunakan RFID dan blockchain.", subDesc: "Dari **perairan Lombok** hingga koleksi Anda, setiap titik sentuh diverifikasi dan dicatat." }
       ]
     },
-    projects: {
-      badge: "Inisiatif Kami",
-      title: "Proyek Berjalan",
-      description: "Temukan bagaimana kami mentransformasi industri mutiara mewah melalui teknologi inovatif dan praktik berkelanjutan.",
-      viewDetails: "Lihat Detail",
-      items: [
-        { title: "Tokenisasi Aset (RWA)", desc: "Mengonversi stok fisik menjadi aset digital.", slug: "real-world-asset" },
-        { title: "Token Utilitas GDP", desc: "Memfasilitasi perdagangan mewah global.", slug: "cryptocurrency" },
-        { title: "Museum Mutiara GDP", desc: "Melestarikan warisan maritim.", slug: "gdp-museum-creation" },
-        { title: "Sertifikasi NFT", desc: "Provenans digital untuk permata fisik.", slug: "pearl-certification" },
-        { title: "Platform Perdagangan Global", desc: "Menghubungkan Lombok ke dunia.", slug: "pearl-trading" }
-      ]
-    },
-    pearlDetails: {
-      backToHome: "Kembali ke Beranda",
-      title: "ASAL & KEAHLIAN MUTIARA",
-      subtitle: "Alkimia Alam",
-      intro: "Mutiara Laut Selatan dikenal sebagai 'Ratu Mutiara' karena ukurannya yang luar biasa, nacre yang tebal, dan kilau yang dalam. Di GDP, kami mendokumentasikan setiap langkah penciptaan ajaib ini.",
-      karakteristikHeader: "Karakteristik Utama",
-      characteristicsList: [
-        { title: "Kilau (Luster)", desc: "Pantulan seperti cermin yang mendefinisikan mutiara berkualitas tinggi." },
-        { title: "Nacre", desc: "Lapisan kristal dalam yang memberikan daya tahan dan kedalaman." },
-        { title: "Permukaan", desc: "Kehalusan dan kemurnian kulit luar mutiara." },
-        { title: "Bentuk", desc: "Dari bulat sempurna hingga bentuk baroque yang artistik." }
-      ],
-      sections: [
-        { title: "Siklus Budidaya", content: "Mutiara kami tumbuh di perairan Lombok yang murni dan kaya nutrisi. Selama hingga 3 tahun, kerang Pinctada Maxima dirawat dengan hati-hati oleh penyelam ahli, memastikan kesehatan dan lingkungan optimal untuk produksi nacre." },
-        { 
-          title: "Penelusuran Teknologi", 
-          content: "Setiap mutiara GDP adalah 'Permata Pintar'. Dengan mengintegrasikan teknologi RFID di sumbernya, kami dapat memverifikasi kerang, peternakan, dan teknisi yang bertanggung jawab atas pembuatannya.",
-          subTitle: "Autentikasi Digital Genesis",
-          subContent: "Sistem sertifikasi milik kami menghubungkan mutiara fisik ke NFT unik. Sertifikat digital ini berisi semua data karakteristik dan catatan provenans, menghilangkan risiko pemalsuan di pasar sekunder."
-        }
-      ]
-    },
-    news: {
-      title: "Pembaruan Ekosistem",
-      description: "Tetap terinformasi tentang perkembangan terbaru kami dalam budidaya berkelanjutan, pencapaian blockchain, dan perdagangan mewah global.",
-      readMore: "Lihat Laporan",
-      visitCaption: "Kunjungan teknis resmi oleh BPPMHKP (Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan) ke fasilitas pemrosesan Mutiara Laut Selatan kami.",
-      items: [
-        { date: "12 Okt 2024", title: "Pencapaian Budidaya Lombok", desc: "Efisiensi panen rekor tercapai melalui sistem pemantauan kualitas air berbasis AI yang baru." },
-        { date: "28 Sep 2024", title: "Ekspansi RWA", desc: "Peluncuran seri kedua aset perhiasan tinggi yang ditokenisasi untuk pasar Eropa." },
-        { date: "15 Sep 2024", title: "Penghargaan Keberlanjutan", desc: "GDP diakui atas praktik budidaya yang aman bagi laut dan pemberdayaan masyarakat lokal." }
-      ]
+    contact: {
+      badge: "Hubungi Kami",
+      title: "Kontak",
+      description: "Tim concierge kami siap membantu Anda dengan verifikasi aset, akuisisi pribadi, dan pertanyaan perdagangan global.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      labels: {
+        email: "Pertanyaan Resmi",
+        phone: "Layanan Concierge",
+        visit: "Kantor Pusat",
+        headOffice: "KANTOR PUSAT",
+        pearlFarm: "BUDIDAYA MUTIARA",
+        whatsapp: "WHATSAPP"
+      }
     },
     shop: {
       badge: "Koleksi Kami",
@@ -816,10 +602,11 @@ export const translations = {
         shopAll: "Lihat Semua",
         shopAllItems: ["LOOSE PEARL", "SOUTH SEA PEARL BARACELETS", "SOUTH SEA PEARL EARRING", "SOUTH SEA PEARL NECKLACE", "SOUTH SEA PEARL RING"],
         collections: "Koleksi",
-        bestSeller: "Terlaris"
+        bestSeller: "Terlaris",
+        bespoke: "Layanan Perhiasan Pesanan Khusus"
       },
       items: [
-        { name: "South Sea Pearl Necklace", price: "$4,500", desc: "Karya agung mutiara 12-14mm." },
+        { name: "Kalung Mutiara Laut Selatan", price: "$4,500", desc: "Mahakarya mutiara 12-14mm." },
         { name: "Obsidian Node Pearl", price: "$1,200", desc: "Mutiara aset digital terintegrasi." },
         { name: "Anting Asal Lombok", price: "$2,800", desc: "Kesesuaian kilau dan bentuk yang luar biasa." },
         { name: "Digital Twin Gem", price: "$850", desc: "Kepemilikan fraksional dari stok cadangan." }
@@ -861,10 +648,10 @@ export const translations = {
         stores: [
           { name: "GDP Lombok flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
           { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
-          { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
-          { name: "GDP Paris Salon", address: "22 Place Vendôme, 75001 Paris, France", phone: "+33 1 23 45 67 89" },
+          { name: "GDP Singapura Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapura 018956", phone: "+65 6789 0123" },
+          { name: "GDP Paris Salon", address: "22 Place Vendôme, 75001 Paris, Prancis", phone: "+33 1 23 45 67 89" },
           { name: "GDP New York Suite", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
-          { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Italy", phone: "+39 02 1234 5678" }
+          { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Italia", phone: "+39 02 1234 5678" }
         ]
       },
       inquiry: {
@@ -874,27 +661,17 @@ export const translations = {
         conciergeSub: "Diperlukan Pemegang Akun Elit"
       },
       categoryPages: {
-        "loose-pearl": { title: "Loose Pearls", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Unset South Sea Pearl", price: "$800 - $3,500" }) },
-        "south-sea-pearl-baracelets": { title: "Pearl Bracelets", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }) },
-        "south-sea-pearl-earring": { title: "Pearl Earrings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }) },
-        "south-sea-pearl-necklace": { title: "Pearl Necklaces", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Statement Pearl Strand", price: "$4,500 - $15,000" }) },
-        "south-sea-pearl-ring": { title: "Pearl Rings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Royal Pearl Ring", price: "$1,500 - $5,500" }) },
-        "custom-orders": { title: "Custom Masterpieces", backToShop: "Back to Shop", quickBuy: "Inquire", items: [
-          { title: "Bespoke Royal Tiara", price: "Upon Request" },
-          { title: "Custom Anniversary Strand", price: "Upon Request" },
-          { title: "Artisan Heritage Brooch", price: "Upon Request" }
+        "loose-pearl": { title: "Mutiara Lepas", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }) },
+        "south-sea-pearl-baracelets": { title: "Gelang Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }) },
+        "south-sea-pearl-earring": { title: "Anting Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }) },
+        "south-sea-pearl-necklace": { title: "Kalung Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }) },
+        "south-sea-pearl-ring": { title: "Cincin Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }) },
+        "custom-orders": { title: "Mahakarya Pesanan", backToShop: "Kembali ke Toko", quickBuy: "Tanyakan", items: [
+          { title: "Mahkota Royal Bespoke", price: "Berdasarkan Permintaan" },
+          { title: "Kalung Ulang Tahun Kustom", price: "Berdasarkan Permintaan" },
+          { title: "Bros Warisan Artisan", price: "Berdasarkan Permintaan" }
         ]}
       }
-    },
-    direksi: {
-      subtitle: "Kepemimpinan Visioner",
-      backToAbout: "Kembali ke Tentang Kami",
-      items: [
-        { name: "Alex Sterling", role: "Chief Executive Officer", desc: "Pemimpin visioner dengan pengalaman 20 tahun di industri mutiara mewah." },
-        { name: "Sarah Jenkins", role: "Chief Technology Officer", desc: "Pakar dalam arsitektur blockchain dan teknologi laut berkelanjutan." },
-        { name: "Budi Santoso", role: "Direktur Operasional", desc: "Pembudidaya veteran yang memastikan standar tertinggi di peternakan Lombok." }
-      ],
-      quote: "Kepemimpinan kami didasarkan pada integritas, inovasi, dan komitmen mendalam terhadap kelestarian ekosistem mutiara."
     },
     login: {
       title: "Akses Eksklusif",
@@ -942,74 +719,49 @@ export const translations = {
       photoSelected: "Foto Terpilih",
       clickToUpload: "Klik untuk unggah foto ID"
     },
-    investor: {
-      badge: "Manajemen Kekayaan",
-      title: "Kemitraan Bisnis",
-      description: "Genesis Digital Pearl menawarkan entri canggih ke pasar komoditas mewah melalui ekosistem RWA terintegrasi kami.",
-      cta: "Gabung dengan Jaringan",
-      stats: {
-        growth: "Pertumbuhan Pasar", growthVal: "+18%", growthDesc: "Permintaan mutiara mewah tahunan",
-        security: "Keamanan Aset", securityVal: "100%", securityDesc: "Provenans berbasis blockchain",
-        returns: "Proyeksi Imbal Hasil", returnsVal: "12-15%", returnsDesc: "Pertumbuhan portofolio tahunan"
-      },
-      transparency: {
-        title: "Transparansi & Kepercayaan",
-        description: "Kami beroperasi dengan transparansi total, memberikan investor akses real-time ke log audit, data budidaya, dan laporan valuasi pasar.",
-        interestTitle: "Tertarik dengan detail lebih lanjut?",
-        interestDesc: "Unduh ringkasan Hubungan Investor terbaru kami untuk melihat peta jalan keuangan kami yang komprehensif.",
-        downloadCta: "IR Deck"
-      },
-      ecosystem: {
-        blockchain: "Teknologi buku besar digital yang aman.",
-        rwa: "Tokenisasi aset fisik.",
-        cultivation: "Budidaya mutiara elit di Lombok.",
-        museum: "Melestarikan sejarah dan warisan mutiara.",
-        marketplace: "Platform perdagangan mewah global."
-      }
+    profile: {
+      backToHome: "Kembali ke Dasbor",
+      badge: "Identitas Akun",
+      title: "Profil Mitra",
+      description: "Kelola kredensial Anda dan lihat kepemilikan aset.",
+      statusActive: "Terverifikasi",
+      statusPending: "Menunggu Audit",
+      email: "Kontak Utama",
+      username: "Username",
+      assetsTitle: "Portofolio Digital",
+      assetsEmpty: "Belum ada aset dalam penyimpanan.",
+      logout: "Akhiri Sesi",
+      docAttached: "Dokumen Terlampir",
+      guest: "Pengguna Tamu"
     },
-    contact: {
-      badge: "Hubungi Kami",
-      title: "Kontak",
-      description: "Tim concierge kami siap membantu Anda dengan verifikasi aset, akuisisi pribadi, dan pertanyaan perdagangan global.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      labels: {
-        email: "Pertanyaan Resmi",
-        phone: "Layanan Concierge",
-        visit: "Kantor Pusat"
+    footer: {
+      rights: "Seluruh hak cipta dilindungi. Dibuat dengan presisi dan keanggunan.",
+      links: {
+        home: "Beranda",
+        about: "Tentang Kami",
+        contact: "ROAD MAP",
+        directors: "Dewan Direksi",
       }
-    },
-    legalCompany: {
-      backToAbout: "Kembali ke Tentang Kami",
-      title: "Kepatuhan Hukum Perusahaan",
-      subtitle: "Standar Keunggulan Profesional",
-      sections: [
-        { title: "Kepatuhan Regulasi", content: "Kami mematuhi hukum maritim Indonesia dan standar perdagangan mutiara internasional, memastikan semua ekspor bersertifikat dan legal." },
-        { title: "Kerangka Kerja Aset Digital", content: "Proses tokenisasi kami mengikuti panduan fintech terbaru, menyediakan jalur investasi digital yang aman dan teregulasi." },
-        { title: "Protokol Keamanan", content: "Dari penyimpanan fisik hingga enkripsi digital, setiap aset dilindungi oleh langkah-langkah keamanan terkemuka di industri." }
-      ],
-      quote: "Operasi kami sepenuhnya mematuhi hukum nasional dan internasional demi keamanan aset dan kepercayaan mitra bisnis kami."
     }
   },
-  ZH: { nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册" }, common: { back: "返回" } },
-  ES: { nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro" }, common: { back: "Volver" } },
-  FR: { nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire" }, common: { back: "Retour" } },
-  JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録" }, common: { back: "戻る" } },
-  DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren" }, common: { back: "Zurück" } },
-  AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل" }, common: { back: "رجوع" } },
-  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация" }, common: { back: "Назад" } },
-  KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "プロジェクト", shop: "쇼핑", services: "サービス", profile: "프로필", login: "로그인", register: "가입" }, common: { back: "뒤로" } },
-  IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati" }, common: { back: "Indietro" } },
-  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar" }, common: { back: "Voltar" } },
-  HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण" }, common: { back: "पीछे" } },
-  TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol" }, common: { back: "Geri" } },
-  VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký" }, common: { back: "Quay lại" } },
-  TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน" }, common: { back: "กลับ" } },
-  NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren" }, common: { back: "Terug" } },
-  SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera" }, common: { back: "Tillbaka" } },
-  PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj" }, common: { back: "Wstecz" } },
-  MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar" }, common: { back: "Kembali" } },
-  UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проекти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація" }, common: { back: "Назад" } },
-  EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή" }, common: { back: "Πίσω" } }
+  ZH: { nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销" }, common: { back: "返回", status: "状态", completed: "已完成" } },
+  ES: { nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión" }, common: { back: "Volver", status: "Estado", completed: "COMPLETADO" } },
+  FR: { nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion" }, common: { back: "Retour", status: "Statut", completed: "TERMINÉ" } },
+  JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト" }, common: { back: "戻る", status: "ステータス", completed: "完了" } },
+  DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden" }, common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" } },
+  AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج" }, common: { back: "رجوع", status: "الحالة", completed: "مكتمل" } },
+  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти" }, common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" } },
+  KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃" }, common: { back: "뒤로", status: "상태", completed: "완료" } },
+  IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci" }, common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" } },
+  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair" }, common: { back: "Voltar", status: "Status", completed: "CONCLUÍDO" } },
+  HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट" }, common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" } },
+  TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap" }, common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" } },
+  VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất" }, common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" } },
+  TH: { nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ" }, common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" } },
+  NL: { nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen" }, common: { back: "Terug", status: "Status", completed: "VOLTOOID" } },
+  SV: { nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut" }, common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" } },
+  PL: { nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj" }, common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" } },
+  MS: { nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar" }, common: { back: "Kembali", status: "Status", completed: "SELESAI" } },
+  UK: { nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти" }, common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" } },
+  EL: { nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση" }, common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" } }
 };

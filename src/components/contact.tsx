@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -67,7 +66,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                       <div key={idx} className="flex items-center gap-4 bg-white/5 border border-white/10 px-4 md:px-6 py-3.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm w-full md:w-auto md:min-w-[320px] lg:min-w-0">
                         <div className="flex items-center gap-2 shrink-0">
                           <MessageCircle className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
-                          <span className="text-secondary text-[10px] md:text-sm font-bold uppercase tracking-widest">WHATSAPP {idx + 1}</span>
+                          <span className="text-secondary text-[10px] md:text-sm font-bold uppercase tracking-widest">{t.contact.labels.whatsapp} {idx + 1}</span>
                         </div>
                         <div className="w-px h-5 bg-white/20 shrink-0" />
                         <p className="text-white text-sm md:text-lg font-light tracking-wide text-left">
@@ -83,7 +82,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                     <div className="space-y-3">
                       <div className="w-12 h-px bg-secondary/30 mx-auto mb-4" />
                       <p className="text-secondary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] mb-1">
-                        HEAD OFFICE :
+                        {t.contact.labels.headOffice} :
                       </p>
                       <p className="text-white text-sm md:text-lg font-light whitespace-pre-line leading-relaxed italic">
                         {t.contact.visitContent}
@@ -94,7 +93,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                     <div className="space-y-3">
                       <div className="w-12 h-px bg-secondary/30 mx-auto mb-4" />
                       <p className="text-secondary text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] mb-1">
-                        PEARL FARM :
+                        {t.contact.labels.pearlFarm} :
                       </p>
                       <p className="text-white text-sm md:text-lg font-light whitespace-pre-line leading-relaxed italic">
                         Jl Raya Sekotong 88x Lombok Barat

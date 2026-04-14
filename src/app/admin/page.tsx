@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -185,7 +184,7 @@ export default function AdminDashboard() {
               <div className="relative w-full md:w-80">
                 <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
                 <Input 
-                  placeholder="Search assets or users..." 
+                  placeholder={t.common.searchPlaceholder} 
                   className="pl-10 rounded-full border-primary/10 focus-visible:ring-secondary"
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
@@ -198,7 +197,7 @@ export default function AdminDashboard() {
             {[
               { label: adminData.stats.totalInvestors, value: verifications.length.toString(), icon: Users, color: "text-blue-600" },
               { label: adminData.stats.pendingVerifications, value: verifications.filter(v => v.status === 'pending').length.toString(), icon: ShieldCheck, color: "text-secondary" },
-              { label: "Active Products", value: shopProducts.length.toString(), icon: Package, color: "text-emerald-600" },
+              { label: adminData.stats.activeProducts, value: shopProducts.length.toString(), icon: Package, color: "text-emerald-600" },
               { label: adminData.stats.revenueVolume, value: "$4.2M", icon: TrendingUp, color: "text-primary" },
             ].map((stat, i) => (
               <Card key={i} className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden group hover:-translate-y-1 transition-all">
@@ -208,7 +207,7 @@ export default function AdminDashboard() {
                       <stat.icon className={`w-6 h-6 ${stat.color}`} />
                     </div>
                     <Badge variant="outline" className="bg-primary/5 text-[10px] font-bold uppercase tracking-widest border-none">
-                      Live
+                      {t.common.live}
                     </Badge>
                   </div>
                   <div>
@@ -284,7 +283,7 @@ export default function AdminDashboard() {
                                   {user.idPhoto ? (
                                     <Image src={user.idPhoto} alt="ID Document" fill className="object-contain" />
                                   ) : (
-                                    <div className="flex items-center justify-center h-full text-muted-foreground italic">No document attached</div>
+                                    <div className="flex items-center justify-center h-full text-muted-foreground italic">{adminData.verificationTable.noDocument}</div>
                                   )}
                                 </div>
                               </DialogContent>
@@ -344,7 +343,7 @@ export default function AdminDashboard() {
                                 </>
                               ) : (
                                 <span className="text-[10px] font-bold text-emerald-600 flex items-center gap-1 px-4 py-2 bg-emerald-50 rounded-full">
-                                  <CheckCircle2 className="w-3 h-3" /> COMPLETED
+                                  <CheckCircle2 className="w-3 h-3" /> {t.common.completed}
                                 </span>
                               )}
                             </div>
@@ -382,7 +381,7 @@ export default function AdminDashboard() {
                         <TableCell className="p-6 text-muted-foreground text-sm italic">{inquiry.date}</TableCell>
                         <TableCell className="p-6 text-right">
                           <Button variant="outline" size="sm" className="rounded-full border-primary/10 text-primary gap-2 hover:bg-primary hover:text-white group">
-                            Respond <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
+                            {t.common.respond} <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
                           </Button>
                         </TableCell>
                       </TableRow>
@@ -447,7 +446,7 @@ export default function AdminDashboard() {
                         />
                       </div>
                       <div className="space-y-4">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Product Preview</Label>
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{adminData.inventory.preview}</Label>
                         <div className="relative aspect-square rounded-2xl overflow-hidden bg-primary/5 border border-dashed border-primary/20 flex items-center justify-center">
                           {newProduct.imageUrl ? (
                             <Image src={newProduct.imageUrl} alt="Preview" fill className="object-cover" />
@@ -493,7 +492,7 @@ export default function AdminDashboard() {
                       {shopProducts.length === 0 ? (
                         <TableRow>
                           <TableCell colSpan={4} className="p-20 text-center text-muted-foreground font-light italic">
-                            No products uploaded yet.
+                            {adminData.inventory.noProducts}
                           </TableCell>
                         </TableRow>
                       ) : (
