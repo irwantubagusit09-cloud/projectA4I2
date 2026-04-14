@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -45,7 +44,7 @@ export default function RegisterPage() {
     const file = e.target.files?.[0];
     if (file) {
       if (file.size > 2 * 1024 * 1024) {
-        setError(t.nav.home === "Beranda" ? "Ukuran file terlalu besar (Maks 2MB)" : "File size too large (Max 2MB)");
+        setError(t.register.fileSizeError);
         return;
       }
       const reader = new FileReader();
@@ -234,7 +233,7 @@ export default function RegisterPage() {
                         htmlFor="id-photo-upload"
                         className="flex items-center justify-between gap-4 w-full h-12 border-b border-primary/10 cursor-pointer hover:border-secondary transition-colors text-xs text-muted-foreground italic"
                       >
-                        <span className="truncate">{idPhoto ? (t.nav.home === "Beranda" ? "Foto Terpilih" : "Photo Selected") : (t.nav.home === "Beranda" ? "Klik untuk unggah foto ID" : "Click to upload ID photo")}</span>
+                        <span className="truncate">{idPhoto ? t.register.photoSelected : t.register.clickToUpload}</span>
                         <FileImage className={cn("w-5 h-5", idPhoto ? "text-emerald-500" : "text-primary/30")} />
                       </label>
                     </div>

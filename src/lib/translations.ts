@@ -347,7 +347,7 @@ export const translations = {
       subtitle: "Regulatory Framework & Compliance",
       legalInfo: "Entity Details",
       compliance: "Transparency",
-      complianceDesc: "Our operations are subject to regular audits and comply with all applicable maritime and financial regulations.",
+      complianceDesc: "Our operations front to regular audits and comply with all applicable maritime and financial regulations.",
       details: {
         entity: "PT. Genesis Digital Pearl",
         year: "Founded: 2018",
@@ -429,7 +429,10 @@ export const translations = {
       idPhotoMissing: "Please attach your ID Photo.",
       duplicateAccount: "Username or email already registered.",
       successTitle: "Registration Successful!",
-      successDesc: "Your account is awaiting verification. Please sign in."
+      successDesc: "Your account is awaiting verification. Please sign in.",
+      fileSizeError: "File size too large (Max 2MB)",
+      photoSelected: "Photo Selected",
+      clickToUpload: "Click to upload ID photo"
     },
     profile: {
       backToHome: "Back to Dashboard",
@@ -463,6 +466,143 @@ export const translations = {
         about: "About Us",
         contact: "ROAD MAP",
         directors: "Board of Directors",
+      }
+    },
+    digitalTransformationPage: {
+      backToHome: "Back to Home",
+      badge: "Future Vision",
+      title: "Digital Transformation",
+      subtitle: "The Evolution of Luxury",
+      intro: "Genesis Digital Pearl is at the forefront of the Fourth Industrial Revolution, integrating the timeless value of South Sea pearls with the efficiency of modern digital ecosystems.",
+      sections: [
+        { title: "Blockchain Integration", content: "Our proprietary blockchain framework creates a secure, immutable ledger for every pearl in our collection, ensuring absolute provenance and ownership clarity." },
+        { title: "Fractional Asset Ownership", content: "Through tokenization, we enable a broader range of investors to participate in high-value pearl harvests, bringing liquidity to a traditionally illiquid market." },
+        { title: "AI-Driven Monitoring", content: "We employ advanced AI algorithms to monitor cultivation environments in real-time, ensuring optimal oyster health and nacre production efficiency." },
+        { title: "Smart Contract Execution", content: "Automated trade protocols ensure that transactions are transparent, secure, and executed without the need for traditional intermediaries." }
+      ],
+      ctaTitle: "Explore the Future of Finance",
+      ctaButton: "View Roadmap"
+    },
+    projectDetails: {
+      crypto: {
+        badge: "Ecosystem Utility",
+        title: "GDP Utility Token",
+        subtitle: "Fueling the Luxury Economy",
+        narrativeHeader: "A New Standard for Commodity Trade",
+        narrative: "The GDP Utility Token is designed to facilitate seamless transactions within our global trade network. Built on enterprise-grade infrastructure, it reduces friction, lowers cross-border fees, and powers our loyalty ecosystem.",
+        narrativeBadges: ["Secure", "Liquid"],
+        budgetTitle: "Development Allocation",
+        budgetText: "Strategic investment in robust financial infrastructure.",
+        budgetList: [
+          { cost: "$1.2M", item: "Smart Contract Audit", desc: "Comprehensive security testing by tier-one firms." },
+          { cost: "$800K", item: "Liquidity Pools", desc: "Ensuring stable exchange mechanisms for partners." }
+        ],
+        benefitsTitle: "Ecosystem Benefits",
+        benefitsText: "Value beyond simple transactions.",
+        benefitsList: [
+          { title: "Priority Access", desc: "Early access to limited edition harvests and custom jewelry pieces." },
+          { title: "Staking Rewards", desc: "Participation in the ecosystem's growth through automated yield mechanics." },
+          { title: "Governance Voting", desc: "Propose and vote on key community initiatives and sustainability projects." },
+          { title: "Trade Rebates", desc: "Significant fee reductions for transactions within the GDP marketplace." }
+        ],
+        ctaTitle: "Be Part of the Digital Revolution",
+        ctaButton: "Learn More"
+      },
+      museum: {
+        badge: "Cultural Heritage",
+        title: "GDP Pearl Museum",
+        subtitle: "Preserving History in the Digital Age",
+        narrativeHeader: "A Sanctuary for Maritime Legends",
+        narrative: "Our museum project in Lombok aims to showcase the rich history of pearl diving in Indonesia, from ancient traditions to modern sustainable practices.",
+        narrativeBadges: ["Educational", "Authentic"],
+        budgetTitle: "Construction Budget",
+        budgetText: "Creating a world-class architectural landmark.",
+        budgetList: [
+          { cost: "$2.5M", item: "Interactive Exhibits", desc: "Holographic history of the South Sea pearl." },
+          { cost: "$1.5M", item: "Sustainable Architecture", desc: "Eco-friendly design inspired by maritime forms." }
+        ],
+        benefitsTitle: "Project Impact",
+        benefitsText: "Enriching the local community and global knowledge.",
+        benefitsList: [
+          { title: "Tourism Growth", desc: "Attracting global travelers to experience Lombok's natural wealth." },
+          { title: "Education Hub", desc: "Workshops for students on marine biology and sustainable cultivation." },
+          { title: "Asset Showcase", desc: "Public display of rare artifacts and record-breaking South Sea pearls." },
+          { title: "Cultural Archive", desc: "Digital repository of traditional diving songs and maritime stories." }
+        ],
+        ctaTitle: "Experience Our Heritage",
+        ctaButton: "View Plans"
+      },
+      pearlCertification: {
+        badge: "Trust Engine",
+        title: "NFT Certification",
+        subtitle: "Immutable Proof of Value",
+        narrativeHeader: "Eliminating the Risk of Counterfeits",
+        narrative: "Every pearl from the GDP ecosystem is issued a unique digital certificate. This document is permanently etched into the blockchain, containing detailed grading data and high-resolution imaging.",
+        narrativeBadges: ["Transparent", "Secure"],
+        budgetTitle: "Infrastructure Investment",
+        budgetText: "High-security digital twin technology.",
+        budgetList: [
+          { cost: "$500K", item: "High-Res Imaging", desc: "Microscopic analysis for unique gem fingerprinting." },
+          { cost: "$300K", item: "Blockchain Gas Fees", desc: "Pre-paid allocation for permanent record etching." }
+        ],
+        benefitsTitle: "Owner Benefits",
+        benefitsText: "Security for your high-value acquisitions.",
+        benefitsList: [
+          { title: "Instant Verification", desc: "Scan a QR code to see the full history of your jewel." },
+          { title: "Transferable Rights", desc: "Easily transfer ownership records during resale or gifting." },
+          { title: "Authentic Records", desc: "Data includes size, luster, origin, and technician name." },
+          { title: "Digital Wallet", desc: "Manage your entire collection through a unified secure interface." }
+        ],
+        ctaTitle: "Secure Your Investment",
+        ctaButton: "View Samples"
+      },
+      pearlTrading: {
+        badge: "Market Hub",
+        title: "GDP Trade Platform",
+        subtitle: "Global Luxury Trade Reimagined",
+        narrativeHeader: "Connecting Lombok to the World",
+        narrative: "The GDP Trade Platform is a B2B and B2C marketplace designed specifically for the elite pearl industry. It integrates logistics, insurance, and escrow into a single seamless experience.",
+        narrativeBadges: ["Global", "Efficient"],
+        budgetTitle: "Platform Scaling",
+        budgetText: "Optimizing for high-volume international trade.",
+        budgetList: [
+          { cost: "$900K", item: "Escrow Logic", desc: "Multi-sig smart contracts for large-value settlements." },
+          { cost: "$600K", item: "Logistics API", desc: "Real-time tracking with global luxury couriers." }
+        ],
+        benefitsTitle: "Platform Advantages",
+        benefitsText: "Efficiency for traders and collectors.",
+        benefitsList: [
+          { title: "24/7 Access", desc: "Trade pearls across timezones without middleman delays." },
+          { title: "Integrated Insurance", desc: "Automatic transit coverage for every high-value shipment." },
+          { title: "Direct Sourcing", desc: "Connect directly with the cultivation centers in Lombok." },
+          { title: "Market Analytics", desc: "Real-time pricing trends based on auction and trade data." }
+        ],
+        ctaTitle: "Start Trading Elite Assets",
+        ctaButton: "Register Now"
+      },
+      rwa: {
+        badge: "Asset Tokenization",
+        title: "Real World Assets (RWA)",
+        subtitle: "The Convergence of Physical and Digital",
+        narrativeHeader: "Tangible Value, Digital Speed",
+        narrative: "Our RWA framework enables the representation of physical pearl stock as digital tokens. This allows for fractional ownership, providing a stable, asset-backed alternative to volatile digital currencies.",
+        narrativeBadges: ["Stable", "Regulated"],
+        budgetTitle: "Compliance & Vaulting",
+        budgetText: "Ensuring the physical security matches digital safety.",
+        budgetList: [
+          { cost: "$1.5M", item: "Security Vaults", desc: "Class-3 high-security storage for tokenized stock." },
+          { cost: "$400K", item: "Legal Audits", desc: "Regulatory alignment across multiple jurisdictions." }
+        ],
+        benefitsTitle: "Investor Benefits",
+        benefitsText: "A stable anchor for your digital portfolio.",
+        benefitsList: [
+          { title: "Asset Backing", desc: "Every token is represented by a physical pearl in our secure vaults." },
+          { title: "Lower Barriers", desc: "Invest in elite South Sea pearls without needing full item capital." },
+          { title: "Portfolio Stability", desc: "Low correlation with traditional stock and crypto markets." },
+          { title: "Redeemability", desc: "Consolidate tokens to redeem physical pearls from the vault." }
+        ],
+        ctaTitle: "Diversify into Stable Assets",
+        ctaButton: "View Offerings"
       }
     }
   },
@@ -736,7 +876,10 @@ export const translations = {
       idPhotoMissing: "Mohon lampirkan Foto ID Anda.",
       duplicateAccount: "Nama pengguna atau email sudah terdaftar.",
       successTitle: "Pendaftaran Berhasil!",
-      successDesc: "Akun Anda sedang menunggu verifikasi. Silakan masuk."
+      successDesc: "Akun Anda sedang menunggu verifikasi. Silakan masuk.",
+      fileSizeError: "Ukuran file terlalu besar (Maks 2MB)",
+      photoSelected: "Foto Terpilih",
+      clickToUpload: "Klik untuk unggah foto ID"
     },
     investor: {
       badge: "Manajemen Kekayaan",
@@ -783,10 +926,10 @@ export const translations = {
   JA: { nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", shop: "ショップ" }, common: { back: "戻る" }, footer: { rights: "All rights reserved." } },
   DE: { nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", shop: "Shop" }, common: { back: "Zurück" }, footer: { rights: "Alle Rechte vorbehalten." } },
   AR: { nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", shop: "المتجر" }, common: { back: "رجوع" }, footer: { rights: "جميع الحقوق محفوظة." } },
-  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", shop: "Магазин" }, common: { back: "Назад" }, footer: { rights: "Все права защищены." } },
+  RU: { nav: { home: "Главная", about: "О нас", news: "Новости", contact: "Пلان развития", shop: "Магазин" }, common: { back: "Назад" }, footer: { rights: "Все права защищены." } },
   KO: { nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", shop: "쇼핑" }, common: { back: "뒤로" }, footer: { rights: "All rights reserved." } },
   IT: { nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", shop: "Negozio" }, common: { back: "Indietro" }, footer: { rights: "Tutti i diritti riservati." } },
-  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", shop: "Loja" }, common: { back: "Voltar" }, footer: { rights: "Todos os direitos reservados." } },
+  PT: { nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", shop: "Loja" }, common: { back: "Voltar" }, footer: { rights: "Todos los derechos reservados." } },
   HI: { nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", shop: "दुकान" }, common: { back: "पीछे" }, footer: { rights: "सर्वाधिकार सुरक्षित।" } },
   TR: { nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", shop: "Mağaza" }, common: { back: "Geri" }, footer: { rights: "Tüm hakları saklıdır." } },
   VI: { nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", shop: "Cửa hàng" }, common: { back: "Quay lại" }, footer: { rights: "Đã đăng ký bản quyền." } },
