@@ -1,3 +1,4 @@
+
 "use client";
 
 import * as React from "react";
@@ -85,6 +86,7 @@ const LanguageSwitcher = ({
 };
 
 export function Navbar() {
+  const [mounted, setMounted] = React.useState(false);
   const [isScrolled, setIsScrolled] = React.useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
   const [currentTime, setCurrentTime] = React.useState<Date | null>(null);
@@ -106,6 +108,7 @@ export function Navbar() {
   }, []);
 
   React.useEffect(() => {
+    setMounted(true);
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
     };
@@ -129,8 +132,10 @@ export function Navbar() {
 
   // Re-check auth when path changes (navigation)
   React.useEffect(() => {
-    checkAuth();
-  }, [pathname, checkAuth]);
+    if (mounted) {
+      checkAuth();
+    }
+  }, [pathname, checkAuth, mounted]);
 
   const navLinks = [
     { name: t.nav.home, href: "/#home" },
@@ -163,6 +168,25 @@ export function Navbar() {
     setIsMobileMenuOpen(false);
     router.push("/");
   };
+
+  // Skip rendering content until mounted to ensure ID stability between server and client
+  if (!mounted) {
+    return (
+      <nav
+        className={cn(
+          "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 md:px-6 lg:px-4 xl:px-8 py-6 bg-transparent"
+        )}
+      >
+        <div className="max-w-[1750px] mx-auto flex items-center justify-between">
+          <div className="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-white border border-secondary shadow-sm" />
+          <div className="flex gap-4">
+            <div className="h-10 w-24 bg-primary/5 rounded-full animate-pulse" />
+            <div className="h-10 w-32 bg-primary/10 rounded-full animate-pulse" />
+          </div>
+        </div>
+      </nav>
+    );
+  }
 
   return (
     <nav
