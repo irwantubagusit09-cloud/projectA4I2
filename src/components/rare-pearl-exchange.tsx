@@ -41,12 +41,15 @@ export function RarePearlExchange() {
           })}
         </div>
 
-        {/* Dynamic Price Title Section */}
-        <div className="mt-20 mb-8 text-center animate-fade-in [animation-delay:400ms]">
-          <h3 className="text-xl md:text-2xl font-headline font-light text-primary uppercase tracking-[0.3em]">
-            {data.priceTitle}
-          </h3>
-          <div className="w-24 h-px bg-secondary/40 mx-auto mt-4" />
+        {/* Dynamic Price Title Section - Positioned to align with the first column (Authentication) */}
+        <div className="grid md:grid-cols-3 gap-12 max-w-6xl mx-auto mt-20 mb-8">
+          <div className="text-center animate-fade-in [animation-delay:400ms]">
+            <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
+              {data.priceTitle}
+            </h3>
+            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4" />
+          </div>
+          <div className="md:col-span-2" />
         </div>
 
         <div className="flex flex-col sm:flex-row gap-5 justify-center pt-8 animate-fade-in [animation-delay:500ms]">
