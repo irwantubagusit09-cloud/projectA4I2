@@ -29,6 +29,17 @@ export const translations = {
       completed: "COMPLETED",
       respond: "Respond"
     },
+    rarePearlExchange: {
+      badge: "Global Marketplace",
+      title: "Rare Pearl Exchange",
+      description: "Experience the world's most sophisticated platform for elite pearl trade and digital luxury assets.",
+      cta: "View Marketplace",
+      features: [
+        { title: "Authentication", desc: "Real-time verification of every gem using blockchain." },
+        { title: "Transparency", desc: "Full provenance tracking from ocean to owner." },
+        { title: "Security", desc: "Asset-backed stability and secure digital twin custody." }
+      ]
+    },
     admin: {
       title: "Admin Control Center",
       badge: "System Authority",
@@ -175,7 +186,7 @@ export const translations = {
         button: "Shop the Collection"
       },
       papillionSection: {
-        label: "Secure Authentication",
+        label: "Exquisite Selection",
         title: "CERTIFICATE OF AUTHENTICITY",
         description: "Your assurance of absolute provenance. Every piece from the Papillion collection is issued with a secure, blockchain-backed digital identity, ensuring your investment is protected by the highest standards of modern technology.",
         button: "Shop the Collection"
@@ -472,6 +483,17 @@ export const translations = {
       completed: "SELESAI",
       respond: "Balas"
     },
+    rarePearlExchange: {
+      badge: "Pasar Global",
+      title: "Bursa Mutiara Langka",
+      description: "Alami platform paling canggih di dunia untuk perdagangan mutiara elit dan aset mewah digital.",
+      cta: "Lihat Bursa",
+      features: [
+        { title: "Autentikasi", desc: "Verifikasi real-time untuk setiap permata menggunakan blockchain." },
+        { title: "Transparansi", desc: "Pelacakan provenans lengkap dari lautan hingga ke tangan Anda." },
+        { title: "Keamanan", desc: "Stabilitas berbasis aset dan penyimpanan kembaran digital yang aman." }
+      ]
+    },
     admin: {
       title: "Pusat Kontrol Admin",
       badge: "Otoritas Sistem",
@@ -747,6 +769,17 @@ export const translations = {
   ZH: { 
     nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资" }, 
     common: { back: "返回", status: "状态", completed: "已完成" },
+    rarePearlExchange: {
+      badge: "全球市场",
+      title: "稀有珍珠交易",
+      description: "体验全球最先进的高端珍珠贸易和数字奢侈资产平台。",
+      cta: "查看市场",
+      features: [
+        { title: "认证", desc: "使用区块链实时验证每一颗宝石。" },
+        { title: "透明度", desc: "从海洋到主人的完整来源跟踪。" },
+        { title: "安全", desc: "资产支持的稳定性和安全的数字双胞胎托管。" }
+      ]
+    },
     hero: {
       badge: "重新定义数字优雅",
       title1: "创世纪",
@@ -761,267 +794,286 @@ export const translations = {
   ES: { 
     nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "INVERSOR" }, 
     common: { back: "Volver", status: "Estado", completed: "COMPLETADO" },
-    hero: {
-      badge: "Redefiniendo la Elegancia Digital",
-      title1: "GENESIS",
-      title2: "PERLA DIGITAL",
-      description: "PT. Genesis Digital Pearl comenzó su viaje hace 17 años como pionera en el descubrimiento de la riqueza marina del archipiélago indonesio. Desde simples viajes en barcos pequeños hasta interacciones con buceadores tradicionales, descubrimos perlas naturales que se convirtieron en la base de nuestra gran visión.",
-      ctaPrimary: "Más Vendidos",
-      ctaSecondary: "Proyectos",
-      missionLabel: "Valor central",
-      missionText: "• Nuestro compromiso: productos seguros con tecnología de trazabilidad auténtica.\n• La única industria de perlas que se transforma usando certificados digitales NFT.\n• Gestión de activos más transparente y valiosa para el futuro.",
+    rarePearlExchange: {
+      badge: "Mercado Global",
+      title: "Bolsa de Perlas Raras",
+      description: "Experimente la plataforma más sofisticada del mundo para el comercio de perlas de élite y activos digitales de lujo.",
+      cta: "Ver Mercado",
+      features: [
+        { title: "Autenticación", desc: "Verificación en tiempo real de cada gema usando blockchain." },
+        { title: "Transparencia", desc: "Seguimiento completo de la procedencia desde el océano hasta el propietario." },
+        { title: "Seguridad", desc: "Estabilidad respaldada por activos y custodia digital segura." }
+      ]
     }
   },
   FR: { 
     nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "INVESTISSEUR" }, 
     common: { back: "Retour", status: "Statut", completed: "TERMINÉ" },
-    hero: {
-      badge: "Redéfinir l'Élégance Numérique",
-      title1: "GENESIS",
-      title2: "PERLE NUMÉRIQUE",
-      description: "PT. Genesis Digital Pearl a commencé son voyage il y a 17 ans en tant que pionnier dans la découverte des richesses marines de l'archipel indonésien.",
-      ctaPrimary: "Meilleures Ventes",
-      ctaSecondary: "Projets",
-      missionLabel: "Valeur clé",
-      missionText: "• Notre engagement : produits sécurisés avec technologie de traçabilité authentique.\n• Seule industrie perlière utilisant des certificats numériques NFT.\n• Gestion d'actifs transparente pour l'avenir.",
+    rarePearlExchange: {
+      badge: "Marché Mondial",
+      title: "Bourse des Perles Rares",
+      description: "Découvrez la plateforme la plus sophistiquée au monde pour le commerce de perles d'élite et d'actifs numériques de luxe.",
+      cta: "Voir le Marché",
+      features: [
+        { title: "Authentification", desc: "Vérification en temps réel de chaque gemme via la blockchain." },
+        { title: "Transparence", desc: "Suivi complet de la provenance, de l'océan au propriétaire." },
+        { title: "Sécurité", desc: "Stabilité garantie par des actifs et garde numérique sécurisée." }
+      ]
     }
   },
   JA: { 
     nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
     common: { back: "戻る", status: "ステータス", completed: "完了" },
-    hero: {
-      badge: "デジタル・エレガンスの再定義",
-      title1: "ジェネシス",
-      title2: "デジタル・パール",
-      description: "PT. Genesis Digital Pearlは17年前にインドネシア諸島の海洋の富を明らかにするパイオニアとして旅を始めました。",
-      ctaPrimary: "ベストセラー",
-      ctaSecondary: "プロジェクト",
-      missionLabel: "コアバリュー",
-      missionText: "• 私たちの約束：本物のトレーサビリティ技術による安全な製品供給。\n• NFTデジタル証明書を使用する唯一の真珠産業。\n• 将来に向けてより透明性が高く価値のある資産管理。",
+    rarePearlExchange: {
+      badge: "グローバル・マーケット",
+      title: "希少真珠取引所",
+      description: "エリート真珠取引とデジタル・ラグジュアリー資産のための世界で最も洗練されたプラットフォームを体験してください。",
+      cta: "マーケットを見る",
+      features: [
+        { title: "認証", desc: "ブロックチェーンによるすべての宝石のリアルタイム検証。" },
+        { title: "透明性", desc: "海洋から所有者までの完全な出自追跡。" },
+        { title: "セキュリティ", desc: "資産に裏打ちされた安定性と安全なデジタル・ツイン保管。" }
+      ]
     }
   },
   DE: { 
     nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "INVESTOR" }, 
     common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" },
-    hero: {
-      badge: "Digitale Eleganz neu definiert",
-      title1: "GENESIS",
-      title2: "DIGITALE PERLE",
-      description: "PT. Genesis Digital Pearl begann seine Reise vor 17 Jahren als Pionier bei der Entdeckung des Reichtums des indonesischen Archipels.",
-      ctaPrimary: "Bestseller",
-      ctaSecondary: "Projekte",
-      missionLabel: "Grundwert",
-      missionText: "• Unser Versprechen: sichere Produkte durch authentische Rückverfolgbarkeit.\n• Die einzige Perlenindustrie mit NFT-Zertifikaten.\n• Transparente und wertvolle Vermögensverwaltung für die Zukunft.",
+    rarePearlExchange: {
+      badge: "Globaler Marktplatz",
+      title: "Seltener Perlenmarkt",
+      description: "Erleben Sie die weltweit anspruchsvollste Plattform für den Handel mit Elite-Perlen und digitalen Luxusgütern.",
+      cta: "Marktplatz ansehen",
+      features: [
+        { title: "Authentifizierung", desc: "Echtzeit-Verifizierung jedes Edelsteins mittels Blockchain." },
+        { title: "Transparenz", desc: "Vollständige Herkunftsverfolgung vom Ozean bis zum Besitzer." },
+        { title: "Sicherheit", desc: "Asset-gestützte Stabilität und sichere digitale Verwahrung." }
+      ]
     }
   },
   AR: { 
     nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج", getStarted: "مستثمر" }, 
     common: { back: "رجوع", status: "الحالة", completed: "مكتمل" },
-    hero: {
-      badge: "إعادة تعريف الأناقة الرقمية",
-      title1: "جينيسيس",
-      title2: "لؤلؤة رقمية",
-      description: "بدأت شركة جينيسيس لؤلؤة رقمية رحلتها قبل 17 عاماً كشركة رائدة في الكشف عن الثروة البحرية للأرخبيل الإندونيسي.",
-      ctaPrimary: "الأكثر مبيعاً",
-      ctaSecondary: "المشاريع",
-      missionLabel: "القيمة الأساسية",
-      missionText: "• التزامنا: منتجات آمنة بتقنية تتبع أصيلة.\n• صناعة اللؤلؤ الوحيدة التي تتحول باستخدام شهادات NFT.\n• إدارة أصول شفافة وقيمة في المستقبل.",
+    rarePearlExchange: {
+      badge: "السوق العالمي",
+      title: "بورصة اللؤلؤ النادر",
+      description: "اختبر المنصة الأكثر تطوراً في العالم لتجارة اللؤلؤ النخبوية والأصول الرقمية الفاخرة.",
+      cta: "عرض السوق",
+      features: [
+        { title: "التوثيق", desc: "تحقق فوري من كل جوهرة باستخدام البلوكشين." },
+        { title: "الشفافية", desc: "تتبع كامل للمصدر من المحيط إلى المالك." },
+        { title: "الأمان", desc: "استقرار مدعوم بالأصول وحفظ رقمي آمن." }
+      ]
     }
   },
   RU: { 
     nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "ИНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    hero: {
-      badge: "Новое определение цифровой элегантности",
-      title1: "ГЕНЕЗИС",
-      title2: "ЦИФРОВОЙ ЖЕМЧУГ",
-      description: "PT. Genesis Digital Pearl начала свой путь 17 лет назад как пионер в открытии морских богатств индонезийского архипелага.",
-      ctaPrimary: "Бестселлеры",
-      ctaSecondary: "Проекты",
-      missionLabel: "Ценность",
-      missionText: "• Наши обязательства: безопасные продукты с технологией отслеживания.\n• Единственная жемчужная индустрия, использующая NFT сертификаты.\n• Прозрачное управление активами в будущем.",
+    rarePearlExchange: {
+      badge: "Глобальный рынок",
+      title: "Биржа Редкого Жемчуга",
+      description: "Откройте для себя самую совершенную в мире платформу для торговли элитным жемчугом и цифровыми активами класса люкс.",
+      cta: "Перейти на рынок",
+      features: [
+        { title: "Аутентификация", desc: "Верификация каждого камня в реальном времени через блокчейн." },
+        { title: "Прозрачность", desc: "Полное отслеживание происхождения от океана до владельца." },
+        { title: "Безопасность", desc: "Стабильность, обеспеченная активами, и безопасное цифровое хранение." }
+      ]
     }
   },
   KO: { 
     nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃", getStarted: "투자자" }, 
     common: { back: "뒤로", status: "상태", completed: "완료" },
-    hero: {
-      badge: "디지털 우아함의 재정의",
-      title1: "제네시스",
-      title2: "디지털 진주",
-      description: "PT. Genesis Digital Pearl은 17년 전 인도네시아 군도의 해양 자원을 발굴하는 선구자로 여정을 시작했습니다.",
-      ctaPrimary: "베스트셀러",
-      ctaSecondary: "프로젝트",
-      missionLabel: "핵심 가치",
-      missionText: "• 우리의 약속: 정품 추적 기술을 통한 안전한 제품.\n• NFT 디지털 인증서를 사용하는 유일한 진주 산업.\n• 미래를 위한 투명하고 가치 있는 자산 관리.",
+    rarePearlExchange: {
+      badge: "글로벌 마켓",
+      title: "희귀 진주 거래소",
+      description: "엘리트 진주 무역과 디지털 럭셔리 자산을 위한 세계에서 가장 정교한 플랫폼을 경험하십시오.",
+      cta: "마켓 보기",
+      features: [
+        { title: "인증", desc: "블록체인을 통한 모든 보석의 실시간 검증." },
+        { title: "투명성", desc: "바다에서 소유주까지의 완전한 출처 추적." },
+        { title: "보안", desc: "자산 기반의 안정성과 안전한 디지털 트윈 보관." }
+      ]
     }
   },
   IT: { 
     nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "INVESTITORE" }, 
     common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" },
-    hero: {
-      badge: "Ridefinire l'Eleganza Digitale",
-      title1: "GENESIS",
-      title2: "PERLA DIGITALE",
-      description: "PT. Genesis Digital Pearl ha iniziato il suo viaggio 17 anni fa come pioniera nello scoprire la ricchezza marina dell'arcipelago indonesiano.",
-      ctaPrimary: "I più venduti",
-      ctaSecondary: "Progetti",
-      missionLabel: "Valore core",
-      missionText: "• Il nostro impegno: prodotti sicuri con tecnologia di tracciabilità autentica.\n• L'unica industria di perle che si trasforma usando certificati NFT.\n• Gestione degli asset trasparente per il futuro.",
+    rarePearlExchange: {
+      badge: "Mercato Globale",
+      title: "Borsa delle Perle Rare",
+      description: "Scopri la piattaforma più sofisticata al mondo per il commercio di perle d'élite e asset digitali di lusso.",
+      cta: "Vedi Mercato",
+      features: [
+        { title: "Autenticazione", desc: "Verifica in tempo reale di ogni gemma tramite blockchain." },
+        { title: "Trasparenza", desc: "Tracciamento completo della provenienza dall'oceano al proprietario." },
+        { title: "Sicurezza", desc: "Stabilità garantita da asset e custodia digitale sicura." }
+      ]
     }
   },
   PT: { 
     nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "INVESTIDOR" }, 
     common: { back: "Voltar", status: "Status", completed: "CONCLUÍDO" },
-    hero: {
-      badge: "Redefinindo a Elegância Digital",
-      title1: "GENESIS",
-      title2: "PÉROLA DIGITAL",
-      description: "PT. Genesis Digital Pearl começou sua jornada há 17 anos como pioneira na descoberta da riqueza marinha do arquipélago indonésio.",
-      ctaPrimary: "Mais vendidos",
-      ctaSecondary: "Projetos",
-      missionLabel: "Valor central",
-      missionText: "• Nosso compromisso: produtos seguros com tecnologia de rastreabilidade autêntica.\n• A única indústria perlífera que se transforma usando certificados NFT.\n• Gestão de ativos transparente e valiosa no futuro.",
+    rarePearlExchange: {
+      badge: "Mercado Global",
+      title: "Bolsa de Pérolas Raras",
+      description: "Experimente a plataforma mais sofisticada do mundo para o comércio de pérolas de elite e ativos digitais de luxo.",
+      cta: "Ver Mercado",
+      features: [
+        { title: "Autenticação", desc: "Verificação em tempo real de cada gema usando blockchain." },
+        { title: "Transparência", desc: "Rastreamento completo da proveniência, do oceano ao proprietário." },
+        { title: "Segurança", Portuguese: "Estabilidade lastreada em ativos e custódia digital segura." }
+      ]
     }
   },
   HI: { 
     nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
     common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" },
-    hero: {
-      badge: "डिजिटल लालित्य को पुनर्परिभाषित करना",
-      title1: "जेनेसिस",
-      title2: "डिजिटल मोती",
-      description: "PT. Genesis Digital Pearl ने 17 साल पहले इंडोनेशियाई द्वीप समूह की समुद्री संपत्ति को उजागर करने में एक अग्रणी के रूप में अपनी यात्रा शुरू की थी।",
-      ctaPrimary: "सबसे अधिक बिकने वाला",
-      ctaSecondary: "परियोजनाएं",
-      missionLabel: "मुख्य मूल्य",
-      missionText: "• हमारी प्रतिबद्धता: प्रामाणिक पता लगाने की क्षमता वाली तकनीक के साथ सुरक्षित उत्पाद।\n• एनएफटी डिजिटल प्रमाणपत्रों का उपयोग करने वाला एकमात्र मोती उद्योग।\n• भविष्य में पारदर्शी और मूल्यवान संपत्ति प्रबंधन।",
+    rarePearlExchange: {
+      badge: "वैश्विक बाजार",
+      title: "दुर्लभ मोती विनिमय",
+      description: "कुलीन मोती व्यापार और डिजिटल विलासिता संपत्तियों के लिए दुनिया के सबसे परिष्कृत मंच का अनुभव करें।",
+      cta: "बाजार देखें",
+      features: [
+        { title: "प्रमाणीकरण", desc: "ब्लॉकचेन का उपयोग करके प्रत्येक रत्न का वास्तविक समय सत्यापन।" },
+        { title: "पारदर्शिता", desc: "समुद्र से मालिक तक पूर्ण उत्पत्ति ट्रैकिंग।" },
+        { title: "सुरक्षा", desc: "संपत्ति-समर्थित स्थिरता और सुरक्षित डिजिटल कस्टडी।" }
+      ]
     }
   },
   TR: { 
     nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "YATIRIMCI" }, 
     common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
-    hero: {
-      badge: "Dijital Zarafeti Yeniden Tanımlıyoruz",
-      title1: "GENESIS",
-      title2: "DİJİTAL İNCİ",
-      description: "PT. Genesis Digital Pearl, yolculuğuna 17 yıl önce Endonezya takımadalarının deniz zenginliğini ortaya çıkarmada öncü olarak başladı.",
-      ctaPrimary: "En Çok Satanlar",
-      ctaSecondary: "Projeler",
-      missionLabel: "Temel değer",
-      missionText: "• Taahhüdümüz: otantik izlenebilirlik teknolojisi ile güvenli ürünler.\n• NFT dijital sertifikalarıyla dönüşen tek inci endüstrisi.\n• Gelecekte daha şeffaf ve değerli varlık yönetimi.",
+    rarePearlExchange: {
+      badge: "Küresel Pazar",
+      title: "Nadir İnci Borsası",
+      description: "Seçkin inci ticareti ve dijital lüks varlıklar için dünyanın en gelişmiş platformunu deneyimleyin.",
+      cta: "Pazarı Görüntüle",
+      features: [
+        { title: "Kimlik Doğrulama", desc: "Blockchain kullanarak her mücevherin gerçek zamanlı doğrulanması." },
+        { title: "Şeffaflık", desc: "Okyanustan sahibine kadar tam köken takibi." },
+        { title: "Güvenlik", desc: "Varlık destekli istikrar ve güvenli dijital emanet." }
+      ]
     }
   },
   VI: { 
     nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "NHÀ ĐẦU TƯ" }, 
     common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" },
-    hero: {
-      badge: "Định nghĩa lại sự sang trọng kỹ thuật số",
-      title1: "GENESIS",
-      title2: "NGỌC TRAI KỸ THUẬT SỐ",
-      description: "PT. Genesis Digital Pearl bắt đầu hành trình của mình từ 17 năm trước với tư cách là người tiên phong trong việc khám phá sự giàu có của biển đảo Indonesia.",
-      ctaPrimary: "Bán chạy nhất",
-      ctaSecondary: "Dự án",
-      missionLabel: "Giá trị cốt lõi",
-      missionText: "• Cam kết của chúng tôi: sản phẩm an toàn với công nghệ truy xuất nguồn gốc.\n• Ngành công nghiệp ngọc trai duy nhất chuyển đổi bằng chứng chỉ số NFT.\n• Quản lý giá trị tài sản minh bạch và có giá trị trong tương lai.",
+    rarePearlExchange: {
+      badge: "Thị trường Toàn cầu",
+      title: "Sàn Giao Dịch Ngọc Trai Quý Hiếm",
+      description: "Trải nghiệm nền tảng tinh vi nhất thế giới dành cho giao dịch ngọc trai cao cấp và tài sản kỹ thuật số xa xỉ.",
+      cta: "Xem Thị trường",
+      features: [
+        { title: "Xác thực", desc: "Xác minh thời gian thực của mọi viên đá quý bằng blockchain." },
+        { title: "Minh bạch", desc: "Theo dõi nguồn gốc đầy đủ từ đại dương đến chủ sở hữu." },
+        { title: "Bảo mật", desc: "Ổn định dựa trên tài sản và lưu ký kỹ thuật số an toàn." }
+      ]
     }
   },
   TH: { 
     nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
     common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
-    hero: {
-      badge: "นิยามใหม่ของความสง่างามแบบดิจิทัล",
-      title1: "เจเนซิส",
-      title2: "ไข่มุกดิจิทัล",
-      description: "PT. Genesis Digital Pearl เริ่มต้นการเดินทางเมื่อ 17 ปีก่อนในฐานะผู้บุกเบิกในการค้นพบความมั่งคั่งทางทะเลของหมู่เกาะอินโดนีเซีย",
-      ctaPrimary: "สินค้าขายดี",
-      ctaSecondary: "โครงการ",
-      missionLabel: "ค่านิยมหลัก",
-      missionText: "• ความมุ่งมั่นของเรา: ผลิตภัณฑ์ที่ปลอดภัยด้วยเทคโนโลยีการตรวจสอบย้อนกลับที่แท้จริง\n• อุตสาหกรรมไข่มุกเพียงแห่งเดียวที่เปลี่ยนแปลงโดยใช้ใบรับรองดิจิทัล NFT\n• การจัดการมูลค่าสินทรัพย์ให้โปร่งใสและมีมูลค่ามากขึ้นในอนาคต",
+    rarePearlExchange: {
+      badge: "ตลาดระดับโลก",
+      title: "ตลาดแลกเปลี่ยนไข่มุกหายาก",
+      description: "สัมผัสประสบการณ์แพลตฟอร์มที่ล้ำสมัยที่สุดในโลกสำหรับการค้าไข่มุกระดับพรีเมียมและสินทรัพย์ดิจิทัลสุดหรู",
+      cta: "ดูตลาด",
+      features: [
+        { title: "การยืนยันตัวตน", desc: "ตรวจสอบอัญมณีทุกเม็ดแบบเรียลไทม์ด้วยบล็อกเชน" },
+        { title: "ความโปร่งใส", desc: "ติดตามที่มาอย่างสมบูรณ์จากมหาสมุทรจนถึงมือเจ้าของ" },
+        { title: "ความปลอดภัย", desc: "ความมั่นคงที่มีสินทรัพย์ค้ำประกันและการดูแลแบบดิจิทัลที่ปลอดภัย" }
+      ]
     }
   },
   NL: { 
     nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "INVESTEERDER" }, 
     common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
-    hero: {
-      badge: "Digitale elegantie opnieuw gedefinieerd",
-      title1: "GENESIS",
-      title2: "DIGITALE PAREL",
-      description: "PT. Genesis Digital Pearl begon zijn reis 17 jaar geleden als pionier in het ontdekken van de maritieme rijkdom van de Indonesische archipel.",
-      ctaPrimary: "Bestsellers",
-      ctaSecondary: "Projecten",
-      missionLabel: "Kernwaarde",
-      missionText: "• Onze belofte: veilige producten met authentieke traceerbaarheidstechnologie.\n• De enige parelindustrie die transformeert met NFT-certificaten.\n• Transparant vermogensbeheer voor de toekomst.",
+    rarePearlExchange: {
+      badge: "Wereldwijde Marktplaats",
+      title: "Zeldzame Parelbörs",
+      description: "Ervaar 's werelds meest geavanceerde platform voor de handel in elite-parels und digitale luxe-activa.",
+      cta: "Bekijk Marktplaats",
+      features: [
+        { title: "Authenticatie", desc: "Real-time verificatie van elk juweel via blockchain." },
+        { title: "Transparantie", desc: "Volledige herkomsttracering van oceaan tot eigenaar." },
+        { title: "Veiligheid", desc: "Door activa gedekte stabiliteit und veilige digitale bewaring." }
+      ]
     }
   },
   SV: { 
     nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "INVESTERARE" }, 
     common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
-    hero: {
-      badge: "Definierar om digital elegans",
-      title1: "GENESIS",
-      title2: "DIGITAL PÄRLA",
-      description: "PT. Genesis Digital Pearl började sin resa för 17 år sedan som en pionjär i att upptäcka de maritima rikedomarna i den indonesiska skärgården.",
-      ctaPrimary: "Bästsäljare",
-      ctaSecondary: "Projekt",
-      missionLabel: "Kärnvärde",
-      missionText: "• Vårt åtagande: säkra produkter med autentisk spårbarhetsteknik.\n• Den enda pärlindustrin som omvandlas med NFT-certifikat.\n• Transparent kapitalförvaltning för framtiden.",
+    rarePearlExchange: {
+      badge: "Global Marknadsplats",
+      title: "Sällsynt Pärlbörs",
+      description: "Upplev världens mest sofistikerade plattform för handel med elitpärlor och digitala lyxtillgångar.",
+      cta: "Visa Marknadsplats",
+      features: [
+        { title: "Autentisering", desc: "Realtidsverifiering av varje pärla med blockchain." },
+        { title: "Transparens", desc: "Fullständig spårning av ursprung från hav till ägare." },
+        { title: "Säkerhet", desc: "Tillgångsbackad stabilitet och säker digital förvaring." }
+      ]
     }
   },
   PL: { 
     nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "INWESTOR" }, 
     common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
-    hero: {
-      badge: "Cyfrowa elegancja na nowo",
-      title1: "GENESIS",
-      title2: "CYFROWA PERŁA",
-      description: "PT. Genesis Digital Pearl rozpoczęło swoją podróż 17 lat temu jako pionier w odkrywaniu bogactw morskich archipelagu indonezyjskiego.",
-      ctaPrimary: "Bestsellery",
-      ctaSecondary: "Projekty",
-      missionLabel: "Wartość",
-      missionText: "• Nasze zobowiązanie: bezpieczne produkty z autentyczną technologią śledzenia.\n• Jedyny przemysł perłowy przekształcony za pomocą certyfikatów NFT.\n• Transparentne zarządzanie aktywami w przyszłości.",
+    rarePearlExchange: {
+      badge: "Globalny Rynek",
+      title: "Giełda Rzadkich Pereł",
+      description: "Poznaj najbardziej zaawansowaną na świecie platformę handlu elitarnymi perłami i cyfrowymi aktywami luksusowymi.",
+      cta: "Zobacz Giełdę",
+      features: [
+        { title: "Autentykacja", desc: "Weryfikacja każdego klejnotu w czasie rzeczywistym dzięki blockchain." },
+        { title: "Transparentność", desc: "Pełne śledzenie pochodzenia od oceanu do właściciela." },
+        { title: "Bezpieczeństwo", desc: "Stabilność oparta na aktywach i bezpieczne cyfrowe powiernictwo." }
+      ]
     }
   },
   MS: { 
     nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "PELABUR" }, 
     common: { back: "Kembali", status: "Status", completed: "SELESAI" },
-    hero: {
-      badge: "Mentakrif Semula Keanggunan Digital",
-      title1: "GENESIS",
-      title2: "MUTIARA DIGITAL",
-      description: "PT. Genesis Digital Pearl memulakan perjalanannya 17 tahun lalu sebagai perintis dalam mendedahkan kekayaan laut kepulauan Indonesia.",
-      ctaPrimary: "Terlaris",
-      ctaSecondary: "Projek",
-      missionLabel: "Nilai teras",
-      missionText: "• Komitmen kami: produk selamat dengan teknologi pengesanan tulen.\n• Satu-satunya industri mutiara yang berubah menggunakan sijil digital NFT.\n• Menguruskan nilai aset secara telus untuk masa depan.",
+    rarePearlExchange: {
+      badge: "Pasaran Global",
+      title: "Bursa Mutiara Langka",
+      description: "Alami platform paling canggih di dunia untuk perdagangan mutiara elit dan aset mewah digital.",
+      cta: "Lihat Bursa",
+      features: [
+        { title: "Autentikasi", desc: "Pengesahan masa nyata bagi setiap permata menggunakan blockchain." },
+        { title: "Ketelusan", desc: "Penjejakan provenans penuh dari lautan hingga ke pemilik." },
+        { title: "Keselamatan", desc: "Kestabilan berasaskan aset dan simpanan digital yang selamat." }
+      ]
     }
   },
   UK: { 
     nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "ІНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    hero: {
-      badge: "Нове визначення цифрової елегантності",
-      title1: "ГЕНЕЗИС",
-      title2: "ЦИФРОВА ПЕРЛИНА",
-      description: "PT. Genesis Digital Pearl розпочала свій шлях 17 років тому як піонер у відкритті морських багатств індонезійського архіпелагу.",
-      ctaPrimary: "Бестселери",
-      ctaSecondary: "Проєкти",
-      missionLabel: "Цінність",
-      missionText: "• Наше зобов'язання: безпечні продукти з технологією відстеження.\n• Єдина перлова індустрія, що використовує NFT сертифікати.\n• Прозоре управління активами в майбутньому.",
+    rarePearlExchange: {
+      badge: "Глобальний ринок",
+      title: "Біржа рідкісних перлів",
+      description: "Відчуйте найдосконалішу у світі платформу для торгівлі елітними перлами та цифровими активами класу люкс.",
+      cta: "Перейти на біржу",
+      features: [
+        { title: "Автентифікація", desc: "Верифікація кожного каменю в реальному часі через блокчейн." },
+        { title: "Прозорість", desc: "Повне відстеження походження від океану до власника." },
+        { title: "Безпека", desc: "Стабільність, забезпечена активами, та безпечне цифрове зберігання." }
+      ]
     }
   },
   EL: { 
     nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "ΕΠΕΝΔΥΤΗΣ" }, 
     common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
-    hero: {
-      badge: "Επαναπροσδιορίζοντας την Ψηφιακή Κομψότητα",
-      title1: "GENESIS",
-      title2: "ΨΗΦΙΑΚΟ ΜΑΡΓΑΡΙΤΑΡΙ",
-      description: "Η PT. Genesis Digital Pearl ξεκίνησε το ταξίδι της πριν από 17 χρόνια ως πρωτοπόρος στην αποκάλυψη του θαλάσσιου πλούτου του ινδονησιακού αρχιπελάγους.",
-      ctaPrimary: "Best Sellers",
-      ctaSecondary: "Έργα",
-      missionLabel: "Αξία",
-      missionText: "• Η δέσμευσή μας: ασφαλή προϊόντα με τεχνολογία ιχνηλασιμότητας.\n• Η μόνη βιομηχανία μαργαριταριών που μετασχηματίζεται με πιστοποιητικά NFT.\n• Διαφανής διαχείριση περιουσιακών στοιχείων για το μέλλον.",
+    rarePearlExchange: {
+      badge: "Παγκόσμια Αγορά",
+      title: "Ανταλλακτήριο Σπάνιων Μαργαριταριών",
+      description: "Ζήστε την πιο εξελιγμένη πλατφόρμα στον κόσμο για το εμπόριο εκλεκτών μαργαριταριών και ψηφιακών περιουσιακών στοιχείων πολυτελείας.",
+      cta: "Δείτε την Αγορά",
+      features: [
+        { title: "Αυθεντικοποίηση", desc: "Επαλήθευση κάθε πολύτιμου λίθου σε πραγματικό χρόνο μέσω blockchain." },
+        { title: "Διαφάνεια", desc: "Πλήρης παρακολούθηση προέλευσης από τον ωκεανό έως τον ιδιοκτήτη." },
+        { title: "Ασφάλεια", desc: "Σταθερότητα βασισμένη σε περιουσιακά στοιχεία και ασφαλής ψηφιακή φύλαξη." }
+      ]
     }
   }
 };
