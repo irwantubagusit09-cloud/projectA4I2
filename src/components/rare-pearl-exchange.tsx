@@ -42,39 +42,39 @@ export function RarePearlExchange() {
         </div>
       </div>
 
-      {/* Dynamic Price Section with Soft Gray Full-Width Background - "Tidak Bertepi" */}
-      <div className="w-full bg-[#F2F2F2] mt-32 py-20 border-y border-primary/5">
-        <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-3 gap-12 max-w-6xl mx-auto">
+      {/* Dynamic Price Section - Slimmed down and contained */}
+      <div className="container mx-auto px-6 mt-24">
+        <div className="bg-[#F2F2F2] py-8 px-6 md:px-12 rounded-[2.5rem] border border-primary/5 max-w-4xl mx-auto shadow-sm">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
             {/* Column 1: Pearl Price This Month */}
             <div className="text-center animate-fade-in [animation-delay:400ms]">
-              <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
+              <h3 className="text-[9px] md:text-[10px] font-bold text-primary uppercase tracking-[0.4em] opacity-60">
                 {data.priceTitle}
               </h3>
-              <div className="w-8 h-px bg-secondary/40 mx-auto mt-4 mb-4" />
-              <p className="text-primary text-sm font-medium tracking-wide">
+              <div className="w-6 h-px bg-secondary/30 mx-auto mt-2 mb-2" />
+              <p className="text-primary text-[11px] md:text-xs font-medium tracking-wide italic">
                 {data.monthlyPriceValue}
               </p>
             </div>
             
             {/* Column 2: Buy Price */}
             <div className="text-center animate-fade-in [animation-delay:500ms]">
-              <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
+              <h3 className="text-[9px] md:text-[10px] font-bold text-primary uppercase tracking-[0.4em] opacity-60">
                 {data.buyPriceTitle}
               </h3>
-              <div className="w-8 h-px bg-secondary/40 mx-auto mt-4 mb-4" />
-              <p className="text-secondary text-sm font-bold tracking-widest">
+              <div className="w-6 h-px bg-secondary/30 mx-auto mt-2 mb-2" />
+              <p className="text-secondary text-[11px] md:text-xs font-bold tracking-widest">
                 {data.buyPriceValue}
               </p>
             </div>
 
             {/* Column 3: Sell Price */}
             <div className="text-center animate-fade-in [animation-delay:600ms]">
-              <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
+              <h3 className="text-[9px] md:text-[10px] font-bold text-primary uppercase tracking-[0.4em] opacity-60">
                 {data.sellPriceTitle}
               </h3>
-              <div className="w-8 h-px bg-secondary/40 mx-auto mt-4 mb-4" />
-              <p className="text-primary text-sm font-medium tracking-wide">
+              <div className="w-6 h-px bg-secondary/30 mx-auto mt-2 mb-2" />
+              <p className="text-primary text-[11px] md:text-xs font-medium tracking-wide">
                 {data.sellPriceValue}
               </p>
             </div>
