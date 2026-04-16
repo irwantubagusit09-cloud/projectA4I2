@@ -1,3 +1,4 @@
+
 export const translations = {
   EN: {
     nav: {
@@ -451,6 +452,182 @@ export const translations = {
         { title: "Community Impact", content: "We empower local communities by providing elite training and sustainable employment in the pearl industry." }
       ],
       quote: "We don't just grow pearls; we nurture the natural wealth of the archipelago for the world to see."
+    },
+    roadmap: {
+      badge: "Strategic Roadmap",
+      title: "Navigating the Future",
+      description: "Our journey from Indonesian heritage to a global digital ecosystem of luxury and trust.",
+      items: [
+        { title: "Foundation & Cultivation", desc: "Establishing our pearl cultivation centers in Lombok and developing our core partnership network across the archipelago." },
+        { title: "Digital Transformation", desc: "Launching the NFT-based provenance system and AI-driven monitoring for sustainable farm management." },
+        { title: "Global Ecosystem Expansion", desc: "Expanding our digital trade platform to European markets and launching the elite concierge services in Singapore." },
+        { title: "Digital Currency Integration", desc: "Implementing our native utility token to facilitate seamless global transactions and loyalty rewards within the pearl ecosystem." },
+        { title: "Future Innovation", desc: "Pioneering the next generation of luxury digital assets and fully integrating sustainable ocean-tech with global finance." }
+      ]
+    },
+    investor: {
+      badge: "Ecosystem Partnerships",
+      title: "Strategic Business Network",
+      description: "Join our global alliance of luxury commodity traders, technology providers, and institutional investors.",
+      cta: "EXPLORE THE ECOSYSTEM",
+      ecosystem: {
+        blockchain: "Secure digital ledger technology.",
+        rwa: "Physical asset tokenization.",
+        cultivation: "Elite pearl nurturing in Lombok.",
+        museum: "Preserving pearl history and heritage.",
+        marketplace: "Global luxury trade platform."
+      },
+      stats: {
+        growth: "Global Reach", growthVal: "24+", growthDesc: "Strategic node partners worldwide.",
+        security: "Asset Vaulting", securityVal: "100%", securityDesc: "Insured physical and digital custody.",
+        returns: "Projected Yield", returnsVal: "18.5%", returnsDesc: "Annual ecosystem volume growth."
+      },
+      transparency: {
+        title: "Transparency & Trust",
+        description: "We provide comprehensive reporting and real-time asset monitoring for all registered business partners.",
+        interestTitle: "Investor Relations",
+        interestDesc: "Access our detailed fiscal reports, strategic roadmaps, and governance frameworks in our secure document hub.",
+        downloadCta: "ACCESS IR DECK"
+      }
+    },
+    projectDetails: {
+      rwa: {
+        badge: "Asset Evolution",
+        title: "Real World Asset (RWA) Tokenization",
+        subtitle: "The Future of Liquid Luxury",
+        narrativeHeader: "Democratizing Elite Commodities",
+        narrative: "Our RWA project transforms physical South Sea Pearl stock into high-liquidity digital assets. By fractionally tokenizing large-scale harvests, we enable institutional and private investors to participate in the value appreciation of luxury commodities without the logistical burden of physical storage and insurance.",
+        narrativeBadges: ["Blockchain Backed", "Instant Settlement"],
+        budgetTitle: "Capital Allocation",
+        budgetText: "Strategic investment in technology and secure physical vaulting infrastructure.",
+        budgetList: [
+          { cost: "$1.5M", item: "Tech Infrastructure", desc: "Development of smart contracts and RWA minting platform." },
+          { cost: "$800K", item: "Security & Vaulting", desc: "Grade-A physical storage and insurance for reserve stocks." }
+        ],
+        benefitsTitle: "Ecosystem Benefits",
+        benefitsText: "Unlocking value for investors and producers alike.",
+        benefitsList: [
+          { title: "24/7 Liquidity", desc: "Trade digital twins of physical pearls on secondary markets." },
+          { title: "Asset Stability", desc: "Hedge against inflation with tangible, luxury commodities." }
+        ],
+        ctaTitle: "Join the RWA Movement",
+        ctaButton: "Contact Partnership Team"
+      },
+      crypto: {
+        badge: "Ecosystem Utility",
+        title: "GDP Utility Token Integration",
+        subtitle: "Global Trade Standard",
+        narrativeHeader: "Seamless Luxury Commerce",
+        narrative: "The GDP Token is the native currency of our ecosystem, designed to facilitate cross-border trade between cultivators, jewelry houses, and collectors. By eliminating traditional banking delays and high fees, we enable a truly global marketplace for Indonesian South Sea Pearls.",
+        narrativeBadges: ["Eco-Native", "Rapid Trade"],
+        budgetTitle: "Development Budget",
+        budgetText: "Prioritizing security, compliance, and user accessibility.",
+        budgetList: [
+          { cost: "$2.2M", item: "Tokenomics & Compliance", desc: "Regulatory licensing and economic model verification." },
+          { cost: "$1.2M", item: "Liquidity Pools", desc: "Ensuring stable exchange rates within the luxury marketplace." }
+        ],
+        benefitsTitle: "Token Utility",
+        benefitsText: "Driving efficiency in the global luxury trade.",
+        benefitsList: [
+          { title: "Zero Fees", desc: "Native transactions within the GDP ecosystem are feeless." },
+          { title: "Staking Rewards", desc: "Earn rewards for supporting ecosystem stability." }
+        ],
+        ctaTitle: "Explore GDP Currency",
+        ctaButton: "View Whitepaper"
+      },
+      museum: {
+        badge: "Maritime Legacy",
+        title: "The GDP Pearl Museum",
+        subtitle: "Preserving Natural Heritage",
+        narrativeHeader: "Education & Inspiration",
+        narrative: "Located in the heart of Lombok, the GDP Pearl Museum is a state-of-the-art facility dedicated to the history, science, and art of pearl cultivation. We aim to preserve the maritime heritage of the Indonesian archipelago while showcasing the technological future of the industry.",
+        narrativeBadges: ["Cultural Hub", "Global Tourism"],
+        budgetTitle: "Project Funding",
+        budgetText: "A multi-phase construction and curation strategy.",
+        budgetList: [
+          { cost: "$3.5M", item: "Facility Construction", desc: "Architectural design and sustainable building materials." },
+          { cost: "$1.2M", item: "Curation & Tech", desc: "Interactive exhibits and historical artifact acquisition." }
+        ],
+        benefitsTitle: "Impact & Community",
+        benefitsText: "Empowering Lombok and preserving Indonesian history.",
+        benefitsList: [
+          { title: "Global Tourism", desc: "Attracting international visitors to Lombok's coastal region." },
+          { title: "Education", desc: "Training for next-generation marine biologists and divers." }
+        ],
+        ctaTitle: "Visit the Legacy",
+        ctaButton: "Book a Virtual Tour"
+      },
+      pearlCertification: {
+        badge: "Absolute Trust",
+        title: "NFT Provenance Certification",
+        subtitle: "Digital DNA for Every Gem",
+        narrativeHeader: "Eliminating Counterfeits",
+        narrative: "Every GDP pearl is issued with a secure NFT certificate. This 'Digital Birth Certificate' tracks every touchpoint from the exact oyster nucleation to the final sale, ensuring that buyers have absolute confidence in the authenticity and quality of their investment.",
+        narrativeBadges: ["Tamper Proof", "Immutable Ledger"],
+        budgetTitle: "Technical Budget",
+        budgetText: "Development of micro-RFID and blockchain linking protocols.",
+        budgetList: [
+          { cost: "$900K", item: "R&D Protocol", desc: "Micro-RFID integration for juvenile oysters." },
+          { cost: "$600K", item: "Minting System", desc: "Automated high-throughput NFT issuance platform." }
+        ],
+        benefitsTitle: "Why Certification Matters",
+        benefitsText: "Protecting the integrity of high-value assets.",
+        benefitsList: [
+          { title: "Resale Value", desc: "Proven authenticity increases value on secondary markets." },
+          { title: "Global Trust", desc: "Recognized standard for international trade compliance." }
+        ],
+        ctaTitle: "Verify Your Gem",
+        ctaButton: "Go to Validator"
+      },
+      pearlTrading: {
+        badge: "Global Node",
+        title: "The B2B Trading Platform",
+        subtitle: "Connecting Lombok to the World",
+        narrativeHeader: "Direct-to-Trade Efficiency",
+        narrative: "Our trading platform removes intermediaries from the supply chain, allowing jewelry houses and collectors to buy directly from the source. With integrated logistics and automated customs documentation, GDP is the new standard for luxury maritime trade.",
+        narrativeBadges: ["Direct Sourcing", "AI Logistics"],
+        budgetTitle: "Execution Budget",
+        budgetText: "Expanding our digital and physical logistics footprint.",
+        budgetList: [
+          { cost: "$1.8M", item: "Platform Engine", desc: "AI-driven order matching and logistics automation." },
+          { cost: "$700K", item: "Global Nodes", desc: "Regional logistics centers in Singapore and Paris." }
+        ],
+        benefitsTitle: "Trading Power",
+        benefitsText: "Faster, safer, and more transparent transactions.",
+        benefitsList: [
+          { title: "Fair Pricing", desc: "Market-driven pricing benchmarks for producers and buyers." },
+          { title: "Instant Trade", desc: "Settlement in seconds via integrated blockchain rails." }
+        ],
+        ctaTitle: "Start Trading",
+        ctaButton: "Apply for Partner Account"
+      }
+    },
+    irDeck: {
+      backToInvestor: "Back to Business Partners",
+      documentHub: "Document Hub",
+      title: "Investor Relations Deck",
+      description: "Our comprehensive library of fiscal reports, strategic roadmaps, and corporate governance documents for registered partners.",
+      sections: {
+        financials: "Fiscal Kinerja", financialsDesc: "Detailed revenue analysis and ecosystem metrics.",
+        roadmap: "Strategic Path", roadmapDesc: "Our 10-year vision for digital luxury growth.",
+        governance: "Audit & Ethics", governanceDesc: "Blockchain-backed transparency and ethical protocols."
+      },
+      downloadNotice: "Authorized access required for document download. All activities are recorded for security audit."
+    },
+    digitalTransformationPage: {
+      backToHome: "Back to Home",
+      badge: "Industry 4.0",
+      title: "Digital Transformation",
+      subtitle: "The Genesis Protocol",
+      intro: "Genesis Digital Pearl is at the forefront of merging high-value maritime commodities with decentralized ledger technology.",
+      sections: [
+        { title: "Blockchain DNA", content: "We assign a unique cryptographic identity to every physical gem, ensuring total transparency." },
+        { title: "RWA Liquidity", content: "Enabling fractional ownership of pearl reserves to unlock global capital markets." },
+        { title: "Smart Contracts", content: "Automating luxury trade protocols for rapid and secure global settlements." },
+        { title: "IoT Monitoring", content: "Using real-time ocean sensors to optimize cultivation and environmental health." }
+      ],
+      ctaTitle: "Experience the Future",
+      ctaButton: "View Technical Specs"
     }
   },
   ID: {
@@ -769,6 +946,7 @@ export const translations = {
   ZH: { 
     nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资" }, 
     common: { back: "返回", status: "状态", completed: "已完成" },
+    about: { systemTitle: "GDP 系统", systemBadge: "技术基础" },
     rarePearlExchange: {
       badge: "全球市场",
       title: "稀有珍珠交易",
@@ -779,21 +957,12 @@ export const translations = {
         { title: "透明度", desc: "从海洋到主人的完整来源跟踪。" },
         { title: "安全", desc: "资产支持的稳定性和安全的数字双胞胎托管。" }
       ]
-    },
-    hero: {
-      badge: "重新定义数字优雅",
-      title1: "创世纪",
-      title2: "数字珍珠",
-      description: "PT. Genesis Digital Pearl 开始于17年前，是揭开印度尼西亚群岛海洋财富的先驱。从在小船上的简单航行到与传统潜水员和当地社区的互动，我们发现了天然珍珠、古代珍珠和稀有文物，这些都成为了我们宏伟愿景的基础。",
-      ctaPrimary: "最畅销",
-      ctaSecondary: "项目",
-      missionLabel: "核心价值",
-      missionText: "• 我们的承诺：产品从生产者到消费者都具有真实的溯源技术。\n• 唯一使用NFT数字证书转型的珍珠产业。\n• 管理资产价值，使其在未来更加透明和有价值。",
     }
   },
   ES: { 
     nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "INVERSOR" }, 
     common: { back: "Volver", status: "Estado", completed: "COMPLETADO" },
+    about: { systemTitle: "EL SISTEMA GDP", systemBadge: "Fundación Tecnológica" },
     rarePearlExchange: {
       badge: "Mercado Global",
       title: "Bolsa de Perlas Raras",
@@ -802,13 +971,14 @@ export const translations = {
       features: [
         { title: "Autenticación", desc: "Verificación en tiempo real de cada gema usando blockchain." },
         { title: "Transparencia", desc: "Seguimiento completo de la procedencia desde el océano hasta el propietario." },
-        { title: "Seguridad", desc: "Estabilidad respaldada por activos y custodia digital segura." }
+        { title: "Seguridad", desc: "Stabilidad respaldada por activos y custodia digital segura." }
       ]
     }
   },
   FR: { 
     nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "INVESTISSEUR" }, 
     common: { back: "Retour", status: "Statut", completed: "TERMINÉ" },
+    about: { systemTitle: "LE SYSTÈME GDP", systemBadge: "Fondation Technologique" },
     rarePearlExchange: {
       badge: "Marché Mondial",
       title: "Bourse des Perles Rares",
@@ -824,6 +994,7 @@ export const translations = {
   JA: { 
     nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
     common: { back: "戻る", status: "ステータス", completed: "完了" },
+    about: { systemTitle: "GDPシステム", systemBadge: "技術基盤" },
     rarePearlExchange: {
       badge: "グローバル・マーケット",
       title: "希少真珠取引所",
@@ -839,6 +1010,7 @@ export const translations = {
   DE: { 
     nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "INVESTOR" }, 
     common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" },
+    about: { systemTitle: "DAS GDP-SYSTEM", systemBadge: "Technologische Grundlage" },
     rarePearlExchange: {
       badge: "Globaler Marktplatz",
       title: "Seltener Perlenmarkt",
@@ -854,6 +1026,7 @@ export const translations = {
   AR: { 
     nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج", getStarted: "مستثمر" }, 
     common: { back: "رجوع", status: "الحالة", completed: "مكتمل" },
+    about: { systemTitle: "نظام GDP", systemBadge: "الأساس التكنولوجي" },
     rarePearlExchange: {
       badge: "السوق العالمي",
       title: "بورصة اللؤلؤ النادر",
@@ -869,6 +1042,7 @@ export const translations = {
   RU: { 
     nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "ИНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
+    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологический фундамент" },
     rarePearlExchange: {
       badge: "Глобальный рынок",
       title: "Биржа Редкого Жемчуга",
@@ -884,6 +1058,7 @@ export const translations = {
   KO: { 
     nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃", getStarted: "투자자" }, 
     common: { back: "뒤로", status: "상태", completed: "완료" },
+    about: { systemTitle: "GDP 시스템", systemBadge: "기술 기반" },
     rarePearlExchange: {
       badge: "글로벌 마켓",
       title: "희귀 진주 거래소",
@@ -899,10 +1074,11 @@ export const translations = {
   IT: { 
     nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "INVESTITORE" }, 
     common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" },
+    about: { systemTitle: "IL SISTEMA GDP", systemBadge: "Fondazione Tecnologica" },
     rarePearlExchange: {
       badge: "Mercato Globale",
       title: "Borsa delle Perle Rare",
-      description: "Scopri la piattaforma più sofisticata al mondo per il commercio di perle d'élite e asset digitali di lusso.",
+      description: "Scopri la plataforma più sofisticata al mondo per il commercio di perle d'élite e asset digitali di lusso.",
       cta: "Vedi Mercato",
       features: [
         { title: "Autenticazione", desc: "Verifica in tempo reale di ogni gemma tramite blockchain." },
@@ -914,21 +1090,23 @@ export const translations = {
   PT: { 
     nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "INVESTIDOR" }, 
     common: { back: "Voltar", status: "Status", completed: "CONCLUÍDO" },
+    about: { systemTitle: "O SISTEMA GDP", systemBadge: "Fundação Tecnológica" },
     rarePearlExchange: {
       badge: "Mercado Global",
       title: "Bolsa de Pérolas Raras",
-      description: "Experimente a plataforma mais sofisticada do mundo para o comércio de pérolas de elite e ativos digitais de luxo.",
+      description: "Experimente a plataforma mais sofisticada do mundo para el comercio de pérolas de elite e ativos digitais de luxo.",
       cta: "Ver Mercado",
       features: [
         { title: "Autenticação", desc: "Verificação em tempo real de cada gema usando blockchain." },
         { title: "Transparência", desc: "Rastreamento completo da proveniência, do oceano ao proprietário." },
-        { title: "Segurança", Portuguese: "Estabilidade lastreada em ativos e custódia digital segura." }
+        { title: "Segurança", desc: "Estabilidade lastreada em ativos e custódia digital segura." }
       ]
     }
   },
   HI: { 
     nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
     common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" },
+    about: { systemTitle: "GDP प्रणाली", systemBadge: "तकनीकी आधार" },
     rarePearlExchange: {
       badge: "वैश्विक बाजार",
       title: "दुर्लभ मोती विनिमय",
@@ -944,6 +1122,7 @@ export const translations = {
   TR: { 
     nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "YATIRIMCI" }, 
     common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
+    about: { systemTitle: "GDP SİSTEMİ", systemBadge: "Teknolojik Temel" },
     rarePearlExchange: {
       badge: "Küresel Pazar",
       title: "Nadir İnci Borsası",
@@ -959,6 +1138,7 @@ export const translations = {
   VI: { 
     nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "NHÀ ĐẦU TƯ" }, 
     common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" },
+    about: { systemTitle: "HỆ THỐNG GDP", systemBadge: "Nền tảng công nghệ" },
     rarePearlExchange: {
       badge: "Thị trường Toàn cầu",
       title: "Sàn Giao Dịch Ngọc Trai Quý Hiếm",
@@ -974,6 +1154,7 @@ export const translations = {
   TH: { 
     nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
     common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
+    about: { systemTitle: "ระบบ GDP", systemBadge: "รากฐานทางเทคโนโลยี" },
     rarePearlExchange: {
       badge: "ตลาดระดับโลก",
       title: "ตลาดแลกเปลี่ยนไข่มุกหายาก",
@@ -989,6 +1170,7 @@ export const translations = {
   NL: { 
     nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "INVESTEERDER" }, 
     common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
+    about: { systemTitle: "HET GDP-SYSTEEM", systemBadge: "Technologische Basis" },
     rarePearlExchange: {
       badge: "Wereldwijde Marktplaats",
       title: "Zeldzame Parelbörs",
@@ -1004,6 +1186,7 @@ export const translations = {
   SV: { 
     nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "INVESTERARE" }, 
     common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
+    about: { systemTitle: "GDP-SYSTEMET", systemBadge: "Teknologisk grund" },
     rarePearlExchange: {
       badge: "Global Marknadsplats",
       title: "Sällsynt Pärlbörs",
@@ -1019,6 +1202,7 @@ export const translations = {
   PL: { 
     nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "INWESTOR" }, 
     common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
+    about: { systemTitle: "SYSTEM GDP", systemBadge: "Fundament technologiczny" },
     rarePearlExchange: {
       badge: "Globalny Rynek",
       title: "Giełda Rzadkich Pereł",
@@ -1034,6 +1218,7 @@ export const translations = {
   MS: { 
     nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "PELABUR" }, 
     common: { back: "Kembali", status: "Status", completed: "SELESAI" },
+    about: { systemTitle: "SISTEM GDP", systemBadge: "Asas Teknologi" },
     rarePearlExchange: {
       badge: "Pasaran Global",
       title: "Bursa Mutiara Langka",
@@ -1049,6 +1234,7 @@ export const translations = {
   UK: { 
     nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "ІНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
+    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологічний фундамент" },
     rarePearlExchange: {
       badge: "Глобальний ринок",
       title: "Біржа рідкісних перлів",
@@ -1064,10 +1250,11 @@ export const translations = {
   EL: { 
     nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "ΕΠΕΝΔΥΤΗΣ" }, 
     common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
+    about: { systemTitle: "ΤΟ ΣΥΣΤΗΜΑ GDP", systemBadge: "Τεχνολογική Βάση" },
     rarePearlExchange: {
       badge: "Παγκόσμια Αγορά",
       title: "Ανταλλακτήριο Σπάνιων Μαργαριταριών",
-      description: "Ζήστε την πιο εξελιγμένη πλατφόρμα στον κόσμο για το εμπόριο εκλεκτών μαργαριταριών και ψηφιακών περιουσιακών στοιχείων πολυτελείας.",
+      description: "Ζήστε την πιο εξελιγμένη πλατφόρμα στον κόσμο για το εμπόριο εκλεκτών μαργαริταριών και ψηφιακών περιουσιακών στοιχείων πολυτελείας.",
       cta: "Δείτε την Αγορά",
       features: [
         { title: "Αυθεντικοποίηση", desc: "Επαλήθευση κάθε πολύτιμου λίθου σε πραγματικό χρόνο μέσω blockchain." },
