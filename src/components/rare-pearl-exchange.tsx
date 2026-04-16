@@ -35,8 +35,8 @@ export function RarePearlExchange() {
             return (
               <Card key={i} className="border-none shadow-xl bg-background rounded-[2.5rem] group hover:-translate-y-2 transition-all duration-500 overflow-hidden">
                 <CardContent className="p-12 text-center space-y-6">
-                  <div className="w-16 h-16 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto group-hover:bg-primary/10 transition-colors">
-                    <Icon className="w-8 h-8 text-secondary" />
+                  <div className="w-20 h-20 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto group-hover:bg-primary/10 transition-colors">
+                    <Icon className="w-10 h-10 text-secondary" />
                   </div>
                   <div className="space-y-2">
                     <h3 className="text-lg font-bold text-primary group-hover:text-secondary transition-colors uppercase tracking-widest">
