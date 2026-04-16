@@ -41,8 +41,8 @@ export function RarePearlExchange() {
           })}
         </div>
 
-        {/* Dynamic Price Title Section */}
-        <div className="grid md:grid-cols-3 gap-12 max-w-6xl mx-auto mt-20 mb-8">
+        {/* Dynamic Price Title Section - Spasi ditingkatkan dari mt-20 ke mt-32 */}
+        <div className="grid md:grid-cols-3 gap-12 max-w-6xl mx-auto mt-32 mb-8">
           {/* Column 1: Pearl Price This Month */}
           <div className="text-center animate-fade-in [animation-delay:400ms]">
             <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
