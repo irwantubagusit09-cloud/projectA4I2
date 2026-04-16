@@ -14,13 +14,13 @@ export function RarePearlExchange() {
   const icons = [ShieldCheck, Globe, Gem];
 
   return (
-    <section className="py-24 bg-white relative overflow-hidden">
+    <section className="pt-8 pb-20 bg-white relative overflow-hidden">
       {/* Abstract Background Element */}
       <div className="absolute top-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl translate-x-1/3 translate-y-1/3 pointer-events-none" />
 
       <div className="container mx-auto px-6 relative z-10">
-        <div className="max-w-4xl mx-auto text-center space-y-8 mb-16 animate-fade-in">
+        <div className="max-w-4xl mx-auto text-center space-y-8 mb-12 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-widest">
             {data.title}
           </h2>
@@ -52,7 +52,7 @@ export function RarePearlExchange() {
           })}
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-5 justify-center pt-16 animate-fade-in [animation-delay:400ms]">
+        <div className="flex flex-col sm:flex-row gap-5 justify-center pt-12 animate-fade-in [animation-delay:400ms]">
           <Button asChild size="lg" className="rounded-full px-8 py-4 h-auto text-sm font-light uppercase tracking-[0.2em] group bg-primary hover:bg-primary/90 shadow-xl shadow-primary/10 transition-all duration-300 active:scale-95 w-full sm:w-auto">
             <Link href="/shop/loose-pearl" className="flex items-center gap-3">
               {data.cta} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

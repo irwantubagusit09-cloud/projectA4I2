@@ -75,7 +75,7 @@ export function About({ isHomePage = false }: AboutProps) {
     : allValues.filter(v => !v.hasOwnProperty('isProduct') && !v.hasOwnProperty('isFuture'));
 
   return (
-    <section id="about" className={cn("py-24 relative overflow-hidden", isHomePage ? "bg-white" : "bg-transparent")}>
+    <section id="about" className={cn("py-24 relative overflow-hidden", isHomePage ? "bg-white pb-12" : "bg-transparent")}>
       {isHomePage && (
         <div className="w-full mb-16 animate-scale-in">
           <div className="relative w-full max-w-[1400px] mx-auto overflow-hidden bg-black group rounded-none shadow-2xl">
@@ -106,7 +106,7 @@ export function About({ isHomePage = false }: AboutProps) {
           </div>
         )}
 
-        <div className="max-w-[2800px] mx-auto px-12 md:px-20 mb-32">
+        <div className={cn("max-w-[2800px] mx-auto px-12 md:px-20", isHomePage ? "mb-16" : "mb-32")}>
           {isHomePage ? (
             /* Carousel Layout for Home Page with Cinematic Autoplay */
             <Carousel 
