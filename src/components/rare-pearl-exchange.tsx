@@ -21,10 +21,6 @@ export function RarePearlExchange() {
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center space-y-8 mb-16 animate-fade-in">
-          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold uppercase tracking-widest">
-            <Gem className="w-3 h-3 text-secondary" />
-            <span>{data.badge}</span>
-          </div>
           <h2 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-widest">
             {data.title}
           </h2>
