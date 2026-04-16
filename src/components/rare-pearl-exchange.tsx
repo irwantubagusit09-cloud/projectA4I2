@@ -41,18 +41,28 @@ export function RarePearlExchange() {
           })}
         </div>
 
-        {/* Dynamic Price Title Section - Positioned to align with the first column (Authentication) */}
+        {/* Dynamic Price Title Section */}
         <div className="grid md:grid-cols-3 gap-12 max-w-6xl mx-auto mt-20 mb-8">
+          {/* Column 1: Pearl Price This Month */}
           <div className="text-center animate-fade-in [animation-delay:400ms]">
             <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
               {data.priceTitle}
             </h3>
             <div className="w-8 h-px bg-secondary/40 mx-auto mt-4" />
           </div>
-          <div className="md:col-span-2" />
+          
+          {/* Column 2: Buy Price */}
+          <div className="text-center animate-fade-in [animation-delay:500ms]">
+            <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
+              {data.buyPriceTitle}
+            </h3>
+            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4" />
+          </div>
+
+          <div className="md:col-span-1" />
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-5 justify-center pt-8 animate-fade-in [animation-delay:500ms]">
+        <div className="flex flex-col sm:flex-row gap-5 justify-center pt-8 animate-fade-in [animation-delay:600ms]">
           <Button asChild size="lg" className="rounded-full px-8 py-4 h-auto text-sm font-light uppercase tracking-[0.2em] group bg-primary hover:bg-primary/90 shadow-xl shadow-primary/10 transition-all duration-300 active:scale-95 w-full sm:w-auto">
             <Link href="/shop/loose-pearl" className="flex items-center gap-3">
               {data.cta} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
