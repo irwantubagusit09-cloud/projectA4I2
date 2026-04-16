@@ -59,7 +59,7 @@ export function RarePearlExchange() {
             </Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-4 h-auto text-sm font-light uppercase tracking-[0.2em] transition-all duration-300 active:scale-95 w-full sm:w-auto">
-            <Link href="/investor">
+            <Link href="/register">
               {data.startNow}
             </Link>
           </Button>
