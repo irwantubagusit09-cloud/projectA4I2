@@ -100,6 +100,11 @@ export default {
         'float': {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-12px)' },
+        },
+        'rocket-launch': {
+          '0%': { transform: 'translateY(0) scale(1)', opacity: '1' },
+          '15%': { transform: 'translateY(20px) scale(0.95)' },
+          '100%': { transform: 'translateY(-100vh) scale(0.5)', opacity: '0' },
         }
       },
       animation: {
@@ -108,6 +113,7 @@ export default {
         'fade-in': 'fade-in 0.8s ease-out forwards',
         'scale-in': 'scale-in 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards',
         'float': 'float 5s ease-in-out infinite',
+        'rocket-launch': 'rocket-launch 0.8s cubic-bezier(0.6, -0.28, 0.735, 0.045) forwards',
       },
     },
   },
