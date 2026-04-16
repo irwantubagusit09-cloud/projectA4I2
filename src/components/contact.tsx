@@ -53,7 +53,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                     <div className="flex items-center gap-4 bg-white/5 border border-white/10 px-4 md:px-6 py-3.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm w-full md:w-auto md:min-w-[320px] lg:min-w-0">
                       <div className="flex items-center gap-2 shrink-0">
                         <Mail className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
-                        <span className="text-secondary text-[10px] md:text-sm font-bold uppercase tracking-widest">Email</span>
+                        <span className="text-secondary text-[10px] md:text-sm font-bold uppercase tracking-widest">{t.contact.labels.email}</span>
                       </div>
                       <div className="w-px h-5 bg-white/20 shrink-0" />
                       <p className="text-white text-sm md:text-lg font-light tracking-wide break-all text-left">
@@ -96,7 +96,7 @@ export function Contact({ hideImage = false }: ContactProps) {
                         {t.contact.labels.pearlFarm} :
                       </p>
                       <p className="text-white text-sm md:text-lg font-light whitespace-pre-line leading-relaxed italic">
-                        Jl Raya Sekotong 88x Lombok Barat
+                        {t.contact.pearlFarmContent}
                       </p>
                     </div>
                   </div>
@@ -104,14 +104,13 @@ export function Contact({ hideImage = false }: ContactProps) {
               ) : (
                 /* Default Page Layout: Vertical with Labels */
                 [
-                  { title: t.contact.labels.email, content: t.contact.emailContent },
-                  { title: t.contact.labels.phone, content: t.contact.phoneContent },
-                  { title: t.contact.labels.visit, content: t.contact.visitContent },
+                  { title: t.contact.labels.email, content: t.contact.emailContent, icon: Mail },
+                  { title: t.contact.labels.phone, content: t.contact.phoneContent, icon: MessageCircle },
+                  { title: t.contact.labels.visit, content: t.contact.visitContent, icon: null },
                 ].map((item, i) => (
                   <div key={i} className="flex items-start space-x-4">
                     <div className="mt-1">
-                      {i === 0 ? <Mail className="w-5 h-5 text-secondary" /> : 
-                       i === 1 ? <MessageCircle className="w-5 h-5 text-secondary" /> : null}
+                      {item.icon && <item.icon className="w-5 h-5 text-secondary" />}
                     </div>
                     <div>
                       <p className="text-secondary text-[10px] font-light uppercase tracking-widest">{item.title}</p>

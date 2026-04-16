@@ -152,6 +152,7 @@ export const translations = {
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
         email: "Official Inquiry",
         phone: "Concierge Line",
@@ -608,7 +609,7 @@ export const translations = {
       title: "Investor Relations Deck",
       description: "Our comprehensive library of fiscal reports, strategic roadmaps, and corporate governance documents for registered partners.",
       sections: {
-        financials: "Fiscal Kinerja", financialsDesc: "Detailed revenue analysis and ecosystem metrics.",
+        financials: "Fiscal Performance", financialsDesc: "Detailed revenue analysis and ecosystem metrics.",
         roadmap: "Strategic Path", roadmapDesc: "Our 10-year vision for digital luxury growth.",
         governance: "Audit & Ethics", governanceDesc: "Blockchain-backed transparency and ethical protocols."
       },
@@ -782,6 +783,7 @@ export const translations = {
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
         email: "Official Inquiry",
         phone: "Layanan Concierge",
@@ -805,7 +807,7 @@ export const translations = {
         bespoke: "Layanan Perhiasan Pesanan Khusus"
       },
       items: [
-        { name: "South Sea Pearl Necklace", price: "$4,500", desc: "Mahakarya mutiara 12-14mm." },
+        { name: "South Sea Pearl Necklace", price: "$4,500", desc: "Kalung mutiara 12-14mm." },
         { name: "Obsidian Node Pearl", price: "$1,200", desc: "Mutiara aset digital terintegrasi." },
         { name: "Anting Asal Lombok", price: "$2,800", desc: "Kesesuaian kilau dan bentuk yang luar biasa." },
         { name: "Digital Twin Gem", price: "$850", desc: "Kepemilikan fraksional dari stok cadangan." }
@@ -946,521 +948,441 @@ export const translations = {
   ZH: { 
     nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资" }, 
     common: { back: "返回", status: "状态", completed: "已完成" },
-    about: { systemTitle: "GDP 系统", systemBadge: "技术基础" },
-    hero: {
-      badge: "重新定义数字优雅",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl 17年前作为探索印度尼西亚群岛海洋财富的先驱开始了它的旅程。从简单的小型船只航行到与传统潜水员和当地社区的互动，我们发现了天然珍珠、古代珍珠和稀有文物，这些成为我们宏伟愿景的基础。\n\n2010年中期，我们在龙目岛海域建立了珍珠养殖合作伙伴关系，并扩大了我们的战略网络。现在，**Genesis Digital Pearl** 已转型为数字生态系统，将印度尼西亚的自然奢侈品与全球市场和投资者联系起来。",
-      ctaPrimary: "最畅销",
-      ctaSecondary: "项目",
-      missionLabel: "核心价值",
-      missionText: "• 我们的承诺：利用真实的可追溯技术，确保产品从生产者到消费者的安全。\n• 唯一使用 NFT 数字证书进行转型的珍珠产业。\n• 管理资产价值，使未来更加透明和有价值。",
+    contact: {
+      badge: "保持联系",
+      title: "联系我们",
+      description: "我们的礼宾团队随时为您提供资产验证、私人收购和全球贸易咨询服务。",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "官方查询",
+        phone: "礼宾热线",
+        visit: "总部",
+        headOffice: "总部办公室",
+        pearlFarm: "珍珠养殖场",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "全球市场",
-      title: "稀有珍珠交易",
-      description: "体验全球最先进的高端珍珠贸易和数字奢侈资产平台。",
-      cta: "查看市场",
-      features: [
-        { title: "认证", desc: "使用区块链实时验证每一颗宝石。" },
-        { title: "透明度", desc: "从海洋到主人的完整来源跟踪。" },
-        { title: "安全", desc: "资产支持的稳定性和安全的数字双胞胎托管。" }
-      ]
-    }
+    about: { systemTitle: "GDP 系统", systemBadge: "技术基础" }
   },
   ES: { 
     nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "INVERSOR" }, 
     common: { back: "Volver", status: "Estado", completed: "COMPLETADO" },
-    about: { systemTitle: "EL SISTEMA GDP", systemBadge: "Fundación Tecnológica" },
-    hero: {
-      badge: "Redefiniendo la elegancia digital",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl comenzó su viaje hace 17 años como pionero en el descubrimiento de la riqueza marina del archipiélago indonesio. Desde viajes simples en botes pequeños hasta interacciones con buceadores tradicionales y comunidades locales, descubrimos perlas naturales, perlas antiguas y artefactos raros que se convirtieron en la base de nuestra gran visión.",
-      ctaPrimary: "Más vendidos",
-      ctaSecondary: "Proyectos",
-      missionLabel: "Valor central",
-      missionText: "• Nuestro compromiso: los productos son seguros desde el productor hasta el consumidor con tecnología de trazabilidad auténtica.\n• La única industria de perlas que se transforma utilizando certificados digitales NFT.\n• Gestionar el valor de los activos para que sean más transparentes y valiosos en el futuro.",
+    contact: {
+      badge: "Ponte en contacto",
+      title: "Contáctenos",
+      description: "Nuestro equipo de conserjería está disponible para asistirlo con la verificación de activos, adquisiciones privadas y consultas comerciales globales.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Consulta oficial",
+        phone: "Línea de conserjería",
+        visit: "Sede central",
+        headOffice: "OFICINA CENTRAL",
+        pearlFarm: "GRANJA DE PERLAS",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Mercado Global",
-      title: "Bolsa de Perlas Raras",
-      description: "Experimente la plataforma más sofisticada del mundo para el comercio de perlas de élite y activos digitales de lujo.",
-      cta: "Ver Mercado",
-      features: [
-        { title: "Autenticación", desc: "Verificación en tiempo real de cada gema usando blockchain." },
-        { title: "Transparencia", desc: "Seguimiento completo de la procedencia desde el océano hasta el propietario." },
-        { title: "Seguridad", desc: "Stabilidad respaldada por activos y custodia digital segura." }
-      ]
-    }
+    about: { systemTitle: "EL SISTEMA GDP", systemBadge: "Fundación Tecnológica" }
   },
   FR: { 
     nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "INVESTISSEUR" }, 
     common: { back: "Retour", status: "Statut", completed: "TERMINÉ" },
-    about: { systemTitle: "LE SYSTÈME GDP", systemBadge: "Fondation Technologique" },
-    hero: {
-      badge: "Redéfinir l'élégance numérique",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl a commencé son voyage il y a 17 ans en tant que pionnier dans la découverte des richesses marines de l'archipel indonésien. Aujourd'hui, **Genesis Digital Pearl** s'est transformée en un écosystème numérique, reliant le luxe naturel de l'Indonésie aux marchés mondiaux et aux investisseurs.",
-      ctaPrimary: "Meilleures ventes",
-      ctaSecondary: "Projets",
-      missionLabel: "Valeur de base",
-      missionText: "• Notre engagement : des produits sûrs du producteur au consommateur grâce à une technologie de traçabilité authentique.\n• La seule industrie perlière à se transformer grâce aux certificats numériques NFT.\n• Gérer la valeur des actifs pour qu'ils soient plus transparents et plus précieux à l'avenir.",
+    contact: {
+      badge: "Entrer en contact",
+      title: "Contactez-nous",
+      description: "Notre équipe de conciergerie est à votre disposition pour vous aider dans la vérification des actifs, les acquisitions privées et les demandes de commerce mondial.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Demande officielle",
+        phone: "Ligne de conciergerie",
+        visit: "Siège social",
+        headOffice: "SIÈGE SOCIAL",
+        pearlFarm: "FERME PERLIÈRE",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Marché Mondial",
-      title: "Bourse des Perles Rares",
-      description: "Découvrez la plateforme la plus sophistiquée au monde pour le commerce de perles d'élite et d'actifs numériques de luxe.",
-      cta: "Voir le Marché",
-      features: [
-        { title: "Authentification", desc: "Vérification en temps réel de chaque gemme via la blockchain." },
-        { title: "Transparence", desc: "Suivi complet de la provenance, de l'océan au propriétaire." },
-        { title: "Sécurité", desc: "Stabilité garantie par des actifs et garde numérique sécurisée." }
-      ]
-    }
+    about: { systemTitle: "LE SYSTÈME GDP", systemBadge: "Fondation Technologique" }
   },
   JA: { 
     nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
     common: { back: "戻る", status: "ステータス", completed: "完了" },
-    about: { systemTitle: "GDPシステム", systemBadge: "技術基盤" },
-    hero: {
-      badge: "デジタル・エレガンスの再定義",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearlは、17年前にインドネシア群島。現在、**Genesis Digital Pearl**はデジタルエコシステムへと進化し、インドネシアの自然なラグジュアリーと世界の市場および投資家を結びつけています。",
-      ctaPrimary: "ベストセラー",
-      ctaSecondary: "プロジェクト",
-      missionLabel: "コアバリュー",
-      missionText: "• 私たちのコミットメント：確かな追跡技術により、生産者から消費者まで製品の安全を確保します。\n• NFTデジタル証明書を活用して変革する唯一の真珠産業。\n• 資産価値を管理し、将来に向けてより透明性と価値を高めます。",
+    contact: {
+      badge: "お問い合わせ",
+      title: "お問い合わせ",
+      description: "私たちのコンシェルジュチームは、資産検証、個人買収、およびグローバルな貿易に関するお問い合わせをサポートします。",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "公式なお問い合わせ",
+        phone: "コンシェルジュライン",
+        visit: "本部",
+        headOffice: "ヘッドオフィス",
+        pearlFarm: "真珠養殖場",
+        whatsapp: "ワッツアップ"
+      }
     },
-    rarePearlExchange: {
-      badge: "グローバル・マーケット",
-      title: "希少真珠取引所",
-      description: "エリート真珠取引とデジタル・ラグジュアリー資産のための世界で最も洗練されたプラットフォームを体験してください。",
-      cta: "マーケットを見る",
-      features: [
-        { title: "認証", desc: "ブロックチェーンによるすべての宝石のリアルタイム検証。" },
-        { title: "透明性", desc: "海洋から所有者までの完全な出自追跡。" },
-        { title: "セキュリティ", desc: "資産に裏打ちされた安定性と安全なデジタル・ツイン保管。" }
-      ]
-    }
+    about: { systemTitle: "GDPシステム", systemBadge: "技術基盤" }
   },
   DE: { 
     nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "INVESTOR" }, 
     common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" },
-    about: { systemTitle: "DAS GDP-SYSTEM", systemBadge: "Technologische Grundlage" },
-    hero: {
-      badge: "Digitale Eleganz neu definiert",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl begann seine Reise vor 17 Jahren als Pionier bei der Entdeckung des Meeresreichtums des indonesischen Archipels. Heute hat sich **Genesis Digital Pearl** in ein digitales Ökosystem verwandelt, das indonesischen Luxus mit globalen Märkten und Investoren verbindet.",
-      ctaPrimary: "Bestseller",
-      ctaSecondary: "Projekte",
-      missionLabel: "Kernwert",
-      missionText: "• Unser Engagement: Produkte sind vom Erzeuger bis zum Verbraucher sicher dank authentischer Rückverfolgbarkeitstechnologie.\n• Die einzige Perlenindustrie, die sich mithilfe von digitalen NFT-Zertifikaten transformiert.\n• Verwaltung von Asset-Werten, um in Zukunft transparenter und wertvoller zu sein.",
+    contact: {
+      badge: "Kontakt aufnehmen",
+      title: "Kontaktieren Sie uns",
+      description: "Unser Concierge-Team steht Ihnen bei der Überprüfung von Vermögenswerten, privaten Akquisitionen und globalen Handelsanfragen zur Verfügung.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Offizielle Anfrage",
+        phone: "Concierge-Leitung",
+        visit: "Hauptsitz",
+        headOffice: "HAUPTSITZ",
+        pearlFarm: "PERLENFARM",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Globaler Marktplatz",
-      title: "Seltener Perlenmarkt",
-      description: "Erleben Sie die weltweit anspruchsvollste Plattform für den Handel mit Elite-Perlen und digitalen Luxusgütern.",
-      cta: "Marktplatz ansehen",
-      features: [
-        { title: "Authentifizierung", desc: "Echtzeit-Verifizierung jedes Edelsteins mittels Blockchain." },
-        { title: "Transparenz", desc: "Vollständige Herkunftsverfolgung vom Ozean bis zum Besitzer." },
-        { title: "Sicherheit", desc: "Asset-gestützte Stabilität und sichere digitale Verwahrung." }
-      ]
-    }
+    about: { systemTitle: "DAS GDP-SYSTEM", systemBadge: "Technologische Grundlage" }
   },
   AR: { 
     nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج", getStarted: "مستثمر" }, 
     common: { back: "رجوع", status: "الحالة", completed: "مكتمل" },
-    about: { systemTitle: "نظام GDP", systemBadge: "الأساس التكنولوجي" },
-    hero: {
-      badge: "إعادة تعريف الأناقة الرقمية",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "بدأت PT. Genesis Digital Pearl رحلتها قبل 17 عامًا كرائدة في الكشف عن الثروة البحرية للأرخبيل الإندونيسي. اليوم، تحولت **Genesis Digital Pearl** إلى نظام بيئي رقمي، يربط الفخامة الطبيعية لإندونيسيا بالأسواق العالمية والمستثمرين.",
-      ctaPrimary: "الأكثر مبيعاً",
-      ctaSecondary: "المشاريع",
-      missionLabel: "القيمة الأساسية",
-      missionText: "• التزامنا: المنتجات آمنة من المنتج إلى المستهلك مع تكنولوجيا تتبع أصلية.\n• صناعة اللؤلؤ الوحيدة التي تتحول باستخدام شهادات NFT الرقمية.\n• إدارة قيمة الأصول لتكون أكثر شفافية وقيمة في المستقبل.",
+    contact: {
+      badge: "تواصل معنا",
+      title: "اتصل بنا",
+      description: "فريق الكونسيرج لدينا متاح لمساعدتك في التحقق من الأصول والاستحواذات الخاصة واستفسارات التجارة العالمية.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "استفسار رسمي",
+        phone: "خط الكونسيرج",
+        visit: "المقر الرئيسي",
+        headOffice: "المكتب الرئيسي",
+        pearlFarm: "مزرعة اللؤلؤ",
+        whatsapp: "واتساب"
+      }
     },
-    rarePearlExchange: {
-      badge: "السوق العالمي",
-      title: "بورصة اللؤلؤ النادر",
-      description: "اختبر المنصة الأكثر تطوراً في العالم لتجارة اللؤلؤ النخبوية والأصول الرقمية الفاخرة.",
-      cta: "عرض السوق",
-      features: [
-        { title: "التوثيق", desc: "تحقق فوري من كل جوهرة باستخدام البلوكشين." },
-        { title: "الشفافية", desc: "تتبع كامل للمصدر من المحيط إلى المالك." },
-        { title: "الأمان", desc: "استقرار مدعوم بالأصول وحفظ رقمي آمن." }
-      ]
-    }
+    about: { systemTitle: "نظام GDP", systemBadge: "الأساس التكنولوجي" }
   },
   RU: { 
     nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "ИНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологический фундамент" },
-    hero: {
-      badge: "Переосмысление цифровой элегантности",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl начала свой путь 17 лет назад как пионер в раскрытии морских богатств индонезийского архипелага. Сегодня **Genesis Digital Pearl** превратилась в цифровую экосистему, связывающую природную роскошь Индонезии с мировыми рынками и инвесторами.",
-      ctaPrimary: "Бестселлеры",
-      ctaSecondary: "Проекты",
-      missionLabel: "Основная ценность",
-      missionText: "• Наше обязательство: продукция безопасна от производителя до потребителя благодаря подлинной технологии прослеживаемости.\n• Единственная жемчужная индустрия, трансформирующаяся с использованием цифровых сертификатов NFT.\n• Управление стоимостью активов, чтобы сделать их более прозрачными и ценными в будущем.",
+    contact: {
+      badge: "Связаться с нами",
+      title: "Контакты",
+      description: "Наша консьерж-служба готова помочь вам с проверкой активов, частными приобретениями и вопросами глобальной торговли.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Официальный запрос",
+        phone: "Линия консьержа",
+        visit: "Штаб-квартира",
+        headOffice: "ГОЛОВНОЙ ОФИС",
+        pearlFarm: "ЖЕМЧУЖНАЯ ФЕРМА",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Глобальный рынок",
-      title: "Биржа Редкого Жемчуга",
-      description: "Откройте для себя самую совершенную в мире платформу для торговли элитным жемчугом и цифровыми активами класса люкс.",
-      cta: "Перейти на рынок",
-      features: [
-        { title: "Аутентификация", desc: "Верификация каждого камня в реальном времени через блокчейн." },
-        { title: "Прозрачность", desc: "Полное отслеживание происхождения от океана до владельца." },
-        { title: "Безопасность", desc: "Стабильность, обеспеченная активами, и безопасное цифровое хранение." }
-      ]
-    }
+    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологический фундамент" }
   },
   KO: { 
     nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃", getStarted: "투자자" }, 
     common: { back: "뒤로", status: "상태", completed: "완료" },
-    about: { systemTitle: "GDP 시스템", systemBadge: "기술 기반" },
-    hero: {
-      badge: "디지털 우아함의 재정의",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl은 17년 전 인도네시아 군도의 해양 자원을 발굴하는 선구자로 시작되었습니다. 현재 **Genesis Digital Pearl**은 디지털 생태계로 변모하여 인도네시아의 자연적인 럭셔리를 글로벌 시장 및 투자자들과 연결하고 있습니다.",
-      ctaPrimary: "베스트셀러",
-      ctaSecondary: "프로젝트",
-      missionLabel: "핵심 가치",
-      missionText: "• 우리의 약속: 진정한 추적 기술을 통해 생산자부터 소비자까지 제품의 안전을 보장합니다.\n• NFT 디지털 인증서를 사용하여 혁신하는 유일한 진주 산업.\n• 미래에 더 투명하고 가치 있는 자산 가치를 관리합니다.",
+    contact: {
+      badge: "문의하기",
+      title: "연락처",
+      description: "저희 컨시어지 팀은 자산 검증, 개인 인수 및 글로벌 무역 문의에 대해 도움을 드릴 수 있습니다.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "공식 문의",
+        phone: "컨시어지 라인",
+        visit: "본사",
+        headOffice: "본사 사무실",
+        pearlFarm: "진주 양식장",
+        whatsapp: "왓츠앱"
+      }
     },
-    rarePearlExchange: {
-      badge: "글로벌 마켓",
-      title: "희귀 진주 거래소",
-      description: "엘리트 진주 무역과 디지털 럭셔리 자산을 위한 세계에서 가장 정교한 플랫폼을 경험하십시오.",
-      cta: "마켓 보기",
-      features: [
-        { title: "인증", desc: "블록체인을 통한 모든 보석의 실시간 검증." },
-        { title: "투명성", desc: "바다에서 소유주까지의 완전한 출처 추적." },
-        { title: "보안", desc: "자산 기반의 안정성과 안전한 디지털 트윈 보관." }
-      ]
-    }
+    about: { systemTitle: "GDP 시스템", systemBadge: "기술 기반" }
   },
   IT: { 
     nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "INVESTITORE" }, 
     common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" },
-    about: { systemTitle: "IL SISTEMA GDP", systemBadge: "Fondazione Tecnologica" },
-    hero: {
-      badge: "Ridefinire l'eleganza digitale",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl ha iniziato il suo viaggio 17 anni fa come pioniere nella scoperta della ricchezza marina dell'arcipelago indonesiano. Oggi **Genesis Digital Pearl** si è trasformata in un ecosistema digitale, che collega il lusso naturale dell'Indonesia con i mercati globali e gli investitori.",
-      ctaPrimary: "Più venduti",
-      ctaSecondary: "Progetti",
-      missionLabel: "Valore fondamentale",
-      missionText: "• Il nostro impegno: i prodotti sono sicuri dal produttore al consumatore grazie a una tecnologia di tracciabilità autentica.\n• L'unica industria perlifera che si trasforma utilizzando certificati digitali NFT.\n• Gestire il valore degli asset per renderli più trasparenti e preziosi in futuro.",
+    contact: {
+      badge: "Mettiti in contatto",
+      title: "Contattaci",
+      description: "Il nostro team di concierge è a disposizione per assistervi nella verifica dei beni, nelle acquisizioni private e nelle richieste di commercio globale.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Richiesta ufficiale",
+        phone: "Linea concierge",
+        visit: "Sede centrale",
+        headOffice: "SEDE CENTRALE",
+        pearlFarm: "FATTORIA PERLIFERA",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Mercato Globale",
-      title: "Borsa delle Perle Rare",
-      description: "Scopri la plataforma più sofisticata al mondo per il commercio di perle d'élite e asset digitali di lusso.",
-      cta: "Vedi Mercato",
-      features: [
-        { title: "Autenticazione", desc: "Verifica in tempo reale di ogni gemma tramite blockchain." },
-        { title: "Trasparenza", desc: "Tracciamento completo della provenienza dall'oceano al proprietario." },
-        { title: "Sicurezza", desc: "Stabilità garantita da asset e custodia digitale sicura." }
-      ]
-    }
+    about: { systemTitle: "IL SISTEMA GDP", systemBadge: "Fondazione Tecnologica" }
   },
   PT: { 
     nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "INVESTIDOR" }, 
     common: { back: "Voltar", status: "Status", completed: "CONCLUÍDO" },
-    about: { systemTitle: "O SISTEMA GDP", systemBadge: "Fundação Tecnológica" },
-    hero: {
-      badge: "Redefinindo a elegância digital",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl começou sua jornada há 17 anos como pioneira na descoberta da riqueza marinha do arquipélago indonésio. Hoje, a **Genesis Digital Pearl** transformou-se em um ecossistema digital, conectando o luxo natural da Indonésia com mercados globais e investidores.",
-      ctaPrimary: "Mais vendidos",
-      ctaSecondary: "Projetos",
-      missionLabel: "Valor central",
-      missionText: "• Nosso compromisso: os produtos são seguros do produtor ao consumidor com tecnologia de rastreabilidade autêntica.\n• A única indústria de pérolas que se transforma usando certificados digitais NFT.\n• Gerir o valor dos ativos para serem mais transparentes e valiosos no futuro.",
+    contact: {
+      badge: "Entre em contato",
+      title: "Fale Conosco",
+      description: "Nossa equipe de concierge está disponível para ajudá-lo com verificação de ativos, aquisições privadas e consultas de comércio global.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Consulta oficial",
+        phone: "Linha de concierge",
+        visit: "Sede",
+        headOffice: "ESCRITÓRIO CENTRAL",
+        pearlFarm: "FAZENDA DE PÉROLAS",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Mercado Global",
-      title: "Bolsa de Pérolas Raras",
-      description: "Experimente a plataforma mais sofisticada do mundo para el comercio de pérolas de elite e ativos digitais de luxo.",
-      cta: "Ver Mercado",
-      features: [
-        { title: "Autenticação", desc: "Verificação em tempo real de cada gema usando blockchain." },
-        { title: "Transparência", desc: "Rastreamento completo da proveniência, do oceano ao proprietário." },
-        { title: "Security", desc: "Estabilidade lastreada em ativos e custódia digital segura." }
-      ]
-    }
+    about: { systemTitle: "O SISTEMA GDP", systemBadge: "Fundação Tecnológica" }
   },
   HI: { 
     nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
     common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" },
-    about: { systemTitle: "GDP प्रणाली", systemBadge: "तकनीकी आधार" },
-    hero: {
-      badge: "डिजिटल लालित्य को फिर से परिभाषित करना",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl ने 17 साल पहले इंडोनेशियाई द्वीप समूह की समुद्री संपदा को उजागर करने में एक अग्रणी के रूप में अपनी यात्रा शुरू की थी। आज, **Genesis Digital Pearl** एक डिजिटल पारिस्थितिकी तंत्र में बदल गया है, जो इंडोनेशिया के प्राकृतिक विलासिता को वैश्विक बाजारों और निवेशकों से जोड़ता है।",
-      ctaPrimary: "सबसे ज्यादा बिकने वाला",
-      ctaSecondary: "परियोजनाएं",
-      missionLabel: "मूल मूल्य",
-      missionText: "• हमारी प्रतिबद्धता: प्रामाणिक पता लगाने की क्षमता तकनीक के साथ उत्पाद उत्पादक से उपभोक्ता तक सुरक्षित हैं।\n• एनएफटी डिजिटल प्रमाणपत्रों का उपयोग करके बदलने वाला एकमात्र मोती उद्योग।\n• भविष्य में और अधिक पारदर्शी और मूल्यवान होने के लिए संपत्ति मूल्य का प्रबंधन करना।",
+    contact: {
+      badge: "संपर्क करें",
+      title: "हमसे संपर्क करें",
+      description: "हमारी द्वारपाल टीम संपत्ति सत्यापन, निजी अधिग्रहण और वैश्विक व्यापार पूछताछ में आपकी सहायता के लिए उपलब्ध है।",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "आधिकारिक पूछताछ",
+        phone: "द्वारपाल लाइन",
+        visit: "मुख्यालय",
+        headOffice: "प्रधान कार्यालय",
+        pearlFarm: "पर्ल फार्म",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "वैश्विक बाजार",
-      title: "दुर्लभ मोती विनिमय",
-      description: "कुलीन मोती व्यापार और डिजिटल विलासिता संपत्तियों के लिए दुनिया के सबसे परिष्कृत मंच का अनुभव करें।",
-      cta: "बाजार देखें",
-      features: [
-        { title: "प्रमाणीकरण", desc: "ब्लॉकचेन का उपयोग करके प्रत्येक रत्न का वास्तविक समय सत्यापन।" },
-        { title: "पारदर्शिता", desc: "समुद्र से मालिक तक पूर्ण उत्पत्ति ट्रैकिंग।" },
-        { title: "सुरक्षा", desc: "संपत्ति-समर्थित स्थिरता और सुरक्षित डिजिटल कस्टडी।" }
-      ]
-    }
+    about: { systemTitle: "GDP प्रणाली", systemBadge: "तकनीकी आधार" }
   },
   TR: { 
     nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "YATIRIMCI" }, 
     common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
-    about: { systemTitle: "GDP SİSTEMİ", systemBadge: "Teknolojik Temel" },
-    hero: {
-      badge: "Dijital Zarafeti Yeniden Tanımlamak",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl, yolculuğuna 17 yıl önce Endonezya takımadalarının deniz zenginliğini ortaya çıkarmada bir öncü olarak başladı. Bugün **Genesis Digital Pearl**, Endonezya'nın doğal lüksünü küresel pazarlar ve yatırımcılarla birleştiren dijital bir ekosisteme dönüştü.",
-      ctaPrimary: "En Çok Satanlar",
-      ctaSecondary: "Projeler",
-      missionLabel: "Temel değer",
-      missionText: "• Taahhüdümüz: Ürünler, otantik izlenebilirlik teknolojisi ile üreticiden tüketiciye kadar güvenlidir.\n• NFT dijital sertifikalarını kullanarak dönüşen tek inci endüstrisi.\n• Gelecekte daha şeffaf ve değerli olması için varlık değerini yönetmek.",
+    contact: {
+      badge: "İletişime Geçin",
+      title: "Bize Ulaşın",
+      description: "Concierge ekibimiz varlık doğrulama, özel satın almalar ve küresel ticaret sorgularında size yardımcı olmaya hazırdır.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Resmi Sorgu",
+        phone: "Concierge Hattı",
+        visit: "Genel Merkez",
+        headOffice: "ANA OFİS",
+        pearlFarm: "İNCİ ÇİFTLİĞİ",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Küresel Pazar",
-      title: "Nadir İnci Borsası",
-      description: "Seçkin inci ticareti ve dijital lüks varlıklar için dünyanın en gelişmiş platformunu deneyimleyin.",
-      cta: "Pazarı Görüntüle",
-      features: [
-        { title: "Kimlik Doğrulama", desc: "Blockchain kullanarak her mücevherin gerçek zamanlı doğrulanması." },
-        { title: "Şeffaflık", desc: "Okyanustan sahibine kadar tam köken takibi." },
-        { title: "Güvenlik", desc: "Varlık destekli istikrar ve güvenli dijital emanet." }
-      ]
-    }
+    about: { systemTitle: "GDP SİSTEMİ", systemBadge: "Teknolojik Temel" }
   },
   VI: { 
     nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "NHÀ ĐẦU TƯ" }, 
     common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" },
-    about: { systemTitle: "HỆ THỐNG GDP", systemBadge: "Nền tảng công nghệ" },
-    hero: {
-      badge: "Định nghĩa lại sự sang trọng kỹ thuật số",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl bắt đầu hành trình của mình cách đây 17 năm với tư cách là người tiên phong trong việc khám phá sự giàu có của biển đảo Indonesia. Ngày nay, **Genesis Digital Pearl** đã chuyển đổi thành một hệ sinh thái kỹ thuật số, kết nối sự sang trọng tự nhiên của Indonesia với thị trường và các nhà đầu tư toàn cầu.",
-      ctaPrimary: "Bán chạy nhất",
-      ctaSecondary: "Dự án",
-      missionLabel: "Giá trị cốt lõi",
-      missionText: "• Cam kết của chúng tôi: sản phẩm an toàn từ nhà sản xuất đến người tiêu dùng với công nghệ truy xuất nguồn gốc xác thực.\n• Ngành công nghiệp ngọc trai duy nhất chuyển đổi bằng cách sử dụng chứng chỉ kỹ thuật số NFT.\n• Quản lý giá trị tài sản để minh bạch và có giá trị hơn trong tương lai.",
+    contact: {
+      badge: "Giữ liên lạc",
+      title: "Liên hệ với chúng tôi",
+      description: "Đội ngũ quản gia của chúng tôi sẵn sàng hỗ trợ bạn trong việc xác minh tài sản, mua lại tư nhân và các yêu cầu thương mại toàn cầu.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Yêu cầu chính thức",
+        phone: "Đường dây quản gia",
+        visit: "Trụ sở chính",
+        headOffice: "VĂN PHÒNG CHÍNH",
+        pearlFarm: "TRANG TRẠI NGỌC TRAI",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Thị trường Toàn cầu",
-      title: "Sàn Giao Dịch Ngọc Trai Quý Hiếm",
-      description: "Trải nghiệm nền tảng tinh vi nhất thế giới dành cho giao dịch ngọc trai cao cấp và tài sản kỹ thuật số xa xỉ.",
-      cta: "Xem Thị trường",
-      features: [
-        { title: "Xác thực", desc: "Xác minh thời gian thực của mọi viên đá quý bằng blockchain." },
-        { title: "Minh bạch", desc: "Theo dõi nguồn gốc đầy đủ từ đại dương đến chủ sở hữu." },
-        { title: "Bảo mật", desc: "Ổn định dựa trên tài sản và lưu ký kỹ thuật số an toàn." }
-      ]
-    }
+    about: { systemTitle: "HỆ THỐNG GDP", systemBadge: "Nền tảng công nghệ" }
   },
   TH: { 
     nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
     common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
-    about: { systemTitle: "ระบบ GDP", systemBadge: "รากฐานทางเทคโนโลยี" },
-    hero: {
-      badge: "นิยามใหม่ของความหรูหราแบบดิจิทัล",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl เริ่มต้นการเดินทางเมื่อ 17 ปีก่อนในฐานะผู้บุกเบิกการค้นพบความมั่งคั่งทางทะเลของหมู่เกาะอินโดนีเซีย วันนี้ **Genesis Digital Pearl** ได้เปลี่ยนโฉมเป็นระบบนิเวศดิจิทัล เชื่อมโยงความหรูหราทางธรรมชาติของอินโดนีเซียเข้ากับตลาดและนักลงทุนทั่วโลก",
-      ctaPrimary: "ขายดีที่สุด",
-      ctaSecondary: "โครงการ",
-      missionLabel: "ค่านิยมหลัก",
-      missionText: "• ความมุ่งมั่นของเรา: ผลิตภัณฑ์ปลอดภัยจากผู้ผลิตสู่ผู้บริโภคด้วยเทคโนโลยีการตรวจสอบย้อนกลับที่แท้จริง\n• อุตสาหกรรมไข่มุกเพียงแห่งเดียวที่เปลี่ยนแปลงโดยใช้ใบรับรองดิจิทัล NFT\n• จัดการมูลค่าทรัพย์สินให้โปร่งใสและมีมูลค่ามากขึ้นในอนาคต",
+    contact: {
+      badge: "ติดต่อเรา",
+      title: "ติดต่อสอบถาม",
+      description: "ทีมงานดูแลลูกค้าของเราพร้อมให้บริการคุณในการตรวจสอบทรัพย์สิน การเข้าซื้อกิจการส่วนตัว และการสอบถามข้อมูลการค้าทั่วโลก",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "สอบถามอย่างเป็นทางการ",
+        phone: "สายบริการดูแลลูกค้า",
+        visit: "สำนักงานใหญ่",
+        headOffice: "สำนักงานใหญ่",
+        pearlFarm: "ฟาร์มไข่มุก",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "ตลาดระดับโลก",
-      title: "ตลาดแลกเปลี่ยนไข่มุกหายาก",
-      description: "สัมผัสประสบการณ์แพลตฟอร์มที่ล้ำสมัยที่สุดในโลกสำหรับการค้าไข่มุกระดับพรีเมียมและสินทรัพย์ดิจิทัลสุดหรู",
-      cta: "ดูตลาด",
-      features: [
-        { title: "การยืนยันตัวตน", desc: "ตรวจสอบอัญมณีทุกเม็ดแบบเรียลไทม์ด้วยบล็อกเชน" },
-        { title: "ความโปร่งใส", desc: "ติดตามที่มาอย่างสมบูรณ์จากมหาสมุทรจนถึงมือเจ้าของ" },
-        { title: "ความปลอดภัย", desc: "ความมั่นคงที่มีสินทรัพย์ค้ำประกันและการดูแลแบบดิจิทัลที่ปลอดภัย" }
-      ]
-    }
+    about: { systemTitle: "ระบบ GDP", systemBadge: "รากฐานทางเทคโนโลยี" }
   },
   NL: { 
     nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "INVESTEERDER" }, 
     common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
-    about: { systemTitle: "HET GDP-SYSTEEM", systemBadge: "Technologische Basis" },
-    hero: {
-      badge: "Digitale elegantie opnieuw gedefinieerd",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl begon zijn reis 17 jaar geleden als pionier in het ontdekken van de mariene rijkdom van de Indonesische archipel. Vandaag de dag is **Genesis Digital Pearl** getransformeerd in een digitaal ecosysteem, dat de natuurlijke luxe van Indonesië verbindt met wereldwijde markten en investeerders.",
-      ctaPrimary: "Best verkocht",
-      ctaSecondary: "Projecten",
-      missionLabel: "Kernwaarde",
-      missionText: "• Onze inzet: producten zijn veilig van producent tot consument met authentieke traceerbaarheidstechnologie.\n• De enige parelindustrie die transformeert met behulp van NFT digitale certificaten.\n• Beheer van activawaarde om in de toekomst transparanter en waardevoller te zijn.",
+    contact: {
+      badge: "Neem contact op",
+      title: "Contact",
+      description: "Ons conciërgeteam is beschikbaar om u te helpen bij activaverificatie, privé-overnames en wereldwijde handelsvragen.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Officiële aanvraag",
+        phone: "Conciërgelijn",
+        visit: "Hoofdkwartier",
+        headOffice: "HOOFDKANTOOR",
+        pearlFarm: "PARELBOERDERIJ",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Wereldwijde Marktplaats",
-      title: "Zeldzame Parelbörs",
-      description: "Ervaar 's werelds meest geavanceerde platform voor de handel in elite-parels und digitale luxe-activa.",
-      cta: "Bekijk Marktplaats",
-      features: [
-        { title: "Authenticatie", desc: "Real-time verificatie van elk juweel via blockchain." },
-        { title: "Transparantie", desc: "Volledige herkomsttracering van oceaan tot eigenaar." },
-        { title: "Veiligheid", desc: "Door activa gedekte stabiliteit und veilige digitale bewaring." }
-      ]
-    }
+    about: { systemTitle: "HET GDP-SYSTEEM", systemBadge: "Technologische Basis" }
   },
   SV: { 
     nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "INVESTERARE" }, 
     common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
-    about: { systemTitle: "GDP-SYSTEMET", systemBadge: "Teknologisk grund" },
-    hero: {
-      badge: "Omdefinierar digital elegans",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl började sin resa för 17 år sedan som en pionjär i att upptäcka den marina rikedomen i den indonesiska skärgården. Idag har **Genesis Digital Pearl** förvandlats till ett digitalt ekosystem som kopplar samman Indonesiens naturliga lyx med globala marknader och investerare.",
-      ctaPrimary: "Bästsäljare",
-      ctaSecondary: "Projekt",
-      missionLabel: "Kärnvärde",
-      missionText: "• Vårt åtagande: produkterna är säkra från producent till konsument med autentisk spårbarhetsteknik.\n• Den enda pärlindustrin som transformeras med NFT-digitala certifikat.\n• Förvalta tillgångsvärden för att bli mer transparenta och värdefulla i framtiden.",
+    contact: {
+      badge: "Hör av dig",
+      title: "Kontakta oss",
+      description: "Vårt conciergeteam är tillgängligt för att hjälpa dig med verifiering av tillgångar, privata förvärv och globala handelsförfrågningar.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Officiell förfrågan",
+        phone: "Conciergelinje",
+        visit: "Huvudkontor",
+        headOffice: "HUVUDKONTOR",
+        pearlFarm: "PÄRLFARM",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Global Marknadsplats",
-      title: "Sällsynt Pärlbörs",
-      description: "Upplev världens mest sofistikerade plattform för handel med elitpärlor och digitala lyxtillgångar.",
-      cta: "Visa Marknadsplats",
-      features: [
-        { title: "Autentisering", desc: "Realtidsverifiering av varje pärla med blockchain." },
-        { title: "Transparens", desc: "Fullständig spårning av ursprung från hav till ägare." },
-        { title: "Säkerhet", desc: "Tillgångsbackad stabilitet och säker digital förvaring." }
-      ]
-    }
+    about: { systemTitle: "GDP-SYSTEMET", systemBadge: "Teknologisk grund" }
   },
   PL: { 
     nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "INWESTOR" }, 
     common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
-    about: { systemTitle: "SYSTEM GDP", systemBadge: "Fundament technologiczny" },
-    hero: {
-      badge: "Definiowanie na nowo cyfrowej elegancji",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl rozpoczęła swoją podróż 17 lat temu jako pionier w odkrywaniu bogactwa morskiego archipelagu indonezyjskiego. Dziś **Genesis Digital Pearl** przekształciła się w cyfrowy ekosystem, łączący naturalny luksus Indonezji z rynkami światowymi i inwestorami.",
-      ctaPrimary: "Bestsellery",
-      ctaSecondary: "Projekty",
-      missionLabel: "Wartość podstawowa",
-      missionText: "• Nasze zobowiązanie: produkty są bezpieczne od producenta do konsumenta dzięki autentycznej technologii śledzenia.\n• Jedyny przemysł perłowy transformujący się za pomocą cyfrowych certyfikatów NFT.\n• Zarządzanie wartością aktywów, aby były bardziej przejrzyste i wartościowe w przyszłości.",
+    contact: {
+      badge: "Skontaktuj się",
+      title: "Kontakt",
+      description: "Nasz zespół concierge jest dostępny, aby pomóc w weryfikacji aktywów, prywatnych przejęciach i zapytaniach dotyczących globalnego handlu.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Zapytanie oficjalne",
+        phone: "Linia concierge",
+        visit: "Siedziba",
+        headOffice: "BIURO GŁÓWNE",
+        pearlFarm: "FARMA PEREŁ",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Globalny Rynek",
-      title: "Giełda Rzadkich Pereł",
-      description: "Poznaj najbardziej zaawansowaną na świecie platformę handlu elitarnymi perłami i cyfrowymi aktywami luksusowymi.",
-      cta: "Zobacz Giełdę",
-      features: [
-        { title: "Autentykacja", desc: "Weryfikacja każdego klejnotu w czasie rzeczywistym dzięki blockchain." },
-        { title: "Transparentność", desc: "Pełne śledzenie pochodzenia od oceanu do właściciela." },
-        { title: "Bezpieczeństwo", desc: "Stabilność oparta na aktywach i bezpieczne cyfrowe powiernictwo." }
-      ]
-    }
+    about: { systemTitle: "SYSTEM GDP", systemBadge: "Fundament technologiczny" }
   },
   MS: { 
     nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "PELABUR" }, 
     common: { back: "Kembali", status: "Status", completed: "SELESAI" },
-    about: { systemTitle: "SISTEM GDP", systemBadge: "Asas Teknologi" },
-    hero: {
-      badge: "Mendefinisikan Semula Keanggunan Digital",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl memulakan perjalanannya 17 tahun yang lalu sebagai perintis dalam mendedahkan kekayaan laut kepulauan Indonesia. Kini, **Genesis Digital Pearl** telah berubah menjadi ekosistem digital, menghubungkan kemewahan semula jadi Indonesia dengan pasaran global dan pelabur.",
-      ctaPrimary: "Paling Laris",
-      ctaSecondary: "Projek",
-      missionLabel: "Nilai teras",
-      missionText: "• Komitmen kami: produk selamat dari pengeluar ke pengguna dengan teknologi kebolehkesanan sahih.\n• Satu-satunya industri mutiara yang berubah menggunakan sijil digital NFT.\n• Mengurus nilai aset untuk menjadi lebih telus dan berharga pada masa hadapan.",
+    contact: {
+      badge: "Hubungi Kami",
+      title: "Hubungi Kami",
+      description: "Pasukan concierge kami sedia membantu anda dengan pengesahan aset, pemerolehan peribadi dan pertanyaan perdagangan global.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Pertanyaan Rasmi",
+        phone: "Talian Concierge",
+        visit: "Ibu Pejabat",
+        headOffice: "PEJABAT UTAMA",
+        pearlFarm: "LADANG MUTIARA",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Pasaran Global",
-      title: "Bursa Mutiara Langka",
-      description: "Alami platform paling canggih di dunia untuk perdagangan mutiara elit dan aset mewah digital.",
-      cta: "Lihat Bursa",
-      features: [
-        { title: "Autentikasi", desc: "Pengesahan masa nyata bagi setiap permata menggunakan blockchain." },
-        { title: "Ketelusan", desc: "Penjejakan provenans penuh dari lautan hingga ke pemilik." },
-        { title: "Keselamatan", desc: "Kestabilan berasaskan aset dan simpanan digital yang selamat." }
-      ]
-    }
+    about: { systemTitle: "SISTEM GDP", systemBadge: "Asas Teknologi" }
   },
   UK: { 
     nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "ІНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологічний фундамент" },
-    hero: {
-      badge: "Переосмислення цифрової елегантності",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl розпочала свій шлях 17 років тому як піонер у відкритті морських багатств індонезійського архіпелагу. Сьогодні **Genesis Digital Pearl** перетворилася на цифрову екосистему, що пов'язує природну розкіш Індонезії зі світовими ринками та інвесторами.",
-      ctaPrimary: "Хіти продажів",
-      ctaSecondary: "Проєкти",
-      missionLabel: "Основна цінність",
-      missionText: "• Наше зобов'язання: продукція безпечна від виробника до споживача завдяки автентичній технології простежуваності.\n• Єдина перлова індустрія, що трансформується з використанням цифрових сертифікатів NFT.\n• Управління вартістю активів, щоб зробити їх більш прозорими та цінними в майбутньому.",
+    contact: {
+      badge: "Зв'яжіться з нами",
+      title: "Контакти",
+      description: "Наша консьєрж-служба готова допомогти вам із перевіркою активів, приватними придбаннями та питаннями глобальної торгівлі.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Офіційний запит",
+        phone: "Лінія консьєржа",
+        visit: "Штаб-квартира",
+        headOffice: "ГОЛОВНИЙ ОФІС",
+        pearlFarm: "ПЕРЛИННА ФЕРМА",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Глобальний ринок",
-      title: "Біржа рідкісних перлів",
-      description: "Відчуйте найдосконалішу у світі платформу для торгівлі елітними перлами та цифровими активами класу люкс.",
-      cta: "Перейти на біржу",
-      features: [
-        { title: "Автентифікація", desc: "Верифікація кожного каменю в реальному часі через блокчейн." },
-        { title: "Прозорість", desc: "Повне відстеження походження від океану до власника." },
-        { title: "Безпека", desc: "Стабільність, забезпечена активами, та безпечне цифрове зберігання." }
-      ]
-    }
+    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологічний фундамент" }
   },
   EL: { 
     nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "ΕΠΕΝΔΥΤΗΣ" }, 
     common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
-    about: { systemTitle: "ΤΟ ΣΥΣΤΗΜΑ GDP", systemBadge: "Τεχνολογική Βάση" },
-    hero: {
-      badge: "Επαναπροσδιορισμός της ψηφιακής κομψότητας",
-      title1: "GENESIS",
-      title2: "DIGITAL PEARL",
-      description: "Η PT. Genesis Digital Pearl ξεκίνησε το ταξίδι της πριν από 17 χρόνια ως πρωτοπόρος στην αποκάλυψη του θαλάσσιου πλούτου του ινδονησιακού αρχιπελάγους. Σήμερα, η **Genesis Digital Pearl** έχει μετατραπεί σε ένα ψηφιακό οικοσύστημα, συνδέοντας τη φυσική πολυτέλεια της Ινδονησίας με τις παγκόσμιες αγορές και τους επενδυτές.",
-      ctaPrimary: "Bestseller",
-      ctaSecondary: "Έργα",
-      missionLabel: "Βασική αξία",
-      missionText: "• Η δέσμευσή μας: τα προϊόντα είναι ασφαλή από τον παραγωγό στον καταναλωτή με αυθεντική τεχνολογία ιχνηλασιμότητας.\n• Η μόνη βιομηχανία μαργαριταριών που μετασχηματίζεται χρησιμοποιώντας ψηφιακά πιστοποιητικά NFT.\n• Διαχείριση της αξίας των περιουσιακών στοιχείων για να γίνουν πιο διαφανή και πολύτιμα στο μέλλον.",
+    contact: {
+      badge: "Ελάτε σε επαφή",
+      title: "Επικοινωνήστε μαζί μας",
+      description: "Η ομάδα concierge είναι διαθέσιμη για να σας βοηθήσει με την επαλήθευση περιουσιακών στοιχείων, ιδιωτικές εξαγορές και ερωτήσεις παγκόσμιου εμπορίου.",
+      emailContent: "concierge@genesisdigitalpearl.com",
+      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      labels: {
+        email: "Επίσημη ερώτηση",
+        phone: "Γραμμή Concierge",
+        visit: "Κεντρικά Γραφεία",
+        headOffice: "ΚΕΝΤΡΙΚΟ ΓΡΑΦΕΙΟ",
+        pearlFarm: "ΦΑΡΜΑ ΜΑΡΓΑΡΙΤΑΡΙΩΝ",
+        whatsapp: "WHATSAPP"
+      }
     },
-    rarePearlExchange: {
-      badge: "Παγκόσμια Αγορά",
-      title: "Ανταλλακτήριο Σπάνιων Μαργαριταριών",
-      description: "Ζήστε την πιο εξελιγμένη πλατφόρμα στον κόσμο για το εμπόριο εκλεκτών μαργαριταριών και ψηφιακών περιουσιακών στοιχείων πολυτελείας.",
-      cta: "Δείτε την Αγορά",
-      features: [
-        { title: "Αυθεντικοποίηση", desc: "Επαλήθευση κάθε πολύτιμου λίθου σε πραγματικό χρόνο μέσω blockchain." },
-        { title: "Διαφάνεια", desc: "Πλήρης παρακολούθηση προέλευσης από τον ωκεανό έως τον ιδιοκτήτη." },
-        { title: "Ασφάλεια", desc: "Σταθερότητα βασισμένη σε περιουσιακά στοιχεία και ασφαλής ψηφιακή φύλαξη." }
-      ]
-    }
+    about: { systemTitle: "ΤΟ ΣΥΣΤΗΜΑ GDP", systemBadge: "Τεχνολογική Βάση" }
   }
 };
