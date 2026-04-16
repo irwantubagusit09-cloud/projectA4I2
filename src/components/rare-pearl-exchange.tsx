@@ -48,7 +48,10 @@ export function RarePearlExchange() {
             <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
               {data.priceTitle}
             </h3>
-            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4" />
+            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4 mb-4" />
+            <p className="text-primary text-sm font-medium tracking-wide">
+              {data.monthlyPriceValue}
+            </p>
           </div>
           
           {/* Column 2: Buy Price */}
@@ -56,7 +59,10 @@ export function RarePearlExchange() {
             <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
               {data.buyPriceTitle}
             </h3>
-            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4" />
+            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4 mb-4" />
+            <p className="text-secondary text-sm font-bold tracking-widest">
+              {data.buyPriceValue}
+            </p>
           </div>
 
           {/* Column 3: Sell Price */}
@@ -64,7 +70,10 @@ export function RarePearlExchange() {
             <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
               {data.sellPriceTitle}
             </h3>
-            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4" />
+            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4 mb-4" />
+            <p className="text-primary text-sm font-medium tracking-wide">
+              {data.sellPriceValue}
+            </p>
           </div>
         </div>
 
