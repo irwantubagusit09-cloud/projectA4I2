@@ -30,15 +30,25 @@ export function Contact({ hideImage = false }: ContactProps) {
           hideImage ? "max-w-5xl mx-auto text-center" : "lg:grid-cols-2"
         )}>
           <div className={cn("space-y-12", hideImage && "flex flex-col items-center")}>
-            <div className="space-y-4">
-              <h2 className="text-white font-light uppercase tracking-widest text-sm">{t.contact.badge}</h2>
-              <h3 className="text-3xl md:text-5xl font-headline font-light text-secondary">{t.contact.title}</h3>
-              <p className={cn(
-                "text-white/80 text-lg font-light leading-relaxed",
-                !hideImage ? "max-w-lg" : "max-w-3xl mx-auto"
+            <div className="space-y-6">
+              {/* Elegant Badge */}
+              <div className={cn(
+                "inline-flex items-center space-x-3 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white text-[10px] font-bold uppercase tracking-[0.3em] animate-fade-in shadow-sm",
+                hideImage && "mx-auto"
               )}>
-                {t.contact.description}
-              </p>
+                <div className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse shadow-[0_0_8px_rgba(212,175,55,0.8)]" />
+                <span>{t.contact.badge}</span>
+              </div>
+
+              <div className="space-y-4">
+                <h3 className="text-3xl md:text-5xl font-headline font-light text-secondary uppercase tracking-wider">{t.contact.title}</h3>
+                <p className={cn(
+                  "text-white/80 text-lg font-light leading-relaxed italic",
+                  !hideImage ? "max-w-lg" : "max-w-3xl mx-auto"
+                )}>
+                  {t.contact.description}
+                </p>
+              </div>
             </div>
 
             <div className={cn(
