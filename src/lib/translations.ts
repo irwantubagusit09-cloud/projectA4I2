@@ -38,6 +38,7 @@ export const translations = {
       startNow: "Start Now",
       priceTitle: "PEARL PRICE THIS MONTH",
       buyPriceTitle: "BUY PRICE",
+      sellPriceTitle: "SELL PRICE",
       features: [
         { title: "Authentication", desc: "Real-time verification of every gem using blockchain." },
         { title: "Transparency", desc: "Full provenance tracking from ocean to owner." },
@@ -672,6 +673,7 @@ export const translations = {
       startNow: "Mulai Sekarang",
       priceTitle: "HARGA MUTIARA BULAN INI",
       buyPriceTitle: "HARGA BELI",
+      sellPriceTitle: "HARGA JUAL",
       features: [
         { title: "Autentikasi", desc: "Verifikasi real-time untuk setiap permata menggunakan blockchain." },
         { title: "Transparansi", desc: "Pelacakan provenans lengkap dari lautan hingga ke tangan Anda." },
@@ -954,7 +956,7 @@ export const translations = {
   ZH: { 
     nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资" }, 
     common: { back: "返回", status: "状态", completed: "已完成" },
-    rarePearlExchange: { priceTitle: "本月珍珠价格", buyPriceTitle: "买入价", cta: "查看市场", startNow: "现在开始" },
+    rarePearlExchange: { priceTitle: "本月珍珠价格", buyPriceTitle: "买入价", sellPriceTitle: "卖出价", cta: "查看市场", startNow: "现在开始" },
     contact: {
       badge: "保持联系",
       title: "联系我们",
@@ -977,7 +979,7 @@ export const translations = {
   ES: { 
     nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "INVERSOR" }, 
     common: { back: "Volver", status: "Estado", completed: "COMPLETADO" },
-    rarePearlExchange: { priceTitle: "PRECIO DE LA PERLA ESTE MES", buyPriceTitle: "PRECIO DE COMPRA", cta: "Ver Mercado", startNow: "Empezar Ahora" },
+    rarePearlExchange: { priceTitle: "PRECIO DE LA PERLA ESTE MES", buyPriceTitle: "PRECIO DE COMPRA", sellPriceTitle: "PRECIO DE VENTA", cta: "Ver Mercado", startNow: "Empezar Ahora" },
     contact: {
       badge: "Ponte en contacto",
       title: "Contáctenos",
@@ -1000,7 +1002,7 @@ export const translations = {
   FR: { 
     nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "INVESTISSEUR" }, 
     common: { back: "Retour", status: "Statut", completed: "TERMINÉ" },
-    rarePearlExchange: { priceTitle: "PRIX DE LA PERLE CE MOIS-CI", buyPriceTitle: "PRIX D'ACHAT", cta: "Voir le Marché", startNow: "Commencer Maintenant" },
+    rarePearlExchange: { priceTitle: "PRIX DE LA PERLE CE MOIS-CI", buyPriceTitle: "PRIX D'ACHAT", sellPriceTitle: "PRIX D'VENTE", cta: "Voir le Marché", startNow: "Commencer Maintenant" },
     contact: {
       badge: "Entrer en contact",
       title: "Contactez-nous",
@@ -1023,7 +1025,7 @@ export const translations = {
   JA: { 
     nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
     common: { back: "戻る", status: "ステータス", completed: "完了" },
-    rarePearlExchange: { priceTitle: "今月のパールの価格", buyPriceTitle: "購入価格", cta: "市場を見る", startNow: "今すぐ始める" },
+    rarePearlExchange: { priceTitle: "今月のパールの価格", buyPriceTitle: "購入価格", sellPriceTitle: "販売価格", cta: "市場を見る", startNow: "今すぐ始める" },
     contact: {
       badge: "お問い合わせ",
       title: "お問い合わせ",
@@ -1033,7 +1035,7 @@ export const translations = {
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
-        email: "公式なお問い合わせ",
+        email: "公式なおお問い合わせ",
         phone: "コンシェルジュライン",
         visit: "本部",
         headOffice: "ヘッドオフィス",
@@ -1046,7 +1048,7 @@ export const translations = {
   DE: { 
     nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "INVESTOR" }, 
     common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" },
-    rarePearlExchange: { priceTitle: "PERLENPREIS DIESEN MONAT", buyPriceTitle: "KAUFPREIS", cta: "Marktplatz ansehen", startNow: "Jetzt Starten" },
+    rarePearlExchange: { priceTitle: "PERLENPREIS DIESEN MONAT", buyPriceTitle: "KAUFPREIS", sellPriceTitle: "VERKAUFSPREIS", cta: "Marktplatz ansehen", startNow: "Jetzt Starten" },
     contact: {
       badge: "Kontakt aufnehmen",
       title: "Kontaktieren Sie uns",
@@ -1069,7 +1071,7 @@ export const translations = {
   AR: { 
     nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج", getStarted: "مستثمر" }, 
     common: { back: "رجوع", status: "الحالة", completed: "مكتمل" },
-    rarePearlExchange: { priceTitle: "سعر اللؤلؤ هذا الشهر", buyPriceTitle: "سعر الشراء", cta: "عرض السوق", startNow: "ابدأ الآن" },
+    rarePearlExchange: { priceTitle: "سعر اللؤلؤ هذا الشهر", buyPriceTitle: "سعر الشراء", sellPriceTitle: "سعر البيع", cta: "عرض السوق", startNow: "ابدأ الآن" },
     contact: {
       badge: "تواصل معنا",
       title: "اتصل بنا",
@@ -1092,7 +1094,7 @@ export const translations = {
   RU: { 
     nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "ИНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    rarePearlExchange: { priceTitle: "ЦЕНА ЖЕМЧУГА В ЭТОМ МЕСЯЦЕ", buyPriceTitle: "ЦЕНА ПОКУПКИ", cta: "Посмотреть Маркетплейс", startNow: "Начать Сейчас" },
+    rarePearlExchange: { priceTitle: "ЦЕНА ЖЕМЧУГА В ЭТОМ МЕСЯЦЕ", buyPriceTitle: "ЦЕНА ПОКУПКИ", sellPriceTitle: "ЦЕНА ПРОДАЖИ", cta: "Посмотреть Маркетплейс", startNow: "Начать Сейчас" },
     contact: {
       badge: "Связаться с нами",
       title: "Контакты",
@@ -1115,7 +1117,7 @@ export const translations = {
   KO: { 
     nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃", getStarted: "투자자" }, 
     common: { back: "뒤로", status: "상태", completed: "완료" },
-    rarePearlExchange: { priceTitle: "이번 달 진주 가격", buyPriceTitle: "매입 가격", cta: "마켓플레이스 보기", startNow: "지금 시작하기" },
+    rarePearlExchange: { priceTitle: "이번 달 진주 가격", buyPriceTitle: "매입 가격", sellPriceTitle: "판매 가격", cta: "마켓플레이스 보기", startNow: "지금 시작하기" },
     contact: {
       badge: "문의하기",
       title: "연락처",
@@ -1138,7 +1140,7 @@ export const translations = {
   IT: { 
     nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "INVESTITORE" }, 
     common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" },
-    rarePearlExchange: { priceTitle: "PREZZO DELLA PERLA QUESTO MESE", buyPriceTitle: "PREZZO DI ACQUISTO", cta: "Vedi Mercato", startNow: "Inizia Ora" },
+    rarePearlExchange: { priceTitle: "PREZZO DELLA PERLA QUESTO MESE", buyPriceTitle: "PREZZO DI ACQUISTO", sellPriceTitle: "PREZZO DI VENDITA", cta: "Vedi Mercato", startNow: "Inizia Ora" },
     contact: {
       badge: "Mettiti in contatto",
       title: "Contattaci",
@@ -1161,7 +1163,7 @@ export const translations = {
   PT: { 
     nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "INVESTIDOR" }, 
     common: { back: "Volver", status: "Status", completed: "CONCLUÍDO" },
-    rarePearlExchange: { priceTitle: "PREÇO DA PÉROLA ESTE MÊS", buyPriceTitle: "PREÇO DE COMPRA", cta: "Ver Marketplace", startNow: "Começar Agora" },
+    rarePearlExchange: { priceTitle: "PREÇO DA PÉROLA ESTE MÊS", buyPriceTitle: "PREÇO DE COMPRA", sellPriceTitle: "PREÇO DE VENDA", cta: "Ver Marketplace", startNow: "Começar Agora" },
     contact: {
       badge: "Entre em contato",
       title: "Fale Conosco",
@@ -1184,7 +1186,7 @@ export const translations = {
   HI: { 
     nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
     common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" },
-    rarePearlExchange: { priceTitle: "इस महीने मोती की कीमत", buyPriceTitle: "खरीद मूल्य", cta: "मार्केटप्लेस देखें", startNow: "अभी शुरू करें" },
+    rarePearlExchange: { priceTitle: "इस महीने मोती की कीमत", buyPriceTitle: "खरीद मूल्य", sellPriceTitle: "बिक्री मूल्य", cta: "मार्केटप्लेस देखें", startNow: "अभी शुरू करें" },
     contact: {
       badge: "संपर्क करें",
       title: "हमसे संपर्क करें",
@@ -1198,7 +1200,7 @@ export const translations = {
         phone: "द्वारपाल लाइन",
         visit: "मुख्यालय",
         headOffice: "प्रधान कार्यालय",
-        pearlFarm: "पर्ल फार्म",
+        pearlFarm: "पर्ル फार्म",
         whatsapp: "WHATSAPP"
       }
     },
@@ -1207,7 +1209,7 @@ export const translations = {
   TR: { 
     nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "YATIRIMCI" }, 
     common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
-    rarePearlExchange: { priceTitle: "BU AY İNCİ FİYATI", buyPriceTitle: "SATIŞ FİYATI", cta: "Pazaryerini Görüntüle", startNow: "Şimdi Başla" },
+    rarePearlExchange: { priceTitle: "BU AY İNCİ FİYATI", buyPriceTitle: "SATIŞ FİYATI", sellPriceTitle: "SATIŞ FİYATI", cta: "Pazaryerini Görüntüle", startNow: "Şimdi Başla" },
     contact: {
       badge: "İletişime Geçin",
       title: "Bize Ulaşın",
@@ -1230,7 +1232,7 @@ export const translations = {
   VI: { 
     nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "NHÀ ĐẦU TƯ" }, 
     common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" },
-    rarePearlExchange: { priceTitle: "GIÁ NGỌC TRAI THÁNG NÀY", buyPriceTitle: "GIÁ MUA", cta: "Xem Chợ Mua Bán", startNow: "Bắt Đầu Ngay" },
+    rarePearlExchange: { priceTitle: "GIÁ NGỌC TRAI THÁNG NÀY", buyPriceTitle: "GIÁ MUA", sellPriceTitle: "GIÁ BÁN", cta: "Xem Chợ Mua Bán", startNow: "Bắt Đầu Ngay" },
     contact: {
       badge: "Giữ liên lạc",
       title: "Liên hệ với chúng tôi",
@@ -1253,7 +1255,7 @@ export const translations = {
   TH: { 
     nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
     common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
-    rarePearlExchange: { priceTitle: "ราคาไข่มุกประจำเดือนนี้", buyPriceTitle: "ราคาซื้อ", cta: "ดูตลาดซื้อขาย", startNow: "เริ่มเลย" },
+    rarePearlExchange: { priceTitle: "ราคาไข่มุกประจำเดือนนี้", buyPriceTitle: "ราคาซื้อ", sellPriceTitle: "ราคาขาย", cta: "ดูตลาดซื้อขาย", startNow: "เริ่มเลย" },
     contact: {
       badge: "ติดต่อเรา",
       title: "ติดต่อสอบถาม",
@@ -1276,7 +1278,7 @@ export const translations = {
   NL: { 
     nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "INVESTEERDER" }, 
     common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
-    rarePearlExchange: { priceTitle: "PARELPRIJS DEZE MAAND", buyPriceTitle: "KOOPPRIJS", cta: "Bekijk Marktplaats", startNow: "Nu Beginnen" },
+    rarePearlExchange: { priceTitle: "PARELPRIJS DEZE MAAND", buyPriceTitle: "KOOPPRIJS", sellPriceTitle: "VERKOOPPRIJS", cta: "Bekijk Marktplaats", startNow: "Nu Beginnen" },
     contact: {
       badge: "Neem contact op",
       title: "Contact",
@@ -1299,7 +1301,7 @@ export const translations = {
   SV: { 
     nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "INVESTERARE" }, 
     common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
-    rarePearlExchange: { priceTitle: "PÄRLPRIS DENNA MÅNAD", buyPriceTitle: "INKÖPSPRIS", cta: "Visa Marknadsplats", startNow: "Börja Nu" },
+    rarePearlExchange: { priceTitle: "PÄRLPRIS DENNA MÅNAD", buyPriceTitle: "INKÖPSPRIS", sellPriceTitle: "FÖRSÄLJNINGSPRIS", cta: "Visa Marknadsplats", startNow: "Börja Nu" },
     contact: {
       badge: "Hör av dig",
       title: "Kontakta oss",
@@ -1322,7 +1324,7 @@ export const translations = {
   PL: { 
     nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "INWESTOR" }, 
     common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
-    rarePearlExchange: { priceTitle: "CENA PEREŁ W TYM MIESIĄCU", buyPriceTitle: "CENA KUPNA", cta: "Zobacz Rynek", startNow: "Zacznij Teraz" },
+    rarePearlExchange: { priceTitle: "CENA PEREŁ W TYM MIESIĄCU", buyPriceTitle: "CENA KUPNA", sellPriceTitle: "CENA SPRZEDAŻY", cta: "Zobacz Rynek", startNow: "Zacznij Teraz" },
     contact: {
       badge: "Skontaktuj się",
       title: "Kontakt",
@@ -1345,7 +1347,7 @@ export const translations = {
   MS: { 
     nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "PELABUR" }, 
     common: { back: "Kembali", status: "Status", completed: "SELESAI" },
-    rarePearlExchange: { priceTitle: "HARGA MUTIARA BULAN INI", buyPriceTitle: "HARGA BELI", cta: "Lihat Pasaran", startNow: "Mula Sekarang" },
+    rarePearlExchange: { priceTitle: "HARGA MUTIARA BULAN INI", buyPriceTitle: "HARGA BELI", sellPriceTitle: "HARGA JUAL", cta: "Lihat Pasaran", startNow: "Mula Sekarang" },
     contact: {
       badge: "Hubungi Kami",
       title: "Hubungi Kami",
@@ -1368,7 +1370,7 @@ export const translations = {
   UK: { 
     nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "ІНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    rarePearlExchange: { priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ", buyPriceTitle: "ЦІНА КУПІВЛІ", cta: "Переглянути Маркетплейс", startNow: "Почати Зараз" },
+    rarePearlExchange: { priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ", buyPriceTitle: "ЦІНА КУПІВЛІ", sellPriceTitle: "ЦЕНА ПРОДАЖУ", cta: "Переглянути Маркетплейс", startNow: "Почати Зараз" },
     contact: {
       badge: "Зв'яжіться з нами",
       title: "Контакти",
@@ -1391,7 +1393,7 @@ export const translations = {
   EL: { 
     nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "ΕΠΕΝΔΥΤΗΣ" }, 
     common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
-    rarePearlExchange: { priceTitle: "ΤΙΜΗ ΜΑΡΓΑΡΙΤΑΡΙΟΥ ΑΥΤΟΝ ΤΟΝ ΜΗΝΑ", buyPriceTitle: "ΤΙΜΗ ΑΓΟΡΑΣ", cta: "Δείτε την Αγορά", startNow: "Ξεκινήστε Τώρα" },
+    rarePearlExchange: { priceTitle: "ΤΙΜΗ ΜΑΡΓΑΡΙΤΑΡΙΟΥ ΑΥΤΟΝ ΤΟΝ ΜΗΝΑ", buyPriceTitle: "ΤΙΜΗ ΑΓΟΡΑΣ", sellPriceTitle: "ΤΙΜΗ ΠΩΛΗΣΗΣ", cta: "Δείτε την Αγορά", startNow: "Ξεκινήστε Τώρα" },
     contact: {
       badge: "Ελάτε σε επαφή",
       title: "Επικοινωνήστε μαζί μας",

@@ -59,7 +59,13 @@ export function RarePearlExchange() {
             <div className="w-8 h-px bg-secondary/40 mx-auto mt-4" />
           </div>
 
-          <div className="md:col-span-1" />
+          {/* Column 3: Sell Price */}
+          <div className="text-center animate-fade-in [animation-delay:600ms]">
+            <h3 className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-[0.4em]">
+              {data.sellPriceTitle}
+            </h3>
+            <div className="w-8 h-px bg-secondary/40 mx-auto mt-4" />
+          </div>
         </div>
 
         <div className="flex flex-col sm:flex-row gap-5 justify-center pt-8 animate-fade-in [animation-delay:600ms]">
