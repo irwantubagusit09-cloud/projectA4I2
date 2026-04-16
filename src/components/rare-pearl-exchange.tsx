@@ -42,9 +42,9 @@ export function RarePearlExchange() {
         </div>
       </div>
 
-      {/* Dynamic Price Section - Slimmed down and contained */}
+      {/* Dynamic Price Section - Slimmed down and more distinct */}
       <div className="container mx-auto px-6 mt-24">
-        <div className="bg-[#F2F2F2] py-8 px-6 md:px-12 rounded-[2.5rem] border border-primary/5 max-w-4xl mx-auto shadow-sm">
+        <div className="bg-[#EAEAEA] py-8 px-6 md:px-12 rounded-[2.5rem] border border-primary/10 max-w-4xl mx-auto shadow-lg">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
             {/* Column 1: Pearl Price This Month */}
             <div className="text-center animate-fade-in [animation-delay:400ms]">
