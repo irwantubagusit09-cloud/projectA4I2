@@ -10,7 +10,7 @@ export function RarePearlExchange() {
   const data = t.rarePearlExchange;
 
   return (
-    <section className="pt-8 pb-20 bg-[#FDFBF7] relative overflow-hidden">
+    <section className="pt-8 pb-20 bg-gradient-to-br from-[#FDFBF7] via-[#FFF9F2] to-[#FFF0E5] relative overflow-hidden">
       {/* Abstract Background Element */}
       <div className="absolute top-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl translate-x-1/3 translate-y-1/3 pointer-events-none" />
