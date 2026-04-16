@@ -1,8 +1,7 @@
-
 "use client";
 
 import { useLanguage } from "@/context/language-context";
-import { Gem, ShieldCheck, Globe, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
@@ -10,8 +9,6 @@ import { Card, CardContent } from "@/components/ui/card";
 export function RarePearlExchange() {
   const { t } = useLanguage();
   const data = t.rarePearlExchange;
-
-  const icons = [ShieldCheck, Globe, Gem];
 
   return (
     <section className="pt-8 pb-20 bg-white relative overflow-hidden">
@@ -31,14 +28,10 @@ export function RarePearlExchange() {
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {data.features.map((feature: any, i: number) => {
-            const Icon = icons[i];
             return (
               <Card key={i} className="border-none shadow-xl bg-background rounded-[2.5rem] group hover:-translate-y-2 transition-all duration-500 overflow-hidden">
-                <CardContent className="p-12 text-center space-y-6">
-                  <div className="w-20 h-20 bg-primary/5 rounded-2xl flex items-center justify-center mx-auto group-hover:bg-primary/10 transition-colors">
-                    <Icon className="w-10 h-10 text-secondary" />
-                  </div>
-                  <div className="space-y-2">
+                <CardContent className="p-12 text-center flex flex-col justify-center min-h-[220px]">
+                  <div className="space-y-4">
                     <h3 className="text-lg font-bold text-primary group-hover:text-secondary transition-colors uppercase tracking-widest">
                       {feature.title}
                     </h3>
