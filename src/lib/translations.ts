@@ -35,6 +35,7 @@ export const translations = {
       title: "Rare Pearl Exchange",
       description: "Experience the world's most sophisticated platform for elite pearl trade and digital luxury assets.",
       cta: "View Marketplace",
+      startNow: "Start Now",
       features: [
         { title: "Authentication", desc: "Real-time verification of every gem using blockchain." },
         { title: "Transparency", desc: "Full provenance tracking from ocean to owner." },
@@ -666,6 +667,7 @@ export const translations = {
       title: "Bursa Mutiara Langka",
       description: "Alami platform paling canggih di dunia untuk perdagangan mutiara elit dan aset mewah digital.",
       cta: "Lihat Bursa",
+      startNow: "Mulai Sekarang",
       features: [
         { title: "Autentikasi", desc: "Verifikasi real-time untuk setiap permata menggunakan blockchain." },
         { title: "Transparansi", desc: "Pelacakan provenans lengkap dari lautan hingga ke tangan Anda." },
@@ -965,6 +967,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "查看市场",
+      startNow: "现在开始"
+    },
     about: { systemTitle: "GDP 系统", systemBadge: "技术基础" }
   },
   ES: { 
@@ -986,6 +992,10 @@ export const translations = {
         pearlFarm: "GRANJA DE PERLAS",
         whatsapp: "WHATSAPP"
       }
+    },
+    rarePearlExchange: {
+      cta: "Ver Mercado",
+      startNow: "Empezar Ahora"
     },
     about: { systemTitle: "EL SISTEMA GDP", systemBadge: "Fundación Tecnológica" }
   },
@@ -1009,6 +1019,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "Voir le Marché",
+      startNow: "Commencer Maintenant"
+    },
     about: { systemTitle: "LE SYSTÈME GDP", systemBadge: "Fondation Technologique" }
   },
   JA: { 
@@ -1030,6 +1044,10 @@ export const translations = {
         pearlFarm: "真珠養殖場",
         whatsapp: "ワッツアップ"
       }
+    },
+    rarePearlExchange: {
+      cta: "市場を見る",
+      startNow: "今すぐ始める"
     },
     about: { systemTitle: "GDPシステム", systemBadge: "技術基盤" }
   },
@@ -1053,6 +1071,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "Marktplatz ansehen",
+      startNow: "Jetzt Starten"
+    },
     about: { systemTitle: "DAS GDP-SYSTEM", systemBadge: "Technologische Grundlage" }
   },
   AR: { 
@@ -1074,6 +1096,10 @@ export const translations = {
         pearlFarm: "مزرعة اللؤلؤ",
         whatsapp: "واتساب"
       }
+    },
+    rarePearlExchange: {
+      cta: "عرض السوق",
+      startNow: "ابدأ الآن"
     },
     about: { systemTitle: "نظام GDP", systemBadge: "الأساس التكنولوجي" }
   },
@@ -1097,6 +1123,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "Посмотреть Маркетплейс",
+      startNow: "Начать Сейчас"
+    },
     about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологический фундамент" }
   },
   KO: { 
@@ -1109,7 +1139,7 @@ export const translations = {
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
+      pearlFarmContent: "Jl Raya Sekotong 88x Korea",
       labels: {
         email: "공식 문의",
         phone: "컨시어지 라인",
@@ -1118,6 +1148,10 @@ export const translations = {
         pearlFarm: "진주 양식장",
         whatsapp: "왓츠앱"
       }
+    },
+    rarePearlExchange: {
+      cta: "마켓플레이스 보기",
+      startNow: "지금 시작하기"
     },
     about: { systemTitle: "GDP 시스템", systemBadge: "기술 기반" }
   },
@@ -1141,6 +1175,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "Vedi Mercato",
+      startNow: "Inizia Ora"
+    },
     about: { systemTitle: "IL SISTEMA GDP", systemBadge: "Fondazione Tecnologica" }
   },
   PT: { 
@@ -1162,6 +1200,10 @@ export const translations = {
         pearlFarm: "FAZENDA DE PÉROLAS",
         whatsapp: "WHATSAPP"
       }
+    },
+    rarePearlExchange: {
+      cta: "Ver Marketplace",
+      startNow: "Começar Agora"
     },
     about: { systemTitle: "O SISTEMA GDP", systemBadge: "Fundação Tecnológica" }
   },
@@ -1185,6 +1227,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "मार्केटप्लेस देखें",
+      startNow: "अभी शुरू करें"
+    },
     about: { systemTitle: "GDP प्रणाली", systemBadge: "तकनीकी आधार" }
   },
   TR: { 
@@ -1206,6 +1252,10 @@ export const translations = {
         pearlFarm: "İNCİ ÇİFTLİĞİ",
         whatsapp: "WHATSAPP"
       }
+    },
+    rarePearlExchange: {
+      cta: "Pazaryerini Görüntüle",
+      startNow: "Şimdi Başla"
     },
     about: { systemTitle: "GDP SİSTEMİ", systemBadge: "Teknolojik Temel" }
   },
@@ -1229,6 +1279,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "Xem Chợ Mua Bán",
+      startNow: "Bắt Đầu Ngay"
+    },
     about: { systemTitle: "HỆ THỐNG GDP", systemBadge: "Nền tảng công nghệ" }
   },
   TH: { 
@@ -1250,6 +1304,10 @@ export const translations = {
         pearlFarm: "ฟาร์มไข่มุก",
         whatsapp: "WHATSAPP"
       }
+    },
+    rarePearlExchange: {
+      cta: "ดูตลาดซื้อขาย",
+      startNow: "เริ่มเลย"
     },
     about: { systemTitle: "ระบบ GDP", systemBadge: "รากฐานทางเทคโนโลยี" }
   },
@@ -1273,6 +1331,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "Bekijk Marktplaats",
+      startNow: "Nu Beginnen"
+    },
     about: { systemTitle: "HET GDP-SYSTEEM", systemBadge: "Technologische Basis" }
   },
   SV: { 
@@ -1294,6 +1356,10 @@ export const translations = {
         pearlFarm: "PÄRLFARM",
         whatsapp: "WHATSAPP"
       }
+    },
+    rarePearlExchange: {
+      cta: "Visa Marknadsplats",
+      startNow: "Börja Nu"
     },
     about: { systemTitle: "GDP-SYSTEMET", systemBadge: "Teknologisk grund" }
   },
@@ -1317,6 +1383,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "Zobacz Rynek",
+      startNow: "Zacznij Teraz"
+    },
     about: { systemTitle: "SYSTEM GDP", systemBadge: "Fundament technologiczny" }
   },
   MS: { 
@@ -1338,6 +1408,10 @@ export const translations = {
         pearlFarm: "LADANG MUTIARA",
         whatsapp: "WHATSAPP"
       }
+    },
+    rarePearlExchange: {
+      cta: "Lihat Pasaran",
+      startNow: "Mula Sekarang"
     },
     about: { systemTitle: "SISTEM GDP", systemBadge: "Asas Teknologi" }
   },
@@ -1361,6 +1435,10 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
+    rarePearlExchange: {
+      cta: "Переглянути Маркетплейс",
+      startNow: "Почати Зараз"
+    },
     about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологічний фундамент" }
   },
   EL: { 
@@ -1382,6 +1460,10 @@ export const translations = {
         pearlFarm: "ΦΑΡΜΑ ΜΑΡΓΑΡΙΤΑΡΙΩΝ",
         whatsapp: "WHATSAPP"
       }
+    },
+    rarePearlExchange: {
+      cta: "Δείτε την Αγορά",
+      startNow: "Ξεκινήστε Τώρα"
     },
     about: { systemTitle: "ΤΟ ΣΥΣΤΗΜΑ GDP", systemBadge: "Τεχνολογική Βάση" }
   }
