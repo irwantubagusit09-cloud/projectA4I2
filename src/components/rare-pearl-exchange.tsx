@@ -56,9 +56,9 @@ export function RarePearlExchange() {
         </div>
 
         <div className="text-center pt-16 animate-fade-in [animation-delay:400ms]">
-          <Button asChild size="lg" className="rounded-full px-12 py-8 h-auto text-lg font-light uppercase tracking-[0.2em] group bg-primary hover:bg-primary/90 shadow-2xl shadow-primary/20 transition-all duration-300 active:scale-95">
-            <Link href="/shop/loose-pearl" className="flex items-center gap-4">
-              {data.cta} <ArrowRight className="w-5 h-5 group-hover:translate-x-2 transition-transform" />
+          <Button asChild size="lg" className="rounded-full px-8 py-4 h-auto text-sm font-light uppercase tracking-[0.2em] group bg-primary hover:bg-primary/90 shadow-xl shadow-primary/10 transition-all duration-300 active:scale-95">
+            <Link href="/shop/loose-pearl" className="flex items-center gap-3">
+              {data.cta} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Link>
           </Button>
         </div>
