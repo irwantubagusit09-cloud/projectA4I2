@@ -36,6 +36,7 @@ export const translations = {
       description: "Experience the world's most sophisticated platform for elite pearl trade and digital luxury assets.",
       cta: "View Marketplace",
       startNow: "Start Now",
+      priceTitle: "PEARL PRICE THIS MONTH",
       features: [
         { title: "Authentication", desc: "Real-time verification of every gem using blockchain." },
         { title: "Transparency", desc: "Full provenance tracking from ocean to owner." },
@@ -112,8 +113,8 @@ export const translations = {
       description2: "Our mission is to establish a new global standard for authenticity and value in the pearl industry, creating a bridge between traditional craftsmanship and modern digital finance.",
       values: {
         integrity: { title: "Provenance", desc: "Every gem in our collection is backed by an immutable digital twin, ensuring its journey from ocean to owner is fully documented." },
-        excellence: { title: "Cultivation", desc: "We partner with elite cultivators in the Lombok archipelago to nurture pearls of extraordinary luster and quality." },
-        digitalTransformation: { title: "Innovation", desc: "Leading the transition of high-value assets into the digital age through tokenization and secure custody." },
+        excellence: { title: "Budidaya", desc: "We partner with elite cultivators in the Lombok archipelago to nurture pearls of extraordinary luster and quality." },
+        digitalTransformation: { title: "Inovasi", desc: "Leading the transition of high-value assets into the digital age through tokenization and secure custody." },
         stability: { title: "RWA Ecosystem", desc: "Transforming physical pearls into stable digital assets through Real World Asset (RWA) frameworks." },
         businessPartner: { title: "Global Expansion", desc: "Building a strategic international network to connect Indonesian luxury with elite global markets." }
       },
@@ -226,7 +227,7 @@ export const translations = {
         ]
       },
       inquiry: {
-        title: "Certificate of Authenticity – Genesis Digital Pearl (GDP)",
+        title: "Sertifikat Keaslian – Genesis Digital Pearl (GDP)",
         subtitle: "A digital identification for your high-value assets.",
         conciergeLabel: "Concierge Status",
         conciergeSub: "Elite Account Holder Required"
@@ -668,6 +669,7 @@ export const translations = {
       description: "Alami platform paling canggih di dunia untuk perdagangan mutiara elit dan aset mewah digital.",
       cta: "Lihat Bursa",
       startNow: "Mulai Sekarang",
+      priceTitle: "HARGA MUTIARA BULAN INI",
       features: [
         { title: "Autentikasi", desc: "Verifikasi real-time untuk setiap permata menggunakan blockchain." },
         { title: "Transparansi", desc: "Pelacakan provenans lengkap dari lautan hingga ke tangan Anda." },
@@ -731,7 +733,7 @@ export const translations = {
       badge: "Mendefinisikan Ulang Keanggunan Digital",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan perahu kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara kuno, dan artefak langka yang menjadi landasan visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sejak saat itu, kami terus ditempa oleh tantangan industri, memperkuat komitmen kami untuk menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** telah bertransformasi menjadi ekosistem digital, menghubungkan kemewahan alam Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan sebuah gerakan menuju masa depan perdagangan barang mewah yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi para investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
+      description: "PT. Genesis Digital Pearl memulai perjalanan 17 tahun lalu sebagai pionir dalam menyingkap kekayaan laut Nusantara. Dari pelayaran sederhana dengan perahu kecil hingga interaksi dengan penyelam tradisional dan masyarakat lokal, kami menemukan mutiara alam, mutiara kuno, dan artefak langka yang menjadi landasan visi besar kami.\n\nPada pertengahan 2010, kami membangun kemitraan budidaya mutiara di perairan Lombok dan memperluas jaringan strategis hingga menjadi bagian dari asosiasi perdagangan mutiara terbesar di Indonesia. Sederet tantangan industri telah menempa komitmen kami untuk menghadirkan perdagangan mutiara yang autentik, transparan, dan berkelas dunia.\n\nKini, **Genesis Digital Pearl** telah bertransformasi menjadi ekosistem digital, menghubungkan kemewahan alam Indonesia dengan pasar dan investor global. Kami bukan sekadar perusahaan mutiara, melainkan sebuah gerakan menuju masa depan perdagangan barang mewah yang terintegrasi, berkelanjutan, dan berbasis teknologi—membuka peluang bagi para investor untuk menjadi bagian dari sejarah baru di panggung dunia.",
       ctaPrimary: "Terlaris",
       ctaSecondary: "Proyek",
       missionLabel: "Nilai Inti",
@@ -902,7 +904,7 @@ export const translations = {
       emailPlaceholder: "nama@perusahaan.com",
       tlpLabel: "Nomor Kontak",
       tlpPlaceholder: "+62...",
-      idPhotoLabel: "Verifikasi Identitas (KTP/Paspor)",
+      idPhotoLabel: "Identifikasi Verifikasi (KTP/Paspor)",
       passwordLabel: "Security Key",
       passwordPlaceholder: "Buat kata sandi kuat",
       passwordHint: "Min 8 karakter, dengan huruf besar dan angka.",
@@ -950,6 +952,7 @@ export const translations = {
   ZH: { 
     nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资" }, 
     common: { back: "返回", status: "状态", completed: "已完成" },
+    rarePearlExchange: { priceTitle: "本月珍珠价格", cta: "查看市场", startNow: "现在开始" },
     contact: {
       badge: "保持联系",
       title: "联系我们",
@@ -967,15 +970,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "查看市场",
-      startNow: "现在开始"
-    },
     about: { systemTitle: "GDP 系统", systemBadge: "技术基础" }
   },
   ES: { 
     nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "INVERSOR" }, 
     common: { back: "Volver", status: "Estado", completed: "COMPLETADO" },
+    rarePearlExchange: { priceTitle: "PRECIO DE LA PERLA ESTE MES", cta: "Ver Mercado", startNow: "Empezar Ahora" },
     contact: {
       badge: "Ponte en contacto",
       title: "Contáctenos",
@@ -993,15 +993,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Ver Mercado",
-      startNow: "Empezar Ahora"
-    },
     about: { systemTitle: "EL SISTEMA GDP", systemBadge: "Fundación Tecnológica" }
   },
   FR: { 
     nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "INVESTISSEUR" }, 
     common: { back: "Retour", status: "Statut", completed: "TERMINÉ" },
+    rarePearlExchange: { priceTitle: "PRIX DE LA PERLE CE MOIS-CI", cta: "Voir le Marché", startNow: "Commencer Maintenant" },
     contact: {
       badge: "Entrer en contact",
       title: "Contactez-nous",
@@ -1019,15 +1016,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Voir le Marché",
-      startNow: "Commencer Maintenant"
-    },
     about: { systemTitle: "LE SYSTÈME GDP", systemBadge: "Fondation Technologique" }
   },
   JA: { 
     nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
     common: { back: "戻る", status: "ステータス", completed: "完了" },
+    rarePearlExchange: { priceTitle: "今月のパールの価格", cta: "市場を見る", startNow: "今すぐ始める" },
     contact: {
       badge: "お問い合わせ",
       title: "お問い合わせ",
@@ -1045,15 +1039,12 @@ export const translations = {
         whatsapp: "ワッツアップ"
       }
     },
-    rarePearlExchange: {
-      cta: "市場を見る",
-      startNow: "今すぐ始める"
-    },
     about: { systemTitle: "GDPシステム", systemBadge: "技術基盤" }
   },
   DE: { 
     nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "INVESTOR" }, 
     common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" },
+    rarePearlExchange: { priceTitle: "PERLENPREIS DIESEN MONAT", cta: "Marktplatz ansehen", startNow: "Jetzt Starten" },
     contact: {
       badge: "Kontakt aufnehmen",
       title: "Kontaktieren Sie uns",
@@ -1071,15 +1062,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Marktplatz ansehen",
-      startNow: "Jetzt Starten"
-    },
     about: { systemTitle: "DAS GDP-SYSTEM", systemBadge: "Technologische Grundlage" }
   },
   AR: { 
     nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج", getStarted: "مستثمر" }, 
     common: { back: "رجوع", status: "الحالة", completed: "مكتمل" },
+    rarePearlExchange: { priceTitle: "سعر اللؤلؤ هذا الشهر", cta: "عرض السوق", startNow: "ابدأ الآن" },
     contact: {
       badge: "تواصل معنا",
       title: "اتصل بنا",
@@ -1097,15 +1085,12 @@ export const translations = {
         whatsapp: "واتساب"
       }
     },
-    rarePearlExchange: {
-      cta: "عرض السوق",
-      startNow: "ابدأ الآن"
-    },
     about: { systemTitle: "نظام GDP", systemBadge: "الأساس التكنولوجي" }
   },
   RU: { 
     nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "ИНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
+    rarePearlExchange: { priceTitle: "ЦЕНА ЖЕМЧУГА В ЭТОМ МЕСЯЦЕ", cta: "Посмотреть Маркетплейс", startNow: "Начать Сейчас" },
     contact: {
       badge: "Связаться с нами",
       title: "Контакты",
@@ -1123,15 +1108,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Посмотреть Маркетплейс",
-      startNow: "Начать Сейчас"
-    },
     about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологический фундамент" }
   },
   KO: { 
     nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃", getStarted: "투자자" }, 
     common: { back: "뒤로", status: "상태", completed: "완료" },
+    rarePearlExchange: { priceTitle: "이번 달 진주 가격", cta: "마켓플레이스 보기", startNow: "지금 시작하기" },
     contact: {
       badge: "문의하기",
       title: "연락처",
@@ -1149,15 +1131,12 @@ export const translations = {
         whatsapp: "왓츠앱"
       }
     },
-    rarePearlExchange: {
-      cta: "마켓플레이스 보기",
-      startNow: "지금 시작하기"
-    },
     about: { systemTitle: "GDP 시스템", systemBadge: "기술 기반" }
   },
   IT: { 
     nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "INVESTITORE" }, 
     common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" },
+    rarePearlExchange: { priceTitle: "PREZZO DELLA PERLA QUESTO MESE", cta: "Vedi Mercato", startNow: "Inizia Ora" },
     contact: {
       badge: "Mettiti in contatto",
       title: "Contattaci",
@@ -1175,19 +1154,16 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Vedi Mercato",
-      startNow: "Inizia Ora"
-    },
     about: { systemTitle: "IL SISTEMA GDP", systemBadge: "Fondazione Tecnologica" }
   },
   PT: { 
     nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "INVESTIDOR" }, 
     common: { back: "Voltar", status: "Status", completed: "CONCLUÍDO" },
+    rarePearlExchange: { priceTitle: "PREÇO DA PÉROLA ESTE MÊS", cta: "Ver Marketplace", startNow: "Começar Agora" },
     contact: {
       badge: "Entre em contato",
       title: "Fale Conosco",
-      description: "Nossa equipe de concierge está disponível para ajudá-lo com verificação de ativos, aquisições privadas e consultas de comércio global.",
+      description: "Nossa equipe de concierge está disponible para ajudá-lo com verificação de ativos, aquisições privadas e consultas de comércio global.",
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
@@ -1201,15 +1177,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Ver Marketplace",
-      startNow: "Começar Agora"
-    },
     about: { systemTitle: "O SISTEMA GDP", systemBadge: "Fundação Tecnológica" }
   },
   HI: { 
     nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
     common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" },
+    rarePearlExchange: { priceTitle: "इस महीने मोती की कीमत", cta: "मार्केटप्लेस देखें", startNow: "अभी शुरू करें" },
     contact: {
       badge: "संपर्क करें",
       title: "हमसे संपर्क करें",
@@ -1227,15 +1200,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "मार्केटप्लेस देखें",
-      startNow: "अभी शुरू करें"
-    },
     about: { systemTitle: "GDP प्रणाली", systemBadge: "तकनीकी आधार" }
   },
   TR: { 
     nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "YATIRIMCI" }, 
     common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
+    rarePearlExchange: { priceTitle: "BU AY İNCİ FİYATI", cta: "Pazaryerini Görüntüle", startNow: "Şimdi Başla" },
     contact: {
       badge: "İletişime Geçin",
       title: "Bize Ulaşın",
@@ -1253,15 +1223,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Pazaryerini Görüntüle",
-      startNow: "Şimdi Başla"
-    },
     about: { systemTitle: "GDP SİSTEMİ", systemBadge: "Teknolojik Temel" }
   },
   VI: { 
     nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "NHÀ ĐẦU TƯ" }, 
     common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" },
+    rarePearlExchange: { priceTitle: "GIÁ NGỌC TRAI THÁNG NÀY", cta: "Xem Chợ Mua Bán", startNow: "Bắt Đầu Ngay" },
     contact: {
       badge: "Giữ liên lạc",
       title: "Liên hệ với chúng tôi",
@@ -1279,15 +1246,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Xem Chợ Mua Bán",
-      startNow: "Bắt Đầu Ngay"
-    },
     about: { systemTitle: "HỆ THỐNG GDP", systemBadge: "Nền tảng công nghệ" }
   },
   TH: { 
     nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
     common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
+    rarePearlExchange: { priceTitle: "ราคาไข่มุกประจำเดือนนี้", cta: "ดูตลาดซื้อขาย", startNow: "เริ่มเลย" },
     contact: {
       badge: "ติดต่อเรา",
       title: "ติดต่อสอบถาม",
@@ -1305,15 +1269,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "ดูตลาดซื้อขาย",
-      startNow: "เริ่มเลย"
-    },
     about: { systemTitle: "ระบบ GDP", systemBadge: "รากฐานทางเทคโนโลยี" }
   },
   NL: { 
     nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "INVESTEERDER" }, 
     common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
+    rarePearlExchange: { priceTitle: "PARELPRIJS DEZE MAAND", cta: "Bekijk Marktplaats", startNow: "Nu Beginnen" },
     contact: {
       badge: "Neem contact op",
       title: "Contact",
@@ -1331,15 +1292,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Bekijk Marktplaats",
-      startNow: "Nu Beginnen"
-    },
     about: { systemTitle: "HET GDP-SYSTEEM", systemBadge: "Technologische Basis" }
   },
   SV: { 
     nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "INVESTERARE" }, 
     common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
+    rarePearlExchange: { priceTitle: "PÄRLPRIS DENNA MÅNAD", cta: "Visa Marknadsplats", startNow: "Börja Nu" },
     contact: {
       badge: "Hör av dig",
       title: "Kontakta oss",
@@ -1357,15 +1315,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Visa Marknadsplats",
-      startNow: "Börja Nu"
-    },
     about: { systemTitle: "GDP-SYSTEMET", systemBadge: "Teknologisk grund" }
   },
   PL: { 
     nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "INWESTOR" }, 
     common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
+    rarePearlExchange: { priceTitle: "CENA PEREŁ W TYM MIESIĄCU", cta: "Zobacz Rynek", startNow: "Zacznij Teraz" },
     contact: {
       badge: "Skontaktuj się",
       title: "Kontakt",
@@ -1383,15 +1338,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Zobacz Rynek",
-      startNow: "Zacznij Teraz"
-    },
     about: { systemTitle: "SYSTEM GDP", systemBadge: "Fundament technologiczny" }
   },
   MS: { 
     nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "PELABUR" }, 
     common: { back: "Kembali", status: "Status", completed: "SELESAI" },
+    rarePearlExchange: { priceTitle: "HARGA MUTIARA BULAN INI", cta: "Lihat Pasaran", startNow: "Mula Sekarang" },
     contact: {
       badge: "Hubungi Kami",
       title: "Hubungi Kami",
@@ -1409,15 +1361,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Lihat Pasaran",
-      startNow: "Mula Sekarang"
-    },
     about: { systemTitle: "SISTEM GDP", systemBadge: "Asas Teknologi" }
   },
   UK: { 
     nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "ІНВЕСТОР" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
+    rarePearlExchange: { priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ", cta: "Переглянути Маркетплейс", startNow: "Почати Зараз" },
     contact: {
       badge: "Зв'яжіться з нами",
       title: "Контакти",
@@ -1435,15 +1384,12 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    rarePearlExchange: {
-      cta: "Переглянути Маркетплейс",
-      startNow: "Почати Зараз"
-    },
     about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологічний фундамент" }
   },
   EL: { 
     nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "ΕΠΕΝΔΥΤΗΣ" }, 
     common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
+    rarePearlExchange: { priceTitle: "ΤΙΜΗ ΜΑΡΓΑΡΙΤΑΡΙΟΥ ΑΥΤΟΝ ΤΟΝ ΜΗΝΑ", cta: "Δείτε την Αγορά", startNow: "Ξεκινήστε Τώρα" },
     contact: {
       badge: "Ελάτε σε επαφή",
       title: "Επικοινωνήστε μαζί μας",
@@ -1460,10 +1406,6 @@ export const translations = {
         pearlFarm: "ΦΑΡΜΑ ΜΑΡΓΑΡΙΤΑΡΙΩΝ",
         whatsapp: "WHATSAPP"
       }
-    },
-    rarePearlExchange: {
-      cta: "Δείτε την Αγορά",
-      startNow: "Ξεκινήστε Τώρα"
     },
     about: { systemTitle: "ΤΟ ΣΥΣΤΗΜΑ GDP", systemBadge: "Τεχνολογική Βάση" }
   }
