@@ -50,6 +50,12 @@ export default function ProfilePage() {
 
   const profileData = t.profile;
 
+  const topStats = [
+    { label: profileData.valuationTitle, value: "$0.00", icon: DollarSign, color: "text-secondary" },
+    { label: profileData.assetCount, value: "0", icon: Package, color: "text-primary" },
+    { label: profileData.marketStatus, value: "Active", icon: TrendingUp, color: "text-emerald-600" }
+  ];
+
   return (
     <main className="min-h-screen bg-background">
       <Navbar />
@@ -159,25 +165,40 @@ export default function ProfilePage() {
               {/* Assets & Valuation Section */}
               <div className="md:col-span-2 space-y-8">
                 {/* Portfolio Summary Dashboard */}
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-                  {[
-                    { label: profileData.valuationTitle, value: "$0.00", icon: DollarSign, color: "text-secondary" },
-                    { label: profileData.balanceTitle, value: "$0.00", icon: Wallet, color: "text-blue-600" },
-                    { label: profileData.assetCount, value: "0", icon: Package, color: "text-primary" },
-                    { label: profileData.marketStatus, value: "Active", icon: TrendingUp, color: "text-emerald-600" }
-                  ].map((stat, i) => (
-                    <Card key={i} className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
-                      <div className="flex flex-col items-center text-center gap-3">
-                        <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
-                          <stat.icon className={cn("w-5 h-5", stat.color)} />
+                <div className="space-y-4">
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    {topStats.map((stat, i) => (
+                      <Card key={i} className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                        <div className="flex flex-col items-center text-center gap-3">
+                          <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
+                            <stat.icon className={cn("w-5 h-5", stat.color)} />
+                          </div>
+                          <div>
+                            <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{stat.label}</p>
+                            <p className="text-lg font-light text-primary tracking-tight">{stat.value}</p>
+                          </div>
+                        </div>
+                      </Card>
+                    ))}
+                  </div>
+                  
+                  {/* Balance card moved below the 3-column top row */}
+                  <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                    <div className="flex items-center justify-between gap-4">
+                      <div className="flex items-center gap-4">
+                        <div className="w-12 h-12 rounded-2xl bg-primary/5 flex items-center justify-center">
+                          <Wallet className="w-6 h-6 text-blue-600" />
                         </div>
                         <div>
-                          <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{stat.label}</p>
-                          <p className="text-lg font-light text-primary tracking-tight">{stat.value}</p>
+                          <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{profileData.balanceTitle}</p>
+                          <p className="text-2xl font-light text-primary tracking-tight">$0.00</p>
                         </div>
                       </div>
-                    </Card>
-                  ))}
+                      <Button variant="ghost" asChild className="text-[10px] font-bold uppercase tracking-widest text-secondary hover:text-primary">
+                        <Link href="/shop">Top Up</Link>
+                      </Button>
+                    </div>
+                  </Card>
                 </div>
 
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden h-full">
