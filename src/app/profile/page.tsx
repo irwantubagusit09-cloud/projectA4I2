@@ -7,7 +7,7 @@ import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { User, Mail, IdCard, ShieldCheck, ArrowLeft, Gem, Clock, FileImage, TrendingUp, DollarSign, Package } from "lucide-react";
+import { User, Mail, IdCard, ShieldCheck, ArrowLeft, Gem, Clock, FileImage, TrendingUp, DollarSign, Package, Wallet } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
@@ -159,20 +159,21 @@ export default function ProfilePage() {
               {/* Assets & Valuation Section */}
               <div className="md:col-span-2 space-y-8">
                 {/* Portfolio Summary Dashboard */}
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                   {[
                     { label: profileData.valuationTitle, value: "$0.00", icon: DollarSign, color: "text-secondary" },
+                    { label: profileData.balanceTitle, value: "$0.00", icon: Wallet, color: "text-blue-600" },
                     { label: profileData.assetCount, value: "0", icon: Package, color: "text-primary" },
                     { label: profileData.marketStatus, value: "Active", icon: TrendingUp, color: "text-emerald-600" }
                   ].map((stat, i) => (
                     <Card key={i} className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
-                      <div className="flex items-center gap-4">
+                      <div className="flex flex-col items-center text-center gap-3">
                         <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
                           <stat.icon className={cn("w-5 h-5", stat.color)} />
                         </div>
                         <div>
-                          <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{stat.label}</p>
-                          <p className="text-xl font-light text-primary tracking-tight">{stat.value}</p>
+                          <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{stat.label}</p>
+                          <p className="text-lg font-light text-primary tracking-tight">{stat.value}</p>
                         </div>
                       </div>
                     </Card>
