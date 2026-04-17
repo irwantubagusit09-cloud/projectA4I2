@@ -7,7 +7,22 @@ import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { User, Mail, IdCard, ShieldCheck, ArrowLeft, Gem, Clock, FileImage, TrendingUp, DollarSign, Package, Wallet } from "lucide-react";
+import { 
+  User, 
+  Mail, 
+  IdCard, 
+  ShieldCheck, 
+  ArrowLeft, 
+  Gem, 
+  Clock, 
+  FileImage, 
+  TrendingUp, 
+  DollarSign, 
+  Package, 
+  Wallet,
+  ArrowUpRight,
+  ArrowDownLeft
+} from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
@@ -49,6 +64,7 @@ export default function ProfilePage() {
   if (!mounted) return null;
 
   const profileData = t.profile;
+  const exchangeData = t.rarePearlExchange;
 
   const topStats = [
     { label: profileData.valuationTitle, value: "$0.00", icon: DollarSign, color: "text-secondary" },
@@ -182,7 +198,7 @@ export default function ProfilePage() {
                     ))}
                   </div>
                   
-                  {/* Balance card moved below the 3-column top row */}
+                  {/* Balance card */}
                   <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
                     <div className="flex items-center justify-between gap-4">
                       <div className="flex items-center gap-4">
@@ -199,6 +215,32 @@ export default function ProfilePage() {
                       </Button>
                     </div>
                   </Card>
+
+                  {/* Market Prices Row - Buy & Sell */}
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                      <div className="flex items-center gap-4">
+                        <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
+                          <ArrowDownLeft className="w-5 h-5 text-secondary" />
+                        </div>
+                        <div>
+                          <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{exchangeData.buyPriceTitle}</p>
+                          <p className="text-lg font-light text-primary tracking-tight">{exchangeData.buyPriceValue}</p>
+                        </div>
+                      </div>
+                    </Card>
+                    <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                      <div className="flex items-center gap-4">
+                        <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
+                          <ArrowUpRight className="w-5 h-5 text-emerald-600" />
+                        </div>
+                        <div>
+                          <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{exchangeData.sellPriceTitle}</p>
+                          <p className="text-lg font-light text-primary tracking-tight">{exchangeData.sellPriceValue}</p>
+                        </div>
+                      </div>
+                    </Card>
+                  </div>
                 </div>
 
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden h-full">
