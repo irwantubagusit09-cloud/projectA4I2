@@ -307,6 +307,10 @@ export const translations = {
       username: "Username",
       assetsTitle: "Digital Portfolio",
       assetsEmpty: "No assets currently in custody.",
+      valuationTitle: "Portfolio Valuation",
+      purchaseValue: "Total Investment",
+      assetCount: "Owned Assets",
+      marketStatus: "Market Status",
       logout: "Terminate Session",
       docAttached: "Document Attached",
       guest: "Guest User"
@@ -787,7 +791,7 @@ export const translations = {
         { title: "Penyimpanan Digital", desc: "Penyimpanan dan manajemen sertifikat digital bernilai tinggi yang aman.", subDesc: "Arsitektur **berbasis Node** kami memastikan bahwa catatan kepemilikan Anda tidak dapat diubah dan dapat diakses secara global." },
         { title: "Integrasi Ekosistem", desc: "Menyediakan alat bagi pembudidaya dan pedagang untuk bergabung dalam ekonomi digital.", subDesc: "Kami menawarkan serangkaian **solusi B2B** termasuk platform perdagangan berbasis smart-contract dan pelacakan logistik." },
         { title: "Layanan Concierge Global", desc: "Layanan perdagangan dan verifikasi eksklusif untuk investor elit.", subDesc: "Manajemen **aset khusus** bagi mereka yang ingin membangun portofolio komoditas digital mewah yang beragam." },
-        { title: "Pelacakan Provenans", desc: "Transparansi siklus hidup penuh menggunakan RFID dan blockchain.", subDesc: "Dari **perairan Lombok** hingga koleksi Anda, setiap titik sentuh diverifikasi dan dicatat." }
+        { title: "Pelacakan Provenans", desc: "Transparansi siklus hidup penuh menggunakan RFID and blockchain.", subDesc: "Dari **perairan Lombok** hingga koleksi Anda, setiap titik sentuh diverifikasi dan dicatat." }
       ]
     },
     contact: {
@@ -945,6 +949,10 @@ export const translations = {
       username: "Username",
       assetsTitle: "Portofolio Digital",
       assetsEmpty: "Belum ada aset dalam penyimpanan.",
+      valuationTitle: "Valuasi Portofolio",
+      purchaseValue: "Total Investasi",
+      assetCount: "Jumlah Aset",
+      marketStatus: "Status Pasar",
       logout: "Akhiri Sesi",
       docAttached: "Dokumen Terlampir",
       guest: "Pengguna Tamu"
