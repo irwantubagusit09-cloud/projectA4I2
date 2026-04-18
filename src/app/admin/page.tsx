@@ -1,6 +1,7 @@
+
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -22,7 +23,8 @@ import {
   Package,
   Plus,
   Trash2,
-  Image as ImageIcon
+  Image as ImageIcon,
+  Upload
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -58,6 +60,7 @@ export default function AdminDashboard() {
   const [searchTerm, setSearchTerm] = useState("");
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [visiblePasswords, setVisiblePasswords] = useState<Record<number, boolean>>({});
+  const productFileRef = useRef<HTMLInputElement>(null);
   
   // States
   const [verifications, setVerifications] = useState<any[]>([]);
@@ -140,6 +143,17 @@ export default function AdminDashboard() {
       title: t.admin.inventory.success,
       className: "bg-emerald-50 border-emerald-200 text-emerald-800"
     });
+  };
+
+  const handleProductImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        setNewProduct({ ...newProduct, imageUrl: reader.result as string });
+      };
+      reader.readAsDataURL(file);
+    }
   };
 
   const handleDeleteProduct = (id: number) => {
@@ -447,12 +461,26 @@ export default function AdminDashboard() {
                       </div>
                       <div className="space-y-4">
                         <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{adminData.inventory.preview}</Label>
-                        <div className="relative aspect-square rounded-2xl overflow-hidden bg-primary/5 border border-dashed border-primary/20 flex items-center justify-center">
+                        <div 
+                          className="relative aspect-square rounded-2xl overflow-hidden bg-primary/5 border border-dashed border-primary/20 flex items-center justify-center group cursor-pointer"
+                          onClick={() => productFileRef.current?.click()}
+                        >
                           {newProduct.imageUrl ? (
                             <Image src={newProduct.imageUrl} alt="Preview" fill className="object-cover" />
                           ) : (
                             <ImageIcon className="w-10 h-10 text-primary/10" />
                           )}
+                          <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <Upload className="w-6 h-6 text-white mb-2" />
+                            <span className="text-[10px] text-white font-bold uppercase tracking-widest">Ganti Foto</span>
+                          </div>
+                          <input 
+                            type="file" 
+                            ref={productFileRef} 
+                            className="hidden" 
+                            accept="image/*" 
+                            onChange={handleProductImageUpload} 
+                          />
                         </div>
                         <div className="grid grid-cols-4 gap-2">
                           {PlaceHolderImages.slice(0, 4).map((img, i) => (

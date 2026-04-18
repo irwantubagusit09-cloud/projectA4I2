@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -25,7 +25,8 @@ import {
   ChevronDown,
   Building2,
   CreditCard,
-  Coins
+  Coins,
+  Camera
 } from "lucide-react";
 import {
   DropdownMenu,
@@ -41,6 +42,7 @@ export default function ProfilePage() {
   const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
   const [userData, setUserData] = useState<any>(null);
+  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const loadUserData = useCallback(() => {
     if (typeof window !== "undefined") {
@@ -52,7 +54,8 @@ export default function ProfilePage() {
             email: "admin@genesisdigitalpearl.com",
             id: "GDP-ADMIN-001",
             status: "approved",
-            username: "Admin"
+            username: "Admin",
+            profilePic: null
           });
         } else {
           const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
@@ -70,6 +73,32 @@ export default function ProfilePage() {
     window.addEventListener("storage", loadUserData);
     return () => window.removeEventListener("storage", loadUserData);
   }, [loadUserData]);
+
+  const handleAvatarClick = () => {
+    fileInputRef.current?.click();
+  };
+
+  const handleAvatarUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (file && userData) {
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        const base64 = reader.result as string;
+        if (userData.username === "Admin") {
+          // Special handling for admin session
+          setUserData({ ...userData, profilePic: base64 });
+        } else {
+          const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
+          const updatedAccounts = accounts.map((acc: any) => 
+            acc.username === userData.username ? { ...acc, profilePic: base64 } : acc
+          );
+          localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
+          window.dispatchEvent(new Event("storage"));
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+  };
 
   if (!mounted) return null;
 
@@ -116,18 +145,40 @@ export default function ProfilePage() {
               {/* Profile Sidebar */}
               <Card className="md:col-span-1 border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
                 <CardHeader className="p-8 text-center space-y-6">
-                  <div className="relative w-32 h-32 mx-auto">
-                    <div className="w-full h-full rounded-full bg-primary/5 border-2 border-secondary p-1">
+                  <div className="relative w-32 h-32 mx-auto group cursor-pointer" onClick={handleAvatarClick}>
+                    <div className="w-full h-full rounded-full bg-primary/5 border-2 border-secondary p-1 overflow-hidden">
                       <div className="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden relative">
-                        <Image 
-                          src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
-                          alt="Profile Avatar" 
-                          fill
-                          className="object-cover opacity-20 grayscale"
-                        />
-                        <User className="w-12 h-12 text-primary relative z-10" />
+                        {userData?.profilePic ? (
+                          <Image 
+                            src={userData.profilePic} 
+                            alt="Profile Avatar" 
+                            fill
+                            className="object-cover"
+                          />
+                        ) : (
+                          <>
+                            <Image 
+                              src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
+                              alt="Placeholder" 
+                              fill
+                              className="object-cover opacity-20 grayscale"
+                            />
+                            <User className="w-12 h-12 text-primary relative z-10" />
+                          </>
+                        )}
+                        {/* Hover Overlay */}
+                        <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                          <Camera className="w-8 h-8 text-white" />
+                        </div>
                       </div>
                     </div>
+                    <input 
+                      type="file" 
+                      ref={fileInputRef} 
+                      className="hidden" 
+                      accept="image/*" 
+                      onChange={handleAvatarUpload} 
+                    />
                     <div className={cn(
                       "absolute bottom-0 right-0 w-8 h-8 rounded-full border-4 border-white flex items-center justify-center transition-colors",
                       userData?.status === 'approved' ? "bg-secondary" : "bg-amber-500 animate-pulse"
