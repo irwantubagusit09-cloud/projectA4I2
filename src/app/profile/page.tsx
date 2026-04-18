@@ -21,8 +21,18 @@ import {
   Package, 
   Wallet,
   ArrowUpRight,
-  ArrowDownLeft
+  ArrowDownLeft,
+  ChevronDown,
+  Building2,
+  CreditCard,
+  Coins
 } from "lucide-react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
@@ -210,9 +220,37 @@ export default function ProfilePage() {
                           <p className="text-2xl font-light text-primary tracking-tight">$0.00</p>
                         </div>
                       </div>
-                      <Button variant="ghost" asChild className="text-[10px] font-bold uppercase tracking-widest text-secondary hover:text-primary">
-                        <Link href="/shop">Top Up</Link>
-                      </Button>
+                      
+                      <DropdownMenu modal={false}>
+                        <DropdownMenuTrigger asChild>
+                          <Button variant="ghost" className="text-[10px] font-bold uppercase tracking-widest text-secondary hover:text-primary gap-2 h-auto px-4 py-2 rounded-full border border-primary/5">
+                            Top Up <ChevronDown className="w-3 h-3" />
+                          </Button>
+                        </DropdownMenuTrigger>
+                        <DropdownMenuContent align="end" className="w-64 rounded-[1.5rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200">
+                          <p className="px-3 py-2 text-[8px] font-bold text-muted-foreground uppercase tracking-widest">Select Provider</p>
+                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
+                            <Building2 className="w-4 h-4 text-secondary" />
+                            Bank Central Asia (BCA)
+                          </DropdownMenuItem>
+                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
+                            <Building2 className="w-4 h-4 text-secondary" />
+                            Bank Mandiri
+                          </DropdownMenuItem>
+                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
+                            <Building2 className="w-4 h-4 text-secondary" />
+                            Bank Negara Indonesia (BNI)
+                          </DropdownMenuItem>
+                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary border-t border-primary/5 mt-1">
+                            <CreditCard className="w-4 h-4 text-secondary" />
+                            Global Transfer (SWIFT)
+                          </DropdownMenuItem>
+                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
+                            <Coins className="w-4 h-4 text-secondary" />
+                            Cryptocurrency (USDT)
+                          </DropdownMenuItem>
+                        </DropdownMenuContent>
+                      </DropdownMenu>
                     </div>
                   </Card>
 
