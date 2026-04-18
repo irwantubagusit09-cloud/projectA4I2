@@ -69,9 +69,9 @@ export default function AboutPage() {
                 <h1 className="text-2xl md:text-3xl font-headline font-light text-white leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase py-1 inline-block px-6">
                   {t.about.title}
                 </h1>
-                <div className="text-lg text-white leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-justify space-y-6 p-8 rounded-[2rem]">
+                <div className="text-lg text-white leading-relaxed animate-fade-in [animation-delay:400ms] font-light tracking-wide italic text-center space-y-6 p-8 rounded-[2rem]">
                   <p>{t.about.description}</p>
-                  <p className="indent-12">{t.about.description2}</p>
+                  <p>{t.about.description2}</p>
                 </div>
               </div>
             </div>
