@@ -195,7 +195,7 @@ export default function ProfilePage() {
                       <p className={cn(
                         "text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full inline-block",
                         userData?.status === 'approved' 
-                          ? "text-secondary bg-primary/5" 
+                          ? "text-emerald-600 bg-emerald-50" 
                           : "text-amber-600 bg-amber-50 animate-pulse border border-amber-100"
                       )}>
                         {userData?.status === 'approved' ? profileData.statusActive : profileData.statusPending}
