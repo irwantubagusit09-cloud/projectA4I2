@@ -18,7 +18,7 @@ export function RarePearlExchange() {
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center space-y-8 mb-12 animate-fade-in">
-          <h2 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-widest">
+          <h2 className="text-3xl md:text-5xl font-headline font-light text-emerald-600 leading-tight uppercase tracking-widest">
             {data.title}
           </h2>
           <p className="text-xl text-muted-foreground font-light italic max-w-2xl mx-auto">
