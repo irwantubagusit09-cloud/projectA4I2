@@ -108,7 +108,7 @@ export default function ProfilePage() {
   const topStats = [
     { label: profileData.valuationTitle, value: "$0.00", icon: DollarSign, color: "text-secondary" },
     { label: profileData.assetCount, value: "0", icon: Package, color: "text-primary" },
-    { label: profileData.marketStatus, value: "Active", icon: TrendingUp, color: "text-emerald-600" }
+    { label: profileData.marketStatus, value: "Active", icon: TrendingUp, color: "text-emerald-600", isStatus: true }
   ];
 
   return (
@@ -252,7 +252,15 @@ export default function ProfilePage() {
                           </div>
                           <div>
                             <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{stat.label}</p>
-                            <p className="text-lg font-light text-primary tracking-tight">{stat.value}</p>
+                            <div className="flex items-center justify-center gap-2">
+                              {stat.isStatus && (
+                                <span className={cn(
+                                  "w-2 h-2 rounded-full animate-pulse",
+                                  stat.value === "Active" ? "bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.6)]" : "bg-destructive shadow-[0_0_8px_rgba(239,68,68,0.6)]"
+                                )} />
+                              )}
+                              <p className="text-lg font-light text-primary tracking-tight">{stat.value}</p>
+                            </div>
                           </div>
                         </div>
                       </Card>
