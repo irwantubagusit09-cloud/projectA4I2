@@ -26,7 +26,8 @@ import {
   Building2,
   CreditCard,
   Coins,
-  Camera
+  Camera,
+  RefreshCw
 } from "lucide-react";
 import {
   DropdownMenu,
@@ -108,7 +109,8 @@ export default function ProfilePage() {
   const topStats = [
     { label: profileData.valuationTitle, value: "$0.00", icon: DollarSign, color: "text-secondary" },
     { label: profileData.assetCount, value: "0", icon: Package, color: "text-primary" },
-    { label: profileData.marketStatus, value: "Active", icon: TrendingUp, color: "text-emerald-600", isStatus: true }
+    { label: profileData.marketStatus, value: "Active", icon: TrendingUp, color: "text-emerald-600", isStatus: true },
+    { label: profileData.swapTitle, value: "Execute", icon: RefreshCw, color: "text-blue-600" }
   ];
 
   return (
