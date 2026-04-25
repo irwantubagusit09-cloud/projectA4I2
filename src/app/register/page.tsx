@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -31,6 +32,7 @@ export default function RegisterPage() {
   const [phone, setPhone] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
+  const [referralCode, setReferralCode] = useState("");
   const [idPhoto, setIdPhoto] = useState<string | null>(null);
   const [error, setError] = useState("");
 
@@ -96,6 +98,7 @@ export default function RegisterPage() {
       phone,
       password,
       idPhoto,
+      referralCode,
       status: "pending",
       date: new Date().toISOString().split('T')[0]
     };
@@ -287,6 +290,19 @@ export default function RegisterPage() {
                       </button>
                     </div>
                   </div>
+
+                  <div className="space-y-2">
+                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                      {t.register.referralLabel}
+                    </Label>
+                    <Input 
+                      type="text" 
+                      value={referralCode}
+                      onChange={(e) => setReferralCode(e.target.value)}
+                      placeholder={t.register.referralPlaceholder} 
+                      className="rounded-none border-0 border-b border-primary/10 focus-visible:ring-0 focus-visible:border-secondary transition-colors h-12 px-0 bg-transparent"
+                    />
+                  </div>
                   
                   <div className="pt-2">
                     <p className="text-[10px] text-muted-foreground font-light text-center leading-relaxed">
@@ -317,7 +333,6 @@ export default function RegisterPage() {
           </div>
         </div>
       </section>
-
       <Footer />
     </main>
   );
