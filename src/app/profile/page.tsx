@@ -150,23 +150,13 @@ export default function ProfilePage() {
                   <div className="relative w-32 h-32 mx-auto group cursor-pointer" onClick={handleAvatarClick}>
                     <div className="w-full h-full rounded-full bg-primary/5 border-2 border-secondary p-1 overflow-hidden">
                       <div className="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden relative">
-                        {userData?.profilePic ? (
+                        {userData?.profilePic && (
                           <Image 
                             src={userData.profilePic} 
                             alt="Profile Avatar" 
                             fill
                             className="object-cover"
                           />
-                        ) : (
-                          <>
-                            <Image 
-                              src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
-                              alt="Placeholder" 
-                              fill
-                              className="object-cover opacity-20 grayscale"
-                            />
-                            <User className="w-12 h-12 text-primary relative z-10" />
-                          </>
                         )}
                         {/* Hover Overlay */}
                         <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
