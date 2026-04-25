@@ -200,11 +200,6 @@ export default function ProfilePage() {
                       )}>
                         {userData?.status === 'approved' ? profileData.statusActive : profileData.statusPending}
                       </p>
-                      {userData?.status === 'approved' && (
-                        <p className="text-[9px] font-bold uppercase tracking-[0.3em] text-white bg-primary px-4 py-1.5 rounded-full shadow-lg">
-                          PLATINUM
-                        </p>
-                      )}
                     </div>
                   </div>
                 </CardHeader>
@@ -228,6 +223,17 @@ export default function ProfilePage() {
                         <p className="text-primary font-medium">@{userData?.username || "-"}</p>
                       </div>
                     </div>
+                    {userData?.status === 'approved' && (
+                      <div className="flex items-center gap-3">
+                        <div className="w-8 h-8 rounded-lg bg-primary/5 flex items-center justify-center">
+                          <ShieldCheck className="w-4 h-4 text-secondary" />
+                        </div>
+                        <div className="text-xs">
+                          <p className="text-primary/40 font-bold uppercase tracking-widest">STATUS</p>
+                          <p className="text-primary font-bold uppercase tracking-widest text-secondary">Platinum</p>
+                        </div>
+                      </div>
+                    )}
                     {userData?.idPhoto && (
                       <div className="flex items-center gap-3 pt-2">
                         <div className="w-8 h-8 rounded-lg bg-primary/5 flex items-center justify-center">
