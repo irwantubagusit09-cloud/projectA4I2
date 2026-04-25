@@ -200,9 +200,9 @@ export default function CheckoutPage() {
                       </div>
                     </div>
                     
-                    <div className="pt-8 border-t border-white/10 flex justify-between items-center gap-4">
-                      <p className="text-base md:text-lg font-bold uppercase tracking-widest text-secondary">{data.total}</p>
-                      <p className="text-2xl md:text-3xl font-light tracking-tight shrink-0">$4,500.00</p>
+                    <div className="pt-8 border-t border-white/10 flex flex-row items-center justify-between gap-4">
+                      <p className="text-sm md:text-base font-bold uppercase tracking-widest text-secondary shrink-0">{data.total}</p>
+                      <p className="text-xl md:text-2xl lg:text-3xl font-light tracking-tight truncate">$4,500.00</p>
                     </div>
 
                     <Button 
