@@ -200,9 +200,14 @@ export default function CheckoutPage() {
                       </div>
                     </div>
                     
-                    <div className="pt-8 border-t border-white/10 flex flex-row items-center justify-between gap-4">
-                      <p className="text-sm md:text-base font-bold uppercase tracking-widest text-secondary shrink-0">{data.total}</p>
-                      <p className="text-xl md:text-2xl lg:text-3xl font-light tracking-tight truncate">$4,500.00</p>
+                    {/* Total Investment Section - Optimized to prevent text clipping */}
+                    <div className="pt-8 border-t border-white/10 space-y-2">
+                      <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary">
+                        {data.total}
+                      </p>
+                      <p className="text-3xl md:text-4xl font-light tracking-tight">
+                        $4,500.00
+                      </p>
                     </div>
 
                     <Button 
