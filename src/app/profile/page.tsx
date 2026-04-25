@@ -196,6 +196,11 @@ export default function ProfilePage() {
                     <h2 className="text-xl font-bold text-primary uppercase tracking-wide">
                       {userData?.name || "Guest User"}
                     </h2>
+                    {userData?.id && (
+                      <p className="text-[10px] font-bold text-secondary uppercase tracking-[0.2em] mt-1">
+                        REF ID: {userData.id}
+                      </p>
+                    )}
                     <p className={cn(
                       "text-[10px] font-bold uppercase tracking-widest mt-2 px-3 py-1 rounded-full inline-block",
                       userData?.status === 'approved' 
