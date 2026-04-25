@@ -104,13 +104,13 @@ export default function CheckoutPage() {
               {/* Shipping & Payment Form */}
               <div className="lg:col-span-2 space-y-8">
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
-                  <CardHeader className="p-10 border-b border-primary/5">
+                  <CardHeader className="p-8 md:p-10 border-b border-primary/5">
                     <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
                       <Truck className="w-6 h-6 text-secondary" />
                       {data.shippingTitle}
                     </CardTitle>
                   </CardHeader>
-                  <CardContent className="p-10 space-y-8">
+                  <CardContent className="p-8 md:p-10 space-y-8">
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="space-y-2">
                         <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.fullName}</Label>
@@ -143,13 +143,13 @@ export default function CheckoutPage() {
                 </Card>
 
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
-                  <CardHeader className="p-10 border-b border-primary/5">
+                  <CardHeader className="p-8 md:p-10 border-b border-primary/5">
                     <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
                       <CreditCard className="w-6 h-6 text-secondary" />
                       {data.paymentMethod}
                     </CardTitle>
                   </CardHeader>
-                  <CardContent className="p-10">
+                  <CardContent className="p-8 md:p-10">
                     <RadioGroup defaultValue="bank" className="grid md:grid-cols-2 gap-4">
                       <Label
                         htmlFor="bank"
@@ -175,45 +175,45 @@ export default function CheckoutPage() {
               {/* Order Summary Sidebar */}
               <div className="lg:col-span-1">
                 <Card className="border-none shadow-2xl bg-primary text-white rounded-[2.5rem] overflow-hidden sticky top-32">
-                  <CardHeader className="p-10 border-b border-white/5">
+                  <CardHeader className="p-6 md:p-10 border-b border-white/5">
                     <CardTitle className="text-xl font-light text-secondary uppercase tracking-widest">{data.orderSummary}</CardTitle>
                   </CardHeader>
-                  <CardContent className="p-10 space-y-8">
+                  <CardContent className="p-6 md:p-10 space-y-8">
                     <div className="space-y-6">
                       <div className="flex justify-between items-start gap-4">
                         <div className="space-y-1">
-                          <p className="text-sm font-bold uppercase tracking-widest text-secondary">{data.product}</p>
-                          <p className="text-lg font-light italic">Premium South Sea Gem</p>
+                          <p className="text-[10px] font-bold uppercase tracking-widest text-secondary">{data.product}</p>
+                          <p className="text-base md:text-lg font-light italic leading-tight">Premium South Sea Gem</p>
                         </div>
-                        <p className="text-lg font-light">$4,500.00</p>
+                        <p className="text-base md:text-lg font-light shrink-0">$4,500.00</p>
                       </div>
                       <div className="w-full h-px bg-white/5" />
                       <div className="space-y-4">
-                        <div className="flex justify-between text-sm">
+                        <div className="flex justify-between text-xs md:text-sm">
                           <span className="text-white/60 font-light uppercase tracking-widest">{data.subtotal}</span>
                           <span className="font-light">$4,500.00</span>
                         </div>
-                        <div className="flex justify-between text-sm">
+                        <div className="flex justify-between text-xs md:text-sm">
                           <span className="text-white/60 font-light uppercase tracking-widest">{data.shipping}</span>
                           <span className="font-light text-emerald-400">FREE</span>
                         </div>
                       </div>
                     </div>
                     
-                    <div className="pt-8 border-t border-white/10 flex justify-between items-center">
-                      <p className="text-lg font-bold uppercase tracking-widest text-secondary">{data.total}</p>
-                      <p className="text-3xl font-light tracking-tight">$4,500.00</p>
+                    <div className="pt-8 border-t border-white/10 flex justify-between items-center gap-4">
+                      <p className="text-base md:text-lg font-bold uppercase tracking-widest text-secondary">{data.total}</p>
+                      <p className="text-2xl md:text-3xl font-light tracking-tight shrink-0">$4,500.00</p>
                     </div>
 
                     <Button 
                       type="submit" 
                       disabled={isProcessing}
-                      className="w-full bg-secondary hover:bg-secondary/90 text-primary rounded-full py-8 h-auto font-bold text-sm uppercase tracking-widest shadow-2xl transition-all active:scale-95 disabled:opacity-50"
+                      className="w-full bg-secondary hover:bg-secondary/90 text-primary rounded-full py-6 md:py-8 h-auto font-bold text-xs md:text-sm uppercase tracking-widest shadow-2xl transition-all active:scale-95 disabled:opacity-50"
                     >
                       {isProcessing ? "Authenticating..." : data.placeOrder}
                     </Button>
 
-                    <div className="flex items-center justify-center gap-2 text-[10px] text-white/30 uppercase tracking-widest font-bold">
+                    <div className="flex items-center justify-center gap-2 text-[9px] md:text-[10px] text-white/30 uppercase tracking-widest font-bold">
                       <ShieldCheck className="w-3 h-3" />
                       Encrypted Acquisition
                     </div>
