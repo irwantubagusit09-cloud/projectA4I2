@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -70,9 +71,12 @@ export default function LoosePearlPage() {
                   </div>
 
                   <div className="text-center flex flex-col items-center">
-                    <button className="text-[11px] font-bold tracking-[0.25em] text-primary/70 hover:text-secondary transition-all active:scale-95 uppercase mb-2 cursor-pointer border-b border-primary/10 hover:border-secondary/40 pb-1 outline-none">
+                    <Link 
+                      href="/shop/checkout"
+                      className="text-[11px] font-bold tracking-[0.25em] text-primary/70 hover:text-secondary transition-all active:scale-95 uppercase mb-2 cursor-pointer border-b border-primary/10 hover:border-secondary/40 pb-1 outline-none no-underline"
+                    >
                       {data.quickBuy}
-                    </button>
+                    </Link>
                     <div className="space-y-1">
                       <h3 className="text-lg font-light text-primary tracking-wide leading-tight">
                         {item.title}

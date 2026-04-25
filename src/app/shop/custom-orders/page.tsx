@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -76,9 +77,12 @@ export default function CustomOrdersPage() {
                   </div>
 
                   <div className="text-center flex flex-col items-center">
-                    <button className="text-[11px] font-bold tracking-[0.25em] text-primary/70 hover:text-secondary transition-all active:scale-95 uppercase mb-2 cursor-pointer border-b border-primary/10 hover:border-secondary/40 pb-1 outline-none">
+                    <Link 
+                      href="/shop/checkout"
+                      className="text-[11px] font-bold tracking-[0.25em] text-primary/70 hover:text-secondary transition-all active:scale-95 uppercase mb-2 cursor-pointer border-b border-primary/10 hover:border-secondary/40 pb-1 outline-none no-underline"
+                    >
                       {data.quickBuy}
-                    </button>
+                    </Link>
                     <div className="space-y-1">
                       <h3 className="text-lg font-light text-primary tracking-wide leading-tight">
                         {item.title}
@@ -103,7 +107,7 @@ export default function CustomOrdersPage() {
               Collaborate with our master designers to create a one-of-a-kind masterpiece that tells your unique story. From loose pearl selection to final setting, every detail is crafted to perfection.
             </p>
             <Button asChild size="lg" className="rounded-full px-12 py-8 h-auto text-lg font-light uppercase tracking-widest group bg-primary hover:bg-primary/90">
-              <Link href="/shop#inquiry">
+              <Link href="/shop/checkout">
                 Request Consultation <Sparkles className="ml-2 w-5 h-5 group-hover:scale-110 transition-transform" />
               </Link>
             </Button>

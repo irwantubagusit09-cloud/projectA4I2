@@ -1,0 +1,231 @@
+
+"use client";
+
+import { useState, useEffect } from "react";
+import { Navbar } from "@/components/navbar";
+import { Footer } from "@/components/footer";
+import { useLanguage } from "@/context/language-context";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { Textarea } from "@/components/ui/textarea";
+import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
+import { ArrowLeft, ShieldCheck, CheckCircle2, CreditCard, Coins, Truck, Building2 } from "lucide-react";
+import Link from "next/link";
+import Image from "next/image";
+import { useToast } from "@/hooks/use-toast";
+import { useRouter } from "next/navigation";
+
+export default function CheckoutPage() {
+  const { t } = useLanguage();
+  const { toast } = useToast();
+  const router = useRouter();
+  const [mounted, setMounted] = useState(false);
+  const [isProcessing, setIsProcessing] = useState(false);
+  const [isSuccess, setIsSuccess] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
+  const data = t.checkout;
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setIsProcessing(true);
+    
+    // Simulate API call
+    setTimeout(() => {
+      setIsProcessing(false);
+      setIsSuccess(true);
+      toast({
+        title: data.successTitle,
+        description: data.successDesc,
+        className: "bg-emerald-50 border-emerald-200 text-emerald-800 rounded-2xl",
+      });
+    }, 2000);
+  };
+
+  if (isSuccess) {
+    return (
+      <main className="min-h-screen bg-background flex flex-col">
+        <Navbar />
+        <section className="flex-1 flex items-center justify-center p-6">
+          <Card className="max-w-md w-full border-none shadow-2xl bg-white rounded-[3rem] text-center p-12 space-y-8 animate-fade-in">
+            <div className="w-24 h-24 bg-emerald-50 rounded-full flex items-center justify-center mx-auto">
+              <CheckCircle2 className="w-12 h-12 text-emerald-500" />
+            </div>
+            <div className="space-y-4">
+              <h1 className="text-3xl font-light text-primary uppercase tracking-widest">{data.successTitle}</h1>
+              <p className="text-muted-foreground font-light italic leading-relaxed">{data.successDesc}</p>
+            </div>
+            <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 font-bold uppercase tracking-widest">
+              <Link href="/shop">{data.backToShop}</Link>
+            </Button>
+          </Card>
+        </section>
+        <Footer />
+      </main>
+    );
+  }
+
+  return (
+    <main className="min-h-screen bg-background">
+      <Navbar />
+      
+      <section className="pt-40 pb-24 relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-20 pointer-events-none" />
+        
+        <div className="container mx-auto px-6 relative z-10">
+          <div className="max-w-6xl mx-auto space-y-12">
+            <Button asChild variant="ghost" className="gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
+              <Link href="/shop">
+                <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                {t.common.back}
+              </Link>
+            </Button>
+
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 animate-fade-in">
+              <div className="space-y-4">
+                <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-bold uppercase tracking-widest">
+                  <ShieldCheck className="w-4 h-4" />
+                  <span>{data.badge}</span>
+                </div>
+                <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-wider">
+                  {data.title}
+                </h1>
+              </div>
+            </div>
+
+            <form onSubmit={handleSubmit} className="grid lg:grid-cols-3 gap-12 items-start">
+              {/* Shipping & Payment Form */}
+              <div className="lg:col-span-2 space-y-8">
+                <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
+                  <CardHeader className="p-10 border-b border-primary/5">
+                    <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
+                      <Truck className="w-6 h-6 text-secondary" />
+                      {data.shippingTitle}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="p-10 space-y-8">
+                    <div className="grid md:grid-cols-2 gap-6">
+                      <div className="space-y-2">
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.fullName}</Label>
+                        <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                      </div>
+                      <div className="space-y-2">
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.phone}</Label>
+                        <Input type="tel" required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                      </div>
+                    </div>
+                    <div className="space-y-2">
+                      <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.address}</Label>
+                      <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                    </div>
+                    <div className="grid md:grid-cols-2 gap-6">
+                      <div className="space-y-2">
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.city}</Label>
+                        <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                      </div>
+                      <div className="space-y-2">
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.zip}</Label>
+                        <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                      </div>
+                    </div>
+                    <div className="space-y-2">
+                      <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.orderNote}</Label>
+                      <Textarea className="rounded-xl border-primary/10 bg-white/50 resize-none h-24" />
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
+                  <CardHeader className="p-10 border-b border-primary/5">
+                    <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
+                      <CreditCard className="w-6 h-6 text-secondary" />
+                      {data.paymentMethod}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="p-10">
+                    <RadioGroup defaultValue="bank" className="grid md:grid-cols-2 gap-4">
+                      <Label
+                        htmlFor="bank"
+                        className="flex flex-col items-center justify-between rounded-[1.5rem] border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
+                      >
+                        <RadioGroupItem value="bank" id="bank" className="sr-only" />
+                        <Building2 className="mb-4 h-8 w-8 text-secondary" />
+                        <span className="text-xs font-bold uppercase tracking-widest">{data.bankTransfer}</span>
+                      </Label>
+                      <Label
+                        htmlFor="crypto"
+                        className="flex flex-col items-center justify-between rounded-[1.5rem] border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
+                      >
+                        <RadioGroupItem value="crypto" id="crypto" className="sr-only" />
+                        <Coins className="mb-4 h-8 w-8 text-emerald-500" />
+                        <span className="text-xs font-bold uppercase tracking-widest">{data.crypto}</span>
+                      </Label>
+                    </RadioGroup>
+                  </CardContent>
+                </Card>
+              </div>
+
+              {/* Order Summary Sidebar */}
+              <div className="lg:col-span-1">
+                <Card className="border-none shadow-2xl bg-primary text-white rounded-[2.5rem] overflow-hidden sticky top-32">
+                  <CardHeader className="p-10 border-b border-white/5">
+                    <CardTitle className="text-xl font-light text-secondary uppercase tracking-widest">{data.orderSummary}</CardTitle>
+                  </CardHeader>
+                  <CardContent className="p-10 space-y-8">
+                    <div className="space-y-6">
+                      <div className="flex justify-between items-start gap-4">
+                        <div className="space-y-1">
+                          <p className="text-sm font-bold uppercase tracking-widest text-secondary">{data.product}</p>
+                          <p className="text-lg font-light italic">Premium South Sea Gem</p>
+                        </div>
+                        <p className="text-lg font-light">$4,500.00</p>
+                      </div>
+                      <div className="w-full h-px bg-white/5" />
+                      <div className="space-y-4">
+                        <div className="flex justify-between text-sm">
+                          <span className="text-white/60 font-light uppercase tracking-widest">{data.subtotal}</span>
+                          <span className="font-light">$4,500.00</span>
+                        </div>
+                        <div className="flex justify-between text-sm">
+                          <span className="text-white/60 font-light uppercase tracking-widest">{data.shipping}</span>
+                          <span className="font-light text-emerald-400">FREE</span>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="pt-8 border-t border-white/10 flex justify-between items-center">
+                      <p className="text-lg font-bold uppercase tracking-widest text-secondary">{data.total}</p>
+                      <p className="text-3xl font-light tracking-tight">$4,500.00</p>
+                    </div>
+
+                    <Button 
+                      type="submit" 
+                      disabled={isProcessing}
+                      className="w-full bg-secondary hover:bg-secondary/90 text-primary rounded-full py-8 h-auto font-bold text-sm uppercase tracking-widest shadow-2xl transition-all active:scale-95 disabled:opacity-50"
+                    >
+                      {isProcessing ? "Authenticating..." : data.placeOrder}
+                    </Button>
+
+                    <div className="flex items-center justify-center gap-2 text-[10px] text-white/30 uppercase tracking-widest font-bold">
+                      <ShieldCheck className="w-3 h-3" />
+                      Encrypted Acquisition
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}

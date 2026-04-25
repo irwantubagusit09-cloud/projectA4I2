@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -149,8 +150,8 @@ export default function ShopPage() {
                     
                     {/* Hover Quick Buy Overlay */}
                     <div className="absolute bottom-6 left-0 right-0 flex justify-center opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
-                      <Button className="bg-white/95 backdrop-blur-md text-primary hover:bg-secondary hover:text-white rounded-full px-8 py-6 shadow-2xl font-bold uppercase tracking-widest text-[10px]">
-                        {t.shop.buyNow}
+                      <Button asChild className="bg-white/95 backdrop-blur-md text-primary hover:bg-secondary hover:text-white rounded-full px-8 py-6 shadow-2xl font-bold uppercase tracking-widest text-[10px]">
+                        <Link href="/shop/checkout">{t.shop.buyNow}</Link>
                       </Button>
                     </div>
                   </div>
@@ -336,7 +337,7 @@ export default function ShopPage() {
                   <p className="text-white/40 text-xs tracking-wide">{t.shop.inquiry.conciergeSub}</p>
                 </div>
                 <Button asChild variant="outline" className="rounded-full border-white/20 text-white hover:bg-white hover:text-primary px-12 py-8 h-auto font-light text-lg uppercase tracking-widest transition-all">
-                  <Link href="/investor">{t.nav.getStarted}</Link>
+                  <Link href="/shop/checkout">{t.nav.getStarted}</Link>
                 </Button>
               </div>
             </Card>
