@@ -182,7 +182,7 @@ export default function ProfilePage() {
                       )}
                     </div>
                   </div>
-                  <div>
+                  <div className="space-y-2">
                     <h2 className="text-xl font-bold text-primary uppercase tracking-wide">
                       {userData?.name || "Guest User"}
                     </h2>
@@ -191,14 +191,21 @@ export default function ProfilePage() {
                         REF ID: {userData.id}
                       </p>
                     )}
-                    <p className={cn(
-                      "text-[10px] font-bold uppercase tracking-widest mt-2 px-3 py-1 rounded-full inline-block",
-                      userData?.status === 'approved' 
-                        ? "text-secondary bg-primary/5" 
-                        : "text-amber-600 bg-amber-50 animate-pulse border border-amber-100"
-                    )}>
-                      {userData?.status === 'approved' ? profileData.statusActive : profileData.statusPending}
-                    </p>
+                    <div className="flex flex-col items-center gap-2 mt-2">
+                      <p className={cn(
+                        "text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full inline-block",
+                        userData?.status === 'approved' 
+                          ? "text-secondary bg-primary/5" 
+                          : "text-amber-600 bg-amber-50 animate-pulse border border-amber-100"
+                      )}>
+                        {userData?.status === 'approved' ? profileData.statusActive : profileData.statusPending}
+                      </p>
+                      {userData?.status === 'approved' && (
+                        <p className="text-[9px] font-bold uppercase tracking-[0.3em] text-white bg-primary px-4 py-1.5 rounded-full shadow-lg">
+                          PLATINUM
+                        </p>
+                      )}
+                    </div>
                   </div>
                 </CardHeader>
                 <CardContent className="px-8 pb-8 space-y-6">
