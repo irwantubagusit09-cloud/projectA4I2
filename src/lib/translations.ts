@@ -340,7 +340,9 @@ export const translations = {
       paymentMethod: "Acquisition Method",
       bankTransfer: "Bank Transfer",
       crypto: "Digital Currency (USDT)",
-      orderNote: "Special Requests"
+      orderNote: "Special Requests",
+      productDetailTitle: "Product Verification",
+      productPreview: "Authenticated Asset Preview"
     },
     footer: {
       rights: "All rights reserved. Crafted with precision and elegance.",
@@ -784,7 +786,7 @@ export const translations = {
       legacy: "Profil Perusahaan",
       title: "Genesis Digital Pearl",
       description: "PT. Genesis Digital Pearl adalah kekuatan pionir dalam ekosistem aset mewah, berdedikasi untuk melestarikan warisan mutiara Indonesia sambil mengintegrasikan provenans blockchain mutakhir.",
-      description2: "Misi kami adalah menetapkan standar global baru untuk autentisitas dan nilai dalam industri mutiara, menciptakan jembatan antara keahlian tradisional dan keuangan digital modern.",
+      description2: "Our mission is to establish a new global standard for authenticity and value in the pearl industry, creating a bridge between traditional craftsmanship and modern digital finance.",
       values: {
         integrity: { title: "Provenans", desc: "Setiap permata dalam koleksi kami didukung oleh kembaran digital yang tidak dapat diubah, memastikan perjalanannya dari laut ke pemilik terdokumentasi sepenuhnya." },
         excellence: { title: "Budidaya", desc: "Kami bermitra dengan pembudidaya lokal di kepulauan Lombok untuk memelihara mutiara dengan kilau dan kualitas luar biasa." },
@@ -948,7 +950,7 @@ export const translations = {
       idPhotoLabel: "Identifikasi Verifikasi (KTP/Paspor)",
       passwordLabel: "Security Key",
       passwordPlaceholder: "Buat kata sandi kuat",
-      passwordHint: "Min 8 karakter, dengan huruf besar dan angka.",
+      passwordHint: "Min 8 karakter, with huruf besar dan angka.",
       confirmPasswordLabel: "Konfirmasi Kunci",
       confirmPasswordPlaceholder: "Ulangi kata sandi",
       referralLabel: "Kode Referal (Opsional)",
@@ -1009,7 +1011,9 @@ export const translations = {
       paymentMethod: "Metode Akuisisi",
       bankTransfer: "Transfer Bank",
       crypto: "Mata Uang Digital (USDT)",
-      orderNote: "Permintaan Khusus"
+      orderNote: "Permintaan Khusus",
+      productDetailTitle: "Verifikasi Produk",
+      productPreview: "Pratinjau Aset Terautentikasi"
     },
     footer: {
       rights: "Seluruh hak cipta dilindungi. Dibuat dengan presisi dan keanggunan.",

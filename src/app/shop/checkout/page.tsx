@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -10,11 +11,12 @@ import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
-import { ArrowLeft, ShieldCheck, CheckCircle2, CreditCard, Coins, Truck, Building2 } from "lucide-react";
+import { ArrowLeft, ShieldCheck, CheckCircle2, CreditCard, Coins, Truck, Building2, Eye, Shield } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useToast } from "@/hooks/use-toast";
 import { useRouter } from "next/navigation";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function CheckoutPage() {
   const { t } = useLanguage();
@@ -31,6 +33,7 @@ export default function CheckoutPage() {
   if (!mounted) return null;
 
   const data = t.checkout;
+  const productThumb = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -141,34 +144,84 @@ export default function CheckoutPage() {
                   </CardContent>
                 </Card>
 
-                <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
-                  <CardHeader className="p-8 md:p-10 border-b border-primary/5">
-                    <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
-                      <CreditCard className="w-6 h-6 text-secondary" />
-                      {data.paymentMethod}
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent className="p-8 md:p-10">
-                    <RadioGroup defaultValue="bank" className="grid md:grid-cols-2 gap-4">
-                      <Label
-                        htmlFor="bank"
-                        className="flex flex-col items-center justify-between rounded-[1.5rem] border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
-                      >
-                        <RadioGroupItem value="bank" id="bank" className="sr-only" />
-                        <Building2 className="mb-4 h-8 w-8 text-secondary" />
-                        <span className="text-xs font-bold uppercase tracking-widest">{data.bankTransfer}</span>
-                      </Label>
-                      <Label
-                        htmlFor="crypto"
-                        className="flex flex-col items-center justify-between rounded-[1.5rem] border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
-                      >
-                        <RadioGroupItem value="crypto" id="crypto" className="sr-only" />
-                        <Coins className="mb-4 h-8 w-8 text-emerald-500" />
-                        <span className="text-xs font-bold uppercase tracking-widest">{data.crypto}</span>
-                      </Label>
-                    </RadioGroup>
-                  </CardContent>
-                </Card>
+                <div className="grid md:grid-cols-2 gap-8">
+                  {/* Acquisition Method Card */}
+                  <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
+                    <CardHeader className="p-8 border-b border-primary/5">
+                      <CardTitle className="text-lg font-light text-primary uppercase tracking-widest flex items-center gap-3">
+                        <CreditCard className="w-5 h-5 text-secondary" />
+                        {data.paymentMethod}
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent className="p-8">
+                      <RadioGroup defaultValue="bank" className="grid gap-4">
+                        <Label
+                          htmlFor="bank"
+                          className="flex items-center gap-4 rounded-2xl border-2 border-primary/5 bg-white p-4 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
+                        >
+                          <RadioGroupItem value="bank" id="bank" className="sr-only" />
+                          <Building2 className="h-6 w-6 text-secondary shrink-0" />
+                          <span className="text-[10px] font-bold uppercase tracking-widest">{data.bankTransfer}</span>
+                        </Label>
+                        <Label
+                          htmlFor="crypto"
+                          className="flex items-center gap-4 rounded-2xl border-2 border-primary/5 bg-white p-4 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
+                        >
+                          <RadioGroupItem value="crypto" id="crypto" className="sr-only" />
+                          <Coins className="h-6 w-6 text-emerald-500 shrink-0" />
+                          <span className="text-[10px] font-bold uppercase tracking-widest">{data.crypto}</span>
+                        </Label>
+                      </RadioGroup>
+                    </CardContent>
+                  </Card>
+
+                  {/* Product Detail Card (NEW) */}
+                  <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
+                    <CardHeader className="p-8 border-b border-primary/5">
+                      <CardTitle className="text-lg font-light text-primary uppercase tracking-widest flex items-center gap-3">
+                        <Shield className="w-5 h-5 text-secondary" />
+                        {data.productDetailTitle}
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent className="p-8 space-y-4">
+                      <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">
+                        {data.productPreview}
+                      </p>
+                      <div className="grid grid-cols-2 gap-4">
+                        {/* Product Photo */}
+                        <div className="relative aspect-square rounded-xl overflow-hidden border border-primary/10 group">
+                          <Image 
+                            src={productThumb.imageUrl} 
+                            alt="Product Proof" 
+                            fill 
+                            className="object-cover transition-transform duration-700 group-hover:scale-110"
+                          />
+                          <div className="absolute inset-0 bg-primary/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <Eye className="w-5 h-5 text-white" />
+                          </div>
+                        </div>
+                        {/* Product Video */}
+                        <div className="relative aspect-square rounded-xl overflow-hidden border border-primary/10 bg-black group">
+                          <video 
+                            className="w-full h-full object-cover"
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
+                          >
+                            <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+                          </video>
+                          <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <Shield className="w-5 h-5 text-white animate-pulse" />
+                          </div>
+                        </div>
+                      </div>
+                      <p className="text-[9px] text-muted-foreground italic leading-relaxed text-center">
+                        Encrypted 4K Visual Authentication ID: 88x-GDP-LOMBOK
+                      </p>
+                    </CardContent>
+                  </Card>
+                </div>
               </div>
 
               {/* Order Summary Sidebar */}
