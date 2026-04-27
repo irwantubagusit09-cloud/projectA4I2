@@ -1,6 +1,5 @@
 
-const baseTranslations = {
-  EN: {
+const EN = {
     nav: {
       home: "Home",
       about: "About",
@@ -676,7 +675,10 @@ const baseTranslations = {
       ctaTitle: "Experience the Future",
       ctaButton: "View Technical Specs"
     }
-  },
+  } as const;
+
+const baseTranslations = {
+  EN,
   ID: {
     nav: {
       home: "Beranda",
@@ -7534,9 +7536,26 @@ const baseTranslations = {
       ctaButton: "ดูสเปกทางเทคนิค"
     }
   },
-  NL: { 
-    nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "Investeerder" }, 
+  NL: {
+    ...EN,
+    nav: {
+      ...EN.nav,
+      home: "Home",
+      about: "Over ons",
+      news: "Nieuws",
+      contact: "Roadmap",
+      investor: "Partners",
+      projects: "Projecten",
+      shop: "Winkel",
+      services: "Diensten",
+      profile: "Profiel",
+      login: "Inloggen",
+      register: "Registreren",
+      logout: "Uitloggen",
+      getStarted: "Investeerder"
+    },
     common: {
+      ...EN.common,
       back: "Terug",
       status: "Status",
       completed: "VOLTOOID",
@@ -7545,25 +7564,18 @@ const baseTranslations = {
       respond: "Reageren"
     },
     rarePearlExchange: {
-      badge: "Wereldwijde marktplaats",
-      title: "Rare Pearl Exchange",
-      description: "Ervaar het meest geavanceerde platform ter wereld voor exclusieve parelhandel en digitale luxegoederen.",
+      ...EN.rarePearlExchange,
       priceTitle: "PARELPRIJS DEZE MAAND",
       buyPriceTitle: "KOOPPRIJS",
       sellPriceTitle: "VERKOOPPRIJS",
       cta: "Bekijk Marktplaats",
       startNow: "Nu Beginnen",
-      openProfile: "Open Profiel",
       monthlyPriceValue: "12-14mm AAA+ Selectie",
       buyPriceValue: "USD 32,500 / Stuk",
-      sellPriceValue: "USD 26,000 / Stuk",
-      accountLevelLabel: "Uw Niveau",
-      availableBalanceLabel: "Beschikbaar Saldo",
-      swapStatusLabel: "SWAP-status",
-      swapReadyLabel: "Klaar",
-      swapAwaitingLabel: "In afwachting van audit"
+      sellPriceValue: "USD 26,000 / Stuk"
     },
     contact: {
+      ...EN.contact,
       badge: "Neem contact op",
       title: "Contact",
       description: "Ons conciërgeteam is beschikbaar om u te helpen bij activaverificatie, privé-overnames en wereldwijde handelsvragen.",
@@ -7572,6 +7584,7 @@ const baseTranslations = {
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
+        ...EN.contact.labels,
         email: "Officiële aanvraag",
         phone: "Conciërgelijn",
         visit: "Hoofdkwartier",
@@ -7580,11 +7593,32 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "HET GDP-SYSTEEM", systemBadge: "Technologische Basis" }
+    about: {
+      ...EN.about,
+      systemTitle: "HET GDP-SYSTEEM",
+      systemBadge: "Technologische Basis"
+    }
   },
-  SV: { 
-    nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "Investerare" }, 
+  SV: {
+    ...EN,
+    nav: {
+      ...EN.nav,
+      home: "Hem",
+      about: "Om oss",
+      news: "Nyheter",
+      contact: "Roadmap",
+      investor: "Partners",
+      projects: "Projekt",
+      shop: "Butik",
+      services: "Tjänster",
+      profile: "Profil",
+      login: "Logga in",
+      register: "Registrera",
+      logout: "Logga ut",
+      getStarted: "Investerare"
+    },
     common: {
+      ...EN.common,
       back: "Tillbaka",
       status: "Status",
       completed: "SLUTFÖRD",
@@ -7593,25 +7627,18 @@ const baseTranslations = {
       respond: "Svara"
     },
     rarePearlExchange: {
-      badge: "Global marknadsplats",
-      title: "Rare Pearl Exchange",
-      description: "Upplev världens mest sofistikerade plattform för exklusiv pärlhandel och digitala lyxtillgångar.",
+      ...EN.rarePearlExchange,
       priceTitle: "PÄRLPRIS DENNA MÅNAD",
       buyPriceTitle: "INKÖPSPRIS",
       sellPriceTitle: "FÖRSÄLJNINGSPRIS",
       cta: "Visa Marknadsplats",
       startNow: "Börja Nu",
-      openProfile: "Öppna Profil",
       monthlyPriceValue: "12-14mm AAA+ Urval",
       buyPriceValue: "USD 32,500 / Styck",
-      sellPriceValue: "USD 26,000 / Styck",
-      accountLevelLabel: "Din Nivå",
-      availableBalanceLabel: "Tillgängligt Saldo",
-      swapStatusLabel: "SWAP-status",
-      swapReadyLabel: "Redo",
-      swapAwaitingLabel: "Väntar på revision"
+      sellPriceValue: "USD 26,000 / Styck"
     },
     contact: {
+      ...EN.contact,
       badge: "Hör av dig",
       title: "Kontakta oss",
       description: "Vårt conciergeteam är tillgängligt för att hjälpa dig med verifiering av tillgångar, privata förvärv och globala handelsförfrågningar.",
@@ -7620,6 +7647,7 @@ const baseTranslations = {
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
+        ...EN.contact.labels,
         email: "Officiell förfrågan",
         phone: "Conciergelinje",
         visit: "Huvudkontor",
@@ -7628,11 +7656,32 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "GDP-SYSTEMET", systemBadge: "Teknologisk grund" }
+    about: {
+      ...EN.about,
+      systemTitle: "GDP-SYSTEMET",
+      systemBadge: "Teknologisk grund"
+    }
   },
-  PL: { 
-    nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "Inwestor" }, 
+  PL: {
+    ...EN,
+    nav: {
+      ...EN.nav,
+      home: "Główna",
+      about: "O nas",
+      news: "Wiadomości",
+      contact: "Mapa drogowa",
+      investor: "Partnerzy",
+      projects: "Projekty",
+      shop: "Sklep",
+      services: "Usługi",
+      profile: "Profil",
+      login: "Zaloguj",
+      register: "Zarejestruj",
+      logout: "Wyloguj",
+      getStarted: "Inwestor"
+    },
     common: {
+      ...EN.common,
       back: "Wstecz",
       status: "Status",
       completed: "ZAKOŃCZONO",
@@ -7641,25 +7690,18 @@ const baseTranslations = {
       respond: "Odpowiedz"
     },
     rarePearlExchange: {
-      badge: "Globalny rynek",
-      title: "Rare Pearl Exchange",
-      description: "Poznaj najbardziej zaawansowaną platformę handlu luksusowymi perłami i cyfrowymi aktywami premium.",
+      ...EN.rarePearlExchange,
       priceTitle: "CENA PEREŁ W TYM MIESIĄCU",
       buyPriceTitle: "CENA KUPNA",
       sellPriceTitle: "CENA SPRZEDAŻY",
       cta: "Zobacz Rynek",
       startNow: "Zacznij Teraz",
-      openProfile: "Otwórz Profil",
       monthlyPriceValue: "Selekt AAA+ 12-14mm",
       buyPriceValue: "32,500 USD / Sztuka",
-      sellPriceValue: "26,000 USD / Sztuka",
-      accountLevelLabel: "Twój Poziom",
-      availableBalanceLabel: "Dostępne Saldo",
-      swapStatusLabel: "Status SWAP",
-      swapReadyLabel: "Gotowe",
-      swapAwaitingLabel: "Oczekuje na audyt"
+      sellPriceValue: "26,000 USD / Sztuka"
     },
     contact: {
+      ...EN.contact,
       badge: "Skontaktuj się",
       title: "Kontakt",
       description: "Nasz zespół concierge jest dostępny, aby pomóc w weryfikacji aktywów, prywatnych przejęciach i zapytaniach dotyczących globalnego handlu.",
@@ -7668,6 +7710,7 @@ const baseTranslations = {
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
+        ...EN.contact.labels,
         email: "Zapytanie oficjalne",
         phone: "Linia concierge",
         visit: "Siedziba",
@@ -7676,11 +7719,32 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "SYSTEM GDP", systemBadge: "Fundament technologiczny" }
+    about: {
+      ...EN.about,
+      systemTitle: "SYSTEM GDP",
+      systemBadge: "Fundament technologiczny"
+    }
   },
-  MS: { 
-    nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "Pelabur" }, 
+  MS: {
+    ...EN,
+    nav: {
+      ...EN.nav,
+      home: "Utama",
+      about: "Tentang Kami",
+      news: "Berita",
+      contact: "Peta Jalan",
+      investor: "Rakan Niaga",
+      projects: "Projek",
+      shop: "Produk",
+      services: "Perkhidmatan",
+      profile: "Profil",
+      login: "Log Masuk",
+      register: "Daftar",
+      logout: "Log Keluar",
+      getStarted: "Pelabur"
+    },
     common: {
+      ...EN.common,
       back: "Kembali",
       status: "Status",
       completed: "SELESAI",
@@ -7689,25 +7753,18 @@ const baseTranslations = {
       respond: "Balas"
     },
     rarePearlExchange: {
-      badge: "Pasaran Global",
-      title: "Rare Pearl Exchange",
-      description: "Alami platform paling sofistikated untuk dagangan mutiara premium dan aset mewah digital.",
+      ...EN.rarePearlExchange,
       priceTitle: "HARGA MUTIARA BULAN INI",
       buyPriceTitle: "HARGA BELI",
       sellPriceTitle: "HARGA JUAL",
       cta: "Lihat Pasaran",
       startNow: "Mula Sekarang",
-      openProfile: "Buka Profil",
       monthlyPriceValue: "Pilihan AAA+ 12-14mm",
       buyPriceValue: "USD 32,500 / Butir",
-      sellPriceValue: "USD 26,000 / Butir",
-      accountLevelLabel: "Tahap Anda",
-      availableBalanceLabel: "Baki Tersedia",
-      swapStatusLabel: "Status SWAP",
-      swapReadyLabel: "Sedia",
-      swapAwaitingLabel: "Menunggu Audit"
+      sellPriceValue: "USD 26,000 / Butir"
     },
     contact: {
+      ...EN.contact,
       badge: "Hubungi Kami",
       title: "Hubungi Kami",
       description: "Pasukan concierge kami sedia membantu anda dengan pengesahan aset, pemerolehan peribadi dan pertanyaan perdagangan global.",
@@ -7716,6 +7773,7 @@ const baseTranslations = {
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
+        ...EN.contact.labels,
         email: "Pertanyaan Rasmi",
         phone: "Talian Concierge",
         visit: "Ibu Pejabat",
@@ -7724,11 +7782,32 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "SISTEM GDP", systemBadge: "Asas Teknologi" }
+    about: {
+      ...EN.about,
+      systemTitle: "SISTEM GDP",
+      systemBadge: "Asas Teknologi"
+    }
   },
-  UK: { 
-    nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "Інвестор" }, 
+  UK: {
+    ...EN,
+    nav: {
+      ...EN.nav,
+      home: "Головна",
+      about: "Про нас",
+      news: "Новини",
+      contact: "Дорожня карта",
+      investor: "Партнери",
+      projects: "Проєкти",
+      shop: "Магазин",
+      services: "Послуги",
+      profile: "Профіль",
+      login: "Увійти",
+      register: "Реєстрація",
+      logout: "Вийти",
+      getStarted: "Інвестор"
+    },
     common: {
+      ...EN.common,
       back: "Назад",
       status: "Статус",
       completed: "ЗАВЕРШЕНО",
@@ -7737,25 +7816,18 @@ const baseTranslations = {
       respond: "Відповісти"
     },
     rarePearlExchange: {
-      badge: "Глобальний маркетплейс",
-      title: "Rare Pearl Exchange",
-      description: "Скористайтеся найсучаснішою платформою для торгівлі елітними перлами та цифровими люкс-активами.",
+      ...EN.rarePearlExchange,
       priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ",
       buyPriceTitle: "ЦІНА КУПІВЛІ",
       sellPriceTitle: "ЦІНА ПРОДАЖУ",
       cta: "Переглянути Маркетплейс",
       startNow: "Почати Зараз",
-      openProfile: "Відкрити Профіль",
       monthlyPriceValue: "Відбір AAA+ 12-14мм",
       buyPriceValue: "32,500 USD / шт.",
-      sellPriceValue: "26,000 USD / шт.",
-      accountLevelLabel: "Ваш Рівень",
-      availableBalanceLabel: "Доступний Баланс",
-      swapStatusLabel: "Статус SWAP",
-      swapReadyLabel: "Готово",
-      swapAwaitingLabel: "Очікує аудит"
+      sellPriceValue: "26,000 USD / шт."
     },
     contact: {
+      ...EN.contact,
       badge: "Зв'яжіться з нами",
       title: "Контакти",
       description: "Наша консьєрж-служба готова допомогти вам із перевіркою активів, приватними придбаннями та питаннями глобальної торгівлі.",
@@ -7764,6 +7836,7 @@ const baseTranslations = {
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
+        ...EN.contact.labels,
         email: "Офіційний запит",
         phone: "Лінія консьєржа",
         visit: "Штаб-квартира",
@@ -7772,11 +7845,32 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологічний фундамент" }
+    about: {
+      ...EN.about,
+      systemTitle: "СИСТЕМА GDP",
+      systemBadge: "Технологічний фундамент"
+    }
   },
-  EL: { 
-    nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "Επενδυτής" }, 
+  EL: {
+    ...EN,
+    nav: {
+      ...EN.nav,
+      home: "Αρχική",
+      about: "Σχετικά",
+      news: "Νέα",
+      contact: "Χάρτης",
+      investor: "Συνεργάτες",
+      projects: "Έργα",
+      shop: "Κατάστημα",
+      services: "Υπηρεσίες",
+      profile: "Προφίλ",
+      login: "Σύνδεση",
+      register: "Εγγραφή",
+      logout: "Αποσύνδεση",
+      getStarted: "Επενδυτής"
+    },
     common: {
+      ...EN.common,
       back: "Πίσω",
       status: "Κατάσταση",
       completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ",
@@ -7785,25 +7879,18 @@ const baseTranslations = {
       respond: "Απάντηση"
     },
     rarePearlExchange: {
-      badge: "Παγκόσμια αγορά",
-      title: "Rare Pearl Exchange",
-      description: "Γνωρίστε την πιο προηγμένη πλατφόρμα για εμπορία εκλεκτών μαργαριταριών και ψηφιακών πολυτελών περιουσιακών στοιχείων.",
+      ...EN.rarePearlExchange,
       priceTitle: "ΤΙΜΗ ΜΑΡΓΑΡΙΤΑΡΙΟΥ ΑΥΤΟΝ ΤΟΝ ΜΗΝΑ",
       buyPriceTitle: "ΤΙΜΗ ΑΓΟΡΑΣ",
       sellPriceTitle: "ΤΙΜΗ ΠΩΛΗΣΗΣ",
       cta: "Δείτε την Αγορά",
       startNow: "Ξεκινήστε Τώρα",
-      openProfile: "Άνοιγμα Προφίλ",
       monthlyPriceValue: "Επιλογή AAA+ 12-14mm",
       buyPriceValue: "USD 32,500 / Τεμάχιο",
-      sellPriceValue: "USD 26,000 / Τεμάχιο",
-      accountLevelLabel: "Το Επίπεδό σας",
-      availableBalanceLabel: "Διαθέσιμο Υπόλοιπο",
-      swapStatusLabel: "Κατάσταση SWAP",
-      swapReadyLabel: "Έτοιμο",
-      swapAwaitingLabel: "Σε αναμονή ελέγχου"
+      sellPriceValue: "USD 26,000 / Τεμάχιο"
     },
     contact: {
+      ...EN.contact,
       badge: "Ελάτε σε επαφή",
       title: "Επικοινωνήστε μαζί μας",
       description: "Η ομάδα concierge είναι διαθέσιμη για να σας βοηθήσει με την επαλήθευση περιουσιακών στοιχείων, ιδιωτικές εξαγορές και ερωτήσεις παγκόσμιου εμπορίου.",
@@ -7812,6 +7899,7 @@ const baseTranslations = {
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
+        ...EN.contact.labels,
         email: "Επίσημη ερώτηση",
         phone: "Γραμμή Concierge",
         visit: "Κεντρικά Γραφεία",
@@ -7820,7 +7908,11 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "ΤΟ ΣΥΣΤΗΜΑ GDP", systemBadge: "Τεχνολογική Βάση" }
+    about: {
+      ...EN.about,
+      systemTitle: "ΤΟ ΣΥΣΤΗΜΑ GDP",
+      systemBadge: "Τεχνολογική Βάση"
+    }
   }
 } as const;
 
