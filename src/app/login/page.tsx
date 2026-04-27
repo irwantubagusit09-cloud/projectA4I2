@@ -40,6 +40,12 @@ function LoginContent() {
     setError("");
     setSuccess("");
 
+    const form = e.currentTarget as HTMLFormElement;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
     // 1. Cek Akses Admin Utama (Kredensial Statis)
     if (userOrEmail === "Admin" && password === "Adminauthority") {
       localStorage.setItem("admin_auth", "true");
