@@ -342,7 +342,9 @@ export const translations = {
       crypto: "Digital Currency (USDT)",
       orderNote: "Special Requests",
       productDetailTitle: "Product Verification",
-      productPreview: "Authenticated Asset Preview"
+      productPreview: "Authenticated Asset Preview",
+      authRequiredTitle: "Authentication Required",
+      authRequiredDesc: "Please login or register to complete your acquisition."
     },
     footer: {
       rights: "All rights reserved. Crafted with precision and elegance.",
@@ -1013,7 +1015,9 @@ export const translations = {
       crypto: "Mata Uang Digital (USDT)",
       orderNote: "Permintaan Khusus",
       productDetailTitle: "Verifikasi Produk",
-      productPreview: "Pratinjau Aset Terautentikasi"
+      productPreview: "Pratinjau Aset Terautentikasi",
+      authRequiredTitle: "Otentikasi Diperlukan",
+      authRequiredDesc: "Silakan login atau daftar untuk menyelesaikan akuisisi Anda."
     },
     footer: {
       rights: "Seluruh hak cipta dilindungi. Dibuat dengan presisi dan keanggunan.",

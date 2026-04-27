@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -60,6 +61,20 @@ export default function CheckoutPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    
+    // Check if user is authenticated
+    const isAuthenticated = typeof window !== "undefined" && localStorage.getItem("user_auth") === "true";
+    
+    if (!isAuthenticated) {
+      toast({
+        variant: "destructive",
+        title: data.authRequiredTitle,
+        description: data.authRequiredDesc,
+      });
+      router.push("/login");
+      return;
+    }
+
     setIsProcessing(true);
     
     // Simulate API call
