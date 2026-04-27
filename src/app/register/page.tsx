@@ -100,6 +100,11 @@ export default function RegisterPage() {
       idPhoto,
       referralCode,
       status: "pending",
+      level: "SILVER",
+      balance: 0,
+      assets: [],
+      totalInvestment: 0,
+      swapHistory: [],
       date: new Date().toISOString().split('T')[0]
     };
 

@@ -7,7 +7,7 @@ import { ArrowRight } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { useLanguage } from "@/context/language-context";
 
-export function Hero() {
+export default function Hero() {
   const { t } = useLanguage();
   const heroImageData = PlaceHolderImages.find(img => img.id === "hero-abstract")!;
 

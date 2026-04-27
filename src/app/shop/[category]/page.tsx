@@ -24,7 +24,12 @@ export default function ProductCategoryPage() {
   if (!mounted) return null;
 
   // Find category data based on slug
-  const categoryData = t.shop.categoryPages?.[category as string];
+  const categoryKey = Array.isArray(category) ? category[0] : category;
+  const categoryPages = t.shop.categoryPages;
+  const categoryData =
+    categoryKey && Object.prototype.hasOwnProperty.call(categoryPages, categoryKey)
+      ? categoryPages[categoryKey as keyof typeof categoryPages]
+      : undefined;
 
   if (!categoryData) {
     return (

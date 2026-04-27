@@ -119,7 +119,6 @@ export function About({ isHomePage = false }: AboutProps) {
                   delay: 3000,
                   stopOnInteraction: false,
                   stopOnMouseEnter: true,
-                  playOnMouseLeave: true,
                 })
               ]}
               className="w-full relative px-2"
