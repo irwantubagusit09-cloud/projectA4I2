@@ -182,7 +182,7 @@ export default function CheckoutPage() {
                   </CardContent>
                 </Card>
 
-                {/* Main Product Slider - BIG AND SLIDABLE */}
+                {/* Main Product Slider */}
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
                   <CardHeader className="p-8 border-b border-primary/5">
                     <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
@@ -194,7 +194,6 @@ export default function CheckoutPage() {
                     <div className="relative group">
                       <Carousel className="w-full">
                         <CarouselContent>
-                          {/* Slide 1: High Quality Image */}
                           <CarouselItem>
                             <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-white border border-primary/5 flex items-center justify-center p-8 group/item">
                               <Image 
@@ -205,7 +204,6 @@ export default function CheckoutPage() {
                               />
                             </div>
                           </CarouselItem>
-                          {/* Slide 2: Formation Detail */}
                           <CarouselItem>
                             <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-white border border-primary/5 flex items-center justify-center p-8 group/item">
                               <Image 
@@ -216,7 +214,6 @@ export default function CheckoutPage() {
                               />
                             </div>
                           </CarouselItem>
-                          {/* Slide 3: Video Proof */}
                           <CarouselItem>
                             <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-black border border-primary/5">
                               <video 
@@ -232,7 +229,6 @@ export default function CheckoutPage() {
                           </CarouselItem>
                         </CarouselContent>
                         
-                        {/* Custom Navigation */}
                         <CarouselPrevious type="button" className="absolute left-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
                         <CarouselNext type="button" className="absolute right-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
                       </Carousel>
@@ -349,6 +345,10 @@ export default function CheckoutPage() {
                           <span className="text-white/60 font-light uppercase tracking-widest">{data.shipping}</span>
                           <span className="font-light text-emerald-400">FREE</span>
                         </div>
+                        <div className="flex justify-between text-xs md:text-sm">
+                          <span className="text-white/60 font-light uppercase tracking-widest">{data.certificate}</span>
+                          <span className="font-light">{data.certificateValue}</span>
+                        </div>
                       </div>
                     </div>
                     
@@ -358,7 +358,7 @@ export default function CheckoutPage() {
                         {data.total}
                       </p>
                       <p className="text-3xl md:text-4xl font-light tracking-tight">
-                        $4,500.00
+                        $4,750.00
                       </p>
                     </div>
 
