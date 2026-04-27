@@ -233,13 +233,13 @@ const EN = {
           { name: "GDP Lombok Flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
           { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
           { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
-          { name: "GDP Paris Salon", address: "22 Place Vendôme, 75001 Paris, France", phone: "+33 1 23 45 67 89" },
+          { name: "GDP Paris Salon", address: "22 Place Vendome, 75001 Paris, France", phone: "+33 1 23 45 67 89" },
           { name: "GDP New York Suite", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
           { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Italy", phone: "+39 02 1234 5678" }
         ]
       },
       inquiry: {
-        title: "Certificate of Authenticity – Genesis Digital Pearl (GDP)",
+        title: "Certificate of Authenticity - Genesis Digital Pearl (GDP)",
         subtitle: "A digital identification for your high-value assets.",
         conciergeLabel: "Concierge Status",
         conciergeSub: "Elite Account Holder Required"
@@ -7537,117 +7537,851 @@ const baseTranslations = {
     }
   },
   NL: {
-    ...EN,
     nav: {
-      ...EN.nav,
       home: "Home",
       about: "Over ons",
       news: "Nieuws",
-      contact: "Roadmap",
-      investor: "Partners",
+      contact: "Routekaart",
+      investor: "Zakenpartners",
       projects: "Projecten",
-      shop: "Winkel",
+      governance: "Bestuur",
+      getStarted: "Investeerder",
+      shop: "WINKEL",
       services: "Diensten",
       profile: "Profiel",
       login: "Inloggen",
       register: "Registreren",
       logout: "Uitloggen",
-      getStarted: "Investeerder"
+      admin: "Beheerdersportaal"
     },
     common: {
-      ...EN.common,
+      backToTop: "BOVEN",
       back: "Terug",
+      previousSlide: "Vorige slide",
+      nextSlide: "Volgende slide",
+      approve: "Goedkeuren",
+      reject: "Afwijzen",
+      view: "Bekijken",
       status: "Status",
-      completed: "VOLTOOID",
       searchPlaceholder: "Zoek naar assets of gebruikers...",
       live: "Live",
+      completed: "VOLTOOID",
       respond: "Reageren"
     },
     rarePearlExchange: {
-      ...EN.rarePearlExchange,
+      badge: "Wereldwijde marktplaats",
+      title: "Beurs voor Zeldzame Parels",
+      description: "Ervaar het meest geavanceerde platform ter wereld voor exclusieve parelhandel en digitale luxegoederen.",
+      cta: "Bekijk Marktplaats",
+      startNow: "Begin nu",
+      openProfile: "Open profiel",
       priceTitle: "PARELPRIJS DEZE MAAND",
       buyPriceTitle: "KOOPPRIJS",
       sellPriceTitle: "VERKOOPPRIJS",
-      cta: "Bekijk Marktplaats",
-      startNow: "Nu Beginnen",
       monthlyPriceValue: "12-14mm AAA+ Selectie",
       buyPriceValue: "USD 32,500 / Stuk",
-      sellPriceValue: "USD 26,000 / Stuk"
+      sellPriceValue: "USD 26,000 / Stuk",
+      accountLevelLabel: "Uw niveau",
+      availableBalanceLabel: "Beschikbaar saldo",
+      swapStatusLabel: "SWAP-status",
+      swapReadyLabel: "Klaar",
+      swapAwaitingLabel: "In afwachting van audit",
+      features: [
+        { title: "Authenticatie", desc: "Realtime verificatie van elke edelsteen via blockchain." },
+        { title: "Transparantie", desc: "Volledige herkomsttracking van oceaan tot eigenaar." },
+        { title: "Beveiliging", desc: "Asset-backed stabiliteit en veilige digitale tweelingbewaring." }
+      ]
+    },
+    admin: {
+      title: "Beheercentrum",
+      badge: "Systeemautoriteit",
+      description: "Beheer ecosysteemverificaties, klantvragen en wereldwijde asset-distributie.",
+      stats: {
+        totalInvestors: "Totaal aantal investeerders",
+        pendingVerifications: "Openstaande verificaties",
+        activeProducts: "Actieve producten",
+        revenueVolume: "Ecosysteemvolume"
+      },
+      tabs: {
+        verifications: "Gebruikersverificaties",
+        inquiries: "Klantvragen",
+        inventory: "Voorraadbeheer"
+      },
+      inventory: {
+        title: "Productvoorraad",
+        addItem: "Nieuw product toevoegen",
+        name: "Productnaam",
+        price: "Prijs (IDR/USD)",
+        category: "Categorie",
+        description: "Korte beschrijving",
+        imageUrl: "Afbeelding-URL / Selecteren",
+        submit: "Product uploaden",
+        preview: "Productvoorbeeld",
+        noProducts: "Nog geen producten geüpload.",
+        table: {
+          product: "Product",
+          price: "Prijs",
+          category: "Categorie",
+          actions: "Acties"
+        },
+        success: "Product succesvol geüpload naar de winkel."
+      },
+      verificationTable: {
+        user: "Gebruiker / E-mail",
+        tlpNumber: "Tlp-nummer",
+        idPhoto: "Document",
+        date: "Aanvraagdatum",
+        password: "Wachtwoord",
+        actions: "Acties",
+        noDocument: "Geen document bijgevoegd"
+      },
+      inquiryTable: {
+        sender: "Afzender",
+        subject: "Onderwerp / Product",
+        message: "Berichtvoorbeeld",
+        date: "Ontvangen"
+      },
+      empty: "Geen openstaande records gevonden.",
+      confirmAction: "Actie bevestigen",
+      confirmDesc: "Weet u zeker dat u dit verzoek wilt verwerken? Deze actie wordt vastgelegd in het blockchain-auditlogboek."
+    },
+    hero: {
+      badge: "Digitale elegantie opnieuw gedefinieerd",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
+      description: "PT. Genesis Digital Pearl begon 17 jaar geleden als pionier in het ontsluiten van de mariene rijkdom van de Indonesische archipel. Van vroege tochten met kleine boten tot nauwe samenwerking met traditionele duikers en lokale gemeenschappen ontdekten we natuurlijke parels, erfgoedparels en zeldzame mariene schatten die onze langetermijnvisie vormden.\n\nHalverwege de jaren 2010 bouwden we kweekpartnerschappen op in de wateren van Lombok en breidden we ons strategische netwerk uit tot een van Indonesië's leidende parelhandelsverenigingen. Sindsdien hebben uitdagingen in de sector onze toewijding aan authentieke, transparante en wereldklasse parelhandel alleen maar versterkt.\n\nVandaag is **Genesis Digital Pearl** uitgegroeid tot een digitaal ecosysteem dat Indonesisch natuurlijk luxe verbindt met mondiale markten en investeerders. We zijn niet alleen een parelbedrijf, maar een vooruitstrevend platform voor geïntegreerde, duurzame en technologiegedreven luxehandel—dat investeerders nieuwe kansen biedt op het wereldtoneel.",
+      ctaPrimary: "Bestsellers",
+      ctaSecondary: "Projecten",
+      missionLabel: "Kernwaarden",
+      missionText: "• We beschermen elk product van producent tot consument met betrouwbare traceerbaarheidstechnologie.\n• We leiden de transformatie van de parelsector met NFT-gebaseerde digitale certificering.\n• We versterken de assetwaarde met grotere transparantie, vertrouwen en langetermijnrelevantie."
+    },
+    about: {
+      legacy: "Bedrijfsprofiel",
+      title: "Genesis Digital Pearl",
+      description: "PT. Genesis Digital Pearl is een pionier in het ecosysteem van luxe assets, toegewijd aan het behouden van het erfgoed van Indonesische parels en het integreren van geavanceerde blockchain-herkomst.",
+      description2: "Onze missie is een nieuwe wereldwijde standaard voor authenticiteit en waarde in de parelindustrie te vestigen, als brug tussen traditioneel vakmanschap en moderne digitale financiering.",
+      values: {
+        integrity: { title: "Herkomst", desc: "Elke edelsteen in onze collectie is gedekt door een onveranderlijke digitale tweeling, die de reis van oceaan tot eigenaar volledig vastlegt." },
+        excellence: { title: "Kweek", desc: "We werken samen met ervaren kwekers in de Lombok-archipel om parels van uitzonderlijke glans en kwaliteit te ontwikkelen." },
+        digitalTransformation: { title: "Innovatie", desc: "We leiden de overgang van high-value assets naar het digitale tijdperk via tokenisatie en veilige bewaring." },
+        stability: { title: "RWA-ecosysteem", desc: "Fysieke parels omzetten in stabiele digitale assets via Real World Asset (RWA)-kaders." },
+        businessPartner: { title: "Wereldwijde uitbreiding", desc: "We bouwen een strategisch internationaal netwerk dat Indonesische luxe verbindt met elite wereldmarkten." }
+      },
+      readMore: "Lees meer",
+      boardOfDirectors: "Raad van Bestuur",
+      governanceTitle: "Corporate Governance",
+      legalCompany: "Juridische naleving",
+      companyDeed: "Oprichtingsakte",
+      visionTitle: "Visie & Missie",
+      visionText: "Visie:\n's Werelds leidende ecosysteem voor geïntegreerde luxe digitale assets worden, opnieuw gedefinieerd door Indonesisch erfgoed.\n\nMissie:\n• Ongecompromitteerde authenticiteit bieden via blockchain-integratie.\n• Lokale kwekers versterken met toegang tot mondiale markten.\n• Duurzame waarde creëren voor langetermijninvesteerders.",
+      integrationTitle: "RFID-technologie integratie",
+      rfidText: "**Genesis Digital Pearl (GDP)** integreert geavanceerde RFID-technologie om pareltraceerbaarheid te revolutioneren.\n\nElke parel wordt in een vroeg stadium van de levenscyclus voorzien van een micro-RFID-chip. Deze veilige digitale identiteit maakt naadloze monitoring van het kweekproces mogelijk, biedt absolute authenticatie bij handel en creëert een sabotagebestendige link tussen de fysieke edelsteen en zijn digitale herkomst op de blockchain.",
+      historyTitle: "Opgericht",
+      teamTitle: "Netwerk",
+      features: {
+        security: { title: "Assetbeveiliging", desc: "Enterprise-grade bescherming voor zowel fysieke parels als hun digitale representatie." },
+        precision: { title: "Marktprecisie", desc: "AI-gestuurde waarderingsmodellen leveren nauwkeurige en transparante prijsbenchmarks." }
+      },
+      systemBadge: "Technologische basis",
+      systemTitle: "HET GDP-SYSTEEM"
+    },
+    services: {
+      description: "We slaan een brug tussen de natuurlijke pracht van de oceaan en de efficientie van moderne digitale markten.",
+      ctaTitle: "Onze diensten",
+      items: [
+        { title: "Asset-tokenisatie", desc: "Fysieke parelvoorraad omzetten in gefractioneerde of volledige digitale assets.", subDesc: "Via ons **RWA-framework** kunnen investeerders delen van elite pareloogsten bezitten met liquiditeit en transparantie." },
+        { title: "Digitale bewaring", desc: "Veilige opslag en beheer van high-value digitale certificaten.", subDesc: "Onze **node-gebaseerde architectuur** zorgt dat eigendomsregistraties onveranderlijk en wereldwijd toegankelijk zijn." },
+        { title: "Ecosysteemintegratie", desc: "Tools voor kwekers en handelaren om toe te treden tot de digitale economie.", subDesc: "We bieden **B2B-oplossingen** zoals smart-contract handelsplatformen en logistieke tracking." },
+        { title: "Global concierge", desc: "Exclusieve handel- en verificatiediensten voor elite investeerders.", subDesc: "Toegewijd **asset management** voor wie een gediversifieerde portefeuille van digitale luxe goederen wil opbouwen." },
+        { title: "Herkomsttracking", desc: "Volledige levenscyclus-transparantie via RFID en blockchain.", subDesc: "Van de **wateren van Lombok** tot uw collectie: elke touchpoint is geverifieerd en vastgelegd." }
+      ]
     },
     contact: {
-      ...EN.contact,
       badge: "Neem contact op",
       title: "Contact",
-      description: "Ons conciërgeteam is beschikbaar om u te helpen bij activaverificatie, privé-overnames en wereldwijde handelsvragen.",
+      description: "Ons concierge-team staat klaar om u te helpen met assetverificatie, private acquisities en wereldwijde handelsvragen.",
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
-        ...EN.contact.labels,
-        email: "Officiële aanvraag",
-        phone: "Conciërgelijn",
+        email: "Officiele aanvraag",
+        phone: "Concierge-lijn",
         visit: "Hoofdkwartier",
         headOffice: "HOOFDKANTOOR",
         pearlFarm: "PARELBOERDERIJ",
         whatsapp: "WHATSAPP"
       }
     },
-    about: {
-      ...EN.about,
-      systemTitle: "HET GDP-SYSTEEM",
-      systemBadge: "Technologische Basis"
+    shop: {
+      badge: "De collectie",
+      title: "Gecurateerde luxe",
+      description: "Ontdek onze collectie elite parels en digitale assets, elk een verfijnde ontmoeting van natuur en technologie.",
+      buyNow: "Selecteer",
+      categories: {
+        newArrivals: "Nieuw binnen",
+        shopAll: "Alles bekijken",
+        shopAllItems: ["LOSSE PARELS", "ZUIDZEEPAREL ARMBANDEN", "ZUIDZEEPAREL OORBELLEN", "ZUIDZEEPAREL COLLIERS", "ZUIDZEEPAREL RINGEN"],
+        collections: "Collecties",
+        bestSeller: "Bestseller",
+        bespoke: "Maatwerk sieraden"
+      },
+      items: [
+        { name: "Zuidzeeparel ketting", price: "$4,500", desc: "Een meesterwerk van 12-14mm parels." },
+        { name: "Obsidian Node Parel", price: "$1,200", desc: "Geintegreerde digitale asset-parel." },
+        { name: "Lombok Origin Oorbellen", price: "$2,800", desc: "Uitzonderlijke glans en vorm." },
+        { name: "Digital Twin Gem", price: "$850", desc: "Gefractioneerd eigendom van reservevoorraad." }
+      ],
+      collectionSection: {
+        label: "Exquise selectie",
+        title: "GALLERY GDP 88",
+        description: "Een toevluchtsoord voor de zeldzaamste Zuidzeeparels ter wereld. Onze Gallery GDP 88-collectie belichaamt het toppunt van glans, formaat en esthetische perfectie, gereserveerd voor de meest verfijnde kenners.",
+        button: "Shop de collectie"
+      },
+      papillionSection: {
+        label: "Exquise selectie",
+        title: "CERTIFICAAT VAN AUTHENTICITEIT",
+        description: "Uw zekerheid van absolute herkomst. Elk stuk uit de Papillion-collectie krijgt een veilige, blockchain-gedekte digitale identiteit, zodat uw investering beschermd is door de hoogste moderne normen.",
+        button: "Shop de collectie"
+      },
+      storeLocator: {
+        title: "Store locator",
+        countryPlaceholder: "Selecteer land",
+        regionPlaceholder: "Selecteer regio",
+        zipPlaceholder: "Postcode",
+        search: "ZOEKEN",
+        currentLocation: "Gebruik mijn locatie",
+        tel: "Tel",
+        directions: "Route",
+        countries: [
+          { value: "id", label: "Indonesie" },
+          { value: "us", label: "Verenigde Staten" },
+          { value: "sg", label: "Singapore" },
+          { value: "fr", label: "Frankrijk" },
+          { value: "it", label: "Italie" }
+        ],
+        regions: [
+          { value: "west", label: "Lombok / NTB" },
+          { value: "jkt", label: "Jakarta" },
+          { value: "ny", label: "New York" },
+          { value: "paris", label: "Parijs" }
+        ],
+        stores: [
+          { name: "GDP Lombok Flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
+          { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
+          { name: "GDP Paris Salon", address: "22 Place Vendome, 75001 Parijs, Frankrijk", phone: "+33 1 23 45 67 89" },
+          { name: "GDP New York Suite", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
+          { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Italie", phone: "+39 02 1234 5678" }
+        ]
+      },
+      inquiry: {
+        title: "Certificaat van authenticiteit - Genesis Digital Pearl (GDP)",
+        subtitle: "Een digitale identificatie voor uw high-value assets.",
+        conciergeLabel: "Concierge-status",
+        conciergeSub: "Elite account vereist"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "Losse parels", backToShop: "Terug naar winkel", quickBuy: "Nu kopen", items: [{ title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }, { title: "Ongezette Zuidzeeparel", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Parelarmbanden", backToShop: "Terug naar winkel", quickBuy: "Nu kopen", items: [{ title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }, { title: "Elegante parelarmband", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Pareloorbellen", backToShop: "Terug naar winkel", quickBuy: "Nu kopen", items: [{ title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }, { title: "Stralende parelstuds", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Parelkettingen", backToShop: "Terug naar winkel", quickBuy: "Nu kopen", items: [{ title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }, { title: "Statement parelketting", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Parelringen", backToShop: "Terug naar winkel", quickBuy: "Nu kopen", items: [{ title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }, { title: "Koninklijke parelring", price: "$1,500 - $5,500" }] },
+        "custom-orders": { title: "Maatwerk meesterwerken", backToShop: "Terug naar winkel", quickBuy: "Aanvragen", items: [
+          { title: "Maatwerk koninklijke tiara", price: "Op aanvraag" },
+          { title: "Maatwerk jubileumketting", price: "Op aanvraag" },
+          { title: "Ambachtelijke erfgoedbroche", price: "Op aanvraag" }
+        ]}
+      }
+    },
+    login: {
+      title: "Exclusieve toegang",
+      description: "Meld u aan bij uw private investeerdersportaal.",
+      emailLabel: "Gebruikersnaam of e-mail",
+      emailPlaceholder: "Voer uw gegevens in",
+      passwordLabel: "Beveiligingssleutel",
+      passwordPlaceholder: "••••••••",
+      signIn: "Toegang verifiëren",
+      forgotPassword: "Sleutel resetten?",
+      noAccount: "Nieuwe partner?",
+      requestAccess: "Toegang aanvragen",
+      securePortal: "256-bit versleutelde sessie",
+      registeredSuccess: "Registratie gelukt! Uw account is actief, log in.",
+      invalid: "Ongeldige gegevens. Toegang geweigerd."
+    },
+    register: {
+      title: "Partnerregistratie",
+      description: "Vraag toegang aan tot het GDP luxe-ecosysteem.",
+      usernameLabel: "Unieke gebruikersnaam",
+      usernamePlaceholder: "bijv. Sterling_Asset",
+      nameLabel: "Juridische volledige naam",
+      namePlaceholder: "Zoals op ID-document",
+      emailLabel: "Zakelijke e-mail",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "Contactnummer",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "Identiteitsverificatie (KTP/Paspoort)",
+      passwordLabel: "Beveiligingssleutel",
+      passwordPlaceholder: "Maak een sterk wachtwoord",
+      passwordHint: "Minimaal 8 tekens, met hoofdletters en cijfers.",
+      confirmPasswordLabel: "Bevestig sleutel",
+      confirmPasswordPlaceholder: "Herhaal wachtwoord",
+      referralLabel: "Verwijzingscode (optioneel)",
+      referralPlaceholder: "bijv. GDP-12345",
+      terms: "Door te registreren gaat u akkoord met onze servicevoorwaarden en zakelijke ethische protocollen.",
+      signUp: "Aanvraag indienen",
+      hasAccount: "Al partner?",
+      signIn: "Hier inloggen",
+      passwordMismatch: "Wachtwoorden komen niet overeen.",
+      passwordTooShort: "Registratie mislukt: wachtwoord moet minimaal 8 tekens zijn.",
+      idPhotoMissing: "Voeg uw ID-foto toe.",
+      duplicateAccount: "Gebruikersnaam of e-mail is al geregistreerd.",
+      successTitle: "Registratie geslaagd!",
+      successDesc: "Uw account wacht op verificatie. Log in.",
+      fileSizeError: "Bestand te groot (max 2MB)",
+      photoSelected: "Foto geselecteerd",
+      clickToUpload: "Klik om ID-foto te uploaden"
+    },
+    profile: {
+      backToHome: "Terug naar dashboard",
+      badge: "Accountidentiteit",
+      title: "Partnerprofiel",
+      description: "Beheer uw identiteit en bekijk uw assets.",
+      statusActive: "Geverifieerd",
+      statusPending: "In afwachting van audit",
+      email: "Primair contact",
+      username: "Gebruikersnaam",
+      assetsTitle: "Digitale portfolio",
+      assetsEmpty: "Momenteel geen assets in bewaring.",
+      valuationTitle: "Portfolio-waardering",
+      balanceTitle: "Beschikbaar saldo",
+      swapTitle: "SWAP",
+      purchaseValue: "Totale investering",
+      assetCount: "Aantal assets",
+      marketStatus: "Marktstatus",
+      logout: "Sessie beeindigen",
+      docAttached: "Document toegevoegd",
+      guest: "Gastgebruiker"
+    },
+    checkout: {
+      title: "Veilige checkout",
+      badge: "Gegarandeerde transactie",
+      shippingTitle: "Verzending en verwerking",
+      orderSummary: "Besteloverzicht",
+      product: "Asset",
+      subtotal: "Waarde",
+      shipping: "Logistiek",
+      total: "Totale investering",
+      placeOrder: "Aankoop bevestigen",
+      successTitle: "Asset gekocht!",
+      successDesc: "Uw luxe aankoop wordt voorbereid en een digitale tweeling wordt gemint.",
+      backToShop: "Verder winkelen",
+      fullName: "Volledige naam",
+      address: "Verzendadres",
+      city: "Stad",
+      zip: "Postcode",
+      phone: "Telefoonnummer",
+      paymentMethod: "Verkrijgingsmethode",
+      bankTransfer: "Bankoverschrijving",
+      crypto: "Digitale valuta (USDT)",
+      orderNote: "Speciale verzoeken"
+    },
+    footer: {
+      rights: "Alle rechten voorbehouden. Gemaakt met precisie en elegantie.",
+      links: {
+        home: "Home",
+        about: "Over ons",
+        contact: "ROUTEKAART",
+        directors: "Raad van Bestuur"
+      }
+    },
+    bestSellerPage: {
+      title: "Meest gevraagd",
+      backToShop: "Terug naar winkel",
+      quickBuy: "Bekijk stuk",
+      items: [
+        { title: "Zuidzeeparel oorbellen", price: "$2,800" },
+        { title: "Genesis Core Ring", price: "$1,500" },
+        { title: "Lombok Pride ketting", price: "$5,200" }
+      ]
+    },
+    newArrivals: {
+      title: "Verse oogst",
+      backToShop: "Terug naar winkel",
+      sortBy: "Sorteren",
+      quickBuy: "Snelle weergave",
+      items: [{ title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }, { title: "Nieuwe Zuidzee-edelsteen", price: "$1,200 - $8,000" }]
+    },
+    projects: {
+      badge: "Onze initiatieven",
+      title: "Huidige projecten",
+      description: "Ontdek hoe we de luxe parelindustrie transformeren met innovatieve technologie en duurzame praktijken.",
+      viewDetails: "Bekijk details",
+      items: [
+        { title: "Asset-tokenisatie (RWA)", desc: "Fysieke voorraad omzetten in digitale assets.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "Wereldwijde luxehandel mogelijk maken.", slug: "cryptocurrency" },
+        { title: "GDP Parelmuseum", desc: "Maritiem erfgoed bewaren.", slug: "gdp-museum-creation" },
+        { title: "NFT-certificering", desc: "Digitale herkomst voor fysieke edelstenen.", slug: "pearl-certification" },
+        { title: "Wereldwijd handelsplatform", desc: "Lombok met de wereld verbinden.", slug: "pearl-trading" }
+      ]
+    },
+    pearlDetails: {
+      backToHome: "Terug naar home",
+      title: "PARELHERKOMST EN VAKMANSCHAP",
+      subtitle: "De alchemie van de natuur",
+      intro: "Zuidzeeparels staan bekend als de 'Koningin der Parels' dankzij hun uitzonderlijke grootte, dikke parelmoerlaag en diepe glans. Bij GDP documenteren we elke stap van deze wonderlijke creatie.",
+      karakteristikHeader: "Belangrijkste kenmerken",
+      characteristicsList: [
+        { title: "Glans", desc: "De spiegelachtige reflectie die topkwaliteit parels definieert." },
+        { title: "Parelmoer", desc: "Diepe kristallijne lagen die duurzaamheid en diepte geven." },
+        { title: "Oppervlak", desc: "De gladheid en puurheid van de buitenlaag van de parel." },
+        { title: "Vorm", desc: "Van perfect rond tot artistiek barok." }
+      ],
+      sections: [
+        { title: "Kweekcyclus", content: "Onze parels groeien in de ongerepte, voedselrijke wateren van Lombok. Tot drie jaar lang wordt de Pinctada Maxima-oester zorgvuldig verzorgd door ervaren duikers om een optimale gezondheid en omgeving voor parelmoervorming te garanderen." },
+        {
+          title: "Technologische traceerbaarheid",
+          content: "Elke GDP-parel is een 'Smart Gem'. Door RFID-technologie bij de bron te integreren, kunnen we de oester, boerderij en vakman achter elke parel nauwkeurig verifiëren.",
+          subTitle: "Genesis digitale authenticatie",
+          subContent: "Ons eigen certificatiesysteem koppelt de fysieke parel aan een unieke NFT. Dit digitale certificaat bevat alle kenmerken en herkomstgegevens en elimineert het risico op vervalsingen in secundaire markten."
+        }
+      ]
+    },
+    news: {
+      title: "Ecosysteemupdates",
+      description: "Blijf op de hoogte van de nieuwste ontwikkelingen in duurzame kweek, blockchain-vooruitgang en wereldwijde luxehandel.",
+      readMore: "Bekijk rapport",
+      visitCaption: "Officiele technische inspectie door BPPMHKP (Bureau voor kwaliteitscontrole en maritieme veiligheid) bij onze Zuidzeeparelverwerkingsfaciliteit.",
+      items: [
+        { date: "12 okt 2024", title: "Lombok kweekmijlpaal", desc: "Recordoogst door AI-gestuurde waterkwaliteitsmonitoring." },
+        { date: "28 sep 2024", title: "RWA-uitbreiding", desc: "Lancering van de tweede serie getokeniseerde high-jewelry assets voor de Europese markt." },
+        { date: "15 sep 2024", title: "Duurzaamheidsprijs", desc: "GDP erkend voor oceaanveilige kweekpraktijken en lokale gemeenschapsversterking." }
+      ]
+    },
+    financials: {
+      backToIRDeck: "Terug naar IR Deck",
+      badge: "Financiele metrics",
+      title: "Financiele prestaties",
+      description: "Gedetailleerde analyse van onze inkomstenstromen, assetwaardering en ecosysteemvolume.",
+      metrics: {
+        revenue: "Omzetgroei", revenueDesc: "Stabiele jaar-op-jaar groei in luxehandel.",
+        ebitda: "EBITDA-marge", ebitdaDesc: "Efficient opschalen met slanke infrastructuur.",
+        assets: "Totale assets", assetsDesc: "Geverifieerde Zuidzeeparel-reservevoorraad.",
+        efficiency: "Efficientieratio", efficiencyDesc: "Kweekoptimalisatie via oceaantechnologie."
+      },
+      strategy: {
+        title: "Kapitaalstrategie",
+        content: "We geven prioriteit aan kapitaalallocatie voor uitbreiding van onze kweekzones in Lombok en versterking van onze blockchain-infrastructuur. Voor stabiliteit van onze asset-backed digitale commodities hanteren we een conservatieve leverage.",
+        tags: ["Lage leverage", "Hoge liquiditeit", "Duurzame ROI"]
+      }
+    },
+    governance: {
+      backToIRDeck: "Terug naar Over ons",
+      badge: "Verantwoordelijkheid",
+      title: "Corporate governance",
+      description: "Onze toewijding aan ethisch leiderschap en transparante bedrijfspraktijken.",
+      items: [
+        { title: "Raadstoezicht", desc: "Regelmatige audits door onafhankelijke firma's zorgen voor volledige financiele transparantie." },
+        { title: "Ethische inkoop", desc: "Strikte naleving van maritieme wetgeving en eerlijke arbeidspraktijken op onze kweeklocaties." },
+        { title: "Blockchain-audits", desc: "Onveranderlijke smart-contract audits door toonaangevende cybersecurityfirma's." },
+        { title: "Compliance-kader", desc: "Volledige naleving van internationale luxehandel- en digitale asset-regelgeving." }
+      ]
+    },
+    legal: {
+      backToAbout: "Terug naar Over ons",
+      title: "Juridische informatie",
+      subtitle: "Regulerend kader en naleving",
+      legalInfo: "Oprichtingsgegevens",
+      compliance: "Transparantie",
+      complianceDesc: "Onze activiteiten worden regelmatig geaudit en voldoen aan alle relevante maritieme en financiele regelgeving.",
+      details: {
+        entity: "PT. Genesis Digital Pearl",
+        year: "Oprichting: 2018",
+        location: "Hoofdkantoor: Lombok, Indonesie",
+        association: "Lid: Indonesische Parelhandelsvereniging"
+      },
+      content: "PT. Genesis Digital Pearl is wettelijk geregistreerd in de Republiek Indonesie. We opereren onder strikte vergunningen voor maritieme kweek en luxehandel. Ons digitale asset-kader is ontworpen om te voldoen aan wereldwijde RWA-tokenisatiestandaarden en biedt een veilige, conforme omgeving voor alle stakeholders."
+    },
+    legalCompany: {
+      backToAbout: "Terug naar Over ons",
+      title: "Juridische naleving van het bedrijf",
+      subtitle: "Professionele normen van excellentie",
+      sections: [
+        { title: "Regelgevende naleving", content: "We volgen strikt Indonesische maritieme wetgeving en internationale parelhandelsnormen, zodat alle export gecertificeerd en legaal is." },
+        { title: "Digitaal asset-kader", content: "Ons tokenisatieproces volgt de nieuwste fintech-richtlijnen en biedt een veilige, gereguleerde route voor digitale luxebeleggingen." },
+        { title: "Beveiligingsprotocollen", content: "Van fysieke kluizen tot digitale encryptie: elke asset wordt beschermd met toonaangevende beveiligingsmaatregelen." }
+      ],
+      quote: "Onze operaties voldoen volledig aan nationale en internationale wetgeving om assetveiligheid en vertrouwen van partners te waarborgen."
+    },
+    direksi: {
+      subtitle: "Visionair leiderschap",
+      backToAbout: "Terug naar Over ons",
+      items: [
+        { name: "Alex Sterling", role: "Chief Executive Officer", desc: "Visionair leider met 20 jaar ervaring in de luxe parelsector." },
+        { name: "Sarah Jenkins", role: "Chief Technology Officer", desc: "Expert in blockchain-architectuur en duurzame oceaantechnologie." },
+        { name: "Budi Santoso", role: "Chief Operations Officer", desc: "Senior kweker die de hoogste standaarden op de Lombok-boerderijen bewaakt." }
+      ],
+      quote: "Ons leiderschap is gebouwd op integriteit, innovatie en een diepe toewijding aan een duurzaam parelecosysteem."
+    },
+    farmer: {
+      backToHome: "Terug naar home",
+      badge: "Het hart van de oceaan",
+      title: "Elite kwekers",
+      subtitle: "Meesters van Lombok",
+      intro: "Ons succes is opgebouwd door ervaren duikers en wetenschappers die hun leven wijden aan de kunst van parelkweek.",
+      sections: [
+        { title: "Oceaanbeheer", content: "Ons team beschermt het delicate evenwicht van de riffen van Lombok en garandeert een duurzame omgeving voor Pinctada Maxima." },
+        { title: "Ambachtelijke nucleatie", content: "De precieze chirurgische procedure die parelvorming initieert wordt uitgevoerd door meesters met decennia ervaring." },
+        { title: "Gemeenschapseffect", content: "We versterken lokale gemeenschappen met elite training en duurzame werkgelegenheid." }
+      ],
+      quote: "We kweken niet alleen parels; we laten het natuurlijke erfgoed van de archipel groeien voor de wereld."
+    },
+    roadmap: {
+      badge: "Strategische routekaart",
+      title: "Koers naar de toekomst",
+      description: "Onze reis van Indonesisch erfgoed naar een wereldwijd ecosysteem van digitale luxe en vertrouwen.",
+      items: [
+        { title: "Fundament en kweek", desc: "Onze kweekhubs in Lombok opzetten en een netwerk van basispartners in de archipel uitbouwen." },
+        { title: "Digitale transformatie", desc: "NFT-herkomstsysteem en AI-gedreven monitoring voor duurzaam beheer lanceren." },
+        { title: "Wereldwijde ecosysteemuitbreiding", desc: "Ons digitale handelsplatform uitbreiden naar Europa en elite concierge-diensten starten in Singapore." },
+        { title: "Digitale valuta-integratie", desc: "Onze lokale utility token implementeren voor wereldwijde transacties en loyaliteitsbeloningen." },
+        { title: "Toekomstige innovatie", desc: "Nieuwe generatie digitale luxe-assets leiden en oceaantechnologie volledig integreren met wereldwijde financiering." }
+      ]
+    },
+    investor: {
+      badge: "Ecosysteempartnerschappen",
+      title: "Strategisch bedrijfsnetwerk",
+      description: "Sluit u aan bij onze wereldwijde alliantie van luxehandelaren, technologieaanbieders en institutionele investeerders.",
+      cta: "ONTDEK HET ECOSYSTEEM",
+      ecosystem: {
+        blockchain: "Veilige digitale grootboektechnologie.",
+        rwa: "Tokenisatie van fysieke assets.",
+        cultivation: "Elite parelkweek in Lombok.",
+        museum: "Parelgeschiedenis en erfgoed behouden.",
+        marketplace: "Wereldwijd handelsplatform voor luxe."
+      },
+      stats: {
+        growth: "Wereldwijd bereik", growthVal: "24+", growthDesc: "Strategische node-partners wereldwijd.",
+        security: "Assetbewaring", securityVal: "100%", securityDesc: "Verzekerde fysieke en digitale bewaring.",
+        returns: "Geprojecteerd rendement", returnsVal: "18.5%", returnsDesc: "Jaarlijkse groei van ecosysteemvolume."
+      },
+      transparency: {
+        title: "Transparantie en vertrouwen",
+        description: "We leveren uitgebreide rapportage en realtime asset-tracking voor alle geregistreerde partners.",
+        interestTitle: "Investor relations",
+        interestDesc: "Toegang tot financiele rapporten, strategische routekaarten en governance-kaders via onze beveiligde documenthub.",
+        downloadCta: "TOEGANG TOT IR DECK"
+      }
+    },
+    projectDetails: {
+      rwa: {
+        badge: "Asset-evolutie",
+        title: "Real World Asset (RWA) Tokenisatie",
+        subtitle: "De toekomst van liquide luxe",
+        narrativeHeader: "Elite commodities democratiseren",
+        narrative: "Ons RWA-project zet fysieke Zuidzeeparelvoorraden om in zeer liquide digitale assets. Door grote oogsten fractioneel te tokeniseren, kunnen institutionele en individuele investeerders deelnemen aan waardegroei zonder fysieke opslag of verzekering.",
+        narrativeBadges: ["Blockchain-gedreven", "Directe afwikkeling"],
+        budgetTitle: "Kapitaalallocatie",
+        budgetText: "Strategische investering in technologie en veilige fysieke kluizen.",
+        budgetList: [
+          { cost: "$1.5M", item: "Technologie-infrastructuur", desc: "Ontwikkeling van smart contracts en RWA-mintplatform." },
+          { cost: "$800K", item: "Beveiliging en kluizen", desc: "A-klasse fysieke opslag en verzekering van reservevoorraad." }
+        ],
+        benefitsTitle: "Ecosysteemvoordelen",
+        benefitsText: "Ontsluit waarde voor investeerders en producenten.",
+        benefitsList: [
+          { title: "24/7 liquiditeit", desc: "Verhandel digitale tweelingen van fysieke parels op secundaire markten." },
+          { title: "Assetstabiliteit", desc: "Inflatiebescherming met tastbare luxe commodities." }
+        ],
+        ctaTitle: "Sluit u aan bij de RWA-beweging",
+        ctaButton: "Neem contact op met het partnerteam"
+      },
+      crypto: {
+        badge: "Ecosysteemutility",
+        title: "GDP Utility Token Integratie",
+        subtitle: "Wereldwijde handelsstandaard",
+        narrativeHeader: "Wrijvingsloze luxehandel",
+        narrative: "De GDP Token is de native valuta van ons ecosysteem, ontworpen om grensoverschrijdende handel tussen kwekers, juweliers en verzamelaars te vereenvoudigen. Door bankvertragingen en hoge kosten weg te nemen, creeren we een echt wereldwijde markt voor Indonesische Zuidzeeparels.",
+        narrativeBadges: ["Ecosysteemnative", "Snelle handel"],
+        budgetTitle: "Ontwikkelingsbudget",
+        budgetText: "Prioriteit aan beveiliging, naleving en toegankelijkheid.",
+        budgetList: [
+          { cost: "$2.2M", item: "Tokenomics & compliance", desc: "Regelgevende licenties en validatie van het economisch model." },
+          { cost: "$1.2M", item: "Liquiditeitspools", desc: "Stabiele wisselkoersen in de luxe marktplaats." }
+        ],
+        benefitsTitle: "Tokenutility",
+        benefitsText: "Verhoogt efficientie in wereldwijde luxehandel.",
+        benefitsList: [
+          { title: "Geen kosten", desc: "Geen transactiekosten binnen het GDP-ecosysteem." },
+          { title: "Staking-beloningen", desc: "Verdien beloningen door ecosysteemstabiliteit te ondersteunen." }
+        ],
+        ctaTitle: "Ontdek de GDP-valuta",
+        ctaButton: "Bekijk de whitepaper"
+      },
+      museum: {
+        badge: "Maritiem erfgoed",
+        title: "GDP Parelmuseum",
+        subtitle: "Natuurlijk erfgoed behouden",
+        narrativeHeader: "Leren en inspiratie",
+        narrative: "Het GDP Parelmuseum in het hart van Lombok is een ultramoderne plek gewijd aan de geschiedenis, wetenschap en kunst van parelkweek. We willen het maritieme erfgoed van de Indonesische archipel bewaren en de technologische toekomst van de sector tonen.",
+        narrativeBadges: ["Cultureel centrum", "Wereldtoerisme"],
+        budgetTitle: "Projectfinanciering",
+        budgetText: "Meerfasige bouw- en curatiestrategie.",
+        budgetList: [
+          { cost: "$3.5M", item: "Bouw van faciliteit", desc: "Architectonisch ontwerp en duurzame materialen." },
+          { cost: "$1.2M", item: "Curatie en technologie", desc: "Interactieve exposities en verwerving van artefacten." }
+        ],
+        benefitsTitle: "Impact en gemeenschap",
+        benefitsText: "Lombok versterken en Indonesische geschiedenis behouden.",
+        benefitsList: [
+          { title: "Wereldtoerisme", desc: "Internationale bezoekers aantrekken naar de kust van Lombok." },
+          { title: "Onderwijs", desc: "Training voor volgende generatie mariene biologen en duikers." }
+        ],
+        ctaTitle: "Bezoek het erfgoed",
+        ctaButton: "Boek een virtuele tour"
+      },
+      pearlCertification: {
+        badge: "Absolute zekerheid",
+        title: "NFT-herkomstcertificering",
+        subtitle: "Digitale DNA voor elke edelsteen",
+        narrativeHeader: "Vervalsingen elimineren",
+        narrative: "Elke GDP-parel wordt uitgegeven met een veilig NFT-certificaat. Dit 'Digitale geboortecertificaat' volgt elke touchpoint van oesternucleatie tot eindverkoop en geeft kopers absolute zekerheid over authenticiteit en kwaliteit.",
+        narrativeBadges: ["Sabotagebestendig", "Onveranderlijk grootboek"],
+        budgetTitle: "Technisch budget",
+        budgetText: "Ontwikkeling van micro-RFID en blockchain-koppelprotocollen.",
+        budgetList: [
+          { cost: "$900K", item: "R&D-protocol", desc: "Micro-RFID-integratie voor jonge oesters." },
+          { cost: "$600K", item: "Minting-systeem", desc: "Geautomatiseerd high-throughput NFT-uitgifteplatform." }
+        ],
+        benefitsTitle: "Waarom certificering belangrijk is",
+        benefitsText: "Beschermt de integriteit van high-value assets.",
+        benefitsList: [
+          { title: "Herverkoopwaarde", desc: "Bewezen authenticiteit verhoogt waarde op secundaire markten." },
+          { title: "Wereldwijd vertrouwen", desc: "Erkende standaard voor internationale handelsnaleving." }
+        ],
+        ctaTitle: "Verifieer uw edelsteen",
+        ctaButton: "Ga naar validator"
+      },
+      pearlTrading: {
+        badge: "Wereldwijde node",
+        title: "B2B-handelsplatform",
+        subtitle: "Lombok met de wereld verbinden",
+        narrativeHeader: "Directe handels-efficientie",
+        narrative: "Ons handelsplatform verwijdert tussenpersonen uit de supply chain, zodat juweliers en verzamelaars direct bij de bron kunnen kopen. Met geintegreerde logistiek en geautomatiseerde douanedocumentatie zet GDP de nieuwe standaard voor luxe maritieme handel.",
+        narrativeBadges: ["Directe sourcing", "AI-logistiek"],
+        budgetTitle: "Uitvoeringsbudget",
+        budgetText: "We breiden onze digitale en fysieke logistieke footprint uit.",
+        budgetList: [
+          { cost: "$1.8M", item: "Platformengine", desc: "AI-gestuurde ordermatching en logistieke automatisering." },
+          { cost: "$700K", item: "Wereldwijde nodes", desc: "Regionale logistieke centra in Singapore en Parijs." }
+        ],
+        benefitsTitle: "Handelskracht",
+        benefitsText: "Snellere, veiligere en transparantere transacties.",
+        benefitsList: [
+          { title: "Eerlijke prijs", desc: "Marktgedreven prijsbenchmarks voor producenten en kopers." },
+          { title: "Directe handel", desc: "Afwikkeling in seconden via geintegreerde blockchain-rails." }
+        ],
+        ctaTitle: "Begin met handelen",
+        ctaButton: "Partneraccount aanvragen"
+      }
+    },
+    irDeck: {
+      backToInvestor: "Terug naar zakenpartners",
+      documentHub: "Documenthub",
+      title: "Investor Relations Deck",
+      description: "Onze uitgebreide bibliotheek met financiele rapporten, strategische routekaarten en corporate governance-documenten voor geregistreerde partners.",
+      sections: {
+        financials: "Financiele prestaties", financialsDesc: "Gedetailleerde omzetanalyse en ecosysteemmetrics.",
+        roadmap: "Strategisch pad", roadmapDesc: "Onze 10-jarige visie voor digitale luxe groei.",
+        governance: "Audit & ethiek", governanceDesc: "Blockchain-gedreven transparantie en ethische protocollen."
+      },
+      downloadNotice: "Geautoriseerde toegang vereist voor documentdownload. Alle activiteiten worden vastgelegd voor veiligheidsaudit."
+    },
+    digitalTransformationPage: {
+      backToHome: "Terug naar home",
+      badge: "Industrie 4.0",
+      title: "Digitale transformatie",
+      subtitle: "Het Genesis Protocol",
+      intro: "Genesis Digital Pearl staat vooraan in het samenbrengen van high-value maritieme commodities met gedecentraliseerde ledger-technologie.",
+      sections: [
+        { title: "Blockchain DNA", content: "We kennen elke fysieke edelsteen een unieke cryptografische identiteit toe voor volledige transparantie." },
+        { title: "RWA-liquiditeit", content: "Maakt fractioneel eigendom van parelreserves mogelijk om wereldwijde kapitaalmarkten te ontsluiten." },
+        { title: "Smart contracts", content: "Automatiseert luxe handelsprotocollen voor snelle en veilige wereldwijde afwikkeling." },
+        { title: "IoT-monitoring", content: "Realtime oceaansensoren optimaliseren kweek en milieugezondheid." }
+      ],
+      ctaTitle: "Ervaar de toekomst",
+      ctaButton: "Bekijk technische specs"
     }
   },
   SV: {
-    ...EN,
     nav: {
-      ...EN.nav,
       home: "Hem",
       about: "Om oss",
       news: "Nyheter",
-      contact: "Roadmap",
-      investor: "Partners",
+      contact: "Färdplan",
+      investor: "Affärspartners",
       projects: "Projekt",
-      shop: "Butik",
+      governance: "Styrning",
+      getStarted: "Investerare",
+      shop: "BUTIK",
       services: "Tjänster",
       profile: "Profil",
       login: "Logga in",
       register: "Registrera",
       logout: "Logga ut",
-      getStarted: "Investerare"
+      admin: "Adminportal"
     },
     common: {
-      ...EN.common,
+      backToTop: "TOPP",
       back: "Tillbaka",
+      previousSlide: "Föregående bild",
+      nextSlide: "Nästa bild",
+      approve: "Godkänn",
+      reject: "Avslå",
+      view: "Visa",
       status: "Status",
-      completed: "SLUTFÖRD",
       searchPlaceholder: "Sök efter tillgångar eller användare...",
       live: "Live",
+      completed: "SLUTFÖRD",
       respond: "Svara"
     },
     rarePearlExchange: {
-      ...EN.rarePearlExchange,
+      badge: "Global marknadsplats",
+      title: "Rare Pearl Exchange",
+      description: "Upplev världens mest sofistikerade plattform för exklusiv pärlhandel och digitala lyxtillgångar.",
+      cta: "Visa marknadsplats",
+      startNow: "Börja nu",
+      openProfile: "Öppna profil",
       priceTitle: "PÄRLPRIS DENNA MÅNAD",
       buyPriceTitle: "INKÖPSPRIS",
       sellPriceTitle: "FÖRSÄLJNINGSPRIS",
-      cta: "Visa Marknadsplats",
-      startNow: "Börja Nu",
       monthlyPriceValue: "12-14mm AAA+ Urval",
       buyPriceValue: "USD 32,500 / Styck",
-      sellPriceValue: "USD 26,000 / Styck"
+      sellPriceValue: "USD 26,000 / Styck",
+      accountLevelLabel: "Din nivå",
+      availableBalanceLabel: "Tillgängligt saldo",
+      swapStatusLabel: "SWAP-status",
+      swapReadyLabel: "Redo",
+      swapAwaitingLabel: "Väntar på revision",
+      features: [
+        { title: "Autentisering", desc: "Realtidsverifiering av varje ädelsten via blockchain." },
+        { title: "Transparens", desc: "Full spårbarhet från hav till ägare." },
+        { title: "Säkerhet", desc: "Tillgångsbackad stabilitet och säker digital tvillingförvaring." }
+      ]
+    },
+    admin: {
+      title: "Admin kontrollcenter",
+      badge: "Systemauktoritet",
+      description: "Hantera ekosystemverifieringar, kundförfrågningar och global tillgångsdistribution.",
+      stats: {
+        totalInvestors: "Totalt antal investerare",
+        pendingVerifications: "Väntande verifieringar",
+        activeProducts: "Aktiva produkter",
+        revenueVolume: "Ekosystemvolym"
+      },
+      tabs: {
+        verifications: "Användarverifieringar",
+        inquiries: "Kundförfrågningar",
+        inventory: "Lagerhantering"
+      },
+      inventory: {
+        title: "Produktlager",
+        addItem: "Lägg till ny produkt",
+        name: "Produktnamn",
+        price: "Pris (IDR/USD)",
+        category: "Kategori",
+        description: "Kort beskrivning",
+        imageUrl: "Bild-URL / Välj",
+        submit: "Ladda upp produkt",
+        preview: "Produktförhandsvisning",
+        noProducts: "Inga produkter uppladdade än.",
+        table: {
+          product: "Produkt",
+          price: "Pris",
+          category: "Kategori",
+          actions: "Åtgärder"
+        },
+        success: "Produkten har laddats upp till butiken."
+      },
+      verificationTable: {
+        user: "Användare / E-post",
+        tlpNumber: "Tlp-nummer",
+        idPhoto: "Dokument",
+        date: "Ansökningsdatum",
+        password: "Lösenord",
+        actions: "Åtgärder",
+        noDocument: "Inget dokument bifogat"
+      },
+      inquiryTable: {
+        sender: "Avsändare",
+        subject: "Ämne / Produkt",
+        message: "Meddelandeförhandsvisning",
+        date: "Mottaget"
+      },
+      empty: "Inga väntande poster hittades.",
+      confirmAction: "Bekräfta åtgärd",
+      confirmDesc: "Är du säker på att du vill behandla denna begäran? Åtgärden loggas i blockchainens revisionslogg."
+    },
+    hero: {
+      badge: "Omdefinierar digital elegans",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
+      description: "PT. Genesis Digital Pearl började för 17 år sedan som en pionjär inom att upptäcka den marina rikedomen i den indonesiska arkipelagen. Från tidiga resor med små båtar till nära samarbete med traditionella dykare och lokalsamhällen fann vi naturliga pärlor, arvspärlor och sällsynta marina skatter som formade vår långsiktiga vision.\n\nI mitten av 2010-talet etablerade vi odlingspartnerskap i Lomboks vatten och utökade vårt strategiska nätverk till att bli en del av en av Indonesiens ledande pärlhandelsföreningar. Sedan dess har branschens utmaningar bara stärkt vår förpliktelse till autentisk, transparent och världsklassig pärlhandel.\n\nIdag har **Genesis Digital Pearl** utvecklats till ett digitalt ekosystem som kopplar Indonesiens naturliga lyx till globala marknader och investerare. Vi är inte bara ett pärlföretag, utan en framåtblickande plattform för integrerad, hållbar och teknikdriven lyxhandel—som öppnar nya möjligheter för investerare på världsscenen.",
+      ctaPrimary: "Bästsäljare",
+      ctaSecondary: "Projekt",
+      missionLabel: "Kärnvärden",
+      missionText: "• Vi skyddar varje produkt från producent till konsument genom pålitlig spårbarhetsteknik.\n• Vi leder omvandlingen av pärlsektorn med NFT-baserad digital certifiering.\n• Vi stärker tillgångsvärdet genom ökad transparens, förtroende och långsiktig relevans."
+    },
+    about: {
+      legacy: "Företagsprofil",
+      title: "Genesis Digital Pearl",
+      description: "PT. Genesis Digital Pearl är en pionjär inom lyxasset-ekosystemet, dedikerad till att bevara arvet från indonesiska pärlor samtidigt som vi integrerar avancerad blockchain-härkomst.",
+      description2: "Vårt uppdrag är att etablera en ny global standard för äkthet och värde inom pärlindustrin, och skapa en bro mellan traditionellt hantverk och modern digital finans.",
+      values: {
+        integrity: { title: "Härkomst", desc: "Varje ädelsten i vår kollektion stöds av en oföränderlig digital tvilling som dokumenterar resan från hav till ägare." },
+        excellence: { title: "Odling", desc: "Vi samarbetar med expertodlare i Lombok-arkipelagen för att odla pärlor med exceptionell lyster och kvalitet." },
+        digitalTransformation: { title: "Innovation", desc: "Vi leder övergången av högvärdestillgångar till den digitala eran genom tokenisering och säker förvaring." },
+        stability: { title: "RWA-ekosystem", desc: "Förvandlar fysiska pärlor till stabila digitala tillgångar genom Real World Asset (RWA)-ramverk." },
+        businessPartner: { title: "Global expansion", desc: "Vi bygger ett strategiskt internationellt nätverk som kopplar indonesisk lyx till elitmarknader globalt." }
+      },
+      readMore: "Läs mer",
+      boardOfDirectors: "Styrelse",
+      governanceTitle: "Bolagsstyrning",
+      legalCompany: "Juridisk efterlevnad",
+      companyDeed: "Stiftelseurkund",
+      visionTitle: "Vision & Mission",
+      visionText: "Vision:\nAtt bli världens ledande ekosystem för integrerade digitala lyxtillgångar, omdefinierade genom indonesiskt arv.\n\nMission:\n• Erbjuda kompromisslös äkthet genom blockchain-integration.\n• Stärka lokala odlare genom global marknadstillgång.\n• Skapa hållbart värde för långsiktiga investerare.",
+      integrationTitle: "Integrering av RFID-teknik",
+      rfidText: "**Genesis Digital Pearl (GDP)** integrerar avancerad RFID-teknik för att revolutionera spårbarheten av pärlor.\n\nVarje pärla får en mikro-RFID-chip i tidiga stadier av livscykeln. Denna säkra digitala identitet möjliggör smidig övervakning av odlingsprocessen, absolut autentisering vid handel och en manipulationssäker länk mellan den fysiska ädelstenen och dess digitala härkomst på blockkedjan.",
+      historyTitle: "Etablerad",
+      teamTitle: "Nätverk",
+      features: {
+        security: { title: "Tillgångssäkerhet", desc: "Företagsklassat skydd för både fysiska pärlor och deras digitala representation." },
+        precision: { title: "Marknadsprecision", desc: "AI-drivna värderingsmodeller ger exakta och transparenta prisbenchmarkar." }
+      },
+      systemBadge: "Teknologisk grund",
+      systemTitle: "GDP-SYSTEMET"
+    },
+    services: {
+      description: "Vi bygger broar mellan havets naturliga prakt och effektiviteten i moderna digitala marknader.",
+      ctaTitle: "Våra tjänster",
+      items: [
+        { title: "Tillgångstokenisering", desc: "Omvandling av fysisk pärlstock till fraktionerade eller hela digitala tillgångar.", subDesc: "Genom vårt **RWA-ramverk** kan investerare äga delar av elitpärlskördar med likviditet och transparens." },
+        { title: "Digital förvaring", desc: "Säker lagring och hantering av högvärdiga digitala certifikat.", subDesc: "Vår **nodbaserade arkitektur** säkerställer att äganderegister är oföränderliga och globalt tillgängliga." },
+        { title: "Ecosystem-integrering", desc: "Verktyg för odlare och handlare att ansluta till den digitala ekonomin.", subDesc: "Vi erbjuder **B2B-lösningar** inklusive smarta kontraktsdrivna handelsplattformar och logistikspårning." },
+        { title: "Global concierge", desc: "Exklusiva handels- och verifieringstjänster för elitinvesterare.", subDesc: "Dedikerad **tillgångsförvaltning** för dem som vill bygga en diversifierad portfölj av digitala lyxvaror." },
+        { title: "Härkomstspårning", desc: "Full livscykeltransparens via RFID och blockchain.", subDesc: "Från **Lomboks vatten** till din samling verifieras och registreras varje beröringspunkt." }
+      ]
     },
     contact: {
-      ...EN.contact,
       badge: "Hör av dig",
       title: "Kontakta oss",
-      description: "Vårt conciergeteam är tillgängligt för att hjälpa dig med verifiering av tillgångar, privata förvärv och globala handelsförfrågningar.",
+      description: "Vårt concierge-team finns tillgängligt för att hjälpa dig med tillgångsverifiering, privata förvärv och globala handelsfrågor.",
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
-        ...EN.contact.labels,
         email: "Officiell förfrågan",
         phone: "Conciergelinje",
         visit: "Huvudkontor",
@@ -7656,61 +8390,675 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: {
-      ...EN.about,
-      systemTitle: "GDP-SYSTEMET",
-      systemBadge: "Teknologisk grund"
+    shop: {
+      badge: "Kollektionen",
+      title: "Kurerad lyx",
+      description: "Utforska vår kollektion av elitpärlor och digitala tillgångar, som speglar mötet mellan natur och teknik.",
+      buyNow: "Välj",
+      categories: {
+        newArrivals: "Nya ankomster",
+        shopAll: "Shoppa allt",
+        shopAllItems: ["LÖSA PÄRLOR", "SÖDERHAVSPÄRLSARM BAND", "SÖDERHAVSPÄRLSÖRHÄNGEN", "SÖDERHAVSPÄRLSHALSBAND", "SÖDERHAVSPÄRLSRINGAR"],
+        collections: "Kollektioner",
+        bestSeller: "Bästsäljare",
+        bespoke: "Skräddarsydda smycken"
+      },
+      items: [
+        { name: "Söderhavspärlshalsband", price: "$4,500", desc: "Ett mästerverk av 12-14mm pärlor." },
+        { name: "Obsidian Node Pärla", price: "$1,200", desc: "Integrerad digital tillgångspärla." },
+        { name: "Lombok Origin Örhängen", price: "$2,800", desc: "Exceptionell lyster och formmatchning." },
+        { name: "Digital Twin Gem", price: "$850", desc: "Fraktionerat ägande av reservlager." }
+      ],
+      collectionSection: {
+        label: "Utsökt urval",
+        title: "GALLERY GDP 88",
+        description: "En fristad för världens mest sällsynta söderhavspärlor. Vår Gallery GDP 88-kollektion representerar toppen av lyster, storlek och estetisk perfektion, reserverad för de mest kräsna kännare.",
+        button: "Shoppa kollektionen"
+      },
+      papillionSection: {
+        label: "Utsökt urval",
+        title: "AUTENTICITETSCERTIFIKAT",
+        description: "Din garanti för absolut härkomst. Varje del i Papillion-kollektionen utfärdas med en säker, blockchain-stödd digital identitet, vilket skyddar din investering enligt moderna toppstandarder.",
+        button: "Shoppa kollektionen"
+      },
+      storeLocator: {
+        title: "Butikssök",
+        countryPlaceholder: "Välj land",
+        regionPlaceholder: "Välj region",
+        zipPlaceholder: "Postnummer",
+        search: "SÖK",
+        currentLocation: "Använd min plats",
+        tel: "Tel",
+        directions: "Vägbeskrivning",
+        countries: [
+          { value: "id", label: "Indonesien" },
+          { value: "us", label: "USA" },
+          { value: "sg", label: "Singapore" },
+          { value: "fr", label: "Frankrike" },
+          { value: "it", label: "Italien" }
+        ],
+        regions: [
+          { value: "west", label: "Lombok / NTB" },
+          { value: "jkt", label: "Jakarta" },
+          { value: "ny", label: "New York" },
+          { value: "paris", label: "Paris" }
+        ],
+        stores: [
+          { name: "GDP Lombok Flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
+          { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
+          { name: "GDP Paris Salon", address: "22 Place Vendome, 75001 Paris, Frankrike", phone: "+33 1 23 45 67 89" },
+          { name: "GDP New York Suite", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
+          { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Italien", phone: "+39 02 1234 5678" }
+        ]
+      },
+      inquiry: {
+        title: "Autenticitetscertifikat - Genesis Digital Pearl (GDP)",
+        subtitle: "En digital identitet för dina högvärdiga tillgångar.",
+        conciergeLabel: "Concierge-status",
+        conciergeSub: "Elite-konto krävs"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "Lösa pärlor", backToShop: "Tillbaka till butik", quickBuy: "Köp nu", items: [{ title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }, { title: "Omonterad söderhavspärla", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Pärlarmband", backToShop: "Tillbaka till butik", quickBuy: "Köp nu", items: [{ title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }, { title: "Elegant pärlarmband", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Pärlörhängen", backToShop: "Tillbaka till butik", quickBuy: "Köp nu", items: [{ title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }, { title: "Strålande pärlstuds", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Pärlhalsband", backToShop: "Tillbaka till butik", quickBuy: "Köp nu", items: [{ title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }, { title: "Statement pärlrad", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Pärlringar", backToShop: "Tillbaka till butik", quickBuy: "Köp nu", items: [{ title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }, { title: "Kunglig pärlring", price: "$1,500 - $5,500" }] },
+        "custom-orders": { title: "Skräddarsydda mästerverk", backToShop: "Tillbaka till butik", quickBuy: "Förfråga", items: [
+          { title: "Skräddarsydd kunglig tiara", price: "På begäran" },
+          { title: "Skräddarsydd jubileumsrad", price: "På begäran" },
+          { title: "Hantverksmässig arvbrosch", price: "På begäran" }
+        ]}
+      }
+    },
+    login: {
+      title: "Exklusiv åtkomst",
+      description: "Logga in på din privata investerarportal.",
+      emailLabel: "Användarnamn eller e-post",
+      emailPlaceholder: "Ange dina uppgifter",
+      passwordLabel: "Säkerhetsnyckel",
+      passwordPlaceholder: "••••••••",
+      signIn: "Verifiera åtkomst",
+      forgotPassword: "Återställ nyckel?",
+      noAccount: "Ny partner?",
+      requestAccess: "Begär åtkomst",
+      securePortal: "256-bitars krypterad session",
+      registeredSuccess: "Registreringen lyckades! Ditt konto är aktivt, logga in.",
+      invalid: "Ogiltiga uppgifter. Åtkomst nekad."
+    },
+    register: {
+      title: "Partnerregistrering",
+      description: "Ansök om åtkomst till GDP:s lyxekosystem.",
+      usernameLabel: "Unikt användarnamn",
+      usernamePlaceholder: "t.ex. Sterling_Asset",
+      nameLabel: "Juridiskt fullständigt namn",
+      namePlaceholder: "Som på ID-dokument",
+      emailLabel: "Företags-e-post",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "Kontaktnummer",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "Identitetsverifiering (KTP/Pass)",
+      passwordLabel: "Säkerhetsnyckel",
+      passwordPlaceholder: "Skapa ett starkt lösenord",
+      passwordHint: "Minst 8 tecken, med versaler och siffror.",
+      confirmPasswordLabel: "Bekräfta nyckel",
+      confirmPasswordPlaceholder: "Upprepa lösenord",
+      referralLabel: "Referenskod (valfritt)",
+      referralPlaceholder: "t.ex. GDP-12345",
+      terms: "Genom att ansöka godkänner du våra tjänstevillkor och affärsetiska protokoll.",
+      signUp: "Skicka ansökan",
+      hasAccount: "Redan partner?",
+      signIn: "Logga in här",
+      passwordMismatch: "Lösenorden matchar inte.",
+      passwordTooShort: "Registrering misslyckades: lösenordet måste vara minst 8 tecken.",
+      idPhotoMissing: "Bifoga din ID-bild.",
+      duplicateAccount: "Användarnamn eller e-post är redan registrerat.",
+      successTitle: "Registrering lyckades!",
+      successDesc: "Ditt konto väntar på verifiering. Logga in.",
+      fileSizeError: "Filen är för stor (max 2MB)",
+      photoSelected: "Foto valt",
+      clickToUpload: "Klicka för att ladda upp ID-foto"
+    },
+    profile: {
+      backToHome: "Tillbaka till instrumentpanelen",
+      badge: "Kontidentitet",
+      title: "Partnerprofil",
+      description: "Hantera din identitet och se dina tillgångar.",
+      statusActive: "Verifierad",
+      statusPending: "Väntar på revision",
+      email: "Primär kontakt",
+      username: "Användarnamn",
+      assetsTitle: "Digital portfölj",
+      assetsEmpty: "Inga tillgångar i förvar just nu.",
+      valuationTitle: "Portföljvärdering",
+      balanceTitle: "Tillgängligt saldo",
+      swapTitle: "SWAP",
+      purchaseValue: "Total investering",
+      assetCount: "Antal tillgångar",
+      marketStatus: "Marknadsstatus",
+      logout: "Avsluta session",
+      docAttached: "Dokument bifogat",
+      guest: "Gästanvändare"
+    },
+    checkout: {
+      title: "Säker checkout",
+      badge: "Garanterad transaktion",
+      shippingTitle: "Frakt och hantering",
+      orderSummary: "Orderöversikt",
+      product: "Tillgång",
+      subtotal: "Värde",
+      shipping: "Logistik",
+      total: "Total investering",
+      placeOrder: "Bekräfta köp",
+      successTitle: "Tillgång köpt!",
+      successDesc: "Ditt lyxköp förbereds och en digital tvilling mintas.",
+      backToShop: "Fortsätt handla",
+      fullName: "Fullständigt namn",
+      address: "Leveransadress",
+      city: "Stad",
+      zip: "Postnummer",
+      phone: "Telefonnummer",
+      paymentMethod: "Förvärvsmetod",
+      bankTransfer: "Banköverföring",
+      crypto: "Digital valuta (USDT)",
+      orderNote: "Särskilda önskemål"
+    },
+    footer: {
+      rights: "Alla rättigheter förbehållna. Skapat med precision och elegans.",
+      links: {
+        home: "Hem",
+        about: "Om oss",
+        contact: "FÄRDPLAN",
+        directors: "Styrelse"
+      }
+    },
+    bestSellerPage: {
+      title: "Mest efterfrågade",
+      backToShop: "Tillbaka till butik",
+      quickBuy: "Visa objekt",
+      items: [
+        { title: "Söderhavspärlörhängen", price: "$2,800" },
+        { title: "Genesis Core-ring", price: "$1,500" },
+        { title: "Lombok Pride-halsband", price: "$5,200" }
+      ]
+    },
+    newArrivals: {
+      title: "Färsk skörd",
+      backToShop: "Tillbaka till butik",
+      sortBy: "Sortera",
+      quickBuy: "Snabbvy",
+      items: [{ title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }, { title: "Ny söderhavspärla", price: "$1,200 - $8,000" }]
+    },
+    projects: {
+      badge: "Våra initiativ",
+      title: "Aktuella projekt",
+      description: "Upptäck hur vi omvandlar den lyxiga pärlindustrin med innovativ teknik och hållbara metoder.",
+      viewDetails: "Visa detaljer",
+      items: [
+        { title: "Tillgångstokenisering (RWA)", desc: "Omvandla fysisk lagerstock till digitala tillgångar.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "Möjliggör global lyxhandel.", slug: "cryptocurrency" },
+        { title: "GDP Pärlmuseum", desc: "Bevara marint arv.", slug: "gdp-museum-creation" },
+        { title: "NFT-certifiering", desc: "Digital härkomst för fysiska ädelstenar.", slug: "pearl-certification" },
+        { title: "Global handelsplattform", desc: "Kopplar Lombok till världen.", slug: "pearl-trading" }
+      ]
+    },
+    pearlDetails: {
+      backToHome: "Tillbaka till hem",
+      title: "PÄRLORS URSPRUNG OCH HANTVERK",
+      subtitle: "Naturens alkemi",
+      intro: "Söderhavspärlor kallas ofta 'Pärlornas drottning' tack vare sin stora storlek, tjocka nacrelager och djupa lyster. På GDP dokumenterar vi varje steg i denna mirakulösa skapelse.",
+      karakteristikHeader: "Nyckelegenskaper",
+      characteristicsList: [
+        { title: "Lyster", desc: "Spegelreflektionen som definierar pärlor av högsta kvalitet." },
+        { title: "Nacre", desc: "Djupa kristallager som ger hållbarhet och djup." },
+        { title: "Yta", desc: "Släthet och renhet i pärlans yttre." },
+        { title: "Form", desc: "Från perfekt runda till konstnärliga barockformer." }
+      ],
+      sections: [
+        { title: "Odlingscykel", content: "Våra pärlor växer i Lomboks orörda, näringsrika vatten. Pinctada Maxima-ostronet sköts noggrant i upp till tre år av skickliga dykare för att säkerställa optimal hälsa och miljö för nacrebildning." },
+        {
+          title: "Teknologisk spårbarhet",
+          content: "Varje GDP-pärla är en 'Smart Gem'. Genom att integrera RFID-teknik vid källan kan vi verifiera ostron, gård och tekniker bakom varje pärla.",
+          subTitle: "Genesis digitala verifiering",
+          subContent: "Vårt egna certifieringssystem kopplar den fysiska pärlan till en unik NFT. Detta digitala certifikat innehåller alla egenskapsdata och härkomstregister och minskar risken för förfalskningar på andrahandsmarknader."
+        }
+      ]
+    },
+    news: {
+      title: "Ecosystem-uppdateringar",
+      description: "Följ våra senaste framsteg inom hållbar odling, blockchain-milstolpar och global lyxhandel.",
+      readMore: "Visa rapport",
+      visitCaption: "Officiell teknisk inspektion av BPPMHKP (myndigheten för kvalitetskontroll och maritim säkerhet) vid vår söderhavspärlförädlingsanläggning.",
+      items: [
+        { date: "12 okt 2024", title: "Lombok odlingsmilstolpe", desc: "Rekordskörd genom AI-baserad vattenkvalitetsövervakning." },
+        { date: "28 sep 2024", title: "RWA-expansion", desc: "Lansering av andra serien tokeniserade high-jewelry assets för den europeiska marknaden." },
+        { date: "15 sep 2024", title: "Hållbarhetspris", desc: "GDP erkänd för oceanskonsäkra odlingsmetoder och stärkt lokalsamhälle." }
+      ]
+    },
+    financials: {
+      backToIRDeck: "Tillbaka till IR Deck",
+      badge: "Finansiella mått",
+      title: "Finansiell prestation",
+      description: "Detaljerad analys av intäktsströmmar, tillgångsvärdering och ekosystemvolym.",
+      metrics: {
+        revenue: "Intäktstillväxt", revenueDesc: "Stabil årlig tillväxt inom lyxhandel.",
+        ebitda: "EBITDA-marginal", ebitdaDesc: "Effektiv skalning och slimmad infrastruktur.",
+        assets: "Totala tillgångar", assetsDesc: "Verifierad söderhavspärlreserv.",
+        efficiency: "Effektivitetsgrad", efficiencyDesc: "Odlingsoptimering med oceanteknik."
+      },
+      strategy: {
+        title: "Kapitalstrategi",
+        content: "Vi prioriterar kapitalallokering för att expandera våra odlingsområden i Lombok och stärka vår blockchain-infrastruktur. Vi håller en konservativ hävstång för långsiktig stabilitet i våra asset-backed digitala varor.",
+        tags: ["Låg hävstång", "Hög likviditet", "Hållbar ROI"]
+      }
+    },
+    governance: {
+      backToIRDeck: "Tillbaka till Om oss",
+      badge: "Ansvar",
+      title: "Bolagsstyrning",
+      description: "Vårt åtagande till etiskt ledarskap och transparenta affärsmetoder.",
+      items: [
+        { title: "Styrelseövervakning", desc: "Regelbundna revisioner av oberoende firmor säkerställer full finansiell transparens." },
+        { title: "Etisk sourcing", desc: "Strikt efterlevnad av maritima lagar och rättvisa arbetsmetoder vid våra odlingsplatser." },
+        { title: "Blockchain-revisioner", desc: "Oföränderliga smart-contract-revisioner av ledande cybersäkerhetsfirmor." },
+        { title: "Efterlevnadsramverk", desc: "Full efterlevnad av internationell lyxhandel och digital tillgångsreglering." }
+      ]
+    },
+    legal: {
+      backToAbout: "Tillbaka till Om oss",
+      title: "Juridisk information",
+      subtitle: "Regulatoriskt ramverk och efterlevnad",
+      legalInfo: "Etableringsdetaljer",
+      compliance: "Transparens",
+      complianceDesc: "Våra verksamheter granskas regelbundet och följer alla relevanta maritima och finansiella regler.",
+      details: {
+        entity: "PT. Genesis Digital Pearl",
+        year: "Etablerad: 2018",
+        location: "Huvudkontor: Lombok, Indonesien",
+        association: "Medlem: Indonesiska pärlhandelsföreningen"
+      },
+      content: "PT. Genesis Digital Pearl är lagligt registrerat i Republiken Indonesien. Vi verkar under strikta licenser för maritim odling och lyxhandel. Vårt digitala tillgångsramverk är utformat för att följa globala standarder för RWA-tokenisering och erbjuder en säker och regelkonform miljö för alla intressenter."
+    },
+    legalCompany: {
+      backToAbout: "Tillbaka till Om oss",
+      title: "Juridisk efterlevnad",
+      subtitle: "Professionella standarder för excellens",
+      sections: [
+        { title: "Regulatorisk efterlevnad", content: "Vi följer strikt indonesiska maritima lagar och internationella pärlhandelsstandarder, vilket säkerställer att all export är certifierad och laglig." },
+        { title: "Digitalt tillgångsramverk", content: "Vår tokeniseringsprocess följer de senaste fintech-riktlinjerna och erbjuder en säker, reglerad väg för digitala lyxinvesteringar." },
+        { title: "Säkerhetsprotokoll", content: "Från fysisk förvaring till digital kryptering skyddas varje tillgång med branschledande säkerhetsåtgärder." }
+      ],
+      quote: "Våra operationer är helt i linje med nationella och internationella lagar för att säkerställa tillgångssäkerhet och partners förtroende."
+    },
+    direksi: {
+      subtitle: "Visionärt ledarskap",
+      backToAbout: "Tillbaka till Om oss",
+      items: [
+        { name: "Alex Sterling", role: "Chief Executive Officer", desc: "Visionär ledare med 20 års erfarenhet inom lyxpärlindustrin." },
+        { name: "Sarah Jenkins", role: "Chief Technology Officer", desc: "Expert på blockchain-arkitektur och hållbar oceanteknik." },
+        { name: "Budi Santoso", role: "Chief Operations Officer", desc: "Senior odlare som säkerställer högsta standard vid Lombok-gårdarna." }
+      ],
+      quote: "Vårt ledarskap bygger på integritet, innovation och en djup förpliktelse till pärlekosystemets hållbarhet."
+    },
+    farmer: {
+      backToHome: "Tillbaka till hem",
+      badge: "Havets hjärta",
+      title: "Elitodlare",
+      subtitle: "Lomboks mästare",
+      intro: "Vår framgång är byggd av erfarna dykare och forskare som ägnar sina liv åt pärlkonsten.",
+      sections: [
+        { title: "Havsförvaltning", content: "Vårt team skyddar Lomboks revs känsliga balans och säkerställer en hållbar miljö för Pinctada Maxima." },
+        { title: "Hantverksmässig nucleation", content: "Den precisa kirurgiska processen som initierar pärlbildning utförs av mästare med decennier av erfarenhet." },
+        { title: "Samhällspåverkan", content: "Vi stärker lokalsamhällen med elitutbildning och hållbar sysselsättning." }
+      ],
+      quote: "Vi odlar inte bara pärlor; vi odlar arkipelagets naturliga rikedom för världen."
+    },
+    roadmap: {
+      badge: "Strategisk färdplan",
+      title: "Sätta kurs mot framtiden",
+      description: "Vår resa från indonesiskt arv till ett globalt digitalt lyx- och förtroendeekosystem.",
+      items: [
+        { title: "Grund och odling", desc: "Etablera våra odlingshubbar i Lombok och bygga ett grundläggande partnernätverk över arkipelagen." },
+        { title: "Digital omvandling", desc: "Lansera NFT-baserat härkomstsystem och AI-driven övervakning för hållbar gårdsförvaltning." },
+        { title: "Global ekosystemexpansion", desc: "Utöka vår digitala handelsplattform till Europa och lansera elit concierge-tjänster i Singapore." },
+        { title: "Digital valuta-integration", desc: "Implementera vårt lokala utility token för globala transaktioner och lojalitetsbelöningar." },
+        { title: "Framtida innovation", desc: "Leda nästa generations digitala lyxtillgångar och fullt integrera hållbar oceanteknik med global finans." }
+      ]
+    },
+    investor: {
+      badge: "Ecosystem-partnerskap",
+      title: "Strategiskt affärsnätverk",
+      description: "Anslut dig till vår globala allians av lyxvaruhandlare, teknikleverantörer och institutionella investerare.",
+      cta: "UTFORSKA ECOSYSTEMET",
+      ecosystem: {
+        blockchain: "Säker digital ledger-teknik.",
+        rwa: "Tokenisering av fysiska tillgångar.",
+        cultivation: "Elitpärlodling i Lombok.",
+        museum: "Bevara pärlhistoria och arv.",
+        marketplace: "Global plattform för lyxhandel."
+      },
+      stats: {
+        growth: "Global räckvidd", growthVal: "24+", growthDesc: "Strategiska node-partners världen över.",
+        security: "Tillgångsförvaring", securityVal: "100%", securityDesc: "Försäkrad fysisk och digital förvaring.",
+        returns: "Prognostiserad avkastning", returnsVal: "18.5%", returnsDesc: "Årlig tillväxt i ekosystemvolym."
+      },
+      transparency: {
+        title: "Transparens och förtroende",
+        description: "Vi erbjuder omfattande rapportering och realtidsövervakning av tillgångar för alla registrerade partners.",
+        interestTitle: "Investor relations",
+        interestDesc: "Få tillgång till detaljerade finansiella rapporter, strategiska färdplaner och styrningsramverk via vår säkra dokumenthub.",
+        downloadCta: "TILLGÅNG TILL IR DECK"
+      }
+    },
+    projectDetails: {
+      rwa: {
+        badge: "Tillgångsevolution",
+        title: "Real World Asset (RWA) Tokenisering",
+        subtitle: "Framtiden för flytande lyx",
+        narrativeHeader: "Demokratisera elitvaror",
+        narrative: "Vårt RWA-projekt omvandlar fysiska söderhavspärlreserver till högliquida digitala tillgångar. Genom att fraktionera stora skördar kan både institutionella och privata investerare delta i värdeökningen utan fysiskt lager eller försäkring.",
+        narrativeBadges: ["Blockchain-stödd", "Omedelbar avveckling"],
+        budgetTitle: "Kapitalallokering",
+        budgetText: "Strategisk investering i teknik och säker fysisk förvaring.",
+        budgetList: [
+          { cost: "$1.5M", item: "Teknikinfrastruktur", desc: "Utveckling av smarta kontrakt och RWA-mintningsplattform." },
+          { cost: "$800K", item: "Säkerhet och förvaring", desc: "A-klass fysisk lagring och försäkring av reservlager." }
+        ],
+        benefitsTitle: "Ecosystemfördelar",
+        benefitsText: "Frigör värde för investerare och producenter.",
+        benefitsList: [
+          { title: "24/7 likviditet", desc: "Handla digitala tvillingar av fysiska pärlor på sekundärmarknader." },
+          { title: "Tillgångsstabilitet", desc: "Inflationsskydd med konkreta lyxvaror." }
+        ],
+        ctaTitle: "Gå med i RWA-rörelsen",
+        ctaButton: "Kontakta partnerteamet"
+      },
+      crypto: {
+        badge: "Ecosystem-nytta",
+        title: "GDP Utility Token-integrering",
+        subtitle: "Global handelsstandard",
+        narrativeHeader: "Friktionsfri lyxhandel",
+        narrative: "GDP Token är den inhemska valutan i vårt ekosystem, utformad för att förenkla gränsöverskridande handel mellan odlare, smyckeshus och samlare. Genom att eliminera bankfördröjningar och höga avgifter skapar vi en verkligt global marknad för indonesiska söderhavspärlor.",
+        narrativeBadges: ["Ecosystem-native", "Snabb handel"],
+        budgetTitle: "Utvecklingsbudget",
+        budgetText: "Prioriterar säkerhet, efterlevnad och tillgänglighet.",
+        budgetList: [
+          { cost: "$2.2M", item: "Tokenomics & efterlevnad", desc: "Regulatoriska licenser och validering av ekonomisk modell." },
+          { cost: "$1.2M", item: "Likviditetspooler", desc: "Stabila växelkurser i lyxmarknadsplatsen." }
+        ],
+        benefitsTitle: "Token-nytta",
+        benefitsText: "Ökar effektiviteten i global lyxhandel.",
+        benefitsList: [
+          { title: "Inga avgifter", desc: "Noll avgifter för inhemska transaktioner inom GDP-ekosystemet." },
+          { title: "Staking-belöningar", desc: "Tjäna belöningar genom att stödja ekosystemstabilitet." }
+        ],
+        ctaTitle: "Utforska GDP-valutan",
+        ctaButton: "Se whitepaper"
+      },
+      museum: {
+        badge: "Maritimt arv",
+        title: "GDP Pärlmuseum",
+        subtitle: "Bevara naturligt arv",
+        narrativeHeader: "Lärande och inspiration",
+        narrative: "GDP Pärlmuseum i hjärtat av Lombok är en modern anläggning som är tillägnad historien, vetenskapen och konsten bakom pärlodling. Vi vill bevara den indonesiska arkipelagens maritima arv och visa branschens tekniska framtid.",
+        narrativeBadges: ["Kulturellt center", "Global turism"],
+        budgetTitle: "Projektfinansiering",
+        budgetText: "Flerstegs bygg- och kurateringsstrategi.",
+        budgetList: [
+          { cost: "$3.5M", item: "Anläggningsbygge", desc: "Arkitektonisk design och hållbara material." },
+          { cost: "$1.2M", item: "Kuratering och teknik", desc: "Interaktiva utställningar och förvärv av artefakter." }
+        ],
+        benefitsTitle: "Påverkan och samhälle",
+        benefitsText: "Stärker Lombok och bevarar Indonesiens historia.",
+        benefitsList: [
+          { title: "Global turism", desc: "Lockar internationella besökare till Lomboks kustregion." },
+          { title: "Utbildning", desc: "Träning för nästa generations maribiologer och dykare." }
+        ],
+        ctaTitle: "Besök arvet",
+        ctaButton: "Boka en virtuell tur"
+      },
+      pearlCertification: {
+        badge: "Absolut förtroende",
+        title: "NFT-härkomstcertifiering",
+        subtitle: "Digitalt DNA för varje ädelsten",
+        narrativeHeader: "Eliminera förfalskningar",
+        narrative: "Varje GDP-pärla utfärdas med ett säkert NFT-certifikat. Detta 'Digitala födelsecertifikat' spårar varje beröringspunkt från oesternukleation till slutlig försäljning och ger köpare full trygghet i äkthet och kvalitet.",
+        narrativeBadges: ["Manipulationssäkert", "Oföränderligt register"],
+        budgetTitle: "Teknisk budget",
+        budgetText: "Utveckling av micro-RFID och blockchain-kopplingsprotokoll.",
+        budgetList: [
+          { cost: "$900K", item: "FoU-protokoll", desc: "Micro-RFID-integrering för unga ostron." },
+          { cost: "$600K", item: "Mintningssystem", desc: "Automatiserad högkapacitetsplattform för NFT-utgivning." }
+        ],
+        benefitsTitle: "Varför certifiering är viktigt",
+        benefitsText: "Skyddar integriteten hos högvärdiga tillgångar.",
+        benefitsList: [
+          { title: "Andrahandsvärde", desc: "Bevisad äkthet ökar värdet på sekundärmarknader." },
+          { title: "Globalt förtroende", desc: "Erkänd standard för internationell handelscompliance." }
+        ],
+        ctaTitle: "Verifiera din ädelsten",
+        ctaButton: "Gå till validerare"
+      },
+      pearlTrading: {
+        badge: "Global nod",
+        title: "B2B-handelsplattform",
+        subtitle: "Kopplar Lombok till världen",
+        narrativeHeader: "Direkt handel med effektivitet",
+        narrative: "Vår handelsplattform tar bort mellanhänder i leveranskedjan så att smyckeshus och samlare kan köpa direkt från källan. Med integrerad logistik och automatiserad tullhantering sätter GDP den nya standarden för lyxig maritim handel.",
+        narrativeBadges: ["Direkt sourcing", "AI-logistik"],
+        budgetTitle: "Genomförandebudget",
+        budgetText: "Vi utökar vårt digitala och fysiska logistiska fotavtryck.",
+        budgetList: [
+          { cost: "$1.8M", item: "Plattformsmotor", desc: "AI-driven ordermatchning och logistikautomatisering." },
+          { cost: "$700K", item: "Globala noder", desc: "Regionala logistiska centrum i Singapore och Paris." }
+        ],
+        benefitsTitle: "Handelskraft",
+        benefitsText: "Snabbare, säkrare och mer transparenta transaktioner.",
+        benefitsList: [
+          { title: "Rättvis prissättning", desc: "Marknadsdrivna prisbenchmarkar för producenter och köpare." },
+          { title: "Omedelbar handel", desc: "Avveckling på sekunder via integrerade blockchain-rails." }
+        ],
+        ctaTitle: "Börja handla",
+        ctaButton: "Ansök om partnerkonto"
+      }
+    },
+    irDeck: {
+      backToInvestor: "Tillbaka till affärspartners",
+      documentHub: "Dokumentnav",
+      title: "Investor Relations Deck",
+      description: "Vårt omfattande bibliotek av finansiella rapporter, strategiska färdplaner och corporate governance-dokument för registrerade partners.",
+      sections: {
+        financials: "Finansiell prestation", financialsDesc: "Detaljerad intäktsanalys och ekosystemmått.",
+        roadmap: "Strategisk väg", roadmapDesc: "Vår 10-åriga vision för digital lyxtillväxt.",
+        governance: "Revision & etik", governanceDesc: "Blockchain-stödd transparens och etiska protokoll."
+      },
+      downloadNotice: "Behörig åtkomst krävs för dokumentnedladdning. Alla aktiviteter loggas för säkerhetsrevision."
+    },
+    digitalTransformationPage: {
+      backToHome: "Tillbaka till hem",
+      badge: "Industri 4.0",
+      title: "Digital transformation",
+      subtitle: "Genesis-protokollet",
+      intro: "Genesis Digital Pearl ligger i framkant för att sammanföra högvärdiga maritima varor med decentraliserad ledger-teknik.",
+      sections: [
+        { title: "Blockchain DNA", content: "Vi tilldelar varje fysisk ädelsten en unik kryptografisk identitet för total transparens." },
+        { title: "RWA-likviditet", content: "Möjliggör fraktionellt ägande av pärlreserver för att låsa upp globala kapitalmarknader." },
+        { title: "Smarta kontrakt", content: "Automatiserar lyxhandelsprotokoll för snabb och säker global avveckling." },
+        { title: "IoT-övervakning", content: "Använder realtids-oceansensorer för att optimera odling och miljöhälsa." }
+      ],
+      ctaTitle: "Upplev framtiden",
+      ctaButton: "Visa tekniska specifikationer"
     }
   },
   PL: {
-    ...EN,
     nav: {
-      ...EN.nav,
       home: "Główna",
       about: "O nas",
-      news: "Wiadomości",
+      news: "Aktualności",
       contact: "Mapa drogowa",
-      investor: "Partnerzy",
+      investor: "Partnerzy biznesowi",
       projects: "Projekty",
-      shop: "Sklep",
+      governance: "Ład korporacyjny",
+      getStarted: "Inwestor",
+      shop: "SKLEP",
       services: "Usługi",
       profile: "Profil",
       login: "Zaloguj",
       register: "Zarejestruj",
       logout: "Wyloguj",
-      getStarted: "Inwestor"
+      admin: "Panel administracyjny"
     },
     common: {
-      ...EN.common,
+      backToTop: "GÓRA",
       back: "Wstecz",
+      previousSlide: "Poprzedni slajd",
+      nextSlide: "Następny slajd",
+      approve: "Zatwierdź",
+      reject: "Odrzuć",
+      view: "Podgląd",
       status: "Status",
-      completed: "ZAKOŃCZONO",
       searchPlaceholder: "Szukaj aktywów lub użytkowników...",
       live: "Na żywo",
+      completed: "ZAKOŃCZONO",
       respond: "Odpowiedz"
     },
     rarePearlExchange: {
-      ...EN.rarePearlExchange,
+      badge: "Globalny rynek",
+      title: "Giełda Rzadkich Pereł",
+      description: "Poznaj najbardziej zaawansowaną platformę handlu elitarnymi perłami i cyfrowymi aktywami luksusowymi.",
+      cta: "Zobacz rynek",
+      startNow: "Zacznij teraz",
+      openProfile: "Otwórz profil",
       priceTitle: "CENA PEREŁ W TYM MIESIĄCU",
       buyPriceTitle: "CENA KUPNA",
       sellPriceTitle: "CENA SPRZEDAŻY",
-      cta: "Zobacz Rynek",
-      startNow: "Zacznij Teraz",
       monthlyPriceValue: "Selekt AAA+ 12-14mm",
       buyPriceValue: "32,500 USD / Sztuka",
-      sellPriceValue: "26,000 USD / Sztuka"
+      sellPriceValue: "26,000 USD / Sztuka",
+      accountLevelLabel: "Twój poziom",
+      availableBalanceLabel: "Dostępne saldo",
+      swapStatusLabel: "Status SWAP",
+      swapReadyLabel: "Gotowe",
+      swapAwaitingLabel: "Oczekuje audytu",
+      features: [
+        { title: "Uwierzytelnianie", desc: "Weryfikacja każdej perły w czasie rzeczywistym dzięki blockchain." },
+        { title: "Przejrzystość", desc: "Pełne śledzenie pochodzenia od oceanu do właściciela." },
+        { title: "Bezpieczeństwo", desc: "Stabilność oparta o aktywa i bezpieczna cyfrowa bliźniacza skarbnica." }
+      ]
+    },
+    admin: {
+      title: "Centrum kontroli administratora",
+      badge: "Autorytet systemowy",
+      description: "Zarządzaj weryfikacjami ekosystemu, zapytaniami klientów i globalną dystrybucją aktywów.",
+      stats: {
+        totalInvestors: "Łączna liczba inwestorów",
+        pendingVerifications: "Oczekujące weryfikacje",
+        activeProducts: "Aktywne produkty",
+        revenueVolume: "Wolumen ekosystemu"
+      },
+      tabs: {
+        verifications: "Weryfikacje użytkowników",
+        inquiries: "Zapytania klientów",
+        inventory: "Zarządzanie zapasami"
+      },
+      inventory: {
+        title: "Zapasy produktów",
+        addItem: "Dodaj nowy produkt",
+        name: "Nazwa produktu",
+        price: "Cena (IDR/USD)",
+        category: "Kategoria",
+        description: "Krótki opis",
+        imageUrl: "URL obrazu / Wybierz",
+        submit: "Prześlij produkt",
+        preview: "Podgląd produktu",
+        noProducts: "Brak przesłanych produktów.",
+        table: {
+          product: "Produkt",
+          price: "Cena",
+          category: "Kategoria",
+          actions: "Akcje"
+        },
+        success: "Produkt pomyślnie przesłany do sklepu."
+      },
+      verificationTable: {
+        user: "Użytkownik / E-mail",
+        tlpNumber: "Numer Tlp",
+        idPhoto: "Dokument",
+        date: "Data zgłoszenia",
+        password: "Hasło",
+        actions: "Akcje",
+        noDocument: "Brak załączonego dokumentu"
+      },
+      inquiryTable: {
+        sender: "Nadawca",
+        subject: "Temat / Produkt",
+        message: "Podgląd wiadomości",
+        date: "Otrzymano"
+      },
+      empty: "Brak oczekujących rekordów.",
+      confirmAction: "Potwierdź działanie",
+      confirmDesc: "Czy na pewno chcesz przetworzyć to żądanie? Ta akcja zostanie zapisana w dzienniku audytu blockchain."
+    },
+    hero: {
+      badge: "Nowa definicja cyfrowej elegancji",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
+      description: "PT. Genesis Digital Pearl rozpoczęła swoją podróż 17 lat temu jako pionier w odkrywaniu morskich bogactw Indonezyjskiego archipelagu. Od pierwszych wypraw małymi łodziami po bliską współpracę z tradycyjnymi nurkami i lokalnymi społecznościami, odkryliśmy naturalne perły, perły dziedzictwa i rzadkie skarby morskie, które ukształtowały naszą długoterminową wizję.\n\nW połowie lat 2010 nawiązaliśmy partnerstwa hodowlane w wodach Lombok i rozszerzyliśmy naszą strategiczną sieć, stając się częścią jednej z wiodących indonezyjskich organizacji handlu perłami. Od tamtej pory wyzwania branżowe tylko wzmocniły nasze zaangażowanie w autentyczny, przejrzysty i światowej klasy handel perłami.\n\nDziś **Genesis Digital Pearl** to cyfrowy ekosystem łączący indonezyjski luksus natury z globalnymi rynkami i inwestorami. Nie jesteśmy tylko firmą perłową, lecz nowoczesną platformą zrównoważonego i technologicznego handlu luksusem—otwierającą nowe możliwości dla inwestorów na świecie.",
+      ctaPrimary: "Bestsellery",
+      ctaSecondary: "Projekty",
+      missionLabel: "Wartości podstawowe",
+      missionText: "• Chronimy każdy produkt od producenta do klienta dzięki technologii śledzenia.\n• Pioniersko transformujemy sektor pereł dzięki cyfrowej certyfikacji opartej na NFT.\n• Wzmacniamy wartość aktywów poprzez większą przejrzystość, zaufanie i długoterminową relewantność."
+    },
+    about: {
+      legacy: "Profil firmy",
+      title: "Genesis Digital Pearl",
+      description: "PT. Genesis Digital Pearl to pionier w ekosystemie luksusowych aktywów, oddany ochronie dziedzictwa indonezyjskich pereł i integracji zaawansowanej technologii blockchain w zakresie pochodzenia.",
+      description2: "Naszą misją jest ustanowienie nowego globalnego standardu autentyczności i wartości w branży pereł, tworząc most między tradycyjnym rzemiosłem a nowoczesnymi finansami cyfrowymi.",
+      values: {
+        integrity: { title: "Pochodzenie", desc: "Każdy klejnot w naszej kolekcji ma niezmienny cyfrowy bliźniak, dokumentujący drogę od oceanu do właściciela." },
+        excellence: { title: "Hodowla", desc: "Współpracujemy z ekspertami hodowli w archipelagu Lombok, by tworzyć perły o wyjątkowym blasku i jakości." },
+        digitalTransformation: { title: "Innowacja", desc: "Prowadzimy przejście aktywów o wysokiej wartości do ery cyfrowej poprzez tokenizację i bezpieczne przechowywanie." },
+        stability: { title: "Ekosystem RWA", desc: "Przekształcamy fizyczne perły w stabilne aktywa cyfrowe w ramach Real World Asset (RWA)." },
+        businessPartner: { title: "Globalna ekspansja", desc: "Budujemy strategiczną sieć międzynarodową, łącząc indonezyjski luksus z elitarnymi rynkami globalnymi." }
+      },
+      readMore: "Czytaj więcej",
+      boardOfDirectors: "Zarząd",
+      governanceTitle: "Ład korporacyjny",
+      legalCompany: "Zgodność prawna",
+      companyDeed: "Akt założycielski",
+      visionTitle: "Wizja i misja",
+      visionText: "Wizja:\nByć wiodącym na świecie ekosystemem zintegrowanych luksusowych aktywów cyfrowych, redefiniowanych przez dziedzictwo Indonezji.\n\nMisja:\n• Dostarczać bezkompromisową autentyczność poprzez integrację blockchain.\n• Wzmacniać lokalnych hodowców poprzez dostęp do globalnych rynków.\n• Tworzyć trwałą wartość dla długoterminowych inwestorów.",
+      integrationTitle: "Integracja technologii RFID",
+      rfidText: "**Genesis Digital Pearl (GDP)** integruje zaawansowaną technologię RFID, aby zrewolucjonizować śledzenie pochodzenia pereł.\n\nKażda perła otrzymuje mikrochip RFID na wczesnym etapie cyklu życia. Ta bezpieczna cyfrowa tożsamość pozwala na monitorowanie hodowli, absolutną autentykację w handlu i nienaruszalne połączenie między fizycznym klejnotem a cyfrowym pochodzeniem w blockchain.",
+      historyTitle: "Założono",
+      teamTitle: "Sieć",
+      features: {
+        security: { title: "Bezpieczeństwo aktywów", desc: "Ochrona klasy korporacyjnej dla pereł fizycznych i cyfrowych." },
+        precision: { title: "Precyzja rynkowa", desc: "Modele wyceny oparte na AI zapewniają dokładne i przejrzyste benchmarki cen." }
+      },
+      systemBadge: "Fundament technologiczny",
+      systemTitle: "SYSTEM GDP"
+    },
+    services: {
+      description: "Łączymy naturalny blask oceanu z efektywnością nowoczesnych rynków cyfrowych.",
+      ctaTitle: "Nasze usługi",
+      items: [
+        { title: "Tokenizacja aktywów", desc: "Konwersja fizycznych zapasów pereł na frakcjonowane lub pełne aktywa cyfrowe.", subDesc: "Dzięki naszemu **ramowi RWA** inwestorzy mogą posiadać udziały w elitarnych zbiorach pereł z płynnością i przejrzystością." },
+        { title: "Cyfrowa depozytowość", desc: "Bezpieczne przechowywanie i zarządzanie wysokowartościowymi certyfikatami cyfrowymi.", subDesc: "Nasza **architektura oparta na węzłach** zapewnia niezmienność i globalny dostęp do rejestrów własności." },
+        { title: "Integracja ekosystemu", desc: "Narzędzia dla hodowców i handlowców do wejścia w gospodarkę cyfrową.", subDesc: "Oferujemy **rozwiązania B2B** obejmujące platformy handlowe oparte na smart kontraktach i śledzenie logistyki." },
+        { title: "Globalny concierge", desc: "Ekskluzywne usługi handlu i weryfikacji dla elitarnych inwestorów.", subDesc: "Dedykowane **zarządzanie aktywami** dla tych, którzy chcą budować zdywersyfikowany portfel luksusowych dóbr cyfrowych." },
+        { title: "Śledzenie pochodzenia", desc: "Pełna przejrzystość cyklu życia dzięki RFID i blockchain.", subDesc: "Od **wód Lombok** do Twojej kolekcji—każdy punkt kontaktu jest weryfikowany i rejestrowany." }
+      ]
     },
     contact: {
-      ...EN.contact,
       badge: "Skontaktuj się",
       title: "Kontakt",
-      description: "Nasz zespół concierge jest dostępny, aby pomóc w weryfikacji aktywów, prywatnych przejęciach i zapytaniach dotyczących globalnego handlu.",
+      description: "Nasz zespół concierge jest dostępny, aby pomóc w weryfikacji aktywów, prywatnych przejęciach i globalnych zapytaniach handlowych.",
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
-        ...EN.contact.labels,
         email: "Zapytanie oficjalne",
         phone: "Linia concierge",
         visit: "Siedziba",
@@ -7719,52 +9067,667 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: {
-      ...EN.about,
-      systemTitle: "SYSTEM GDP",
-      systemBadge: "Fundament technologiczny"
+    shop: {
+      badge: "Kolekcja",
+      title: "Kuratowany luksus",
+      description: "Poznaj naszą kolekcję elitarnych pereł i aktywów cyfrowych, będących wyrafinowanym połączeniem natury i technologii.",
+      buyNow: "Wybierz",
+      categories: {
+        newArrivals: "Nowości",
+        shopAll: "Zobacz wszystko",
+        shopAllItems: ["LUŹNE PERŁY", "BRANSOLETKI Z PERŁAMI MORZA POŁUDNIOWEGO", "KOLCZYKI Z PERŁAMI MORZA POŁUDNIOWEGO", "NASZYJNIKI Z PERŁAMI MORZA POŁUDNIOWEGO", "PIERŚCIONKI Z PERŁAMI MORZA POŁUDNIOWEGO"],
+        collections: "Kolekcje",
+        bestSeller: "Bestseller",
+        bespoke: "Biżuteria na zamówienie"
+      },
+      items: [
+        { name: "Naszyjnik z perłami Morza Południowego", price: "$4,500", desc: "Arcydzieło z pereł 12-14mm." },
+        { name: "Perła Obsidian Node", price: "$1,200", desc: "Zintegrowana perła jako aktywo cyfrowe." },
+        { name: "Kolczyki Lombok Origin", price: "$2,800", desc: "Wyjątkowy blask i dopasowanie formy." },
+        { name: "Digital Twin Gem", price: "$850", desc: "Ułamkowa własność zapasów rezerwowych." }
+      ],
+      collectionSection: {
+        label: "Wyjątkowy wybór",
+        title: "GALLERY GDP 88",
+        description: "Sanktuarium najrzadszych pereł Morza Południowego. Kolekcja Gallery GDP 88 to szczyt blasku, wielkości i estetycznej doskonałości, zarezerwowany dla najbardziej wymagających koneserów.",
+        button: "Kup kolekcję"
+      },
+      papillionSection: {
+        label: "Wyjątkowy wybór",
+        title: "CERTYFIKAT AUTENTYCZNOŚCI",
+        description: "Twoja gwarancja absolutnego pochodzenia. Każdy element kolekcji Papillion otrzymuje bezpieczną, opartą na blockchain cyfrową tożsamość, chroniąc inwestycję według najwyższych standardów.",
+        button: "Kup kolekcję"
+      },
+      storeLocator: {
+        title: "Wyszukiwarka salonów",
+        countryPlaceholder: "Wybierz kraj",
+        regionPlaceholder: "Wybierz region",
+        zipPlaceholder: "Kod pocztowy",
+        search: "SZUKAJ",
+        currentLocation: "Użyj mojej lokalizacji",
+        tel: "Tel",
+        directions: "Wskazówki",
+        countries: [
+          { value: "id", label: "Indonezja" },
+          { value: "us", label: "Stany Zjednoczone" },
+          { value: "sg", label: "Singapur" },
+          { value: "fr", label: "Francja" },
+          { value: "it", label: "Włochy" }
+        ],
+        regions: [
+          { value: "west", label: "Lombok / NTB" },
+          { value: "jkt", label: "Dżakarta" },
+          { value: "ny", label: "Nowy Jork" },
+          { value: "paris", label: "Paryż" }
+        ],
+        stores: [
+          { name: "GDP Lombok Flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
+          { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
+          { name: "GDP Paris Salon", address: "22 Place Vendome, 75001 Paryż, Francja", phone: "+33 1 23 45 67 89" },
+          { name: "GDP New York Suite", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
+          { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Włochy", phone: "+39 02 1234 5678" }
+        ]
+      },
+      inquiry: {
+        title: "Certyfikat Autentyczności - Genesis Digital Pearl (GDP)",
+        subtitle: "Cyfrowa identyfikacja dla Twoich cennych aktywów.",
+        conciergeLabel: "Status concierge",
+        conciergeSub: "Wymagane konto elite"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "Luźne perły", backToShop: "Powrót do sklepu", quickBuy: "Kup teraz", items: [{ title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }, { title: "Nieoprawiona perła Morza Południowego", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Bransoletki z perłami", backToShop: "Powrót do sklepu", quickBuy: "Kup teraz", items: [{ title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }, { title: "Elegancka bransoletka z perłami", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Kolczyki z perłami", backToShop: "Powrót do sklepu", quickBuy: "Kup teraz", items: [{ title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }, { title: "Lśniące perłowe sztyfty", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Naszyjniki z perłami", backToShop: "Powrót do sklepu", quickBuy: "Kup teraz", items: [{ title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }, { title: "Efektowny sznur pereł", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Pierścionki z perłami", backToShop: "Powrót do sklepu", quickBuy: "Kup teraz", items: [{ title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }, { title: "Królewski pierścień z perłą", price: "$1,500 - $5,500" }] },
+        "custom-orders": { title: "Indywidualne arcydzieła", backToShop: "Powrót do sklepu", quickBuy: "Zapytaj", items: [
+          { title: "Spersonalizowana królewska tiara", price: "Na życzenie" },
+          { title: "Spersonalizowany sznur jubileuszowy", price: "Na życzenie" },
+          { title: "Brosza dziedzictwa rzemieślniczego", price: "Na życzenie" }
+        ]}
+      }
+    },
+    login: {
+      title: "Ekskluzywny dostęp",
+      description: "Zaloguj się do prywatnego portalu inwestora.",
+      emailLabel: "Nazwa użytkownika lub e-mail",
+      emailPlaceholder: "Wprowadź dane",
+      passwordLabel: "Klucz bezpieczeństwa",
+      passwordPlaceholder: "••••••••",
+      signIn: "Zweryfikuj dostęp",
+      forgotPassword: "Zresetować klucz?",
+      noAccount: "Nowy partner?",
+      requestAccess: "Poproś o dostęp",
+      securePortal: "Sesja szyfrowana 256-bit",
+      registeredSuccess: "Rejestracja udana! Konto aktywne, zaloguj się.",
+      invalid: "Nieprawidłowe dane. Dostęp odrzucony."
+    },
+    register: {
+      title: "Rejestracja partnera",
+      description: "Złóż wniosek o dostęp do luksusowego ekosystemu GDP.",
+      usernameLabel: "Unikalna nazwa użytkownika",
+      usernamePlaceholder: "np. Sterling_Asset",
+      nameLabel: "Pełne imię i nazwisko",
+      namePlaceholder: "Jak w dokumencie tożsamości",
+      emailLabel: "E-mail firmowy",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "Numer kontaktowy",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "Weryfikacja tożsamości (KTP/Paszport)",
+      passwordLabel: "Klucz bezpieczeństwa",
+      passwordPlaceholder: "Utwórz silne hasło",
+      passwordHint: "Min. 8 znaków, z wielkimi literami i cyframi.",
+      confirmPasswordLabel: "Potwierdź klucz",
+      confirmPasswordPlaceholder: "Powtórz hasło",
+      referralLabel: "Kod polecenia (opcjonalnie)",
+      referralPlaceholder: "np. GDP-12345",
+      terms: "Składając wniosek, akceptujesz warunki usług i protokoły etyki biznesowej.",
+      signUp: "Wyślij wniosek",
+      hasAccount: "Masz już konto?",
+      signIn: "Zaloguj się tutaj",
+      passwordMismatch: "Hasła nie są zgodne.",
+      passwordTooShort: "Rejestracja nieudana: hasło musi mieć co najmniej 8 znaków.",
+      idPhotoMissing: "Dodaj zdjęcie dokumentu.",
+      duplicateAccount: "Nazwa użytkownika lub e-mail już istnieje.",
+      successTitle: "Rejestracja zakończona!",
+      successDesc: "Twoje konto oczekuje na weryfikację. Zaloguj się.",
+      fileSizeError: "Plik za duży (maks 2MB)",
+      photoSelected: "Zdjęcie wybrane",
+      clickToUpload: "Kliknij, aby przesłać zdjęcie dokumentu"
+    },
+    profile: {
+      backToHome: "Powrót do panelu",
+      badge: "Tożsamość konta",
+      title: "Profil partnera",
+      description: "Zarządzaj tożsamością i przeglądaj aktywa.",
+      statusActive: "Zweryfikowano",
+      statusPending: "Oczekuje audytu",
+      email: "Główny kontakt",
+      username: "Nazwa użytkownika",
+      assetsTitle: "Portfel cyfrowy",
+      assetsEmpty: "Brak aktywów w depozycie.",
+      valuationTitle: "Wycena portfela",
+      balanceTitle: "Dostępne saldo",
+      swapTitle: "SWAP",
+      purchaseValue: "Łączna inwestycja",
+      assetCount: "Liczba aktywów",
+      marketStatus: "Status rynku",
+      logout: "Zakończ sesję",
+      docAttached: "Dokument dołączony",
+      guest: "Użytkownik gościnny"
+    },
+    checkout: {
+      title: "Bezpieczna płatność",
+      badge: "Gwarantowana transakcja",
+      shippingTitle: "Wysyłka i obsługa",
+      orderSummary: "Podsumowanie zamówienia",
+      product: "Aktywum",
+      subtotal: "Wartość",
+      shipping: "Logistyka",
+      total: "Łączna inwestycja",
+      placeOrder: "Potwierdź zakup",
+      successTitle: "Aktywum zakupione!",
+      successDesc: "Twoje luksusowe zamówienie jest przygotowywane, a cyfrowy bliźniak zostanie wybity.",
+      backToShop: "Kontynuuj zakupy",
+      fullName: "Imię i nazwisko",
+      address: "Adres dostawy",
+      city: "Miasto",
+      zip: "Kod pocztowy",
+      phone: "Numer telefonu",
+      paymentMethod: "Metoda pozyskania",
+      bankTransfer: "Przelew bankowy",
+      crypto: "Waluta cyfrowa (USDT)",
+      orderNote: "Specjalne życzenia"
+    },
+    footer: {
+      rights: "Wszelkie prawa zastrzeżone. Stworzone z precyzją i elegancją.",
+      links: {
+        home: "Główna",
+        about: "O nas",
+        contact: "MAPA DROGOWA",
+        directors: "Zarząd"
+      }
+    },
+    bestSellerPage: {
+      title: "Najbardziej pożądane",
+      backToShop: "Powrót do sklepu",
+      quickBuy: "Zobacz produkt",
+      items: [
+        { title: "Kolczyki z perłami Morza Południowego", price: "$2,800" },
+        { title: "Pierścionek Genesis Core", price: "$1,500" },
+        { title: "Naszyjnik Lombok Pride", price: "$5,200" }
+      ]
+    },
+    newArrivals: {
+      title: "Świeży zbiór",
+      backToShop: "Powrót do sklepu",
+      sortBy: "Sortuj",
+      quickBuy: "Szybki podgląd",
+      items: [{ title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }, { title: "Nowy klejnot Morza Południowego", price: "$1,200 - $8,000" }]
+    },
+    projects: {
+      badge: "Nasze inicjatywy",
+      title: "Aktualne projekty",
+      description: "Zobacz, jak transformujemy luksusowy sektor pereł dzięki innowacyjnej technologii i zrównoważonym praktykom.",
+      viewDetails: "Zobacz szczegóły",
+      items: [
+        { title: "Tokenizacja aktywów (RWA)", desc: "Przekształcenie fizycznych zapasów w aktywa cyfrowe.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "Ułatwienie globalnego handlu luksusem.", slug: "cryptocurrency" },
+        { title: "Muzeum Pereł GDP", desc: "Ochrona morskiego dziedzictwa.", slug: "gdp-museum-creation" },
+        { title: "Certyfikacja NFT", desc: "Cyfrowe pochodzenie dla fizycznych klejnotów.", slug: "pearl-certification" },
+        { title: "Globalna platforma handlowa", desc: "Połączenie Lombok ze światem.", slug: "pearl-trading" }
+      ]
+    },
+    pearlDetails: {
+      backToHome: "Powrót na stronę główną",
+      title: "POCHODZENIE I KUNSZT PEREŁ",
+      subtitle: "Alchemia natury",
+      intro: "Perły Morza Południowego są nazywane „Królową Pereł” dzięki wyjątkowym rozmiarom, grubej warstwie masy perłowej i głębokiemu połyskowi. W GDP dokumentujemy każdy krok tego niezwykłego procesu.",
+      karakteristikHeader: "Kluczowe cechy",
+      characteristicsList: [
+        { title: "Połysk", desc: "Lustrzane odbicie, które definiuje najwyższą jakość pereł." },
+        { title: "Masa perłowa", desc: "Głębokie warstwy krystaliczne zapewniające trwałość i głębię." },
+        { title: "Powierzchnia", desc: "Gładkość i czystość zewnętrznej powierzchni perły." },
+        { title: "Kształt", desc: "Od idealnie okrągłych po artystyczne barokowe." }
+      ],
+      sections: [
+        { title: "Cykl hodowli", content: "Nasze perły rosną w czystych, bogatych w składniki odżywcze wodach Lombok. Ostryga Pinctada Maxima jest starannie pielęgnowana przez doświadczonych nurków nawet przez 3 lata, by zapewnić idealne warunki do tworzenia masy perłowej." },
+        {
+          title: "Śledzenie technologiczne",
+          content: "Każda perła GDP to „Smart Gem”. Dzięki integracji technologii RFID od źródła, możemy dokładnie zweryfikować ostrygę, farmę i technika odpowiedzialnego za stworzenie perły.",
+          subTitle: "Cyfrowa weryfikacja Genesis",
+          subContent: "Nasz system certyfikacji łączy fizyczną perłę z unikalnym NFT. Certyfikat cyfrowy zawiera wszystkie dane cech i zapisy pochodzenia, eliminując ryzyko podróbek na rynku wtórnym."
+        }
+      ]
+    },
+    news: {
+      title: "Aktualizacje ekosystemu",
+      description: "Śledź najnowsze wydarzenia dotyczące zrównoważonej hodowli, postępów blockchain i globalnego handlu luksusowego.",
+      readMore: "Zobacz raport",
+      visitCaption: "Oficjalna wizyta techniczna BPPMHKP (Urząd Kontroli Jakości i Bezpieczeństwa Morskiego) w naszej przetwórni pereł Morza Południowego.",
+      items: [
+        { date: "12 paź 2024", title: "Kamień milowy hodowli Lombok", desc: "Rekordowa wydajność zbiorów dzięki monitorowaniu jakości wody przez AI." },
+        { date: "28 wrz 2024", title: "Rozszerzenie RWA", desc: "Premiera drugiej serii tokenizowanych aktywów jubilerskich dla rynku europejskiego." },
+        { date: "15 wrz 2024", title: "Nagroda za zrównoważony rozwój", desc: "GDP docenione za praktyki bezpieczne dla oceanu i wspieranie społeczności lokalnych." }
+      ]
+    },
+    financials: {
+      backToIRDeck: "Powrót do IR Deck",
+      badge: "Wskaźniki finansowe",
+      title: "Wyniki finansowe",
+      description: "Szczegółowa analiza strumieni przychodów, wyceny aktywów i wolumenu ekosystemu.",
+      metrics: {
+        revenue: "Wzrost przychodów", revenueDesc: "Stabilny wzrost rok do roku w handlu luksusowym.",
+        ebitda: "Marża EBITDA", ebitdaDesc: "Efektywne skalowanie i smukła infrastruktura.",
+        assets: "Łączne aktywa", assetsDesc: "Zweryfikowane zapasy pereł Morza Południowego.",
+        efficiency: "Wskaźnik efektywności", efficiencyDesc: "Optymalizacja hodowli dzięki technologii oceanicznej."
+      },
+      strategy: {
+        title: "Strategia kapitałowa",
+        content: "Priorytetem jest alokacja kapitału na rozwój hodowli w Lombok i wzmocnienie infrastruktury blockchain. Utrzymujemy konserwatywny poziom dźwigni dla stabilności aktywów cyfrowych wspartych rzeczowo.",
+        tags: ["Niska dźwignia", "Wysoka płynność", "Zrównoważony ROI"]
+      }
+    },
+    governance: {
+      backToIRDeck: "Powrót do O nas",
+      badge: "Odpowiedzialność",
+      title: "Ład korporacyjny",
+      description: "Nasze zobowiązanie do etycznego przywództwa i transparentnych praktyk biznesowych.",
+      items: [
+        { title: "Nadzór rady", desc: "Regularne audyty niezależnych firm zapewniają pełną przejrzystość finansową." },
+        { title: "Etyczne pozyskiwanie", desc: "Ścisła zgodność z prawem morskim i uczciwymi praktykami pracy na naszych farmach." },
+        { title: "Audyty blockchain", desc: "Niezmienialne audyty smart kontraktów przez wiodące firmy cyberbezpieczeństwa." },
+        { title: "Ramy zgodności", desc: "Pełna zgodność z międzynarodowymi regulacjami handlu luksusem i aktywami cyfrowymi." }
+      ]
+    },
+    legal: {
+      backToAbout: "Powrót do O nas",
+      title: "Informacje prawne",
+      subtitle: "Ramy regulacyjne i zgodność",
+      legalInfo: "Dane założycielskie",
+      compliance: "Przejrzystość",
+      complianceDesc: "Nasze operacje podlegają regularnym audytom i spełniają wszystkie właściwe regulacje morskie i finansowe.",
+      details: {
+        entity: "PT. Genesis Digital Pearl",
+        year: "Założenie: 2018",
+        location: "Siedziba: Lombok, Indonezja",
+        association: "Członek: Indonezyjskie Stowarzyszenie Handlu Perłami"
+      },
+      content: "PT. Genesis Digital Pearl jest zarejestrowaną prawnie spółką w Republice Indonezji. Działamy na podstawie restrykcyjnych licencji dla hodowli morskiej i handlu luksusowego. Nasze ramy aktywów cyfrowych są projektowane zgodnie z globalnymi standardami tokenizacji RWA, zapewniając bezpieczne i zgodne środowisko dla wszystkich interesariuszy."
+    },
+    legalCompany: {
+      backToAbout: "Powrót do O nas",
+      title: "Zgodność prawna spółki",
+      subtitle: "Standardy profesjonalnej doskonałości",
+      sections: [
+        { title: "Zgodność regulacyjna", content: "Ściśle przestrzegamy indonezyjskich przepisów morskich i międzynarodowych standardów handlu perłami, zapewniając certyfikację i legalność eksportu." },
+        { title: "Ramy aktywów cyfrowych", content: "Proces tokenizacji opiera się na aktualnych wytycznych fintech, oferując bezpieczną i regulowaną ścieżkę inwestycji w luksus cyfrowy." },
+        { title: "Protokoły bezpieczeństwa", content: "Od fizycznych skarbców po szyfrowanie cyfrowe—każde aktywo jest chronione przez wiodące środki bezpieczeństwa." }
+      ],
+      quote: "Nasze działania są w pełni zgodne z prawem krajowym i międzynarodowym, aby zapewnić bezpieczeństwo aktywów i zaufanie partnerów."
+    },
+    direksi: {
+      subtitle: "Wizjonerskie przywództwo",
+      backToAbout: "Powrót do O nas",
+      items: [
+        { name: "Alex Sterling", role: "Prezes zarządu", desc: "Wizjonerski lider z 20-letnim doświadczeniem w branży luksusowych pereł." },
+        { name: "Sarah Jenkins", role: "Dyrektor ds. technologii", desc: "Ekspert w architekturze blockchain i zrównoważonych technologiach oceanicznych." },
+        { name: "Budi Santoso", role: "Dyrektor operacyjny", desc: "Starszy hodowca zapewniający najwyższe standardy na farmach Lombok." }
+      ],
+      quote: "Nasze przywództwo opiera się na uczciwości, innowacji i głębokim zaangażowaniu w zrównoważony ekosystem pereł."
+    },
+    farmer: {
+      backToHome: "Powrót na stronę główną",
+      badge: "Serce oceanu",
+      title: "Elitarni hodowcy",
+      subtitle: "Mistrzowie Lombok",
+      intro: "Nasz sukces tworzą doświadczeni nurkowie i naukowcy, którzy poświęcili życie sztuce hodowli pereł.",
+      sections: [
+        { title: "Opieka nad oceanem", content: "Nasz zespół chroni delikatną równowagę raf Lombok, zapewniając zrównoważone środowisko dla Pinctada Maxima." },
+        { title: "Rzemieślnicza nukleacja", content: "Precyzyjny zabieg chirurgiczny inicjujący powstanie perły wykonują mistrzowie z dziesięcioleciami doświadczenia." },
+        { title: "Wpływ na społeczność", content: "Wzmacniamy lokalne społeczności poprzez szkolenia elit i zrównoważone zatrudnienie." }
+      ],
+      quote: "Nie tylko hodujemy perły; pielęgnujemy naturalne bogactwo archipelagu dla świata."
+    },
+    roadmap: {
+      badge: "Strategiczna mapa drogowa",
+      title: "Kierunek przyszłości",
+      description: "Nasza podróż od indonezyjskiego dziedzictwa do globalnego ekosystemu cyfrowego luksusu i zaufania.",
+      items: [
+        { title: "Fundamenty i hodowla", desc: "Utworzenie centrów hodowlanych w Lombok i budowa sieci partnerów w całym archipelagu." },
+        { title: "Transformacja cyfrowa", desc: "Uruchomienie systemu pochodzenia opartego na NFT oraz monitoringu AI dla zrównoważonej hodowli." },
+        { title: "Globalna ekspansja ekosystemu", desc: "Rozszerzenie cyfrowej platformy handlowej na Europę i uruchomienie usług concierge w Singapurze." },
+        { title: "Integracja waluty cyfrowej", desc: "Wdrożenie lokalnego tokena utility dla transakcji globalnych i nagród lojalnościowych." },
+        { title: "Innowacja przyszłości", desc: "Prowadzenie kolejnej generacji luksusowych aktywów cyfrowych i pełna integracja technologii oceanicznych z finansami globalnymi." }
+      ]
+    },
+    investor: {
+      badge: "Partnerstwa ekosystemu",
+      title: "Strategiczna sieć biznesowa",
+      description: "Dołącz do naszej globalnej sieci handlarzy luksusowych towarów, dostawców technologii i inwestorów instytucjonalnych.",
+      cta: "POZNAJ EKOSYSTEM",
+      ecosystem: {
+        blockchain: "Bezpieczna technologia cyfrowej księgi.",
+        rwa: "Tokenizacja aktywów fizycznych.",
+        cultivation: "Elitarna hodowla pereł w Lombok.",
+        museum: "Ochrona historii i dziedzictwa pereł.",
+        marketplace: "Globalna platforma handlu luksusem."
+      },
+      stats: {
+        growth: "Globalny zasięg", growthVal: "24+", growthDesc: "Strategiczne węzły partnerskie na świecie.",
+        security: "Depozyt aktywów", securityVal: "100%", securityDesc: "Ubezpieczona fizyczna i cyfrowa depozytowość.",
+        returns: "Prognozowany zwrot", returnsVal: "18.5%", returnsDesc: "Roczny wzrost wolumenu ekosystemu."
+      },
+      transparency: {
+        title: "Przejrzystość i zaufanie",
+        description: "Zapewniamy kompleksowe raportowanie i śledzenie aktywów w czasie rzeczywistym dla wszystkich zarejestrowanych partnerów.",
+        interestTitle: "Relacje inwestorskie",
+        interestDesc: "Uzyskaj dostęp do raportów finansowych, strategicznych map drogowych i ram ładu korporacyjnego w naszym bezpiecznym centrum dokumentów.",
+        downloadCta: "DOSTĘP DO IR DECK"
+      }
+    },
+    projectDetails: {
+      rwa: {
+        badge: "Ewolucja aktywów",
+        title: "Tokenizacja Real World Asset (RWA)",
+        subtitle: "Przyszłość płynnego luksusu",
+        narrativeHeader: "Demokratyzacja elitarnych dóbr",
+        narrative: "Projekt RWA przekształca fizyczne zapasy pereł Morza Południowego w wysoce płynne aktywa cyfrowe. Dzięki frakcyjnemu tokenizowaniu dużych zbiorów inwestorzy instytucjonalni i indywidualni mogą uczestniczyć w wzroście wartości bez kosztów składowania i ubezpieczenia.",
+        narrativeBadges: ["Oparte na blockchain", "Natychmiastowe rozliczenie"],
+        budgetTitle: "Alokacja kapitału",
+        budgetText: "Strategiczne inwestycje w technologię i bezpieczne skarbce fizyczne.",
+        budgetList: [
+          { cost: "$1.5M", item: "Infrastruktura technologiczna", desc: "Rozwój smart kontraktów i platformy mintowania RWA." },
+          { cost: "$800K", item: "Bezpieczeństwo i skarbce", desc: "Fizyczne składowanie klasy A i ubezpieczenie zapasów." }
+        ],
+        benefitsTitle: "Korzyści ekosystemu",
+        benefitsText: "Odblokowuje wartość dla inwestorów i producentów.",
+        benefitsList: [
+          { title: "Płynność 24/7", desc: "Handluj cyfrowymi bliźniakami fizycznych pereł na rynkach wtórnych." },
+          { title: "Stabilność aktywów", desc: "Ochrona przed inflacją dzięki luksusowym aktywom materialnym." }
+        ],
+        ctaTitle: "Dołącz do ruchu RWA",
+        ctaButton: "Skontaktuj się z zespołem partnerskim"
+      },
+      crypto: {
+        badge: "Użyteczność ekosystemu",
+        title: "Integracja GDP Utility Token",
+        subtitle: "Globalny standard handlu",
+        narrativeHeader: "Bez tarć w handlu luksusem",
+        narrative: "GDP Token to natywna waluta naszego ekosystemu, zaprojektowana do ułatwiania transakcji między hodowcami, domami jubilerskimi i kolekcjonerami. Eliminując opóźnienia bankowe i wysokie opłaty, tworzymy globalny rynek dla indonezyjskich pereł Morza Południowego.",
+        narrativeBadges: ["Natywny ekosystem", "Szybki handel"],
+        budgetTitle: "Budżet rozwoju",
+        budgetText: "Priorytet dla bezpieczeństwa, zgodności i dostępności.",
+        budgetList: [
+          { cost: "$2.2M", item: "Tokenomia i zgodność", desc: "Licencje regulacyjne i walidacja modelu ekonomicznego." },
+          { cost: "$1.2M", item: "Pule płynności", desc: "Stabilne kursy wymiany w luksusowym marketplace." }
+        ],
+        benefitsTitle: "Użyteczność tokena",
+        benefitsText: "Zwiększa efektywność globalnego handlu luksusowego.",
+        benefitsList: [
+          { title: "Brak opłat", desc: "Brak opłat transakcyjnych w ekosystemie GDP." },
+          { title: "Nagrody za staking", desc: "Zarabiaj nagrody, wspierając stabilność ekosystemu." }
+        ],
+        ctaTitle: "Poznaj walutę GDP",
+        ctaButton: "Zobacz whitepaper"
+      },
+      museum: {
+        badge: "Dziedzictwo morskie",
+        title: "Muzeum Pereł GDP",
+        subtitle: "Ochrona dziedzictwa naturalnego",
+        narrativeHeader: "Edukacja i inspiracja",
+        narrative: "Muzeum Pereł GDP w sercu Lombok to nowoczesne miejsce poświęcone historii, nauce i sztuce hodowli pereł. Chcemy chronić morskie dziedzictwo archipelagu Indonezji i pokazywać technologiczny przyszły kierunek branży.",
+        narrativeBadges: ["Centrum kultury", "Turystyka globalna"],
+        budgetTitle: "Finansowanie projektu",
+        budgetText: "Wieloetapowa strategia budowy i kuratorstwa.",
+        budgetList: [
+          { cost: "$3.5M", item: "Budowa obiektu", desc: "Projekt architektoniczny i zrównoważone materiały." },
+          { cost: "$1.2M", item: "Kuratorstwo i technologia", desc: "Interaktywne wystawy i pozyskanie artefaktów." }
+        ],
+        benefitsTitle: "Wpływ i społeczność",
+        benefitsText: "Wzmacnia Lombok i chroni historię Indonezji.",
+        benefitsList: [
+          { title: "Turystyka globalna", desc: "Przyciąganie międzynarodowych odwiedzających do wybrzeża Lombok." },
+          { title: "Edukacja", desc: "Szkolenia dla kolejnego pokolenia biologów morskich i nurków." }
+        ],
+        ctaTitle: "Odwiedź dziedzictwo",
+        ctaButton: "Zarezerwuj wirtualną wycieczkę"
+      },
+      pearlCertification: {
+        badge: "Absolutne zaufanie",
+        title: "Certyfikacja pochodzenia NFT",
+        subtitle: "Cyfrowe DNA dla każdego klejnotu",
+        narrativeHeader: "Eliminacja podróbek",
+        narrative: "Każda perła GDP otrzymuje bezpieczny certyfikat NFT. Ten „Cyfrowy akt urodzenia” śledzi każdy etap od nukleacji ostryg do końcowej sprzedaży, zapewniając pełne zaufanie do autentyczności i jakości.",
+        narrativeBadges: ["Odporne na manipulację", "Niezmienny rejestr"],
+        budgetTitle: "Budżet techniczny",
+        budgetText: "Rozwój protokołów micro-RFID i łączenia z blockchain.",
+        budgetList: [
+          { cost: "$900K", item: "Protokół B+R", desc: "Integracja micro-RFID dla młodych ostryg." },
+          { cost: "$600K", item: "System mintowania", desc: "Automatyczna platforma wysokiej przepustowości NFT." }
+        ],
+        benefitsTitle: "Dlaczego certyfikacja ma znaczenie",
+        benefitsText: "Chroni integralność aktywów o wysokiej wartości.",
+        benefitsList: [
+          { title: "Wartość odsprzedaży", desc: "Udowodniona autentyczność zwiększa wartość na rynkach wtórnych." },
+          { title: "Globalne zaufanie", desc: "Rozpoznawalny standard zgodności handlowej." }
+        ],
+        ctaTitle: "Zweryfikuj swój klejnot",
+        ctaButton: "Przejdź do walidatora"
+      },
+      pearlTrading: {
+        badge: "Globalny węzeł",
+        title: "Platforma handlowa B2B",
+        subtitle: "Łączymy Lombok ze światem",
+        narrativeHeader: "Efektywność handlu bezpośredniego",
+        narrative: "Nasza platforma handlowa eliminuje pośredników w łańcuchu dostaw, pozwalając domom jubilerskim i kolekcjonerom kupować bezpośrednio u źródła. Zintegrowana logistyka i automatyczna dokumentacja celna czynią GDP nowym standardem w luksusowym handlu morskim.",
+        narrativeBadges: ["Bezpośrednie źródło", "Logistyka AI"],
+        budgetTitle: "Budżet realizacyjny",
+        budgetText: "Rozszerzamy naszą cyfrową i fizyczną sieć logistyczną.",
+        budgetList: [
+          { cost: "$1.8M", item: "Silnik platformy", desc: "AI do dopasowania zamówień i automatyzacji logistyki." },
+          { cost: "$700K", item: "Globalne węzły", desc: "Regionalne centra logistyczne w Singapurze i Paryżu." }
+        ],
+        benefitsTitle: "Siła handlu",
+        benefitsText: "Szybsze, bezpieczniejsze i bardziej przejrzyste transakcje.",
+        benefitsList: [
+          { title: "Sprawiedliwa cena", desc: "Benchmarki cenowe oparte na rynku dla producentów i kupujących." },
+          { title: "Natychmiastowy handel", desc: "Rozliczenie w sekundach dzięki zintegrowanym ścieżkom blockchain." }
+        ],
+        ctaTitle: "Zacznij handlować",
+        ctaButton: "Złóż wniosek o konto partnerskie"
+      }
+    },
+    irDeck: {
+      backToInvestor: "Powrót do partnerów biznesowych",
+      documentHub: "Centrum dokumentów",
+      title: "Investor Relations Deck",
+      description: "Kompleksowa biblioteka raportów finansowych, strategicznych map drogowych i dokumentów ładu korporacyjnego dla partnerów.",
+      sections: {
+        financials: "Wyniki finansowe", financialsDesc: "Szczegółowa analiza przychodów i metryk ekosystemu.",
+        roadmap: "Strategiczna ścieżka", roadmapDesc: "Nasza 10-letnia wizja wzrostu luksusu cyfrowego.",
+        governance: "Audyt i etyka", governanceDesc: "Transparentność oparta na blockchain i protokoły etyczne."
+      },
+      downloadNotice: "Dostęp do pobierania wymaga autoryzacji. Wszystkie działania są rejestrowane dla audytu bezpieczeństwa."
+    },
+    digitalTransformationPage: {
+      backToHome: "Powrót na stronę główną",
+      badge: "Przemysł 4.0",
+      title: "Transformacja cyfrowa",
+      subtitle: "Genesis Protocol",
+      intro: "Genesis Digital Pearl stoi na czele łączenia luksusowych dóbr morskich z technologią rozproszonego rejestru.",
+      sections: [
+        { title: "Blockchain DNA", content: "Nadajemy każdemu fizycznemu klejnotowi unikalną tożsamość kryptograficzną, zapewniając pełną przejrzystość." },
+        { title: "Płynność RWA", content: "Umożliwiamy frakcyjną własność rezerw pereł, otwierając globalne rynki kapitałowe." },
+        { title: "Smart kontrakty", content: "Automatyzujemy protokoły handlu luksusowego, by zapewnić szybkie i bezpieczne rozliczenia globalne." },
+        { title: "Monitorowanie IoT", content: "Wykorzystujemy czujniki oceaniczne w czasie rzeczywistym do optymalizacji hodowli i kondycji środowiska." }
+      ],
+      ctaTitle: "Doświadcz przyszłości",
+      ctaButton: "Zobacz specyfikację techniczną"
     }
   },
   MS: {
-    ...EN,
     nav: {
-      ...EN.nav,
       home: "Utama",
       about: "Tentang Kami",
       news: "Berita",
       contact: "Peta Jalan",
       investor: "Rakan Niaga",
       projects: "Projek",
-      shop: "Produk",
+      governance: "Tadbir Urus",
+      getStarted: "Pelabur",
+      shop: "KEDAI",
       services: "Perkhidmatan",
       profile: "Profil",
       login: "Log Masuk",
       register: "Daftar",
       logout: "Log Keluar",
-      getStarted: "Pelabur"
+      admin: "Portal Admin"
     },
     common: {
-      ...EN.common,
+      backToTop: "ATAS",
       back: "Kembali",
+      previousSlide: "Slaid sebelumnya",
+      nextSlide: "Slaid seterusnya",
+      approve: "Luluskan",
+      reject: "Tolak",
+      view: "Lihat",
       status: "Status",
-      completed: "SELESAI",
       searchPlaceholder: "Cari aset atau pengguna...",
       live: "Langsung",
+      completed: "SELESAI",
       respond: "Balas"
     },
     rarePearlExchange: {
-      ...EN.rarePearlExchange,
+      badge: "Pasaran Global",
+      title: "Bursa Mutiara Langka",
+      description: "Alami platform paling maju di dunia untuk dagangan mutiara elit dan aset mewah digital.",
+      cta: "Lihat Pasaran",
+      startNow: "Mula Sekarang",
+      openProfile: "Buka Profil",
       priceTitle: "HARGA MUTIARA BULAN INI",
       buyPriceTitle: "HARGA BELI",
       sellPriceTitle: "HARGA JUAL",
-      cta: "Lihat Pasaran",
-      startNow: "Mula Sekarang",
       monthlyPriceValue: "Pilihan AAA+ 12-14mm",
       buyPriceValue: "USD 32,500 / Butir",
-      sellPriceValue: "USD 26,000 / Butir"
+      sellPriceValue: "USD 26,000 / Butir",
+      accountLevelLabel: "Tahap Anda",
+      availableBalanceLabel: "Baki Tersedia",
+      swapStatusLabel: "Status SWAP",
+      swapReadyLabel: "Sedia",
+      swapAwaitingLabel: "Menunggu Audit",
+      features: [
+        { title: "Pengesahan", desc: "Pengesahan masa nyata setiap permata menggunakan blockchain." },
+        { title: "Ketelusan", desc: "Jejak provenance lengkap dari lautan hingga pemilik." },
+        { title: "Keselamatan", desc: "Kestabilan disokong aset dan simpanan kembar digital yang selamat." }
+      ]
+    },
+    admin: {
+      title: "Pusat Kawalan Admin",
+      badge: "Autoriti Sistem",
+      description: "Urus pengesahan ekosistem, pertanyaan pelanggan, dan pengedaran aset global.",
+      stats: {
+        totalInvestors: "Jumlah Pelabur",
+        pendingVerifications: "Pengesahan Tertunggak",
+        activeProducts: "Produk Aktif",
+        revenueVolume: "Volum Ekosistem"
+      },
+      tabs: {
+        verifications: "Pengesahan Pengguna",
+        inquiries: "Pertanyaan Pelanggan",
+        inventory: "Pengurusan Inventori"
+      },
+      inventory: {
+        title: "Inventori Produk",
+        addItem: "Tambah Produk Baharu",
+        name: "Nama Produk",
+        price: "Harga (IDR/USD)",
+        category: "Kategori",
+        description: "Penerangan Ringkas",
+        imageUrl: "URL Imej / Pilih",
+        submit: "Muat Naik Produk",
+        preview: "Pratonton Produk",
+        noProducts: "Tiada produk dimuat naik.",
+        table: {
+          product: "Produk",
+          price: "Harga",
+          category: "Kategori",
+          actions: "Tindakan"
+        },
+        success: "Produk berjaya dimuat naik ke kedai."
+      },
+      verificationTable: {
+        user: "Pengguna / Emel",
+        tlpNumber: "Nombor Tlp",
+        idPhoto: "Dokumen",
+        date: "Tarikh Permohonan",
+        password: "Kata Laluan",
+        actions: "Tindakan",
+        noDocument: "Tiada dokumen dilampirkan"
+      },
+      inquiryTable: {
+        sender: "Penghantar",
+        subject: "Subjek / Produk",
+        message: "Pratonton Mesej",
+        date: "Diterima"
+      },
+      empty: "Tiada rekod tertunggak.",
+      confirmAction: "Sahkan Tindakan",
+      confirmDesc: "Adakah anda pasti ingin memproses permintaan ini? Tindakan ini akan direkodkan dalam log audit blockchain."
+    },
+    hero: {
+      badge: "Mendefinisikan Semula Keanggunan Digital",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
+      description: "PT. Genesis Digital Pearl memulakan perjalanan 17 tahun lalu sebagai perintis dalam meneroka kekayaan marin kepulauan Indonesia. Dari pelayaran awal dengan bot kecil hingga kerjasama rapat dengan penyelam tradisional dan komuniti tempatan, kami menemui mutiara asli, mutiara warisan dan khazanah laut yang membentuk visi jangka panjang kami.\n\nMenjelang pertengahan 2010-an, kami membina perkongsian penanaman mutiara di perairan Lombok dan mengembangkan rangkaian strategik menjadi sebahagian daripada persatuan perdagangan mutiara terkemuka di Indonesia. Sejak itu, cabaran industri hanya mengukuhkan komitmen kami terhadap perdagangan mutiara yang autentik, telus dan bertaraf dunia.\n\nHari ini, **Genesis Digital Pearl** berkembang menjadi ekosistem digital yang menghubungkan kemewahan semula jadi Indonesia dengan pasaran dan pelabur global. Kami bukan sekadar syarikat mutiara, tetapi platform berpandangan jauh untuk perdagangan mewah yang bersepadu, mampan dan didorong teknologi—membuka peluang baharu kepada pelabur di pentas dunia.",
+      ctaPrimary: "Paling Laris",
+      ctaSecondary: "Projek",
+      missionLabel: "Nilai Teras",
+      missionText: "• Kami melindungi setiap produk dari pengeluar ke pengguna melalui teknologi jejak yang dipercayai.\n• Kami mempelopori transformasi sektor mutiara melalui pensijilan digital berasaskan NFT.\n• Kami mengukuhkan nilai aset melalui ketelusan, kepercayaan dan relevansi jangka panjang."
+    },
+    about: {
+      legacy: "Profil Syarikat",
+      title: "Genesis Digital Pearl",
+      description: "PT. Genesis Digital Pearl ialah perintis dalam ekosistem aset mewah, berdedikasi memelihara warisan mutiara Indonesia sambil mengintegrasikan provenance blockchain termaju.",
+      description2: "Misi kami adalah menetapkan piawaian global baharu untuk autentikasi dan nilai dalam industri mutiara, menghubungkan kraf tradisional dengan kewangan digital moden.",
+      values: {
+        integrity: { title: "Provenans", desc: "Setiap permata dalam koleksi kami disokong oleh kembar digital yang tidak boleh diubah, merekodkan perjalanan dari lautan ke pemilik." },
+        excellence: { title: "Penanaman", desc: "Kami bekerjasama dengan penanam pakar di kepulauan Lombok untuk menghasilkan mutiara dengan kilau dan kualiti luar biasa." },
+        digitalTransformation: { title: "Inovasi", desc: "Kami memimpin peralihan aset bernilai tinggi ke era digital melalui tokenisasi dan penjagaan selamat." },
+        stability: { title: "Ekosistem RWA", desc: "Menukar mutiara fizikal kepada aset digital stabil melalui rangka kerja Real World Asset (RWA)." },
+        businessPartner: { title: "Pengembangan Global", desc: "Kami membina rangkaian antarabangsa strategik yang menghubungkan kemewahan Indonesia dengan pasaran elit global." }
+      },
+      readMore: "Baca Lagi",
+      boardOfDirectors: "Lembaga Pengarah",
+      governanceTitle: "Tadbir Urus Korporat",
+      legalCompany: "Pematuhan Undang-Undang",
+      companyDeed: "Akta Penubuhan",
+      visionTitle: "Visi & Misi",
+      visionText: "Visi:\nMenjadi ekosistem terkemuka dunia untuk aset mewah digital bersepadu, ditakrif semula melalui warisan Indonesia.\n\nMisi:\n• Menyediakan autentikasi tanpa kompromi melalui integrasi blockchain.\n• Memperkasa penanam tempatan melalui akses pasaran global.\n• Mewujudkan nilai mampan untuk pelabur jangka panjang.",
+      integrationTitle: "Integrasi Teknologi RFID",
+      rfidText: "**Genesis Digital Pearl (GDP)** mengintegrasikan teknologi RFID termaju untuk merevolusikan kebolehan jejak mutiara.\n\nSetiap mutiara disematkan cip mikro-RFID pada peringkat awal kitaran hayat. Identiti digital selamat ini membolehkan pemantauan penanaman yang lancar, pengesahan mutlak di titik dagangan dan pautan tahan gangguan antara permata fizikal dan provenance digital di blockchain.",
+      historyTitle: "Ditubuhkan",
+      teamTitle: "Rangkaian",
+      features: {
+        security: { title: "Keselamatan Aset", desc: "Perlindungan bertaraf perusahaan untuk mutiara fizikal dan representasi digital." },
+        precision: { title: "Ketepatan Pasaran", desc: "Model penilaian didorong AI memberikan penanda aras harga yang tepat dan telus." }
+      },
+      systemBadge: "Asas Teknologi",
+      systemTitle: "SISTEM GDP"
+    },
+    services: {
+      description: "Kami menjembatani kemegahan semula jadi lautan dengan kecekapan pasaran digital moden.",
+      ctaTitle: "Perkhidmatan Kami",
+      items: [
+        { title: "Tokenisasi Aset", desc: "Menukarkan stok mutiara fizikal kepada aset digital pecahan atau penuh.", subDesc: "Melalui **rangka kerja RWA**, pelabur boleh memiliki bahagian hasil mutiara elit dengan kecairan dan ketelusan." },
+        { title: "Penjagaan Digital", desc: "Penyimpanan dan pengurusan selamat bagi sijil digital bernilai tinggi.", subDesc: "**Seni bina berasaskan nod** memastikan rekod pemilikan tidak berubah dan boleh diakses global." },
+        { title: "Integrasi Ekosistem", desc: "Alat untuk penanam dan pedagang menyertai ekonomi digital.", subDesc: "Kami menawarkan **penyelesaian B2B** termasuk platform dagangan pintar dan penjejakan logistik." },
+        { title: "Concierge Global", desc: "Perkhidmatan dagangan dan pengesahan eksklusif untuk pelabur elit.", subDesc: "**Pengurusan aset** berdedikasi bagi mereka yang membina portfolio komoditi mewah digital." },
+        { title: "Jejak Provenans", desc: "Ketelusan kitaran hayat penuh menggunakan RFID dan blockchain.", subDesc: "Dari **perairan Lombok** ke koleksi anda, setiap titik sentuh disahkan dan direkodkan." }
+      ]
     },
     contact: {
-      ...EN.contact,
       badge: "Hubungi Kami",
       title: "Hubungi Kami",
       description: "Pasukan concierge kami sedia membantu anda dengan pengesahan aset, pemerolehan peribadi dan pertanyaan perdagangan global.",
@@ -7773,7 +9736,6 @@ const baseTranslations = {
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
-        ...EN.contact.labels,
         email: "Pertanyaan Rasmi",
         phone: "Talian Concierge",
         visit: "Ibu Pejabat",
@@ -7782,73 +9744,1181 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: {
-      ...EN.about,
-      systemTitle: "SISTEM GDP",
-      systemBadge: "Asas Teknologi"
+    shop: {
+      badge: "Koleksi",
+      title: "Mewah Terkurat",
+      description: "Terokai koleksi mutiara elit dan aset digital kami, setiap satunya menzahirkan pertemuan halus antara alam dan teknologi.",
+      buyNow: "Pilih",
+      categories: {
+        newArrivals: "Baru Tiba",
+        shopAll: "Lihat Semua",
+        shopAllItems: ["MUTIARA LEPAS", "GELANG MUTIARA LAUT SELATAN", "ANTING MUTIARA LAUT SELATAN", "RANTAI MUTIARA LAUT SELATAN", "CINCIN MUTIARA LAUT SELATAN"],
+        collections: "Koleksi",
+        bestSeller: "Paling Laris",
+        bespoke: "Perkhidmatan Barang Kemas Tempahan"
+      },
+      items: [
+        { name: "Rantai Mutiara Laut Selatan", price: "$4,500", desc: "Karya agung mutiara 12-14mm." },
+        { name: "Mutiara Obsidian Node", price: "$1,200", desc: "Mutiara aset digital bersepadu." },
+        { name: "Anting Lombok Origin", price: "$2,800", desc: "Kilau luar biasa dan bentuk sepadan." },
+        { name: "Permata Kembar Digital", price: "$850", desc: "Pemilikan pecahan stok simpanan." }
+      ],
+      collectionSection: {
+        label: "Pilihan Istimewa",
+        title: "GALLERY GDP 88",
+        description: "Tempat suci untuk mutiara Laut Selatan paling jarang di dunia. Koleksi Gallery GDP 88 mewakili puncak kilau, saiz dan kesempurnaan estetika untuk penggemar paling halus.",
+        button: "Beli Koleksi"
+      },
+      papillionSection: {
+        label: "Pilihan Istimewa",
+        title: "SIJIL KETULENAN",
+        description: "Jaminan provenans mutlak anda. Setiap item koleksi Papillion dikeluarkan dengan identiti digital selamat disokong blockchain, melindungi pelaburan anda pada piawaian tertinggi.",
+        button: "Beli Koleksi"
+      },
+      storeLocator: {
+        title: "Pencari Kedai",
+        countryPlaceholder: "Pilih Negara",
+        regionPlaceholder: "Pilih Wilayah",
+        zipPlaceholder: "Poskod",
+        search: "CARI",
+        currentLocation: "Guna Lokasi Saya",
+        tel: "Tel",
+        directions: "Arah",
+        countries: [
+          { value: "id", label: "Indonesia" },
+          { value: "us", label: "Amerika Syarikat" },
+          { value: "sg", label: "Singapura" },
+          { value: "fr", label: "Perancis" },
+          { value: "it", label: "Itali" }
+        ],
+        regions: [
+          { value: "west", label: "Lombok / NTB" },
+          { value: "jkt", label: "Jakarta" },
+          { value: "ny", label: "New York" },
+          { value: "paris", label: "Paris" }
+        ],
+        stores: [
+          { name: "GDP Lombok Flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
+          { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
+          { name: "GDP Paris Salon", address: "22 Place Vendome, 75001 Paris, Perancis", phone: "+33 1 23 45 67 89" },
+          { name: "GDP New York Suite", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
+          { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Itali", phone: "+39 02 1234 5678" }
+        ]
+      },
+      inquiry: {
+        title: "Sijil Ketulenan - Genesis Digital Pearl (GDP)",
+        subtitle: "Pengenalan digital untuk aset bernilai tinggi anda.",
+        conciergeLabel: "Status Concierge",
+        conciergeSub: "Akaun Elite Diperlukan"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "Mutiara Lepas", backToShop: "Kembali ke Kedai", quickBuy: "Beli Sekarang", items: [{ title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Tidak Dipasang", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Gelang Mutiara", backToShop: "Kembali ke Kedai", quickBuy: "Beli Sekarang", items: [{ title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Anting Mutiara", backToShop: "Kembali ke Kedai", quickBuy: "Beli Sekarang", items: [{ title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }, { title: "Stud Mutiara Bersinar", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Rantai Mutiara", backToShop: "Kembali ke Kedai", quickBuy: "Beli Sekarang", items: [{ title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }, { title: "Rantai Mutiara Menonjol", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Cincin Mutiara", backToShop: "Kembali ke Kedai", quickBuy: "Beli Sekarang", items: [{ title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Diraja", price: "$1,500 - $5,500" }] },
+        "custom-orders": { title: "Karya Tempahan", backToShop: "Kembali ke Kedai", quickBuy: "Pertanyaan", items: [
+          { title: "Tiara Diraja Tempahan", price: "Atas Permintaan" },
+          { title: "Rantai Ulang Tahun Tempahan", price: "Atas Permintaan" },
+          { title: "Kerongsang Warisan Artisan", price: "Atas Permintaan" }
+        ]}
+      }
+    },
+    login: {
+      title: "Akses Eksklusif",
+      description: "Log masuk ke portal pelabur peribadi anda.",
+      emailLabel: "Nama pengguna atau emel",
+      emailPlaceholder: "Masukkan kelayakan",
+      passwordLabel: "Kunci Keselamatan",
+      passwordPlaceholder: "••••••••",
+      signIn: "Sahkan Akses",
+      forgotPassword: "Tetapkan Semula Kunci?",
+      noAccount: "Rakan baharu?",
+      requestAccess: "Mohon Akses",
+      securePortal: "Sesi Disulitkan 256-bit",
+      registeredSuccess: "Pendaftaran berjaya! Akaun anda aktif, sila log masuk.",
+      invalid: "Kelayakan tidak sah. Akses ditolak."
+    },
+    register: {
+      title: "Pendaftaran Rakan",
+      description: "Mohon akses ke ekosistem mewah GDP.",
+      usernameLabel: "Nama pengguna unik",
+      usernamePlaceholder: "cth. Sterling_Asset",
+      nameLabel: "Nama penuh sah",
+      namePlaceholder: "Seperti dalam dokumen ID",
+      emailLabel: "Emel korporat",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "Nombor hubungan",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "Pengesahan Identiti (KTP/Pasport)",
+      passwordLabel: "Kunci Keselamatan",
+      passwordPlaceholder: "Cipta kata laluan kuat",
+      passwordHint: "Min 8 aksara, dengan huruf besar dan nombor.",
+      confirmPasswordLabel: "Sahkan kunci",
+      confirmPasswordPlaceholder: "Ulang kata laluan",
+      referralLabel: "Kod rujukan (Opsyenal)",
+      referralPlaceholder: "cth. GDP-12345",
+      terms: "Dengan memohon, anda bersetuju dengan terma perkhidmatan dan protokol etika perniagaan kami.",
+      signUp: "Hantar Permohonan",
+      hasAccount: "Sudah menjadi rakan?",
+      signIn: "Log masuk di sini",
+      passwordMismatch: "Kata laluan tidak sepadan.",
+      passwordTooShort: "Pendaftaran Gagal: Kata laluan mesti sekurang-kurangnya 8 aksara.",
+      idPhotoMissing: "Sila lampirkan foto ID anda.",
+      duplicateAccount: "Nama pengguna atau emel sudah didaftarkan.",
+      successTitle: "Pendaftaran Berjaya!",
+      successDesc: "Akaun anda menunggu pengesahan. Sila log masuk.",
+      fileSizeError: "Saiz fail terlalu besar (Maks 2MB)",
+      photoSelected: "Foto Dipilih",
+      clickToUpload: "Klik untuk memuat naik foto ID"
+    },
+    profile: {
+      backToHome: "Kembali ke papan pemuka",
+      badge: "Identiti Akaun",
+      title: "Profil Rakan",
+      description: "Urus identiti anda dan lihat aset anda.",
+      statusActive: "Disahkan",
+      statusPending: "Menunggu Audit",
+      email: "Hubungan Utama",
+      username: "Nama Pengguna",
+      assetsTitle: "Portfolio Digital",
+      assetsEmpty: "Tiada aset dalam jagaan buat masa ini.",
+      valuationTitle: "Penilaian Portfolio",
+      balanceTitle: "Baki Tersedia",
+      swapTitle: "SWAP",
+      purchaseValue: "Jumlah Pelaburan",
+      assetCount: "Bilangan Aset",
+      marketStatus: "Status Pasaran",
+      logout: "Tamatkan Sesi",
+      docAttached: "Dokumen Dilampirkan",
+      guest: "Pengguna Tetamu"
+    },
+    checkout: {
+      title: "Daftar Keluar Selamat",
+      badge: "Transaksi Dijamin",
+      shippingTitle: "Penghantaran dan Pemprosesan",
+      orderSummary: "Ringkasan Pesanan",
+      product: "Aset",
+      subtotal: "Nilai",
+      shipping: "Logistik",
+      total: "Jumlah Pelaburan",
+      placeOrder: "Sahkan Pembelian",
+      successTitle: "Aset Dibeli!",
+      successDesc: "Pembelian mewah anda sedang disediakan dan kembar digital akan dicetak.",
+      backToShop: "Teruskan Koleksi",
+      fullName: "Nama Penuh",
+      address: "Alamat Penghantaran",
+      city: "Bandar",
+      zip: "Poskod",
+      phone: "Nombor Telefon",
+      paymentMethod: "Kaedah Pemerolehan",
+      bankTransfer: "Pemindahan Bank",
+      crypto: "Mata Wang Digital (USDT)",
+      orderNote: "Permintaan Khas"
+    },
+    footer: {
+      rights: "Hak cipta terpelihara. Dihasilkan dengan ketepatan dan keanggunan.",
+      links: {
+        home: "Utama",
+        about: "Tentang Kami",
+        contact: "PETA JALAN",
+        directors: "Lembaga Pengarah"
+      }
+    },
+    bestSellerPage: {
+      title: "Paling Diminati",
+      backToShop: "Kembali ke Kedai",
+      quickBuy: "Lihat Item",
+      items: [
+        { title: "Anting Mutiara Laut Selatan", price: "$2,800" },
+        { title: "Cincin Genesis Core", price: "$1,500" },
+        { title: "Rantai Lombok Pride", price: "$5,200" }
+      ]
+    },
+    newArrivals: {
+      title: "Tuai Terkini",
+      backToShop: "Kembali ke Kedai",
+      sortBy: "Susun",
+      quickBuy: "Paparan Pantas",
+      items: [{ title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }, { title: "Permata Laut Selatan Baharu", price: "$1,200 - $8,000" }]
+    },
+    projects: {
+      badge: "Inisiatif Kami",
+      title: "Projek Semasa",
+      description: "Terokai bagaimana kami mengubah industri mutiara mewah melalui teknologi inovatif dan amalan mampan.",
+      viewDetails: "Lihat Butiran",
+      items: [
+        { title: "Tokenisasi Aset (RWA)", desc: "Menukar stok fizikal kepada aset digital.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "Memudahkan perdagangan mewah global.", slug: "cryptocurrency" },
+        { title: "Muzium Mutiara GDP", desc: "Memelihara warisan marin.", slug: "gdp-museum-creation" },
+        { title: "Pensijilan NFT", desc: "Provenans digital untuk permata fizikal.", slug: "pearl-certification" },
+        { title: "Platform Dagangan Global", desc: "Menghubungkan Lombok ke dunia.", slug: "pearl-trading" }
+      ]
+    },
+    pearlDetails: {
+      backToHome: "Kembali ke Laman Utama",
+      title: "ASAL USUL DAN KRAFTSMANSHIP MUTIARA",
+      subtitle: "Alkimia Alam",
+      intro: "Mutiara Laut Selatan dikenali sebagai 'Ratu Mutiara' kerana saiznya yang luar biasa, lapisan nacre yang tebal, dan kilauan mendalam. Di GDP, kami mendokumentasikan setiap langkah penciptaan yang menakjubkan ini.",
+      karakteristikHeader: "Ciri Utama",
+      characteristicsList: [
+        { title: "Kilau", desc: "Pantulan seperti cermin yang menentukan kualiti mutiara unggul." },
+        { title: "Nacre", desc: "Lapisan kristal dalam yang memberikan ketahanan dan dimensi." },
+        { title: "Permukaan", desc: "Kehalusan dan kesucian permukaan luar mutiara." },
+        { title: "Bentuk", desc: "Dari bulat sempurna hingga barok artistik." }
+      ],
+      sections: [
+        { title: "Kitaran Penanaman", content: "Mutiara kami berkembang di perairan Lombok yang bersih dan kaya nutrien. Tiram Pinctada Maxima dijaga rapi sehingga 3 tahun oleh penyelam pakar bagi memastikan kesihatan dan persekitaran terbaik untuk pembentukan nacre." },
+        {
+          title: "Jejak Teknologi",
+          content: "Setiap mutiara GDP ialah 'Permata Pintar'. Dengan integrasi teknologi RFID di sumber, kami boleh mengesahkan tiram, ladang dan teknisi yang menghasilkan mutiara itu.",
+          subTitle: "Pengesahan Digital Genesis",
+          subContent: "Sistem pensijilan kami menghubungkan mutiara fizikal kepada NFT unik. Sijil digital ini mengandungi data ciri dan rekod provenans, mengurangkan risiko pemalsuan di pasaran sekunder."
+        }
+      ]
+    },
+    news: {
+      title: "Kemaskini Ekosistem",
+      description: "Ikuti perkembangan terbaru dalam penanaman mampan, kemajuan blockchain, dan perdagangan mewah global.",
+      readMore: "Lihat Laporan",
+      visitCaption: "Lawatan teknikal rasmi oleh BPPMHKP (Biro Kawalan Kualiti dan Keselamatan Marin) ke kemudahan pemprosesan mutiara Laut Selatan kami.",
+      items: [
+        { date: "12 Okt 2024", title: "Pencapaian Penanaman Lombok", desc: "Rekod hasil tuaian melalui pemantauan kualiti air berasaskan AI." },
+        { date: "28 Sep 2024", title: "Pengembangan RWA", desc: "Pelancaran siri kedua aset perhiasan tinggi bertokenisasi untuk pasaran Eropah." },
+        { date: "15 Sep 2024", title: "Anugerah Kelestarian", desc: "GDP diiktiraf atas amalan penanaman selamat untuk lautan dan pemerkasaan komuniti tempatan." }
+      ]
+    },
+    financials: {
+      backToIRDeck: "Kembali ke IR Deck",
+      badge: "Metrik Kewangan",
+      title: "Prestasi Kewangan",
+      description: "Analisis terperinci aliran pendapatan, penilaian aset, dan volum ekosistem.",
+      metrics: {
+        revenue: "Pertumbuhan Hasil", revenueDesc: "Pertumbuhan stabil tahun ke tahun dalam perdagangan mewah.",
+        ebitda: "Margin EBITDA", ebitdaDesc: "Skala operasi yang efisien dan infrastruktur ramping.",
+        assets: "Jumlah Aset", assetsDesc: "Stok rizab mutiara Laut Selatan yang disahkan.",
+        efficiency: "Nisbah Kecekapan", efficiencyDesc: "Pengoptimuman penanaman dengan teknologi laut."
+      },
+      strategy: {
+        title: "Strategi Modal",
+        content: "Kami mengutamakan peruntukan modal untuk memperluas ladang penanaman di Lombok dan memperkukuh infrastruktur blockchain. Kami mengekalkan nisbah leverage konservatif bagi kestabilan jangka panjang komoditi digital kami.",
+        tags: ["Leverage Rendah", "Kecairan Tinggi", "ROI Mampan"]
+      }
+    },
+    governance: {
+      backToIRDeck: "Kembali ke Tentang Kami",
+      badge: "Akauntabiliti",
+      title: "Tadbir urus korporat",
+      description: "Komitmen kami terhadap kepimpinan beretika dan amalan perniagaan yang telus.",
+      items: [
+        { title: "Pengawasan Lembaga", desc: "Audit berkala oleh firma bebas memastikan ketelusan kewangan penuh." },
+        { title: "Sumber Beretika", desc: "Pematuhan ketat undang-undang maritim dan amalan buruh yang adil di tapak penanaman." },
+        { title: "Audit Blockchain", desc: "Audit kontrak pintar tidak berubah oleh firma keselamatan siber terkemuka." },
+        { title: "Rangka Pematuhan", desc: "Pematuhan penuh peraturan perdagangan mewah dan aset digital antarabangsa." }
+      ]
+    },
+    legal: {
+      backToAbout: "Kembali ke Tentang Kami",
+      title: "Maklumat Undang-Undang",
+      subtitle: "Kerangka Peraturan dan Pematuhan",
+      legalInfo: "Butiran Penubuhan",
+      compliance: "Ketelusan",
+      complianceDesc: "Operasi kami diaudit secara berkala dan mematuhi semua peraturan maritim dan kewangan yang berkaitan.",
+      details: {
+        entity: "PT. Genesis Digital Pearl",
+        year: "Ditubuhkan: 2018",
+        location: "Ibu Pejabat: Lombok, Indonesia",
+        association: "Ahli: Persatuan Perdagangan Mutiara Indonesia"
+      },
+      content: "PT. Genesis Digital Pearl adalah entiti yang berdaftar secara sah di Republik Indonesia. Kami beroperasi di bawah lesen ketat bagi penanaman maritim dan perdagangan mewah. Kerangka aset digital kami direka selaras dengan standard global tokenisasi RWA, menyediakan persekitaran yang selamat dan patuh untuk semua pihak berkepentingan."
+    },
+    legalCompany: {
+      backToAbout: "Kembali ke Tentang Kami",
+      title: "Pematuhan Undang-Undang Syarikat",
+      subtitle: "Standard Kecemerlangan Profesional",
+      sections: [
+        { title: "Pematuhan Peraturan", content: "Kami mematuhi undang-undang maritim Indonesia dan standard perdagangan mutiara antarabangsa, memastikan semua eksport diperakui dan sah." },
+        { title: "Kerangka Aset Digital", content: "Proses tokenisasi kami mengikuti garis panduan fintech terkini dan menawarkan laluan pelaburan mewah digital yang selamat dan terkawal." },
+        { title: "Protokol Keselamatan", content: "Daripada penyimpanan fizikal hingga penyulitan digital, setiap aset dilindungi dengan langkah keselamatan terkemuka." }
+      ],
+      quote: "Operasi kami sepenuhnya mematuhi undang-undang nasional dan antarabangsa demi keselamatan aset dan kepercayaan rakan kongsi."
+    },
+    direksi: {
+      subtitle: "Kepimpinan Berwawasan",
+      backToAbout: "Kembali ke Tentang Kami",
+      items: [
+        { name: "Alex Sterling", role: "Ketua Pegawai Eksekutif", desc: "Pemimpin berwawasan dengan 20 tahun pengalaman dalam industri mutiara mewah." },
+        { name: "Sarah Jenkins", role: "Ketua Pegawai Teknologi", desc: "Pakar seni bina blockchain dan teknologi laut mampan." },
+        { name: "Budi Santoso", role: "Ketua Pegawai Operasi", desc: "Penanam kanan yang memastikan piawaian tertinggi di ladang Lombok." }
+      ],
+      quote: "Kepimpinan kami dibina atas integriti, inovasi dan komitmen mendalam terhadap kelestarian ekosistem mutiara."
+    },
+    farmer: {
+      backToHome: "Kembali ke Laman Utama",
+      badge: "Jantung Lautan",
+      title: "Penanam Elit",
+      subtitle: "Artisan Lombok",
+      intro: "Kejayaan kami dibina oleh penyelam dan saintis berpengalaman yang mendedikasikan hidup kepada seni penanaman mutiara.",
+      sections: [
+        { title: "Penjagaan Lautan", content: "Pasukan kami melindungi keseimbangan terumbu Lombok, memastikan persekitaran yang mampan untuk Pinctada Maxima." },
+        { title: "Nukleasi Artisan", content: "Prosedur pembedahan tepat yang memulakan pembentukan mutiara dilakukan oleh pakar dengan pengalaman puluhan tahun." },
+        { title: "Kesan Komuniti", content: "Kami memperkasakan komuniti tempatan dengan latihan elit dan pekerjaan mampan." }
+      ],
+      quote: "Kami bukan sekadar menanam mutiara; kami menumbuhkan kekayaan semula jadi nusantara untuk dunia."
+    },
+    roadmap: {
+      badge: "Peta Jalan Strategik",
+      title: "Mengarah ke Masa Depan",
+      description: "Perjalanan kami dari warisan Indonesia ke ekosistem global mewah digital dan kepercayaan.",
+      items: [
+        { title: "Asas dan Penanaman", desc: "Mewujudkan hab penanaman di Lombok dan membina rangkaian rakan asas di seluruh kepulauan." },
+        { title: "Transformasi Digital", desc: "Melancarkan sistem provenance NFT dan pemantauan AI untuk pengurusan ladang mampan." },
+        { title: "Pengembangan Ekosistem Global", desc: "Mengembangkan platform dagangan digital ke pasaran Eropah dan melancarkan perkhidmatan concierge di Singapura." },
+        { title: "Integrasi Mata Wang Digital", desc: "Melaksanakan token utility tempatan untuk transaksi global dan ganjaran kesetiaan." },
+        { title: "Inovasi Masa Depan", desc: "Memimpin generasi baharu aset mewah digital dan mengintegrasikan teknologi laut mampan dengan kewangan global." }
+      ]
+    },
+    investor: {
+      badge: "Perkongsian Ekosistem",
+      title: "Rangkaian Perniagaan Strategik",
+      description: "Sertai pakatan global kami yang merangkumi pedagang komoditi mewah, penyedia teknologi, dan pelabur institusi.",
+      cta: "TEROKAI EKOSISTEM",
+      ecosystem: {
+        blockchain: "Teknologi lejar digital yang selamat.",
+        rwa: "Tokenisasi aset fizikal.",
+        cultivation: "Penanaman mutiara elit di Lombok.",
+        museum: "Memelihara sejarah dan warisan mutiara.",
+        marketplace: "Platform perdagangan mewah global."
+      },
+      stats: {
+        growth: "Jangkauan Global", growthVal: "24+", growthDesc: "Rakan nod strategik di seluruh dunia.",
+        security: "Penjagaan Aset", securityVal: "100%", securityDesc: "Penjagaan fizikal dan digital yang diinsuranskan.",
+        returns: "Pulangan Dijangka", returnsVal: "18.5%", returnsDesc: "Pertumbuhan volum ekosistem tahunan."
+      },
+      transparency: {
+        title: "Ketelusan dan Kepercayaan",
+        description: "Kami menyediakan pelaporan menyeluruh dan penjejakan aset masa nyata untuk semua rakan berdaftar.",
+        interestTitle: "Hubungan Pelabur",
+        interestDesc: "Akses laporan kewangan, peta jalan strategik dan rangka tadbir urus melalui pusat dokumen selamat kami.",
+        downloadCta: "AKSES IR DECK"
+      }
+    },
+    projectDetails: {
+      rwa: {
+        badge: "Evolusi Aset",
+        title: "Tokenisasi Real World Asset (RWA)",
+        subtitle: "Masa Depan Mewah Cair",
+        narrativeHeader: "Demokratisasi Komoditi Elit",
+        narrative: "Projek RWA kami menukar stok mutiara Laut Selatan kepada aset digital berliku tinggi. Dengan menokenkan hasil tuaian besar secara pecahan, pelabur institusi dan individu boleh menyertai peningkatan nilai tanpa penyimpanan fizikal atau insurans.",
+        narrativeBadges: ["Disokong Blockchain", "Penyelesaian Segera"],
+        budgetTitle: "Peruntukan Modal",
+        budgetText: "Pelaburan strategik dalam teknologi dan infrastruktur simpanan fizikal selamat.",
+        budgetList: [
+          { cost: "$1.5M", item: "Infrastruktur Teknologi", desc: "Pembangunan kontrak pintar dan platform pencetakan RWA." },
+          { cost: "$800K", item: "Keselamatan dan Simpanan", desc: "Penyimpanan fizikal kelas A dan insurans stok rizab." }
+        ],
+        benefitsTitle: "Manfaat Ekosistem",
+        benefitsText: "Membuka nilai untuk pelabur dan pengeluar.",
+        benefitsList: [
+          { title: "Kecairan 24/7", desc: "Dagangkan kembar digital mutiara fizikal di pasaran sekunder." },
+          { title: "Kestabilan Aset", desc: "Lindung nilai inflasi dengan komoditi mewah nyata." }
+        ],
+        ctaTitle: "Sertai Gerakan RWA",
+        ctaButton: "Hubungi Pasukan Rakan"
+      },
+      crypto: {
+        badge: "Utiliti Ekosistem",
+        title: "Integrasi GDP Utility Token",
+        subtitle: "Standard Dagangan Global",
+        narrativeHeader: "Dagangan Mewah Tanpa Geseran",
+        narrative: "GDP Token ialah mata wang asli ekosistem kami, direka untuk memudahkan perdagangan rentas sempadan antara penanam, rumah barang kemas dan kolektor. Dengan menghapuskan kelewatan bank dan yuran tinggi, kami mewujudkan pasaran global sebenar untuk mutiara Laut Selatan Indonesia.",
+        narrativeBadges: ["Asli Ekosistem", "Dagangan Pantas"],
+        budgetTitle: "Bajet Pembangunan",
+        budgetText: "Mengutamakan keselamatan, pematuhan dan kebolehcapaian.",
+        budgetList: [
+          { cost: "$2.2M", item: "Tokenomik & Pematuhan", desc: "Lesen peraturan dan pengesahan model ekonomi." },
+          { cost: "$1.2M", item: "Kolam Kecairan", desc: "Kadar pertukaran stabil di marketplace mewah." }
+        ],
+        benefitsTitle: "Utiliti Token",
+        benefitsText: "Meningkatkan kecekapan dalam perdagangan mewah global.",
+        benefitsList: [
+          { title: "Tanpa Yuran", desc: "Tiada yuran transaksi dalam ekosistem GDP." },
+          { title: "Ganjaran Staking", desc: "Peroleh ganjaran dengan menyokong kestabilan ekosistem." }
+        ],
+        ctaTitle: "Terokai Mata Wang GDP",
+        ctaButton: "Lihat Whitepaper"
+      },
+      museum: {
+        badge: "Warisan Marin",
+        title: "Muzium Mutiara GDP",
+        subtitle: "Memelihara Warisan Semula Jadi",
+        narrativeHeader: "Pembelajaran dan Inspirasi",
+        narrative: "Muzium Mutiara GDP di tengah Lombok ialah pusat moden yang didedikasikan kepada sejarah, sains dan seni penanaman mutiara. Kami berhasrat memelihara warisan marin kepulauan Indonesia dan mempamerkan masa depan teknologi industri.",
+        narrativeBadges: ["Pusat Budaya", "Pelancongan Global"],
+        budgetTitle: "Pembiayaan Projek",
+        budgetText: "Strategi pembinaan dan kurasi berfasa.",
+        budgetList: [
+          { cost: "$3.5M", item: "Pembinaan Fasiliti", desc: "Reka bentuk seni bina dan bahan mampan." },
+          { cost: "$1.2M", item: "Kurasi dan Teknologi", desc: "Pameran interaktif dan perolehan artifak." }
+        ],
+        benefitsTitle: "Kesan dan Komuniti",
+        benefitsText: "Memperkasa Lombok dan memelihara sejarah Indonesia.",
+        benefitsList: [
+          { title: "Pelancongan Global", desc: "Menarik pelawat antarabangsa ke pantai Lombok." },
+          { title: "Pendidikan", desc: "Latihan untuk generasi baharu ahli biologi marin dan penyelam." }
+        ],
+        ctaTitle: "Lawati Warisan",
+        ctaButton: "Tempah Jelajah Maya"
+      },
+      pearlCertification: {
+        badge: "Kepercayaan Mutlak",
+        title: "Pensijilan Provenans NFT",
+        subtitle: "DNA Digital untuk Setiap Permata",
+        narrativeHeader: "Menghapuskan Pemalsuan",
+        narrative: "Setiap mutiara GDP dikeluarkan dengan sijil NFT yang selamat. 'Sijil Kelahiran Digital' ini menjejaki setiap sentuhan dari nukleasi tiram hingga jualan akhir, memastikan keyakinan mutlak terhadap ketulenan dan kualiti pelaburan.",
+        narrativeBadges: ["Kalis Ubah", "Lejar Kekal"],
+        budgetTitle: "Bajet Teknikal",
+        budgetText: "Pembangunan protokol micro-RFID dan pautan blockchain.",
+        budgetList: [
+          { cost: "$900K", item: "Protokol R&D", desc: "Integrasi micro-RFID untuk tiram muda." },
+          { cost: "$600K", item: "Sistem Minting", desc: "Platform penerbitan NFT automatik berkapasiti tinggi." }
+        ],
+        benefitsTitle: "Mengapa Pensijilan Penting",
+        benefitsText: "Melindungi integriti aset bernilai tinggi.",
+        benefitsList: [
+          { title: "Nilai Jual Semula", desc: "Ketulenan terbukti meningkatkan nilai di pasaran sekunder." },
+          { title: "Kepercayaan Global", desc: "Piawaian diiktiraf untuk pematuhan perdagangan antarabangsa." }
+        ],
+        ctaTitle: "Sahkan Permata Anda",
+        ctaButton: "Pergi ke Validator"
+      },
+      pearlTrading: {
+        badge: "Nod Global",
+        title: "Platform Dagangan B2B",
+        subtitle: "Menghubungkan Lombok ke Dunia",
+        narrativeHeader: "Kecekapan Dagangan Terus",
+        narrative: "Platform dagangan kami menghapuskan orang tengah dalam rantaian bekalan, membolehkan rumah perhiasan dan kolektor membeli terus dari sumber. Dengan logistik bersepadu dan dokumentasi kastam automatik, GDP menjadi piawaian baharu untuk perdagangan maritim mewah.",
+        narrativeBadges: ["Sumber Terus", "Logistik AI"],
+        budgetTitle: "Bajet Pelaksanaan",
+        budgetText: "Kami mengembangkan jejak logistik digital dan fizikal.",
+        budgetList: [
+          { cost: "$1.8M", item: "Enjin Platform", desc: "Padanan pesanan berasaskan AI dan automasi logistik." },
+          { cost: "$700K", item: "Nod Global", desc: "Pusat logistik serantau di Singapura dan Paris." }
+        ],
+        benefitsTitle: "Kuasa Dagangan",
+        benefitsText: "Transaksi lebih pantas, lebih selamat dan lebih telus.",
+        benefitsList: [
+          { title: "Harga Adil", desc: "Penanda aras harga berasaskan pasaran untuk pengeluar dan pembeli." },
+          { title: "Dagangan Segera", desc: "Penyelesaian dalam beberapa saat melalui laluan blockchain bersepadu." }
+        ],
+        ctaTitle: "Mula Berdagang",
+        ctaButton: "Mohon Akaun Rakan"
+      }
+    },
+    irDeck: {
+      backToInvestor: "Kembali ke Rakan Niaga",
+      documentHub: "Hab Dokumen",
+      title: "Investor Relations Deck",
+      description: "Perpustakaan komprehensif laporan fiskal, peta jalan strategik dan dokumen tadbir urus untuk rakan berdaftar.",
+      sections: {
+        financials: "Prestasi Kewangan", financialsDesc: "Analisis hasil dan metrik ekosistem terperinci.",
+        roadmap: "Laluan Strategik", roadmapDesc: "Visi 10 tahun kami untuk pertumbuhan mewah digital.",
+        governance: "Audit & Etika", governanceDesc: "Ketelusan berasaskan blockchain dan protokol etika."
+      },
+      downloadNotice: "Akses berautoriti diperlukan untuk memuat turun dokumen. Semua aktiviti direkodkan untuk audit keselamatan."
+    },
+    digitalTransformationPage: {
+      backToHome: "Kembali ke Laman Utama",
+      badge: "Industri 4.0",
+      title: "Transformasi Digital",
+      subtitle: "Protokol Genesis",
+      intro: "Genesis Digital Pearl berada di barisan hadapan menggabungkan komoditi laut bernilai tinggi dengan teknologi lejar terdesentralisasi.",
+      sections: [
+        { title: "Blockchain DNA", content: "Kami menetapkan identiti kriptografi unik kepada setiap permata fizikal untuk ketelusan penuh." },
+        { title: "Kecairan RWA", content: "Membolehkan pemilikan pecahan rizab mutiara untuk membuka pasaran modal global." },
+        { title: "Kontrak Pintar", content: "Mengautomasikan protokol dagangan mewah untuk penyelesaian global yang pantas dan selamat." },
+        { title: "Pemantauan IoT", content: "Menggunakan sensor laut masa nyata untuk mengoptimumkan penanaman dan kesihatan persekitaran." }
+      ],
+      ctaTitle: "Rasai Masa Depan",
+      ctaButton: "Lihat Spesifikasi Teknikal"
     }
   },
   UK: {
-    ...EN,
     nav: {
-      ...EN.nav,
       home: "Головна",
       about: "Про нас",
       news: "Новини",
       contact: "Дорожня карта",
-      investor: "Партнери",
+      investor: "Бізнес-партнери",
       projects: "Проєкти",
-      shop: "Магазин",
+      governance: "Корпоративне управління",
+      getStarted: "Інвестор",
+      shop: "МАГАЗИН",
       services: "Послуги",
       profile: "Профіль",
       login: "Увійти",
       register: "Реєстрація",
       logout: "Вийти",
-      getStarted: "Інвестор"
+      admin: "Адмін-портал"
     },
     common: {
-      ...EN.common,
+      backToTop: "ВГОРУ",
       back: "Назад",
+      previousSlide: "Попередній слайд",
+      nextSlide: "Наступний слайд",
+      approve: "Схвалити",
+      reject: "Відхилити",
+      view: "Переглянути",
       status: "Статус",
-      completed: "ЗАВЕРШЕНО",
       searchPlaceholder: "Пошук активів або користувачів...",
       live: "Наживо",
+      completed: "ЗАВЕРШЕНО",
       respond: "Відповісти"
     },
     rarePearlExchange: {
-      ...EN.rarePearlExchange,
+      badge: "Глобальний маркетплейс",
+      title: "Біржа Рідкісних Перлів",
+      description: "Скористайтеся найсучаснішою платформою для торгівлі елітними перлами та цифровими люкс-активами.",
+      cta: "Переглянути маркетплейс",
+      startNow: "Почати зараз",
+      openProfile: "Відкрити профіль",
       priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ",
       buyPriceTitle: "ЦІНА КУПІВЛІ",
       sellPriceTitle: "ЦІНА ПРОДАЖУ",
-      cta: "Переглянути Маркетплейс",
-      startNow: "Почати Зараз",
       monthlyPriceValue: "Відбір AAA+ 12-14мм",
       buyPriceValue: "32,500 USD / шт.",
-      sellPriceValue: "26,000 USD / шт."
+      sellPriceValue: "26,000 USD / шт.",
+      accountLevelLabel: "Ваш рівень",
+      availableBalanceLabel: "Доступний баланс",
+      swapStatusLabel: "Статус SWAP",
+      swapReadyLabel: "Готово",
+      swapAwaitingLabel: "Очікує аудит",
+      features: [
+        { title: "Автентифікація", desc: "Перевірка кожного каменя в реальному часі через блокчейн." },
+        { title: "Прозорість", desc: "Повне відстеження походження від океану до власника." },
+        { title: "Безпека", desc: "Стабільність, підкріплена активами, та безпечне зберігання цифрового двійника." }
+      ]
+    },
+    admin: {
+      title: "Центр адміністрування",
+      badge: "Системна влада",
+      description: "Керуйте верифікаціями екосистеми, зверненнями клієнтів та глобальним розподілом активів.",
+      stats: {
+        totalInvestors: "Загальна кількість інвесторів",
+        pendingVerifications: "Очікувані верифікації",
+        activeProducts: "Активні продукти",
+        revenueVolume: "Обсяг екосистеми"
+      },
+      tabs: {
+        verifications: "Верифікація користувачів",
+        inquiries: "Звернення клієнтів",
+        inventory: "Управління запасами"
+      },
+      inventory: {
+        title: "Інвентар продуктів",
+        addItem: "Додати новий продукт",
+        name: "Назва продукту",
+        price: "Ціна (IDR/USD)",
+        category: "Категорія",
+        description: "Короткий опис",
+        imageUrl: "URL зображення / Вибір",
+        submit: "Завантажити продукт",
+        preview: "Попередній перегляд продукту",
+        noProducts: "Наразі немає завантажених продуктів.",
+        table: {
+          product: "Продукт",
+          price: "Ціна",
+          category: "Категорія",
+          actions: "Дії"
+        },
+        success: "Продукт успішно завантажено до магазину."
+      },
+      verificationTable: {
+        user: "Користувач / E-mail",
+        tlpNumber: "Номер Tlp",
+        idPhoto: "Документ",
+        date: "Дата заявки",
+        password: "Пароль",
+        actions: "Дії",
+        noDocument: "Документ не додано"
+      },
+      inquiryTable: {
+        sender: "Відправник",
+        subject: "Тема / Продукт",
+        message: "Попередній перегляд повідомлення",
+        date: "Отримано"
+      },
+      empty: "Немає записів у черзі.",
+      confirmAction: "Підтвердити дію",
+      confirmDesc: "Ви впевнені, що хочете обробити цей запит? Ця дія буде записана в блокчейн-журнал аудиту."
+    },
+    hero: {
+      badge: "Нова цифрова елегантність",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
+      description: "PT. Genesis Digital Pearl розпочала шлях 17 років тому як піонер у відкритті морських багатств Індонезійського архіпелагу. Від перших рейсів на малих човнах до тісної співпраці з традиційними дайверами та місцевими громадами ми відкрили природні перли, спадкові перли та рідкісні морські скарби, що сформували нашу довгострокову візію.\n\nУ середині 2010-х ми створили партнерства з вирощування перлів у водах Ломбока та розширили стратегічну мережу, ставши частиною однієї з провідних асоціацій торгівлі перлами в Індонезії. Відтоді виклики галузі лише зміцнили нашу відданість автентичній, прозорій та світовій торгівлі перлами.\n\nСьогодні **Genesis Digital Pearl** — це цифрова екосистема, що поєднує природний індонезійський люкс з глобальними ринками та інвесторами. Ми не просто перлова компанія, а далекоглядна платформа інтегрованої, стійкої та технологічної торгівлі люксом, що відкриває нові можливості для інвесторів у світі.",
+      ctaPrimary: "Хіти продажу",
+      ctaSecondary: "Проєкти",
+      missionLabel: "Ключові цінності",
+      missionText: "• Ми захищаємо кожен продукт від виробника до споживача завдяки надійним технологіям простежуваності.\n• Ми трансформуємо сектор перлів через NFT-сертифікацію.\n• Ми зміцнюємо цінність активів завдяки прозорості, довірі та довгостроковій релевантності."
+    },
+    about: {
+      legacy: "Профіль компанії",
+      title: "Genesis Digital Pearl",
+      description: "PT. Genesis Digital Pearl — піонер у екосистемі люкс-активів, що зберігає спадщину індонезійських перлів і інтегрує передові блокчейн-інструменти походження.",
+      description2: "Наша місія — встановити новий глобальний стандарт автентичності та цінності в індустрії перлів, поєднавши традиційне ремесло з сучасними цифровими фінансами.",
+      values: {
+        integrity: { title: "Походження", desc: "Кожен коштовний камінь у колекції має незмінний цифровий двійник, що документує шлях від океану до власника." },
+        excellence: { title: "Вирощування", desc: "Ми співпрацюємо з експертними фермерами архіпелагу Ломбок, вирощуючи перли виняткового блиску та якості." },
+        digitalTransformation: { title: "Інновації", desc: "Ми ведемо перехід високовартісних активів у цифрову епоху через токенізацію та безпечне зберігання." },
+        stability: { title: "Екосистема RWA", desc: "Перетворюємо фізичні перли на стабільні цифрові активи в рамках Real World Asset (RWA)." },
+        businessPartner: { title: "Глобальна експансія", desc: "Будуємо стратегічну міжнародну мережу, що поєднує індонезійський люкс з елітними світовими ринками." }
+      },
+      readMore: "Докладніше",
+      boardOfDirectors: "Рада директорів",
+      governanceTitle: "Корпоративне управління",
+      legalCompany: "Юридична відповідність",
+      companyDeed: "Установчий акт",
+      visionTitle: "Візія та місія",
+      visionText: "Візія:\nСтати провідною світовою екосистемою інтегрованих цифрових люкс-активів, переосмислених через індонезійську спадщину.\n\nМісія:\n• Забезпечувати безкомпромісну автентичність через блокчейн-інтеграцію.\n• Посилювати локальних виробників через доступ до глобальних ринків.\n• Створювати стійку цінність для довгострокових інвесторів.",
+      integrationTitle: "Інтеграція RFID-технологій",
+      rfidText: "**Genesis Digital Pearl (GDP)** інтегрує передову RFID-технологію, щоб революціонізувати простежуваність перлів.\n\nКожен перл отримує мікро-RFID-чип на ранніх етапах життєвого циклу. Ця безпечна цифрова ідентичність дозволяє моніторити процес вирощування, забезпечує абсолютну автентифікацію під час торгівлі та створює захищений зв'язок між фізичним каменем і цифровим походженням у блокчейні.",
+      historyTitle: "Засновано",
+      teamTitle: "Мережа",
+      features: {
+        security: { title: "Безпека активів", desc: "Корпоративний рівень захисту як для фізичних перлів, так і для їх цифрового відображення." },
+        precision: { title: "Ринкова точність", desc: "AI-моделі оцінки забезпечують точні й прозорі цінові орієнтири." }
+      },
+      systemBadge: "Технологічна основа",
+      systemTitle: "СИСТЕМА GDP"
+    },
+    services: {
+      description: "Ми поєднуємо природну велич океану з ефективністю сучасних цифрових ринків.",
+      ctaTitle: "Наші послуги",
+      items: [
+        { title: "Токенізація активів", desc: "Перетворення фізичних запасів перлів у фракційні або повні цифрові активи.", subDesc: "Завдяки **RWA-фреймворку** інвестори можуть володіти частками елітних перлових врожаїв із ліквідністю та прозорістю." },
+        { title: "Цифрове зберігання", desc: "Безпечне зберігання та управління високовартісними цифровими сертифікатами.", subDesc: "Наша **node-архітектура** гарантує незмінність записів власності та глобальну доступність." },
+        { title: "Інтеграція екосистеми", desc: "Інструменти для виробників і трейдерів для переходу в цифрову економіку.", subDesc: "Ми пропонуємо **B2B-рішення** включно з платформами смарт-контрактів і логістичним трекінгом." },
+        { title: "Глобальний concierge", desc: "Ексклюзивні послуги торгівлі та верифікації для елітних інвесторів.", subDesc: "Спеціалізоване **управління активами** для тих, хто формує диверсифікований портфель цифрових люкс-товарів." },
+        { title: "Трекінг походження", desc: "Повна прозорість життєвого циклу за допомогою RFID та блокчейн.", subDesc: "Від **вод Ломбока** до вашої колекції — кожен дотик перевіряється та фіксується." }
+      ]
     },
     contact: {
-      ...EN.contact,
       badge: "Зв'яжіться з нами",
       title: "Контакти",
-      description: "Наша консьєрж-служба готова допомогти вам із перевіркою активів, приватними придбаннями та питаннями глобальної торгівлі.",
+      description: "Наша команда concierge готова допомогти з верифікацією активів, приватними придбаннями та глобальними торговими запитами.",
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
-        ...EN.contact.labels,
         email: "Офіційний запит",
-        phone: "Лінія консьєржа",
+        phone: "Лінія concierge",
         visit: "Штаб-квартира",
         headOffice: "ГОЛОВНИЙ ОФІС",
         pearlFarm: "ПЕРЛИННА ФЕРМА",
         whatsapp: "WHATSAPP"
       }
     },
-    about: {
-      ...EN.about,
-      systemTitle: "СИСТЕМА GDP",
-      systemBadge: "Технологічний фундамент"
+    shop: {
+      badge: "Колекція",
+      title: "Кураторський люкс",
+      description: "Досліджуйте нашу колекцію елітних перлів і цифрових активів — витончений союз природи та технологій.",
+      buyNow: "Обрати",
+      categories: {
+        newArrivals: "Нові надходження",
+        shopAll: "Переглянути все",
+        shopAllItems: ["РОЗСИПНІ ПЕРЛИ", "БРАСЛЕТИ З ПЕРЛІВ ПІВДЕННОГО МОРЯ", "СЕРЕЖКИ З ПЕРЛІВ ПІВДЕННОГО МОРЯ", "НАМИСТА З ПЕРЛІВ ПІВДЕННОГО МОРЯ", "КІЛЬЦЯ З ПЕРЛІВ ПІВДЕННОГО МОРЯ"],
+        collections: "Колекції",
+        bestSeller: "Хіти продажу",
+        bespoke: "Індивідуальні прикраси"
+      },
+      items: [
+        { name: "Намисто з перлів Південного моря", price: "$4,500", desc: "Шедевр із перлів 12-14мм." },
+        { name: "Обсидіанова перлина Node", price: "$1,200", desc: "Інтегрована цифрова перлина-актив." },
+        { name: "Сережки Lombok Origin", price: "$2,800", desc: "Винятковий блиск і форма." },
+        { name: "Digital Twin Gem", price: "$850", desc: "Фракційна власність резервного запасу." }
+      ],
+      collectionSection: {
+        label: "Вишуканий вибір",
+        title: "GALLERY GDP 88",
+        description: "Святилище найрідкісніших перлів Південного моря у світі. Колекція Gallery GDP 88 — вершина блиску, розміру та естетичної досконалості для найвибагливіших поціновувачів.",
+        button: "Купити колекцію"
+      },
+      papillionSection: {
+        label: "Вишуканий вибір",
+        title: "СЕРТИФІКАТ АВТЕНТИЧНОСТІ",
+        description: "Гарантія абсолютного походження. Кожен виріб колекції Papillion має безпечну цифрову ідентичність на блокчейні, що захищає вашу інвестицію найвищими стандартами.",
+        button: "Купити колекцію"
+      },
+      storeLocator: {
+        title: "Пошук магазину",
+        countryPlaceholder: "Оберіть країну",
+        regionPlaceholder: "Оберіть регіон",
+        zipPlaceholder: "Поштовий індекс",
+        search: "ПОШУК",
+        currentLocation: "Використати моє місцезнаходження",
+        tel: "Тел",
+        directions: "Маршрут",
+        countries: [
+          { value: "id", label: "Індонезія" },
+          { value: "us", label: "США" },
+          { value: "sg", label: "Сінгапур" },
+          { value: "fr", label: "Франція" },
+          { value: "it", label: "Італія" }
+        ],
+        regions: [
+          { value: "west", label: "Ломбок / NTB" },
+          { value: "jkt", label: "Джакарта" },
+          { value: "ny", label: "Нью-Йорк" },
+          { value: "paris", label: "Париж" }
+        ],
+        stores: [
+          { name: "GDP Lombok Flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
+          { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
+          { name: "GDP Paris Salon", address: "22 Place Vendome, 75001 Париж, Франція", phone: "+33 1 23 45 67 89" },
+          { name: "GDP New York Suite", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
+          { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Італія", phone: "+39 02 1234 5678" }
+        ]
+      },
+      inquiry: {
+        title: "Сертифікат автентичності – Genesis Digital Pearl (GDP)",
+        subtitle: "Цифрова ідентифікація для ваших цінних активів.",
+        conciergeLabel: "Статус concierge",
+        conciergeSub: "Потрібен елітний акаунт"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "Розсипні перли", backToShop: "Повернутися до магазину", quickBuy: "Купити зараз", items: [{ title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }, { title: "Незакріплена перлина Південного моря", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Браслети з перлів", backToShop: "Повернутися до магазину", quickBuy: "Купити зараз", items: [{ title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }, { title: "Елегантний перловий браслет", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Перлові сережки", backToShop: "Повернутися до магазину", quickBuy: "Купити зараз", items: [{ title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }, { title: "Сяючі перлові пусети", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Перлові намиста", backToShop: "Повернутися до магазину", quickBuy: "Купити зараз", items: [{ title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }, { title: "Акцентний перловий ряд", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Перлові кільця", backToShop: "Повернутися до магазину", quickBuy: "Купити зараз", items: [{ title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }, { title: "Королівське перлове кільце", price: "$1,500 - $5,500" }] },
+        "custom-orders": { title: "Індивідуальні шедеври", backToShop: "Повернутися до магазину", quickBuy: "Запит", items: [
+          { title: "Індивідуальна королівська тіара", price: "За запитом" },
+          { title: "Індивідуальний ювілейний ряд", price: "За запитом" },
+          { title: "Авторська брошка спадщини", price: "За запитом" }
+        ]}
+      }
+    },
+    login: {
+      title: "Ексклюзивний доступ",
+      description: "Увійдіть до приватного порталу інвестора.",
+      emailLabel: "Ім'я користувача або e-mail",
+      emailPlaceholder: "Введіть дані",
+      passwordLabel: "Ключ безпеки",
+      passwordPlaceholder: "••••••••",
+      signIn: "Підтвердити доступ",
+      forgotPassword: "Скинути ключ?",
+      noAccount: "Новий партнер?",
+      requestAccess: "Запит доступу",
+      securePortal: "Сесія з шифруванням 256-bit",
+      registeredSuccess: "Реєстрація успішна! Ваш акаунт активний, увійдіть.",
+      invalid: "Невірні дані. Доступ відхилено."
+    },
+    register: {
+      title: "Реєстрація партнера",
+      description: "Подайте заявку на доступ до люкс-екосистеми GDP.",
+      usernameLabel: "Унікальне ім'я користувача",
+      usernamePlaceholder: "наприклад Sterling_Asset",
+      nameLabel: "Повне юридичне ім'я",
+      namePlaceholder: "Як у документі",
+      emailLabel: "Корпоративна пошта",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "Контактний номер",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "Верифікація особи (KTP/паспорт)",
+      passwordLabel: "Ключ безпеки",
+      passwordPlaceholder: "Створіть надійний пароль",
+      passwordHint: "Мінімум 8 символів, великі літери і цифри.",
+      confirmPasswordLabel: "Підтвердьте ключ",
+      confirmPasswordPlaceholder: "Повторіть пароль",
+      referralLabel: "Код рекомендації (опційно)",
+      referralPlaceholder: "наприклад GDP-12345",
+      terms: "Подаючи заявку, ви погоджуєтесь з умовами сервісу та бізнес-етики.",
+      signUp: "Надіслати заявку",
+      hasAccount: "Вже партнер?",
+      signIn: "Увійти тут",
+      passwordMismatch: "Паролі не збігаються.",
+      passwordTooShort: "Реєстрація не вдалася: пароль має містити мінімум 8 символів.",
+      idPhotoMissing: "Додайте фото документа.",
+      duplicateAccount: "Ім'я користувача або e-mail вже зареєстровано.",
+      successTitle: "Реєстрація успішна!",
+      successDesc: "Ваш акаунт очікує верифікації. Увійдіть.",
+      fileSizeError: "Завеликий файл (макс 2MB)",
+      photoSelected: "Фото вибрано",
+      clickToUpload: "Натисніть, щоб завантажити фото документа"
+    },
+    profile: {
+      backToHome: "Повернутися до панелі",
+      badge: "Ідентичність акаунта",
+      title: "Профіль партнера",
+      description: "Керуйте своєю ідентичністю та переглядайте активи.",
+      statusActive: "Підтверджено",
+      statusPending: "Очікує аудит",
+      email: "Основний контакт",
+      username: "Ім'я користувача",
+      assetsTitle: "Цифровий портфель",
+      assetsEmpty: "Наразі активів у зберіганні немає.",
+      valuationTitle: "Оцінка портфеля",
+      balanceTitle: "Доступний баланс",
+      swapTitle: "SWAP",
+      purchaseValue: "Загальна інвестиція",
+      assetCount: "Кількість активів",
+      marketStatus: "Статус ринку",
+      logout: "Завершити сесію",
+      docAttached: "Документ додано",
+      guest: "Гостьовий користувач"
+    },
+    checkout: {
+      title: "Безпечна оплата",
+      badge: "Гарантована транзакція",
+      shippingTitle: "Доставка та обробка",
+      orderSummary: "Підсумок замовлення",
+      product: "Актив",
+      subtotal: "Вартість",
+      shipping: "Логістика",
+      total: "Загальна інвестиція",
+      placeOrder: "Підтвердити покупку",
+      successTitle: "Актив придбано!",
+      successDesc: "Ваше люксове придбання готується, і буде створено цифровий двійник.",
+      backToShop: "Повернутися до колекції",
+      fullName: "ПІБ",
+      address: "Адреса доставки",
+      city: "Місто",
+      zip: "Поштовий індекс",
+      phone: "Номер телефону",
+      paymentMethod: "Спосіб придбання",
+      bankTransfer: "Банківський переказ",
+      crypto: "Цифрова валюта (USDT)",
+      orderNote: "Особливі побажання"
+    },
+    footer: {
+      rights: "Всі права захищені. Створено з точністю та елегантністю.",
+      links: {
+        home: "Головна",
+        about: "Про нас",
+        contact: "ДОРОЖНЯ КАРТА",
+        directors: "Рада директорів"
+      }
+    },
+    bestSellerPage: {
+      title: "Найбільш бажане",
+      backToShop: "Повернутися до магазину",
+      quickBuy: "Переглянути",
+      items: [
+        { title: "Сережки з перлів Південного моря", price: "$2,800" },
+        { title: "Кільце Genesis Core", price: "$1,500" },
+        { title: "Намисто Lombok Pride", price: "$5,200" }
+      ]
+    },
+    newArrivals: {
+      title: "Свіжий врожай",
+      backToShop: "Повернутися до магазину",
+      sortBy: "Сортувати",
+      quickBuy: "Швидкий перегляд",
+      items: [{ title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }, { title: "Нова перлина Південного моря", price: "$1,200 - $8,000" }]
+    },
+    projects: {
+      badge: "Наші ініціативи",
+      title: "Поточні проєкти",
+      description: "Дізнайтесь, як ми трансформуємо індустрію люксових перлів через інновації та сталі практики.",
+      viewDetails: "Переглянути деталі",
+      items: [
+        { title: "Токенізація активів (RWA)", desc: "Перетворення фізичних запасів у цифрові активи.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "Сприяння глобальній торгівлі люксом.", slug: "cryptocurrency" },
+        { title: "Музей перлів GDP", desc: "Збереження морської спадщини.", slug: "gdp-museum-creation" },
+        { title: "NFT-сертифікація", desc: "Цифрове походження для фізичних коштовностей.", slug: "pearl-certification" },
+        { title: "Глобальна торговельна платформа", desc: "З'єднує Ломбок зі світом.", slug: "pearl-trading" }
+      ]
+    },
+    pearlDetails: {
+      backToHome: "Повернутися на головну",
+      title: "ПОХОДЖЕННЯ ТА МАЙСТЕРНІСТЬ ПЕРЛІВ",
+      subtitle: "Алхімія природи",
+      intro: "Перли Південного моря називають «Королевою перлів» завдяки їх великому розміру, товстому шару перламутру та глибокому блиску. У GDP ми документуємо кожен крок цього дивовижного процесу.",
+      karakteristikHeader: "Ключові характеристики",
+      characteristicsList: [
+        { title: "Блиск", desc: "Дзеркальне відбиття, що визначає найвищу якість перлів." },
+        { title: "Перламутр", desc: "Глибокі кристалічні шари, що забезпечують міцність та глибину." },
+        { title: "Поверхня", desc: "Гладкість і чистота зовнішньої поверхні перлини." },
+        { title: "Форма", desc: "Від ідеально круглих до художніх барокових форм." }
+      ],
+      sections: [
+        { title: "Цикл вирощування", content: "Наші перли ростуть у чистих, багатих на поживні речовини водах Ломбока. Устриця Pinctada Maxima ретельно доглядається до 3 років досвідченими дайверами, щоб забезпечити найкращі умови для формування перламутру." },
+        {
+          title: "Технологічна простежуваність",
+          content: "Кожна перлина GDP — це 'Smart Gem'. Інтегруючи RFID ще на джерелі, ми можемо точно перевірити устрицю, ферму та майстра, який створив цю перлину.",
+          subTitle: "Цифрова верифікація Genesis",
+          subContent: "Наша система сертифікації поєднує фізичну перлину з унікальним NFT. Цей цифровий сертифікат містить дані характеристик і записи походження, знижуючи ризик підробок на вторинному ринку."
+        }
+      ]
+    },
+    news: {
+      title: "Оновлення екосистеми",
+      description: "Слідкуйте за останніми новинами у сфері сталого вирощування, блокчейн-інновацій та глобальної торгівлі люксом.",
+      readMore: "Переглянути звіт",
+      visitCaption: "Офіційний технічний візит BPPMHKP (Бюро контролю якості та морської безпеки) на нашу переробну фабрику перлів Південного моря.",
+      items: [
+        { date: "12 жов 2024", title: "Віха вирощування Ломбок", desc: "Рекордний урожай завдяки AI-моніторингу якості води." },
+        { date: "28 вер 2024", title: "Розширення RWA", desc: "Запуск другої серії токенізованих ювелірних активів для європейського ринку." },
+        { date: "15 вер 2024", title: "Нагорода за сталість", desc: "GDP відзначено за океанобезпечні практики та підтримку місцевих громад." }
+      ]
+    },
+    financials: {
+      backToIRDeck: "Повернутися до IR Deck",
+      badge: "Фінансові метрики",
+      title: "Фінансова ефективність",
+      description: "Детальний аналіз потоків доходів, оцінки активів і обсягу екосистеми.",
+      metrics: {
+        revenue: "Зростання доходу", revenueDesc: "Стабільне зростання рік до року в люксовій торгівлі.",
+        ebitda: "Маржа EBITDA", ebitdaDesc: "Ефективне масштабування та гнучка інфраструктура.",
+        assets: "Загальні активи", assetsDesc: "Перевірені запаси перлів Південного моря.",
+        efficiency: "Коефіцієнт ефективності", efficiencyDesc: "Оптимізація вирощування за допомогою океанічних технологій."
+      },
+      strategy: {
+        title: "Капітальна стратегія",
+        content: "Ми пріоритезуємо капітальні інвестиції в розширення ферм Ломбока та посилення блокчейн-інфраструктури. Ми зберігаємо консервативний рівень левереджу для стабільності активів.",
+        tags: ["Низький левередж", "Висока ліквідність", "Стійкий ROI"]
+      }
+    },
+    governance: {
+      backToIRDeck: "Повернутися до Про нас",
+      badge: "Підзвітність",
+      title: "Корпоративне управління",
+      description: "Наша відданість етичному лідерству та прозорим бізнес-практикам.",
+      items: [
+        { title: "Нагляд ради", desc: "Регулярні аудити незалежними фірмами забезпечують фінансову прозорість." },
+        { title: "Етичне постачання", desc: "Суворе дотримання морського законодавства та чесних трудових практик на фермах." },
+        { title: "Blockchain-аудити", desc: "Незмінні аудити смарт-контрактів провідними фірмами кібербезпеки." },
+        { title: "Рамка відповідності", desc: "Повна відповідність міжнародним регуляціям торгівлі люксом і цифровими активами." }
+      ]
+    },
+    legal: {
+      backToAbout: "Повернутися до Про нас",
+      title: "Юридична інформація",
+      subtitle: "Регуляторна рамка та відповідність",
+      legalInfo: "Деталі заснування",
+      compliance: "Прозорість",
+      complianceDesc: "Наші операції регулярно аудіюються і відповідають усім морським і фінансовим правилам.",
+      details: {
+        entity: "PT. Genesis Digital Pearl",
+        year: "Засновано: 2018",
+        location: "Штаб: Ломбок, Індонезія",
+        association: "Член: Індонезійська асоціація торгівлі перлами"
+      },
+      content: "PT. Genesis Digital Pearl — юридично зареєстрована компанія в Республіці Індонезія. Ми працюємо під суворими ліцензіями на морське вирощування та люксову торгівлю. Наші цифрові рамки активів відповідають глобальним стандартам RWA-токенізації, забезпечуючи безпечне та відповідне середовище для всіх стейкхолдерів."
+    },
+    legalCompany: {
+      backToAbout: "Повернутися до Про нас",
+      title: "Юридична відповідність компанії",
+      subtitle: "Професійні стандарти досконалості",
+      sections: [
+        { title: "Регуляторна відповідність", content: "Ми суворо дотримуємось індонезійських морських законів та міжнародних стандартів торгівлі перлами, забезпечуючи законний і сертифікований експорт." },
+        { title: "Рамка цифрових активів", content: "Процес токенізації відповідає сучасним fintech-настановам і забезпечує безпечний регульований шлях для цифрових інвестицій у люкс." },
+        { title: "Протоколи безпеки", content: "Від фізичних сховищ до цифрового шифрування — кожен актив захищено провідними практиками безпеки." }
+      ],
+      quote: "Наші операції повністю відповідають національним і міжнародним законам для захисту активів і довіри партнерів."
+    },
+    direksi: {
+      subtitle: "Візіонерське лідерство",
+      backToAbout: "Повернутися до Про нас",
+      items: [
+        { name: "Alex Sterling", role: "Генеральний директор", desc: "Візіонер з 20-річним досвідом у люксовій перловій індустрії." },
+        { name: "Sarah Jenkins", role: "Технічний директор", desc: "Експерт з архітектури блокчейн і стійких океанічних технологій." },
+        { name: "Budi Santoso", role: "Операційний директор", desc: "Старший фермер, який забезпечує найвищі стандарти на фермах Ломбока." }
+      ],
+      quote: "Наше лідерство базується на чесності, інноваціях і глибокій відданості сталості перлової екосистеми."
+    },
+    farmer: {
+      backToHome: "Повернутися на головну",
+      badge: "Серце океану",
+      title: "Елітні фермери",
+      subtitle: "Майстри Ломбока",
+      intro: "Наш успіх побудований руками досвідчених дайверів і науковців, які присвячують життя мистецтву вирощування перлів.",
+      sections: [
+        { title: "Океанічна опіка", content: "Наша команда підтримує делікатний баланс рифів Ломбока, забезпечуючи стійке середовище для Pinctada Maxima." },
+        { title: "Майстерна нуклеація", content: "Точну хірургічну процедуру, що запускає формування перлини, виконують майстри з десятиліттями досвіду." },
+        { title: "Вплив на громади", content: "Ми підсилюємо місцеві громади елітним навчанням та стійкою зайнятістю." }
+      ],
+      quote: "Ми не просто вирощуємо перли; ми вирощуємо природне багатство архіпелагу для світу."
+    },
+    roadmap: {
+      badge: "Стратегічна дорожня карта",
+      title: "Курс у майбутнє",
+      description: "Наша подорож від індонезійської спадщини до глобальної екосистеми цифрового люксу й довіри.",
+      items: [
+        { title: "Фундамент і вирощування", desc: "Створити хаби вирощування в Ломбоку та розбудувати базову мережу партнерів у архіпелазі." },
+        { title: "Цифрова трансформація", desc: "Запустити NFT-систему походження та AI-моніторинг для сталого управління фермами." },
+        { title: "Глобальне розширення екосистеми", desc: "Розширити цифрову торгову платформу до Європи та запустити concierge-сервіси в Сінгапурі." },
+        { title: "Інтеграція цифрової валюти", desc: "Впровадити локальний utility token для глобальних транзакцій і винагород лояльності." },
+        { title: "Майбутні інновації", desc: "Очолити наступне покоління цифрових люкс-активів і повністю інтегрувати стійкі океанічні технології з глобальними фінансами." }
+      ]
+    },
+    investor: {
+      badge: "Партнерства екосистеми",
+      title: "Стратегічна бізнес-мережа",
+      description: "Приєднуйтесь до нашого глобального альянсу торговців люкс-комодіті, постачальників технологій та інституційних інвесторів.",
+      cta: "ДОСЛІДИТИ ЕКОСИСТЕМУ",
+      ecosystem: {
+        blockchain: "Безпечна технологія цифрового реєстру.",
+        rwa: "Токенізація фізичних активів.",
+        cultivation: "Елітне вирощування перлів у Ломбоку.",
+        museum: "Збереження історії та спадщини перлів.",
+        marketplace: "Глобальна платформа торгівлі люксом."
+      },
+      stats: {
+        growth: "Глобальне охоплення", growthVal: "24+", growthDesc: "Стратегічні вузли-партнери по всьому світу.",
+        security: "Зберігання активів", securityVal: "100%", securityDesc: "Застраховане фізичне та цифрове зберігання.",
+        returns: "Прогнозована дохідність", returnsVal: "18.5%", returnsDesc: "Річне зростання обсягу екосистеми."
+      },
+      transparency: {
+        title: "Прозорість і довіра",
+        description: "Ми надаємо комплексну звітність та відстеження активів у реальному часі для всіх партнерів.",
+        interestTitle: "Відносини з інвесторами",
+        interestDesc: "Доступ до фінансових звітів, стратегічних дорожніх карт і рамок управління через наш захищений документ-хаб.",
+        downloadCta: "ДОСТУП ДО IR DECK"
+      }
+    },
+    projectDetails: {
+      rwa: {
+        badge: "Еволюція активів",
+        title: "Токенізація Real World Asset (RWA)",
+        subtitle: "Майбутнє ліквідного люксу",
+        narrativeHeader: "Демократизація елітних товарів",
+        narrative: "Наш проєкт RWA перетворює фізичні запаси перлів Південного моря на високоліквідні цифрові активи. Фракційна токенізація великих врожаїв дозволяє інвесторам отримувати вигоду без витрат на фізичне зберігання та страхування.",
+        narrativeBadges: ["Підтримка блокчейну", "Миттєве врегулювання"],
+        budgetTitle: "Розподіл капіталу",
+        budgetText: "Стратегічні інвестиції в технології та безпечну фізичну інфраструктуру зберігання.",
+        budgetList: [
+          { cost: "$1.5M", item: "Технологічна інфраструктура", desc: "Розробка смарт-контрактів і платформи minting RWA." },
+          { cost: "$800K", item: "Безпека та зберігання", desc: "Фізичне зберігання класу A та страхування резервів." }
+        ],
+        benefitsTitle: "Переваги екосистеми",
+        benefitsText: "Відкриває цінність для інвесторів і виробників.",
+        benefitsList: [
+          { title: "Ліквідність 24/7", desc: "Торгуйте цифровими двійниками фізичних перлів на вторинних ринках." },
+          { title: "Стабільність активів", desc: "Захист від інфляції завдяки матеріальним люкс-активам." }
+        ],
+        ctaTitle: "Приєднуйтесь до руху RWA",
+        ctaButton: "Зв'язатися з партнерською командою"
+      },
+      crypto: {
+        badge: "Утиліта екосистеми",
+        title: "Інтеграція GDP Utility Token",
+        subtitle: "Глобальний стандарт торгівлі",
+        narrativeHeader: "Безшовна торгівля люксом",
+        narrative: "GDP Token — нативна валюта нашої екосистеми, створена для спрощення торгівлі між виробниками, ювелірними домами та колекціонерами. Усунення банківських затримок і високих комісій формує справді глобальний ринок для перлів Південного моря.",
+        narrativeBadges: ["Нативна екосистема", "Швидка торгівля"],
+        budgetTitle: "Бюджет розробки",
+        budgetText: "Пріоритет безпеки, відповідності та доступності.",
+        budgetList: [
+          { cost: "$2.2M", item: "Токеноміка та відповідність", desc: "Регуляторні ліцензії та валідація економічної моделі." },
+          { cost: "$1.2M", item: "Пули ліквідності", desc: "Стабільні курси обміну на люкс-маркетплейсі." }
+        ],
+        benefitsTitle: "Утиліта токена",
+        benefitsText: "Підвищує ефективність глобальної люкс-торгівлі.",
+        benefitsList: [
+          { title: "Нуль комісій", desc: "Жодних комісій за внутрішні транзакції в екосистемі GDP." },
+          { title: "Винагороди за стейкінг", desc: "Отримуйте винагороди за підтримку стабільності екосистеми." }
+        ],
+        ctaTitle: "Дослідіть валюту GDP",
+        ctaButton: "Переглянути whitepaper"
+      },
+      museum: {
+        badge: "Морська спадщина",
+        title: "Музей перлів GDP",
+        subtitle: "Збереження природної спадщини",
+        narrativeHeader: "Навчання та натхнення",
+        narrative: "Музей перлів GDP у серці Ломбока — сучасний простір, присвячений історії, науці та мистецтву вирощування перлів. Ми прагнемо зберегти морську спадщину Індонезії та показати технологічне майбутнє галузі.",
+        narrativeBadges: ["Культурний центр", "Глобальний туризм"],
+        budgetTitle: "Фінансування проєкту",
+        budgetText: "Багатоступенева стратегія будівництва та курирування.",
+        budgetList: [
+          { cost: "$3.5M", item: "Будівництво об'єкта", desc: "Архітектурний дизайн і стійкі матеріали." },
+          { cost: "$1.2M", item: "Курація та технології", desc: "Інтерактивні експозиції та придбання артефактів." }
+        ],
+        benefitsTitle: "Вплив і спільнота",
+        benefitsText: "Посилює Ломбок і зберігає історію Індонезії.",
+        benefitsList: [
+          { title: "Глобальний туризм", desc: "Приваблює міжнародних відвідувачів до узбережжя Ломбока." },
+          { title: "Освіта", desc: "Підготовка наступного покоління морських біологів і дайверів." }
+        ],
+        ctaTitle: "Відвідайте спадщину",
+        ctaButton: "Забронювати віртуальний тур"
+      },
+      pearlCertification: {
+        badge: "Абсолютна довіра",
+        title: "NFT-сертифікація походження",
+        subtitle: "Цифрове ДНК для кожного каменя",
+        narrativeHeader: "Усунення підробок",
+        narrative: "Кожна перлина GDP отримує безпечний NFT-сертифікат. Цей «Цифровий свідоцтво народження» відстежує кожен етап від нуклеації устриці до фінального продажу, забезпечуючи повну довіру до автентичності та якості.",
+        narrativeBadges: ["Захист від втручань", "Незмінний реєстр"],
+        budgetTitle: "Технічний бюджет",
+        budgetText: "Розробка протоколів micro-RFID і зв'язування з блокчейном.",
+        budgetList: [
+          { cost: "$900K", item: "Протокол R&D", desc: "Інтеграція micro-RFID для молодих устриць." },
+          { cost: "$600K", item: "Система minting", desc: "Автоматизована високопродуктивна платформа випуску NFT." }
+        ],
+        benefitsTitle: "Чому сертифікація важлива",
+        benefitsText: "Захищає цілісність високовартісних активів.",
+        benefitsList: [
+          { title: "Перепродажна вартість", desc: "Доведена автентичність підвищує цінність на вторинних ринках." },
+          { title: "Глобальна довіра", desc: "Визнаний стандарт міжнародної торгової відповідності." }
+        ],
+        ctaTitle: "Перевірити свій камінь",
+        ctaButton: "Перейти до валідатора"
+      },
+      pearlTrading: {
+        badge: "Глобальний вузол",
+        title: "B2B торговельна платформа",
+        subtitle: "Поєднуємо Ломбок зі світом",
+        narrativeHeader: "Ефективність прямої торгівлі",
+        narrative: "Наша торговельна платформа усуває посередників у ланцюгу постачання, дозволяючи ювелірним домам і колекціонерам купувати безпосередньо з джерела. З інтегрованою логістикою та автоматизованою митною документацією GDP задає новий стандарт люксової морської торгівлі.",
+        narrativeBadges: ["Пряме джерело", "Логістика AI"],
+        budgetTitle: "Бюджет виконання",
+        budgetText: "Ми розширюємо цифрову й фізичну логістичну присутність.",
+        budgetList: [
+          { cost: "$1.8M", item: "Двигун платформи", desc: "AI-узгодження замовлень і автоматизація логістики." },
+          { cost: "$700K", item: "Глобальні вузли", desc: "Регіональні логістичні центри в Сінгапурі та Парижі." }
+        ],
+        benefitsTitle: "Потужність торгівлі",
+        benefitsText: "Швидші, безпечніші та прозоріші транзакції.",
+        benefitsList: [
+          { title: "Справедлива ціна", desc: "Ринкові цінові орієнтири для виробників і покупців." },
+          { title: "Миттєва торгівля", desc: "Розрахунок за секунди через інтегровані блокчейн-рейли." }
+        ],
+        ctaTitle: "Почати торгівлю",
+        ctaButton: "Подати заявку на партнерський акаунт"
+      }
+    },
+    irDeck: {
+      backToInvestor: "Повернутися до бізнес-партнерів",
+      documentHub: "Центр документів",
+      title: "Investor Relations Deck",
+      description: "Наша комплексна бібліотека фінансових звітів, стратегічних дорожніх карт і документів корпоративного управління для зареєстрованих партнерів.",
+      sections: {
+        financials: "Фінансова ефективність", financialsDesc: "Детальний аналіз доходів та метрик екосистеми.",
+        roadmap: "Стратегічний шлях", roadmapDesc: "Наша 10-річна візія зростання цифрового люксу.",
+        governance: "Аудит і етика", governanceDesc: "Прозорість на базі блокчейн і етичні протоколи."
+      },
+      downloadNotice: "Для завантаження документів потрібен авторизований доступ. Усі дії фіксуються для аудиту безпеки."
+    },
+    digitalTransformationPage: {
+      backToHome: "Повернутися на головну",
+      badge: "Індустрія 4.0",
+      title: "Цифрова трансформація",
+      subtitle: "Протокол Genesis",
+      intro: "Genesis Digital Pearl на передовій інтеграції високовартісних морських товарів з технологією розподіленого реєстру.",
+      sections: [
+        { title: "Blockchain DNA", content: "Ми присвоюємо кожному фізичному каменю унікальну криптографічну ідентичність для повної прозорості." },
+        { title: "Ліквідність RWA", content: "Забезпечує фракційне володіння резервами перлів і відкриває глобальні ринки капіталу." },
+        { title: "Смарт-контракти", content: "Автоматизують протоколи торгівлі люксом для швидких і безпечних глобальних розрахунків." },
+        { title: "IoT-моніторинг", content: "Використовує сенсори океану в реальному часі для оптимізації вирощування та екологічного здоров'я." }
+      ],
+      ctaTitle: "Відчуйте майбутнє",
+      ctaButton: "Переглянути технічні характеристики"
     }
   },
   EL: {
