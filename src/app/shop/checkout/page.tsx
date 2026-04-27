@@ -187,9 +187,9 @@ export default function CheckoutPage() {
                       <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">
                         {data.productPreview}
                       </p>
-                      <div className="grid grid-cols-2 gap-4">
+                      <div className="grid grid-cols-1 gap-6">
                         {/* Product Photo */}
-                        <div className="relative aspect-square rounded-xl overflow-hidden border border-primary/10 group">
+                        <div className="relative aspect-video rounded-xl overflow-hidden border border-primary/10 group">
                           <Image 
                             src={productThumb.imageUrl} 
                             alt="Product Proof" 
@@ -201,7 +201,7 @@ export default function CheckoutPage() {
                           </div>
                         </div>
                         {/* Product Video */}
-                        <div className="relative aspect-square rounded-xl overflow-hidden border border-primary/10 bg-black group">
+                        <div className="relative aspect-video rounded-xl overflow-hidden border border-primary/10 bg-black group">
                           <video 
                             className="w-full h-full object-cover"
                             autoPlay
