@@ -21,6 +21,8 @@ export const translations = {
     common: {
       backToTop: "TOP",
       back: "Back",
+      previousSlide: "Previous slide",
+      nextSlide: "Next slide",
       approve: "Approve",
       reject: "Reject",
       view: "View",
@@ -696,6 +698,8 @@ export const translations = {
     common: {
       backToTop: "KE ATAS",
       back: "Kembali",
+      previousSlide: "Slide sebelumnya",
+      nextSlide: "Slide berikutnya",
       approve: "Setujui",
       reject: "Tolak",
       view: "Lihat",
@@ -1035,7 +1039,7 @@ export const translations = {
   },
   ZH: { 
     nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资者" }, 
-    common: { back: "返回", status: "状态", completed: "已完成" },
+    common: { back: "返回", previousSlide: "上一张幻灯片", nextSlide: "下一张幻灯片", status: "状态", completed: "已完成" },
     rarePearlExchange: { priceTitle: "本月珍珠价格", buyPriceTitle: "买入价", sellPriceTitle: "卖出价", cta: "查看市场", startNow: "现在开始", monthlyPriceValue: "12-14mm AAA+ 级", buyPriceValue: "USD 32,500 / 粒", sellPriceValue: "USD 26,000 / 粒" },
     shop: {
       badge: "甄选系列",
@@ -1072,7 +1076,93 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "GDP 系统", systemBadge: "技术基础" }
+    about: {
+      legacy: "公司简介",
+      title: "Genesis Digital Pearl",
+      description: "PT. Genesis Digital Pearl 是奢侈资产生态中的先行力量，致力于守护印尼珍珠传统，并融合前沿区块链溯源技术。",
+      description2: "我们的使命是在珍珠产业中建立全新的全球真实性与价值标准，连接传统工艺与现代数字金融。",
+      values: {
+        integrity: { title: "来源溯源", desc: "我们系列中的每一件珍品都由不可篡改的数字孪生支持，完整记录其从海洋到持有者的旅程。" },
+        excellence: { title: "培育养成", desc: "我们与龙目群岛的专业养殖伙伴合作，培育光泽与品质卓越的珍珠。" },
+        digitalTransformation: { title: "创新转型", desc: "我们通过代币化与安全托管，引领高价值资产迈向数字时代。" },
+        stability: { title: "RWA 生态", desc: "通过现实世界资产框架，将实体珍珠转化为稳定的数字资产。" },
+        businessPartner: { title: "全球拓展", desc: "构建国际战略网络，将印尼奢华珍品连接至全球高端市场。" }
+      },
+      readMore: "阅读更多",
+      boardOfDirectors: "董事会",
+      governanceTitle: "公司治理",
+      legalCompany: "法律合规",
+      companyDeed: "公司设立文件",
+      visionTitle: "愿景与使命",
+      visionText: "愿景：\n成为以印尼传承重新定义的全球领先综合奢华数字资产生态系统。\n\n使命：\n• 通过区块链整合提供毫不妥协的真实性。\n• 赋能本地养殖者接入全球市场。\n• 为长期投资者创造可持续价值。",
+      integrationTitle: "RFID 技术整合",
+      rfidText: "**Genesis Digital Pearl (GDP)** 采用先进 RFID 技术，彻底提升珍珠溯源能力。\n\n每一颗珍珠在生命周期早期即植入微型 RFID 芯片。这一安全数字身份可无缝追踪养殖过程，在交易节点确保绝对真实性，并在实体珍珠与区块链上的数字溯源之间建立防篡改连接。",
+      historyTitle: "成立时间",
+      teamTitle: "网络布局",
+      features: {
+        security: { title: "资产安全", desc: "为实体珍珠及其数字映射提供企业级保护。" },
+        precision: { title: "市场精度", desc: "AI 驱动估值模型，提供准确透明的定价基准。" }
+      },
+      systemTitle: "GDP 系统",
+      systemBadge: "技术基础"
+    },
+    footer: {
+      rights: "版权所有。以精准与优雅铸造。",
+      links: {
+        home: "首页",
+        about: "关于我们",
+        contact: "路线图",
+        directors: "董事会"
+      }
+    },
+    governance: {
+      backToIRDeck: "返回公司简介",
+      badge: "责任治理",
+      title: "公司治理",
+      description: "我们坚持道德领导力与透明商业实践。",
+      items: [
+        { title: "董事会监督", desc: "由独立机构定期审计，确保绝对财务透明。" },
+        { title: "合乎伦理的采购", desc: "在养殖基地严格遵守海事法规与公平劳工标准。" },
+        { title: "区块链审计", desc: "由领先网络安全机构执行不可篡改的智能合约审计。" },
+        { title: "合规框架", desc: "全面符合国际奢侈品贸易与数字资产监管要求。" }
+      ]
+    },
+    legal: {
+      backToAbout: "返回公司简介",
+      title: "法律信息",
+      subtitle: "监管框架与合规要求",
+      legalInfo: "实体信息",
+      compliance: "透明合规",
+      complianceDesc: "我们的运营接受定期审计，并遵守所有适用的海事与金融监管要求。",
+      details: {
+        entity: "PT. Genesis Digital Pearl",
+        year: "成立时间：2018",
+        location: "总部：印尼龙目岛",
+        association: "成员：印尼珍珠贸易协会"
+      },
+      content: "PT. Genesis Digital Pearl 是在印度尼西亚共和国合法注册的实体。我们在海洋养殖与奢侈资产贸易方面遵守严格许可制度。我们的数字资产框架旨在对齐新兴的全球 RWA 代币化标准，为所有利益相关方提供安全且合规的环境。"
+    },
+    legalCompany: {
+      backToAbout: "返回公司简介",
+      title: "公司法律合规",
+      subtitle: "专业卓越标准",
+      sections: [
+        { title: "监管合规", content: "我们严格遵守印尼海事法律与国际珍珠贸易标准，确保所有出口均获得认证并合法合规。" },
+        { title: "数字资产框架", content: "我们的代币化流程遵循最新金融科技指引，为数字奢华投资提供安全且受监管的路径。" },
+        { title: "安全协议", content: "从实体金库到数字加密，每一项资产都受到行业领先安全措施保护。" }
+      ],
+      quote: "我们的运营完全符合国内外相关法律，以保障资产安全和商业伙伴的信任。"
+    },
+    direksi: {
+      subtitle: "远见型领导层",
+      backToAbout: "返回公司简介",
+      items: [
+        { name: "Alex Sterling", role: "首席执行官", desc: "在高端珍珠产业拥有 20 年经验的远见型领导者。" },
+        { name: "Sarah Jenkins", role: "首席技术官", desc: "区块链架构与可持续海洋科技专家。" },
+        { name: "Budi Santoso", role: "运营总监", desc: "经验丰富的养殖专家，确保龙目基地维持最高标准。" }
+      ],
+      quote: "我们的领导力建立在诚信、创新以及对珍珠生态可持续发展的深度承诺之上。"
+    }
   },
   ES: { 
     nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "Inversor" }, 
@@ -1478,7 +1568,7 @@ export const translations = {
   },
   TH: { 
     nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
-    common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
+    common: { back: "กลับ", previousSlide: "สไลด์ก่อนหน้า", nextSlide: "สไลด์ถัดไป", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
     hero: {
       badge: "นิยามใหม่ของความสง่างามดิจิทัล",
       description: "PT. Genesis Digital Pearl เริ่มต้นเส้นทางเมื่อ 17 ปีก่อนในฐานะผู้บุกเบิกการค้นหาความมั่งคั่งทางทะเลของหมู่เกาะอินโดนีเซีย จากการออกเรือเล็กในยุคแรกสู่การทำงานใกล้ชิดกับนักดำน้ำพื้นบ้านและชุมชนท้องถิ่น เราได้ค้นพบไข่มุกธรรมชาติ ไข่มุกมรดก และสมบัติทางทะเลหายากที่หล่อหลอมวิสัยทัศน์ระยะยาวของเรา\n\nในช่วงกลางทศวรรษ 2010 เราได้สร้างความร่วมมือด้านการเพาะเลี้ยงไข่มุกในน่านน้ำลอมบอก และขยายเครือข่ายเชิงกลยุทธ์จนกลายเป็นส่วนหนึ่งของสมาคมการค้าไข่มุกชั้นนำของอินโดนีเซีย ตั้งแต่นั้นมา ความท้าทายในอุตสาหกรรมยิ่งตอกย้ำความมุ่งมั่นของเราต่อการค้าไข่มุกที่แท้จริง โปร่งใส และมีมาตรฐานระดับโลก\n\nวันนี้ **Genesis Digital Pearl** ได้พัฒนาเป็นระบบนิเวศดิจิทัลที่เชื่อมความหรูหราจากธรรมชาติของอินโดนีเซียเข้ากับตลาดและนักลงทุนทั่วโลก เราไม่ใช่เพียงบริษัทไข่มุก แต่เป็นแพลตฟอร์มที่มองไปข้างหน้าสำหรับการค้าสินค้าหรูแบบบูรณาการ ยั่งยืน และขับเคลื่อนด้วยเทคโนโลยี เปิดโอกาสให้นักลงทุนได้มีส่วนร่วมในบทใหม่บนเวทีโลก",
@@ -1662,6 +1752,52 @@ export const translations = {
         interestDesc: "เข้าถึงรายงานการเงินโดยละเอียด แผนงานเชิงกลยุทธ์ และกรอบธรรมาภิบาลในศูนย์เอกสารที่ปลอดภัยของเรา",
         downloadCta: "เข้าสู่ IR DECK"
       }
+    },
+    projects: {
+      badge: "โครงการของเรา",
+      title: "โครงการปัจจุบัน",
+      description: "ค้นพบว่าเรากำลังเปลี่ยนอุตสาหกรรมไข่มุกหรูผ่านเทคโนโลยีนวัตกรรมและแนวทางที่ยั่งยืนอย่างไร",
+      viewDetails: "ดูรายละเอียด",
+      items: [
+        { title: "การโทเคนไนซ์สินทรัพย์ (RWA)", desc: "เปลี่ยนสต็อกจริงให้เป็นสินทรัพย์ดิจิทัล", slug: "real-world-asset" },
+        { title: "โทเคนยูทิลิตี GDP", desc: "ขับเคลื่อนการค้าสินค้าหรูระดับโลก", slug: "cryptocurrency" },
+        { title: "พิพิธภัณฑ์ไข่มุก GDP", desc: "อนุรักษ์มรดกทางทะเล", slug: "gdp-museum-creation" },
+        { title: "การรับรองแบบ NFT", desc: "หลักฐานแหล่งที่มาดิจิทัลสำหรับอัญมณีจริง", slug: "pearl-certification" },
+        { title: "แพลตฟอร์มการค้าระดับโลก", desc: "เชื่อมลอมบอกสู่เวทีโลก", slug: "pearl-trading" }
+      ]
+    },
+    pearlDetails: {
+      backToHome: "กลับสู่หน้าแรก",
+      title: "ต้นกำเนิดและงานฝีมือของไข่มุก",
+      subtitle: "ความมหัศจรรย์แห่งธรรมชาติ",
+      intro: "ไข่มุกเซาท์ซีได้รับการขนานนามว่าเป็น 'ราชินีแห่งไข่มุก' ด้วยขนาดที่โดดเด่น ชั้นมุกที่หนา และความแวววาวลุ่มลึก ที่ GDP เราบันทึกทุกขั้นตอนของการสร้างอันน่าอัศจรรย์นี้",
+      karakteristikHeader: "คุณลักษณะสำคัญ",
+      characteristicsList: [
+        { title: "ความวาว", desc: "การสะท้อนดั่งกระจกที่กำหนดคุณภาพของไข่มุกชั้นเลิศ" },
+        { title: "ชั้นมุก", desc: "ชั้นผลึกที่ลึกแน่น มอบทั้งความทนทานและมิติ" },
+        { title: "พื้นผิว", desc: "ความเรียบเนียนและความบริสุทธิ์ของผิวด้านนอกของไข่มุก" },
+        { title: "รูปทรง", desc: "ตั้งแต่ทรงกลมสมบูรณ์แบบไปจนถึงทรงบาโรกเชิงศิลป์" }
+      ],
+      sections: [
+        { title: "วงจรการเพาะเลี้ยง", content: "ไข่มุกของเราเติบโตในน่านน้ำลอมบอกที่บริสุทธิ์และอุดมด้วยสารอาหาร นานถึง 3 ปีที่หอย Pinctada Maxima ได้รับการดูแลอย่างพิถีพิถันโดยนักดำน้ำผู้เชี่ยวชาญ เพื่อให้มีสุขภาพและสภาพแวดล้อมที่เหมาะสมต่อการสร้างชั้นมุก" },
+        {
+          title: "การตรวจสอบย้อนกลับด้วยเทคโนโลยี",
+          content: "ไข่มุก GDP ทุกเม็ดคือ 'Smart Gem' ด้วยการผสานเทคโนโลยี RFID ตั้งแต่ต้นทาง เราจึงสามารถยืนยันหอย ฟาร์ม และช่างผู้รับผิดชอบในการสร้างไข่มุกเม็ดนั้นได้อย่างแม่นยำ",
+          subTitle: "การยืนยันตัวตนดิจิทัลของ Genesis",
+          subContent: "ระบบรับรองกรรมสิทธิ์ของเราจะเชื่อมไข่มุกจริงเข้ากับ NFT ที่มีเอกลักษณ์เฉพาะ ใบรับรองดิจิทัลนี้บรรจุข้อมูลลักษณะเฉพาะและบันทึกแหล่งที่มาทั้งหมด ช่วยลดความเสี่ยงของสินค้าปลอมในตลาดรอง"
+        }
+      ]
+    },
+    news: {
+      title: "อัปเดตระบบนิเวศ",
+      description: "ติดตามความเคลื่อนไหวล่าสุดของเราในด้านการเพาะเลี้ยงอย่างยั่งยืน ความก้าวหน้าด้านบล็อกเชน และการค้าสินค้าหรูระดับโลก",
+      readMore: "ดูรายงาน",
+      visitCaption: "การเยี่ยมชมเชิงเทคนิคอย่างเป็นทางการโดย BPPMHKP (สำนักงานควบคุมและรับรองคุณภาพผลิตภัณฑ์ประมงและความปลอดภัยทางทะเล) ณ โรงงานแปรรูปไข่มุกเซาท์ซีของเรา",
+      items: [
+        { date: "12 ต.ค. 2024", title: "ความก้าวหน้าการเพาะเลี้ยงลอมบอก", desc: "ประสิทธิภาพการเก็บเกี่ยวทำสถิติใหม่ผ่านระบบตรวจวัดคุณภาพน้ำด้วย AI" },
+        { date: "28 ก.ย. 2024", title: "การขยาย RWA", desc: "เปิดตัวสินทรัพย์เครื่องประดับชั้นสูงแบบโทเคนไนซ์ชุดที่สองสำหรับตลาดยุโรป" },
+        { date: "15 ก.ย. 2024", title: "รางวัลด้านความยั่งยืน", desc: "GDP ได้รับการยอมรับด้านแนวปฏิบัติการเพาะเลี้ยงที่ปลอดภัยต่อมหาสมุทรและการเสริมพลังชุมชนท้องถิ่น" }
+      ]
     }
   },
   NL: { 
