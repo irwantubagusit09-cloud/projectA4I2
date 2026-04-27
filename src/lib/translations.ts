@@ -5,11 +5,11 @@ export const translations = {
       home: "Home",
       about: "About",
       news: "News",
-      contact: "ROAD MAP",
+      contact: "Roadmap",
       investor: "Business Partners",
       projects: "Projects",
       governance: "Governance",
-      getStarted: "INVESTOR",
+      getStarted: "Investor",
       shop: "SHOP",
       services: "Services",
       profile: "Profile",
@@ -105,11 +105,11 @@ export const translations = {
       badge: "Redefining Digital Elegance",
       title1: "GENESIS",
       title2: "DIGITAL PEARL",
-      description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From simple voyages on small boats to interactions with traditional divers and local communities, we discovered natural pearls, ancient pearls, and rare artifacts that became the foundation of our grand vision.\n\nIn mid-2010, we established pearl cultivation partnerships in Lombok waters and expanded our strategic network to become part of the largest pearl trade association in Indonesia. Since then, we have continued to be tempered by industry challenges, strengthening our commitment to providing authentic, transparent, and world-class pearl trade.\n\nNow, **Genesis Digital Pearl** has transformed into a digital ecosystem, connecting Indonesia's natural luxury with global markets and investors. We are not just a pearl company, but a movement towards the future of integrated, sustainable, and technology-based luxury goods trade—opening opportunities for investors to be part of a new history on the world stage.",
+      description: "PT. Genesis Digital Pearl began its journey 17 years ago as a pioneer in uncovering the marine wealth of the Indonesian archipelago. From early voyages on small boats to close collaboration with traditional divers and local communities, we discovered natural pearls, heritage pearls, and rare marine treasures that shaped our long-term vision.\n\nBy the mid-2010s, we had established pearl cultivation partnerships in the waters of Lombok and expanded our strategic network to become part of one of Indonesia's leading pearl trade associations. Since then, industry challenges have only strengthened our commitment to authentic, transparent, and world-class pearl commerce.\n\nToday, **Genesis Digital Pearl** has evolved into a digital ecosystem that connects Indonesia's natural luxury with global markets and investors. We are not only a pearl company, but a forward-looking platform for integrated, sustainable, and technology-enabled luxury trade—opening new opportunities for investors to take part in a new chapter on the world stage.",
       ctaPrimary: "Best Selling",
       ctaSecondary: "Projects",
-      missionLabel: "Core value",
-      missionText: "• Our commitment: products are safe from producer to consumer with authentic traceability technology.\n• The only pearl industry transforming using NFT digital certificates.\n• Managing asset value to be more transparent and valuable in the future.",
+      missionLabel: "Core Values",
+      missionText: "• We safeguard every product from producer to consumer through trusted traceability technology.\n• We are pioneering pearl-sector transformation through NFT-based digital certification.\n• We strengthen asset value through greater transparency, trust, and long-term relevance.",
     },
     about: {
       legacy: "Company Profile",
@@ -118,8 +118,8 @@ export const translations = {
       description2: "Our mission is to establish a new global standard for authenticity and value in the pearl industry, creating a bridge between traditional craftsmanship and modern digital finance.",
       values: {
         integrity: { title: "Provenance", desc: "Every gem in our collection is backed by an immutable digital twin, ensuring its journey from ocean to owner is fully documented." },
-        excellence: { title: "Budidaya", desc: "We partner with elite cultivators in the Lombok archipelago to nurture pearls of extraordinary luster and quality." },
-        digitalTransformation: { title: "Inovasi", desc: "Leading the transition of high-value assets into the digital age through tokenization and secure custody." },
+        excellence: { title: "Cultivation", desc: "We partner with expert cultivators across the Lombok archipelago to nurture pearls of exceptional luster and quality." },
+        digitalTransformation: { title: "Innovation", desc: "We are leading the transition of high-value assets into the digital era through tokenization and secure custody." },
         stability: { title: "RWA Ecosystem", desc: "Transforming physical pearls into stable digital assets through Real World Asset (RWA) frameworks." },
         businessPartner: { title: "Global Expansion", desc: "Building a strategic international network to connect Indonesian luxury with elite global markets." }
       },
@@ -127,7 +127,7 @@ export const translations = {
       boardOfDirectors: "Board of Directors",
       governanceTitle: "Corporate Governance",
       legalCompany: "Legal Compliance",
-      companyDeed: "Constitutional Deed",
+      companyDeed: "Deed of Establishment",
       visionTitle: "Vision & Mission",
       visionText: "Vision:\nTo be the world's leading ecosystem for integrated luxury digital assets, redefined through Indonesian heritage.\n\nMission:\n• To provide uncompromised authenticity through blockchain integration.\n• To empower local cultivators through global market access.\n• To create sustainable value for long-term investors.",
       integrationTitle: "RFID Technology Integration",
@@ -172,12 +172,12 @@ export const translations = {
     shop: {
       badge: "The Collection",
       title: "Curated Luxury",
-      description: "Explore our collection of elite pearls and digital assets, each representing the perfect fusion of nature and technology.",
+      description: "Explore our collection of elite pearls and digital assets, each expressing the refined meeting point between nature and technology.",
       buyNow: "Select",
       categories: {
         newArrivals: "New Arrivals",
         shopAll: "Shop All",
-        shopAllItems: ["LOOSE PEARL", "SOUTH SEA PEARL BARACELETS", "SOUTH SEA PEARL EARRING", "SOUTH SEA PEARL NECKLACE", "SOUTH SEA PEARL RING"],
+        shopAllItems: ["LOOSE PEARLS", "SOUTH SEA PEARL BRACELETS", "SOUTH SEA PEARL EARRINGS", "SOUTH SEA PEARL NECKLACES", "SOUTH SEA PEARL RINGS"],
         collections: "Collections",
         bestSeller: "Best Seller",
         bespoke: "Bespoke Jewelry Services"
@@ -201,14 +201,14 @@ export const translations = {
         button: "Shop the Collection"
       },
       storeLocator: {
-        title: "STORE LOCATOR",
+        title: "Store Locator",
         countryPlaceholder: "Select Country",
         regionPlaceholder: "Select Region",
         zipPlaceholder: "Zip Code",
         search: "SEARCH",
-        currentLocation: "USE MY LOCATION",
+        currentLocation: "Use My Location",
         tel: "Tel",
-        directions: "DIRECTIONS",
+        directions: "Directions",
         countries: [
           { value: "id", label: "Indonesia" },
           { value: "us", label: "United States" },
@@ -223,7 +223,7 @@ export const translations = {
           { value: "paris", label: "Paris" }
         ],
         stores: [
-          { name: "GDP Lombok flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDP Lombok Flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
           { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
           { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
           { name: "GDP Paris Salon", address: "22 Place Vendôme, 75001 Paris, France", phone: "+33 1 23 45 67 89" },
@@ -232,7 +232,7 @@ export const translations = {
         ]
       },
       inquiry: {
-        title: "Sertifikat Keaslian – Genesis Digital Pearl (GDP)",
+        title: "Certificate of Authenticity – Genesis Digital Pearl (GDP)",
         subtitle: "A digital identification for your high-value assets.",
         conciergeLabel: "Concierge Status",
         conciergeSub: "Elite Account Holder Required"
@@ -1022,9 +1022,27 @@ export const translations = {
     }
   },
   ZH: { 
-    nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资" }, 
+    nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资者" }, 
     common: { back: "返回", status: "状态", completed: "已完成" },
     rarePearlExchange: { priceTitle: "本月珍珠价格", buyPriceTitle: "买入价", sellPriceTitle: "卖出价", cta: "查看市场", startNow: "现在开始", monthlyPriceValue: "12-14mm AAA+ 级", buyPriceValue: "USD 32,500 / 粒", sellPriceValue: "USD 26,000 / 粒" },
+    shop: {
+      badge: "甄选系列",
+      title: "精选奢华",
+      buyNow: "选择",
+      categories: {
+        newArrivals: "新品",
+        shopAll: "查看全部",
+        collections: "系列",
+        bestSeller: "畅销精选"
+      },
+      collectionSection: { label: "臻选珍藏", button: "浏览系列" },
+      papillionSection: { label: "安全认证", title: "真实性证书", button: "浏览系列" },
+      storeLocator: { title: "门店位置", currentLocation: "使用我的位置", directions: "路线" },
+      inquiry: {
+        title: "Genesis Digital Pearl (GDP) 真实性证书",
+        subtitle: "为您的高价值资产提供数字身份。"
+      }
+    },
     contact: {
       badge: "保持联系",
       title: "联系我们",
@@ -1045,9 +1063,27 @@ export const translations = {
     about: { systemTitle: "GDP 系统", systemBadge: "技术基础" }
   },
   ES: { 
-    nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "INVERSOR" }, 
+    nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "Inversor" }, 
     common: { back: "Volver", status: "Estado", completed: "COMPLETADO" },
     rarePearlExchange: { priceTitle: "PRECIO DE LA PERLA ESTE MES", buyPriceTitle: "PRECIO DE COMPRA", sellPriceTitle: "PRECIO DE VENTA", cta: "Ver Mercado", startNow: "Empezar Ahora", monthlyPriceValue: "Selección AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Unidad", sellPriceValue: "USD 26,000 / Unidad" },
+    shop: {
+      badge: "La Colección",
+      title: "Lujo Seleccionado",
+      buyNow: "Seleccionar",
+      categories: {
+        newArrivals: "Nuevos Ingresos",
+        shopAll: "Ver Todo",
+        collections: "Colecciones",
+        bestSeller: "Más Vendidos"
+      },
+      collectionSection: { label: "Selección Exquisita", button: "Explorar la Colección" },
+      papillionSection: { label: "Autenticación Segura", title: "CERTIFICADO DE AUTENTICIDAD", button: "Explorar la Colección" },
+      storeLocator: { title: "Localizador de Tiendas", currentLocation: "Usar Mi Ubicación", directions: "Indicaciones" },
+      inquiry: {
+        title: "Certificado de Autenticidad - Genesis Digital Pearl (GDP)",
+        subtitle: "Una identificación digital para sus activos de alto valor."
+      }
+    },
     contact: {
       badge: "Ponte en contacto",
       title: "Contáctenos",
@@ -1068,9 +1104,27 @@ export const translations = {
     about: { systemTitle: "EL SISTEMA GDP", systemBadge: "Fundación Tecnológica" }
   },
   FR: { 
-    nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "INVESTISSEUR" }, 
-    common: { back: "Retour", status: "Statut", completed: "TERMINÉ" },
-    rarePearlExchange: { priceTitle: "PRIX DE LA PERLE CE MOIS-CI", buyPriceTitle: "PRIX D'ACHAT", sellPriceTitle: "PRIX D'VENTE", cta: "Voir le Marché", startNow: "Commencer Maintenant", monthlyPriceValue: "Sélection AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Pièce", sellPriceValue: "USD 26,000 / Pièce" },
+    nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "Investisseur" }, 
+    common: { back: "Retour", status: "Statut", completed: "Terminé" },
+    rarePearlExchange: { priceTitle: "PRIX DE LA PERLE CE MOIS-CI", buyPriceTitle: "PRIX D'ACHAT", sellPriceTitle: "PRIX DE VENTE", cta: "Voir le Marché", startNow: "Commencer maintenant", monthlyPriceValue: "Sélection AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Pièce", sellPriceValue: "USD 26,000 / Pièce" },
+    shop: {
+      badge: "La Collection",
+      title: "Luxe Sélectionné",
+      buyNow: "Sélectionner",
+      categories: {
+        newArrivals: "Nouveautés",
+        shopAll: "Voir Tout",
+        collections: "Collections",
+        bestSeller: "Meilleures Ventes"
+      },
+      collectionSection: { label: "Sélection Exquise", button: "Découvrir la Collection" },
+      papillionSection: { label: "Authentification Sécurisée", title: "CERTIFICAT D'AUTHENTICITÉ", button: "Découvrir la Collection" },
+      storeLocator: { title: "Localisateur de Boutiques", currentLocation: "Utiliser Ma Position", directions: "Itinéraire" },
+      inquiry: {
+        title: "Certificat d'Authenticité - Genesis Digital Pearl (GDP)",
+        subtitle: "Une identification numérique pour vos actifs de grande valeur."
+      }
+    },
     contact: {
       badge: "Entrer en contact",
       title: "Contactez-nous",
@@ -1094,6 +1148,24 @@ export const translations = {
     nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
     common: { back: "戻る", status: "ステータス", completed: "完了" },
     rarePearlExchange: { priceTitle: "今月のパールの価格", buyPriceTitle: "購入価格", sellPriceTitle: "販売価格", cta: "市場を見る", startNow: "今すぐ始める", monthlyPriceValue: "12-14mm AAA+ セレクション", buyPriceValue: "USD 32,500 / 粒", sellPriceValue: "USD 26,000 / 粒" },
+    shop: {
+      badge: "コレクション",
+      title: "厳選されたラグジュアリー",
+      buyNow: "選択する",
+      categories: {
+        newArrivals: "新着商品",
+        shopAll: "すべて見る",
+        collections: "コレクション",
+        bestSeller: "ベストセラー"
+      },
+      collectionSection: { label: "珠玉のセレクション", button: "コレクションを見る" },
+      papillionSection: { label: "安全な認証", title: "真正性証明書", button: "コレクションを見る" },
+      storeLocator: { title: "店舗検索", currentLocation: "現在地を使用", directions: "道順" },
+      inquiry: {
+        title: "真正性証明書 - Genesis Digital Pearl (GDP)",
+        subtitle: "高価値資産のためのデジタル識別情報。"
+      }
+    },
     contact: {
       badge: "お問い合わせ",
       title: "お問い合わせ",
@@ -1114,9 +1186,27 @@ export const translations = {
     about: { systemTitle: "GDPシステム", systemBadge: "技術基盤" }
   },
   DE: { 
-    nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "INVESTOR" }, 
+    nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "Investor" }, 
     common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" },
-    rarePearlExchange: { priceTitle: "PERLENPREIS DIESEN MONAT", buyPriceTitle: "KAUFPREIS", sellPriceTitle: "VERKAUFSPREIS", cta: "Marktplatz ansehen", startNow: "Jetzt Starten", monthlyPriceValue: "12-14mm AAA+ Selektion", buyPriceValue: "USD 32,500 / Stück", sellPriceValue: "USD 26,000 / Stück" },
+    rarePearlExchange: { priceTitle: "PERLENPREIS DIESEN MONAT", buyPriceTitle: "KAUFPREIS", sellPriceTitle: "VERKAUFSPREIS", cta: "Marktplatz ansehen", startNow: "Jetzt starten", monthlyPriceValue: "12-14mm AAA+ Selektion", buyPriceValue: "USD 32,500 / Stück", sellPriceValue: "USD 26,000 / Stück" },
+    shop: {
+      badge: "Die Kollektion",
+      title: "Kuratiertes Luxussegment",
+      buyNow: "Auswählen",
+      categories: {
+        newArrivals: "Neuheiten",
+        shopAll: "Alle Anzeigen",
+        collections: "Kollektionen",
+        bestSeller: "Bestseller"
+      },
+      collectionSection: { label: "Exquisite Auswahl", button: "Kollektion entdecken" },
+      papillionSection: { label: "Sichere Authentifizierung", title: "ECHTHEITSZERTIFIKAT", button: "Kollektion entdecken" },
+      storeLocator: { title: "Standortfinder", currentLocation: "Meinen Standort verwenden", directions: "Route" },
+      inquiry: {
+        title: "Echtheitszertifikat - Genesis Digital Pearl (GDP)",
+        subtitle: "Eine digitale Identität für Ihre hochwertigen Vermögenswerte."
+      }
+    },
     contact: {
       badge: "Kontakt aufnehmen",
       title: "Kontaktieren Sie uns",
@@ -1140,6 +1230,24 @@ export const translations = {
     nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج", getStarted: "مستثمر" }, 
     common: { back: "رجوع", status: "الحالة", completed: "مكتمل" },
     rarePearlExchange: { priceTitle: "سعر اللؤلؤ هذا الشهر", buyPriceTitle: "سعر الشراء", sellPriceTitle: "سعر البيع", cta: "عرض السوق", startNow: "ابدأ الآن", monthlyPriceValue: "اختيار AAA+ 12-14 ملم", buyPriceValue: "32,500 دولار / للحبة", sellPriceValue: "26,000 دولار / للحبة" },
+    shop: {
+      badge: "المجموعة",
+      title: "فخامة منتقاة",
+      buyNow: "اختيار",
+      categories: {
+        newArrivals: "وصل حديثاً",
+        shopAll: "عرض الكل",
+        collections: "المجموعات",
+        bestSeller: "الأكثر مبيعاً"
+      },
+      collectionSection: { label: "اختيار فاخر", button: "استكشاف المجموعة" },
+      papillionSection: { label: "توثيق آمن", title: "شهادة الأصالة", button: "استكشاف المجموعة" },
+      storeLocator: { title: "محدد المتاجر", currentLocation: "استخدم موقعي", directions: "الاتجاهات" },
+      inquiry: {
+        title: "شهادة الأصالة - Genesis Digital Pearl (GDP)",
+        subtitle: "هوية رقمية لأصولك عالية القيمة."
+      }
+    },
     contact: {
       badge: "تواصل معنا",
       title: "اتصل بنا",
@@ -1160,9 +1268,27 @@ export const translations = {
     about: { systemTitle: "نظام GDP", systemBadge: "الأساس التكنولوجي" }
   },
   RU: { 
-    nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "ИНВЕСТОР" }, 
+    nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "Инвестор" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
     rarePearlExchange: { priceTitle: "ЦЕНА ЖЕМЧУГА В ЭТОМ МЕСЯЦЕ", buyPriceTitle: "ЦЕНА ПОКУПКИ", sellPriceTitle: "ЦЕНА ПРОДАЖИ", cta: "Посмотреть Маркетплейс", startNow: "Начать Сейчас", monthlyPriceValue: "Отбор AAA+ 12-14мм", buyPriceValue: "32 500 USD / шт.", sellPriceValue: "26 000 USD / шт." },
+    shop: {
+      badge: "Коллекция",
+      title: "Кураторская роскошь",
+      buyNow: "Выбрать",
+      categories: {
+        newArrivals: "Новые поступления",
+        shopAll: "Смотреть всё",
+        collections: "Коллекции",
+        bestSeller: "Хиты продаж"
+      },
+      collectionSection: { label: "Изысканный выбор", button: "Смотреть коллекцию" },
+      papillionSection: { label: "Надёжная аутентификация", title: "СЕРТИФИКАТ ПОДЛИННОСТИ", button: "Смотреть коллекцию" },
+      storeLocator: { title: "Поиск бутиков", currentLocation: "Использовать моё местоположение", directions: "Маршрут" },
+      inquiry: {
+        title: "Сертификат подлинности - Genesis Digital Pearl (GDP)",
+        subtitle: "Цифровая идентификация для ваших ценных активов."
+      }
+    },
     contact: {
       badge: "Связаться с нами",
       title: "Контакты",
@@ -1186,6 +1312,24 @@ export const translations = {
     nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃", getStarted: "투자자" }, 
     common: { back: "뒤로", status: "상태", completed: "완료" },
     rarePearlExchange: { priceTitle: "이번 달 진주 가격", buyPriceTitle: "매입 가격", sellPriceTitle: "판매 가격", cta: "마켓플레이스 보기", startNow: "지금 시작하기", monthlyPriceValue: "12-14mm AAA+ 선별", buyPriceValue: "USD 32,500 / 개", sellPriceValue: "USD 26,000 / 개" },
+    shop: {
+      badge: "컬렉션",
+      title: "엄선된 럭셔리",
+      buyNow: "선택",
+      categories: {
+        newArrivals: "신상품",
+        shopAll: "전체 보기",
+        collections: "컬렉션",
+        bestSeller: "베스트셀러"
+      },
+      collectionSection: { label: "정교한 셀렉션", button: "컬렉션 보기" },
+      papillionSection: { label: "안전한 인증", title: "진품 인증서", button: "컬렉션 보기" },
+      storeLocator: { title: "매장 찾기", currentLocation: "내 위치 사용", directions: "길찾기" },
+      inquiry: {
+        title: "진품 인증서 - Genesis Digital Pearl (GDP)",
+        subtitle: "고가 자산을 위한 디지털 식별 정보입니다."
+      }
+    },
     contact: {
       badge: "문의하기",
       title: "연락처",
@@ -1193,7 +1337,7 @@ export const translations = {
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Korea",
+      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
         email: "공식 문의",
         phone: "컨시어지 라인",
@@ -1206,7 +1350,7 @@ export const translations = {
     about: { systemTitle: "GDP 시스템", systemBadge: "기술 기반" }
   },
   IT: { 
-    nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "INVESTITORE" }, 
+    nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "Investitore" }, 
     common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" },
     rarePearlExchange: { priceTitle: "PREZZO DELLA PERLA QUESTO MESE", buyPriceTitle: "PREZZO DI ACQUISTO", sellPriceTitle: "PREZZO DI VENDITA", cta: "Vedi Mercato", startNow: "Inizia Ora", monthlyPriceValue: "Selezione AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Pezzo", sellPriceValue: "USD 26,000 / Pezzo" },
     contact: {
@@ -1229,13 +1373,13 @@ export const translations = {
     about: { systemTitle: "IL SISTEMA GDP", systemBadge: "Fondazione Tecnologica" }
   },
   PT: { 
-    nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "INVESTIDOR" }, 
-    common: { back: "Volver", status: "Status", completed: "CONCLUÍDO" },
+    nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "Investidor" }, 
+    common: { back: "Voltar", status: "Status", completed: "Concluído" },
     rarePearlExchange: { priceTitle: "PREÇO DA PÉROLA ESTE MÊS", buyPriceTitle: "PREÇO DE COMPRA", sellPriceTitle: "PREÇO DE VENDA", cta: "Ver Marketplace", startNow: "Começar Agora", monthlyPriceValue: "Seleção AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Unidade", sellPriceValue: "USD 26,000 / Unidade" },
     contact: {
       badge: "Entre em contato",
       title: "Fale Conosco",
-      description: "Nossa equipe de concierge está disponible para ajudá-lo com verificação de ativos, aquisições privadas e consultas de comércio global.",
+      description: "Nossa equipe de concierge está disponível para ajudá-lo com verificação de ativos, aquisições privadas e consultas de comércio global.",
       emailContent: "concierge@genesisdigitalpearl.com",
       phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
@@ -1252,7 +1396,7 @@ export const translations = {
     about: { systemTitle: "O SISTEMA GDP", systemBadge: "Fundação Tecnológica" }
   },
   HI: { 
-    nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकan", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
+    nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकान", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
     common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" },
     rarePearlExchange: { priceTitle: "इस महीने मोती की कीमत", buyPriceTitle: "खरीद मूल्य", sellPriceTitle: "बिक्री मूल्य", cta: "मार्केटप्लेस देखें", startNow: "अभी शुरू करें", monthlyPriceValue: "12-14mm AAA+ चयन", buyPriceValue: "USD 32,500 / दाना", sellPriceValue: "USD 26,000 / दाना" },
     contact: {
@@ -1268,16 +1412,16 @@ export const translations = {
         phone: "द्वारपाल लाइन",
         visit: "मुख्यालय",
         headOffice: "प्रधान कार्यालय",
-        pearlFarm: "पर्ル फार्म",
+        pearlFarm: "मोती फार्म",
         whatsapp: "WHATSAPP"
       }
     },
     about: { systemTitle: "GDP प्रणाली", systemBadge: "तकनीकी आधार" }
   },
   TR: { 
-    nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "YATIRIMCI" }, 
+    nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "Yatırımcı" }, 
     common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
-    rarePearlExchange: { priceTitle: "BU AY İNCİ FİYATI", buyPriceTitle: "SATIŞ FİYATI", sellPriceTitle: "SATIŞ FİYATI", cta: "Pazaryerini Görüntüle", startNow: "Şimdi Başla", monthlyPriceValue: "12-14mm AAA+ Seçimi", buyPriceValue: "USD 32,500 / Adet", sellPriceValue: "USD 26,000 / Adet" },
+    rarePearlExchange: { priceTitle: "BU AY İNCİ FİYATI", buyPriceTitle: "ALIŞ FİYATI", sellPriceTitle: "SATIŞ FİYATI", cta: "Pazaryerini Görüntüle", startNow: "Şimdi Başla", monthlyPriceValue: "12-14mm AAA+ Seçimi", buyPriceValue: "USD 32,500 / Adet", sellPriceValue: "USD 26,000 / Adet" },
     contact: {
       badge: "İletişime Geçin",
       title: "Bize Ulaşın",
@@ -1298,7 +1442,7 @@ export const translations = {
     about: { systemTitle: "GDP SİSTEMİ", systemBadge: "Teknolojik Temel" }
   },
   VI: { 
-    nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "NHÀ ĐẦU TƯ" }, 
+    nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "Nhà đầu tư" }, 
     common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" },
     rarePearlExchange: { priceTitle: "GIÁ NGỌC TRAI THÁNG NÀY", buyPriceTitle: "GIÁ MUA", sellPriceTitle: "GIÁ BÁN", cta: "Xem Chợ Mua Bán", startNow: "Bắt Đầu Ngay", monthlyPriceValue: "Tuyển chọn AAA+ 12-14mm", buyPriceValue: "32,500 USD / Viên", sellPriceValue: "26,000 USD / Viên" },
     contact: {
@@ -1344,7 +1488,7 @@ export const translations = {
     about: { systemTitle: "ระบบ GDP", systemBadge: "รากฐานทางเทคโนโลยี" }
   },
   NL: { 
-    nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "INVESTEERDER" }, 
+    nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "Investeerder" }, 
     common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
     rarePearlExchange: { priceTitle: "PARELPRIJS DEZE MAAND", buyPriceTitle: "KOOPPRIJS", sellPriceTitle: "VERKOOPPRIJS", cta: "Bekijk Marktplaats", startNow: "Nu Beginnen", monthlyPriceValue: "12-14mm AAA+ Selectie", buyPriceValue: "USD 32,500 / Stuk", sellPriceValue: "USD 26,000 / Stuk" },
     contact: {
@@ -1367,7 +1511,7 @@ export const translations = {
     about: { systemTitle: "HET GDP-SYSTEEM", systemBadge: "Technologische Basis" }
   },
   SV: { 
-    nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "INVESTERARE" }, 
+    nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "Investerare" }, 
     common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
     rarePearlExchange: { priceTitle: "PÄRLPRIS DENNA MÅNAD", buyPriceTitle: "INKÖPSPRIS", sellPriceTitle: "FÖRSÄLJNINGSPRIS", cta: "Visa Marknadsplats", startNow: "Börja Nu", monthlyPriceValue: "12-14mm AAA+ Urval", buyPriceValue: "USD 32,500 / Styck", sellPriceValue: "USD 26,000 / Styck" },
     contact: {
@@ -1390,7 +1534,7 @@ export const translations = {
     about: { systemTitle: "GDP-SYSTEMET", systemBadge: "Teknologisk grund" }
   },
   PL: { 
-    nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "INWESTOR" }, 
+    nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "Inwestor" }, 
     common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
     rarePearlExchange: { priceTitle: "CENA PEREŁ W TYM MIESIĄCU", buyPriceTitle: "CENA KUPNA", sellPriceTitle: "CENA SPRZEDAŻY", cta: "Zobacz Rynek", startNow: "Zacznij Teraz", monthlyPriceValue: "Selekt AAA+ 12-14mm", buyPriceValue: "32,500 USD / Sztuka", sellPriceValue: "26,000 USD / Sztuka" },
     contact: {
@@ -1413,7 +1557,7 @@ export const translations = {
     about: { systemTitle: "SYSTEM GDP", systemBadge: "Fundament technologiczny" }
   },
   MS: { 
-    nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "PELABUR" }, 
+    nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "Pelabur" }, 
     common: { back: "Kembali", status: "Status", completed: "SELESAI" },
     rarePearlExchange: { priceTitle: "HARGA MUTIARA BULAN INI", buyPriceTitle: "HARGA BELI", sellPriceTitle: "HARGA JUAL", cta: "Lihat Pasaran", startNow: "Mula Sekarang", monthlyPriceValue: "Pilihan AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Butir", sellPriceValue: "USD 26,000 / Butir" },
     contact: {
@@ -1436,9 +1580,9 @@ export const translations = {
     about: { systemTitle: "SISTEM GDP", systemBadge: "Asas Teknologi" }
   },
   UK: { 
-    nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "ІНВЕСТОР" }, 
+    nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "Інвестор" }, 
     common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    rarePearlExchange: { priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ", buyPriceTitle: "ЦІНА КУПІВЛІ", sellPriceTitle: "ЦЕНА ПРОДАЖУ", cta: "Переглянути Маркетплейс", startNow: "Почати Зараз", monthlyPriceValue: "Відбір AAA+ 12-14мм", buyPriceValue: "32,500 USD / шт.", sellPriceValue: "26,000 USD / шт." },
+    rarePearlExchange: { priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ", buyPriceTitle: "ЦІНА КУПІВЛІ", sellPriceTitle: "ЦІНА ПРОДАЖУ", cta: "Переглянути Маркетплейс", startNow: "Почати Зараз", monthlyPriceValue: "Відбір AAA+ 12-14мм", buyPriceValue: "32,500 USD / шт.", sellPriceValue: "26,000 USD / шт." },
     contact: {
       badge: "Зв'яжіться з нами",
       title: "Контакти",
@@ -1459,7 +1603,7 @@ export const translations = {
     about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологічний фундамент" }
   },
   EL: { 
-    nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "ΕΠΕΝΔΥΤΗΣ" }, 
+    nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "Επενδυτής" }, 
     common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
     rarePearlExchange: { priceTitle: "ΤΙΜΗ ΜΑΡΓΑΡΙΤΑΡΙΟΥ ΑΥΤΟΝ ΤΟΝ ΜΗΝΑ", buyPriceTitle: "ΤΙΜΗ ΑΓΟΡΑΣ", sellPriceTitle: "ΤΙΜΗ ΠΩΛΗΣΗΣ", cta: "Δείτε την Αγορά", startNow: "Ξεκινήστε Τώρα", monthlyPriceValue: "Επιλογή AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Τεμάχιο", sellPriceValue: "USD 26,000 / Τεμάχιο" },
     contact: {
