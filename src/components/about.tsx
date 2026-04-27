@@ -89,7 +89,7 @@ export function About({ isHomePage = false }: AboutProps) {
               poster="/asset%20foto/WhatsApp%20Image%202026-02-11%20at%2018.14.16.jpeg"
             >
               <source 
-                src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2019.03.24.mp4" 
+                src="/media/whatsapp-video-2026-02-10-190324.mp4" 
                 type="video/mp4" 
               />
               Your browser does not support the video tag.

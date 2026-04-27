@@ -68,7 +68,7 @@ export default function PearlDetailsPage() {
                     playsInline
                     poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
                   >
-                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+                    <source src="/media/whatsapp-video-2026-02-10-172521.mp4" type="video/mp4" />
                     Your browser does not support the video tag.
                   </video>
                 </div>
@@ -146,7 +146,7 @@ export default function PearlDetailsPage() {
                     playsInline
                     poster="/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2011.34.31.jpeg"
                   >
-                    <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2018.01.20.mp4" type="video/mp4" />
+                    <source src="/media/whatsapp-video-2026-02-10-180120.mp4" type="video/mp4" />
                     Your browser does not support the video tag.
                   </video>
                 </div>
