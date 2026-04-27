@@ -121,18 +121,18 @@ export function RarePearlExchange() {
           <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
             <div className="rounded-3xl border border-primary/10 bg-white/80 p-5 text-center shadow-lg">
               <ShieldCheck className="w-5 h-5 text-secondary mx-auto mb-2" />
-              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">Your Level</p>
+              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{data.accountLevelLabel}</p>
               <p className="text-primary font-light tracking-widest">{portfolio.level}</p>
             </div>
             <div className="rounded-3xl border border-primary/10 bg-white/80 p-5 text-center shadow-lg">
               <Wallet className="w-5 h-5 text-blue-600 mx-auto mb-2" />
-              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">Available Balance</p>
+              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{data.availableBalanceLabel}</p>
               <p className="text-primary font-light">{formatCurrency(portfolio.balance)}</p>
             </div>
             <div className="rounded-3xl border border-primary/10 bg-white/80 p-5 text-center shadow-lg">
               <ArrowRight className="w-5 h-5 text-emerald-600 mx-auto mb-2" />
-              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">SWAP Status</p>
-              <p className="text-primary font-light">{isApproved ? "Ready" : "Awaiting Audit"}</p>
+              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{data.swapStatusLabel}</p>
+              <p className="text-primary font-light">{isApproved ? data.swapReadyLabel : data.swapAwaitingLabel}</p>
             </div>
           </div>
         </div>
@@ -147,7 +147,7 @@ export function RarePearlExchange() {
           </Button>
           <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-4 h-auto text-sm font-light uppercase tracking-[0.2em] transition-all duration-300 active:scale-95 w-full sm:w-auto">
             <Link href={userData ? "/profile" : "/register"}>
-              {userData ? "Open Profile" : data.startNow}
+              {userData ? data.openProfile : data.startNow}
             </Link>
           </Button>
         </div>

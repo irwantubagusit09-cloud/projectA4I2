@@ -36,12 +36,18 @@ export const translations = {
       description: "Experience the world's most sophisticated platform for elite pearl trade and digital luxury assets.",
       cta: "View Marketplace",
       startNow: "Start Now",
+      openProfile: "Open Profile",
       priceTitle: "PEARL PRICE THIS MONTH",
       buyPriceTitle: "BUY PRICE",
       sellPriceTitle: "SELL PRICE",
       monthlyPriceValue: "12-14mm AAA+ Selection",
       buyPriceValue: "USD 32,500 / Piece",
       sellPriceValue: "USD 26,000 / Piece",
+      accountLevelLabel: "Your Level",
+      availableBalanceLabel: "Available Balance",
+      swapStatusLabel: "SWAP Status",
+      swapReadyLabel: "Ready",
+      swapAwaitingLabel: "Awaiting Audit",
       features: [
         { title: "Authentication", desc: "Real-time verification of every gem using blockchain." },
         { title: "Transparency", desc: "Full provenance tracking from ocean to owner." },
@@ -705,12 +711,18 @@ export const translations = {
       description: "Alami platform paling canggih di dunia untuk perdagangan mutiara elit dan aset mewah digital.",
       cta: "Lihat Bursa",
       startNow: "Mulai Sekarang",
+      openProfile: "Buka Profil",
       priceTitle: "HARGA MUTIARA BULAN INI",
       buyPriceTitle: "HARGA BELI",
       sellPriceTitle: "HARGA JUAL",
       monthlyPriceValue: "Seleksi AAA+ 12-14mm",
       buyPriceValue: "USD 32,500 / Butir",
       sellPriceValue: "USD 26,000 / Butir",
+      accountLevelLabel: "Level Anda",
+      availableBalanceLabel: "Saldo Tersedia",
+      swapStatusLabel: "Status SWAP",
+      swapReadyLabel: "Siap",
+      swapAwaitingLabel: "Menunggu Audit",
       features: [
         { title: "Autentikasi", desc: "Verifikasi real-time untuk setiap permata menggunakan blockchain." },
         { title: "Transparansi", desc: "Pelacakan provenans lengkap dari lautan hingga ke tangan Anda." },
@@ -1467,7 +1479,38 @@ export const translations = {
   TH: { 
     nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
     common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
-    rarePearlExchange: { priceTitle: "ราคาไข่มุกประจำเดือนนี้", buyPriceTitle: "ราคาซื้อ", sellPriceTitle: "ราคาขาย", cta: "ดูตลาดซื้อขาย", startNow: "เริ่มเลย", monthlyPriceValue: "คัดสรรเกรด AAA+ 12-14มม.", buyPriceValue: "32,500 USD / เม็ด", sellPriceValue: "26,000 USD / เม็ด" },
+    hero: {
+      badge: "นิยามใหม่ของความสง่างามดิจิทัล",
+      description: "PT. Genesis Digital Pearl เริ่มต้นเส้นทางเมื่อ 17 ปีก่อนในฐานะผู้บุกเบิกการค้นหาความมั่งคั่งทางทะเลของหมู่เกาะอินโดนีเซีย จากการออกเรือเล็กในยุคแรกสู่การทำงานใกล้ชิดกับนักดำน้ำพื้นบ้านและชุมชนท้องถิ่น เราได้ค้นพบไข่มุกธรรมชาติ ไข่มุกมรดก และสมบัติทางทะเลหายากที่หล่อหลอมวิสัยทัศน์ระยะยาวของเรา\n\nในช่วงกลางทศวรรษ 2010 เราได้สร้างความร่วมมือด้านการเพาะเลี้ยงไข่มุกในน่านน้ำลอมบอก และขยายเครือข่ายเชิงกลยุทธ์จนกลายเป็นส่วนหนึ่งของสมาคมการค้าไข่มุกชั้นนำของอินโดนีเซีย ตั้งแต่นั้นมา ความท้าทายในอุตสาหกรรมยิ่งตอกย้ำความมุ่งมั่นของเราต่อการค้าไข่มุกที่แท้จริง โปร่งใส และมีมาตรฐานระดับโลก\n\nวันนี้ **Genesis Digital Pearl** ได้พัฒนาเป็นระบบนิเวศดิจิทัลที่เชื่อมความหรูหราจากธรรมชาติของอินโดนีเซียเข้ากับตลาดและนักลงทุนทั่วโลก เราไม่ใช่เพียงบริษัทไข่มุก แต่เป็นแพลตฟอร์มที่มองไปข้างหน้าสำหรับการค้าสินค้าหรูแบบบูรณาการ ยั่งยืน และขับเคลื่อนด้วยเทคโนโลยี เปิดโอกาสให้นักลงทุนได้มีส่วนร่วมในบทใหม่บนเวทีโลก",
+      ctaPrimary: "สินค้าขายดี",
+      ctaSecondary: "โครงการ",
+      missionLabel: "คุณค่าหลัก",
+      missionText: "• เราปกป้องทุกผลิตภัณฑ์จากผู้ผลิตสู่ผู้บริโภคด้วยเทคโนโลยีการติดตามที่เชื่อถือได้\n• เรากำลังบุกเบิกการเปลี่ยนผ่านของอุตสาหกรรมไข่มุกด้วยใบรับรองดิจิทัลแบบ NFT\n• เราเสริมมูลค่าสินทรัพย์ด้วยความโปร่งใส ความไว้วางใจ และความเกี่ยวข้องในระยะยาว"
+    },
+    rarePearlExchange: {
+      badge: "ตลาดระดับโลก",
+      title: "ตลาดแลกเปลี่ยนไข่มุกหายาก",
+      description: "สัมผัสแพลตฟอร์มระดับโลกที่ล้ำสมัยสำหรับการค้าไข่มุกชั้นสูงและสินทรัพย์หรูหราดิจิทัล",
+      cta: "ดูตลาดซื้อขาย",
+      startNow: "เริ่มเลย",
+      priceTitle: "ราคาไข่มุกประจำเดือนนี้",
+      buyPriceTitle: "ราคาซื้อ",
+      sellPriceTitle: "ราคาขาย",
+      monthlyPriceValue: "คัดสรรเกรด AAA+ 12-14มม.",
+      buyPriceValue: "32,500 USD / เม็ด",
+      sellPriceValue: "26,000 USD / เม็ด",
+      features: [
+        { title: "การยืนยันตัวตน", desc: "ตรวจสอบอัญมณีทุกชิ้นแบบเรียลไทม์ด้วยบล็อกเชน" },
+        { title: "ความโปร่งใส", desc: "ติดตามแหล่งที่มาครบถ้วนตั้งแต่มหาสมุทรถึงเจ้าของ" },
+        { title: "ความปลอดภัย", desc: "เสถียรภาพที่มีสินทรัพย์รองรับและการดูแลดิจิทัลทวินอย่างปลอดภัย" }
+      ],
+      accountLevelLabel: "ระดับของคุณ",
+      availableBalanceLabel: "ยอดคงเหลือที่ใช้ได้",
+      swapStatusLabel: "สถานะ SWAP",
+      swapReadyLabel: "พร้อม",
+      swapAwaitingLabel: "รอตรวจสอบ",
+      openProfile: "เปิดโปรไฟล์"
+    },
     contact: {
       badge: "ติดต่อเรา",
       title: "ติดต่อสอบถาม",
@@ -1485,7 +1528,27 @@ export const translations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "ระบบ GDP", systemBadge: "รากฐานทางเทคโนโลยี" }
+    about: {
+      values: {
+        integrity: { title: "แหล่งที่มา", desc: "อัญมณีทุกชิ้นในคอลเลกชันของเรามีดิจิทัลทวินที่ไม่สามารถเปลี่ยนแปลงได้ รองรับการติดตามตั้งแต่มหาสมุทรถึงมือเจ้าของ" },
+        excellence: { title: "การเพาะเลี้ยง", desc: "เราร่วมมือกับผู้เชี่ยวชาญด้านการเพาะเลี้ยงทั่วหมู่เกาะลอมบอกเพื่อดูแลไข่มุกที่มีความแวววาวและคุณภาพยอดเยี่ยม" },
+        digitalTransformation: { title: "นวัตกรรม", desc: "เรากำลังขับเคลื่อนการเปลี่ยนผ่านของสินทรัพย์มูลค่าสูงสู่ยุคดิจิทัลผ่านโทเคนไนซ์และการดูแลรักษาที่ปลอดภัย" },
+        stability: { title: "ระบบนิเวศ RWA", desc: "เปลี่ยนไข่มุกจริงให้เป็นสินทรัพย์ดิจิทัลที่มั่นคงผ่านกรอบ Real World Asset (RWA)" },
+        businessPartner: { title: "การขยายสู่ระดับโลก", desc: "สร้างเครือข่ายนานาชาติเชิงกลยุทธ์เพื่อเชื่อมความหรูหราของอินโดนีเซียกับตลาดระดับโลก" }
+      },
+      readMore: "อ่านเพิ่มเติม",
+      systemTitle: "ระบบ GDP",
+      systemBadge: "รากฐานทางเทคโนโลยี"
+    },
+    footer: {
+      rights: "สงวนลิขสิทธิ์ทั้งหมด สร้างสรรค์ด้วยความประณีตและความสง่างาม",
+      links: {
+        home: "หน้าแรก",
+        about: "เกี่ยวกับเรา",
+        contact: "แผนงาน",
+        directors: "คณะกรรมการบริษัท"
+      }
+    }
   },
   NL: { 
     nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "Investeerder" }, 

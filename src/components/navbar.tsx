@@ -25,6 +25,31 @@ interface LanguageSwitcherProps {
   setIsMobileMenuOpen?: (open: boolean) => void;
 }
 
+const languageLocales: Record<Language, string> = {
+  EN: "en-US",
+  ID: "id-ID",
+  ZH: "zh-CN",
+  ES: "es-ES",
+  FR: "fr-FR",
+  JA: "ja-JP",
+  DE: "de-DE",
+  AR: "ar-SA",
+  RU: "ru-RU",
+  KO: "ko-KR",
+  IT: "it-IT",
+  PT: "pt-BR",
+  HI: "hi-IN",
+  TR: "tr-TR",
+  VI: "vi-VN",
+  TH: "th-TH",
+  NL: "nl-NL",
+  SV: "sv-SE",
+  PL: "pl-PL",
+  MS: "ms-MY",
+  UK: "uk-UA",
+  EL: "el-GR",
+};
+
 const LanguageSwitcher = ({ 
   className, 
   language, 
@@ -168,14 +193,16 @@ export function Navbar() {
     { name: t.nav.investor, href: "/investor" },
   ];
 
-  const formattedTime = currentTime ? currentTime.toLocaleTimeString(language === 'ID' ? 'id-ID' : 'en-US', {
+  const activeLocale = languageLocales[language] || "en-US";
+
+  const formattedTime = currentTime ? currentTime.toLocaleTimeString(activeLocale, {
     hour: '2-digit',
     minute: '2-digit',
     second: '2-digit',
     hour12: true
   }) : '';
 
-  const formattedDate = currentTime ? currentTime.toLocaleDateString(language === 'ID' ? 'id-ID' : 'en-US', {
+  const formattedDate = currentTime ? currentTime.toLocaleDateString(activeLocale, {
     weekday: 'short',
     month: 'short',
     day: 'numeric'
