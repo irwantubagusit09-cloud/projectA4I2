@@ -20,6 +20,13 @@ import {
   Building2, 
   Shield,
 } from "lucide-react";
+import { 
+  Dialog, 
+  DialogContent, 
+  DialogHeader, 
+  DialogTitle, 
+  DialogTrigger 
+} from "@/components/ui/dialog";
 import Link from "next/link";
 import Image from "next/image";
 import { useToast } from "@/hooks/use-toast";
@@ -210,17 +217,60 @@ export default function CheckoutPage() {
                           </CarouselItem>
                         </CarouselContent>
                         
-                        {/* Custom Navigation - Stabilized positions and consistent visibility */}
-                        <CarouselPrevious className="absolute left-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
-                        <CarouselNext className="absolute right-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
+                        {/* Custom Navigation */}
+                        <CarouselPrevious type="button" className="absolute left-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
+                        <CarouselNext type="button" className="absolute right-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
                       </Carousel>
                     </div>
 
                     <div className="text-center space-y-4 max-w-xl mx-auto">
-                      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-[10px] font-bold uppercase tracking-widest">
-                        <CheckCircle2 className="w-3 h-3" />
-                        Authenticated by GDP Protocol
+                      <div className="flex flex-wrap items-center justify-center gap-3">
+                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-[10px] font-bold uppercase tracking-widest">
+                          <CheckCircle2 className="w-3 h-3" />
+                          Authenticated by GDP Protocol
+                        </div>
+
+                        <Dialog>
+                          <DialogTrigger asChild>
+                            <Button variant="outline" size="sm" className="h-7 px-3 rounded-full text-[10px] font-bold uppercase tracking-widest border-primary/10 hover:bg-primary hover:text-white transition-all">
+                              View Detail
+                            </Button>
+                          </DialogTrigger>
+                          <DialogContent className="max-w-md rounded-[2rem] bg-white/95 backdrop-blur-md border-none shadow-2xl p-8">
+                            <DialogHeader>
+                              <DialogTitle className="text-xl font-light text-primary uppercase tracking-widest mb-4">Asset Specifications</DialogTitle>
+                            </DialogHeader>
+                            <div className="space-y-6">
+                              <div className="grid grid-cols-2 gap-6 py-6 border-y border-primary/5">
+                                <div className="space-y-1">
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Origin</p>
+                                  <p className="text-sm font-medium text-primary">Lombok, Indonesia</p>
+                                </div>
+                                <div className="space-y-1">
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Species</p>
+                                  <p className="text-sm font-medium text-primary">Pinctada Maxima</p>
+                                </div>
+                                <div className="space-y-1">
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Grade</p>
+                                  <p className="text-sm font-medium text-emerald-600">AAA+ (Elite)</p>
+                                </div>
+                                <div className="space-y-1">
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Luster</p>
+                                  <p className="text-sm font-medium text-primary">Exceptional</p>
+                                </div>
+                              </div>
+                              <div className="space-y-3">
+                                <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Technical Signature</p>
+                                <p className="text-[10px] font-mono text-primary/60 break-all bg-primary/5 p-4 rounded-2xl italic leading-relaxed">
+                                  RFID-UID: 88x-GDP-LOMBOK-V01<br/>
+                                  DNA-HASH: 0x9f7a23e1b7c4d5f2...
+                                </p>
+                              </div>
+                            </div>
+                          </DialogContent>
+                        </Dialog>
                       </div>
+                      
                       <p className="text-xs text-muted-foreground italic leading-relaxed">
                         Visual ID: 88x-GDP-LOMBOK • Digital DNA Hash: 0x9f...a23e
                       </p>
