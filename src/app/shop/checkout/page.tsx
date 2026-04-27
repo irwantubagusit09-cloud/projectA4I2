@@ -212,7 +212,7 @@ export default function CheckoutPage() {
                     <Button 
                       type="submit" 
                       disabled={isProcessing}
-                      className="w-full bg-secondary hover:bg-secondary/90 text-primary rounded-full py-4 md:py-5 h-auto font-bold text-xs md:text-sm uppercase tracking-widest shadow-2xl transition-all active:scale-95 disabled:opacity-50"
+                      className="w-full bg-secondary hover:bg-secondary/90 text-primary rounded-full py-3 md:py-3.5 h-auto font-bold text-[10px] md:text-xs uppercase tracking-widest shadow-2xl transition-all active:scale-95 disabled:opacity-50"
                     >
                       {isProcessing ? "Authenticating..." : data.placeOrder}
                     </Button>
