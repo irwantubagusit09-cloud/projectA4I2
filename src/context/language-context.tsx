@@ -1,6 +1,6 @@
 'use client';
 
-import React, { createContext, useContext, useState, ReactNode } from 'react';
+import React, { createContext, useContext, useEffect, useState, ReactNode } from 'react';
 import { translations } from '@/lib/translations';
 
 export type Language = 
@@ -32,6 +32,17 @@ function deepMerge(target: any, source: any) {
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>('EN');
+
+  useEffect(() => {
+    const storedLanguage = localStorage.getItem('language') as Language | null;
+    if (storedLanguage && storedLanguage in translations) {
+      setLanguage(storedLanguage);
+    }
+  }, []);
+
+  useEffect(() => {
+    localStorage.setItem('language', language);
+  }, [language]);
 
   // Merging selected language with EN to prevent runtime errors on missing keys
   const t = deepMerge(translations.EN, (translations as any)[language]);
