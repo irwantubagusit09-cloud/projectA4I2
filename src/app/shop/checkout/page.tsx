@@ -210,9 +210,9 @@ export default function CheckoutPage() {
                           </CarouselItem>
                         </CarouselContent>
                         
-                        {/* Custom Navigation */}
-                        <CarouselPrevious className="absolute left-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary transition-all opacity-0 group-hover:opacity-100" />
-                        <CarouselNext className="absolute right-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary transition-all opacity-0 group-hover:opacity-100" />
+                        {/* Custom Navigation - Stabilized positions and consistent visibility */}
+                        <CarouselPrevious className="absolute left-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
+                        <CarouselNext className="absolute right-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
                       </Carousel>
                     </div>
 
