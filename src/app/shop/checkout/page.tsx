@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -211,14 +210,13 @@ export default function CheckoutPage() {
                                 <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
                               </video>
                               <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <Shield className="w-12 h-12 text-white animate-pulse mb-4" />
-                                <span className="text-white text-xs font-bold tracking-widest uppercase">Verified visual stream</span>
+                                <Shield className="w-12 h-12 text-white animate-pulse" />
                               </div>
                             </div>
                           </CarouselItem>
                         </CarouselContent>
                         
-                        {/* Custom Navigation Styled like the provided image */}
+                        {/* Custom Navigation */}
                         <CarouselPrevious className="absolute left-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary transition-all opacity-0 group-hover:opacity-100" />
                         <CarouselNext className="absolute right-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary transition-all opacity-0 group-hover:opacity-100" />
                       </Carousel>
