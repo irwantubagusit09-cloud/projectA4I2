@@ -20,6 +20,7 @@ import {
   Truck, 
   Building2, 
   Shield,
+  FileCheck
 } from "lucide-react";
 import { 
   Dialog, 
@@ -289,33 +290,56 @@ export default function CheckoutPage() {
                   </CardContent>
                 </Card>
 
-                {/* Acquisition Method Card */}
+                {/* Acquisition Method Card - Rebranded as Ownership Certificate */}
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
                   <CardHeader className="p-8 border-b border-primary/5">
                     <CardTitle className="text-lg font-light text-primary uppercase tracking-widest flex items-center gap-3">
-                      <CreditCard className="w-5 h-5 text-secondary" />
+                      <FileCheck className="w-5 h-5 text-secondary" />
                       {data.paymentMethod}
                     </CardTitle>
                   </CardHeader>
-                  <CardContent className="p-8">
-                    <RadioGroup defaultValue="bank" className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                      <Label
-                        htmlFor="bank"
-                        className="flex items-center gap-4 rounded-2xl border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
-                      >
-                        <RadioGroupItem value="bank" id="bank" className="sr-only" />
-                        <Building2 className="h-6 w-6 text-secondary shrink-0" />
-                        <span className="text-[10px] font-bold uppercase tracking-widest">{data.bankTransfer}</span>
-                      </Label>
-                      <Label
-                        htmlFor="crypto"
-                        className="flex items-center gap-4 rounded-2xl border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
-                      >
-                        <RadioGroupItem value="crypto" id="crypto" className="sr-only" />
-                        <Coins className="h-6 w-6 text-emerald-500 shrink-0" />
-                        <span className="text-[10px] font-bold uppercase tracking-widest">{data.crypto}</span>
-                      </Label>
-                    </RadioGroup>
+                  <CardContent className="p-8 space-y-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pb-8 border-b border-primary/5">
+                      <div className="space-y-3">
+                        <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Official Issue Status</p>
+                        <div className="flex items-center gap-2">
+                          <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                          <span className="text-xs font-medium text-emerald-600 italic">Authenticity Verified</span>
+                        </div>
+                      </div>
+                      <div className="space-y-1">
+                        <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Technical DNA Signature</p>
+                        <p className="text-[10px] font-mono text-primary/40 break-all">88x-GDP-LOMBOK-V01_0x9f7a...a23e</p>
+                      </div>
+                    </div>
+
+                    <div className="space-y-4">
+                      <p className="text-[10px] font-bold text-secondary uppercase tracking-[0.2em] text-center">Pilih Jalur Akuisisi Sertifikat:</p>
+                      <RadioGroup defaultValue="bank" className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <Label
+                          htmlFor="bank"
+                          className="flex items-center gap-4 rounded-2xl border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5 group"
+                        >
+                          <RadioGroupItem value="bank" id="bank" className="sr-only" />
+                          <Building2 className="h-6 w-6 text-secondary shrink-0 group-hover:scale-110 transition-transform" />
+                          <div className="flex flex-col gap-0.5">
+                            <span className="text-[10px] font-bold uppercase tracking-widest leading-tight">{data.bankTransfer}</span>
+                            <span className="text-[8px] text-muted-foreground italic uppercase">Hard-Copy Edition</span>
+                          </div>
+                        </Label>
+                        <Label
+                          htmlFor="crypto"
+                          className="flex items-center gap-4 rounded-2xl border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5 group"
+                        >
+                          <RadioGroupItem value="crypto" id="crypto" className="sr-only" />
+                          <Coins className="h-6 w-6 text-emerald-500 shrink-0 group-hover:scale-110 transition-transform" />
+                          <div className="flex flex-col gap-0.5">
+                            <span className="text-[10px] font-bold uppercase tracking-widest leading-tight">{data.crypto}</span>
+                            <span className="text-[8px] text-muted-foreground italic uppercase">Mint Digital Twin</span>
+                          </div>
+                        </Label>
+                      </RadioGroup>
+                    </div>
                   </CardContent>
                 </Card>
               </div>
@@ -338,10 +362,6 @@ export default function CheckoutPage() {
                       <div className="w-full h-px bg-white/5" />
                       <div className="space-y-4">
                         <div className="flex justify-between text-xs md:text-sm">
-                          <span className="text-white/60 font-light uppercase tracking-widest">{data.subtotal}</span>
-                          <span className="font-light">$4,500.00</span>
-                        </div>
-                        <div className="flex justify-between text-xs md:text-sm">
                           <span className="text-white/60 font-light uppercase tracking-widest">{data.shipping}</span>
                           <span className="font-light text-emerald-400">FREE</span>
                         </div>
@@ -353,7 +373,7 @@ export default function CheckoutPage() {
                     </div>
                     
                     {/* Total Investment Section */}
-                    <div className="pt-8 border-t border-white/10 space-y-2">
+                    <div className="pt-8 border-t border-white/10 space-y-2 text-center">
                       <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary">
                         {data.total}
                       </p>
