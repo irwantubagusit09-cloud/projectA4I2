@@ -18,10 +18,7 @@ import {
   Coins, 
   Truck, 
   Building2, 
-  Eye, 
   Shield,
-  ChevronLeft,
-  ChevronRight
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
@@ -209,9 +206,6 @@ export default function CheckoutPage() {
                               >
                                 <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
                               </video>
-                              <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <Shield className="w-12 h-12 text-white animate-pulse" />
-                              </div>
                             </div>
                           </CarouselItem>
                         </CarouselContent>
