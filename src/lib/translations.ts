@@ -246,11 +246,11 @@ const baseTranslations = {
         conciergeSub: "Elite Account Holder Required"
       },
       categoryPages: {
-        "loose-pearl": { title: "Loose Pearls", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Unset South Sea Pearl", price: "$800 - $3,500" }) },
-        "south-sea-pearl-baracelets": { title: "Pearl Bracelets", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }) },
-        "south-sea-pearl-earring": { title: "Pearl Earrings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }) },
-        "south-sea-pearl-necklace": { title: "Pearl Necklaces", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Statement Pearl Strand", price: "$4,500 - $15,000" }) },
-        "south-sea-pearl-ring": { title: "Pearl Rings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: Array(12).fill({ title: "Royal Pearl Ring", price: "$1,500 - $5,500" }) },
+        "loose-pearl": { title: "Loose Pearls", backToShop: "Back to Shop", quickBuy: "Buy Now", items: [{ title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }, { title: "Unset South Sea Pearl", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Pearl Bracelets", backToShop: "Back to Shop", quickBuy: "Buy Now", items: [{ title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }, { title: "Elegant Pearl Bracelet", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Pearl Earrings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: [{ title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }, { title: "Lustrous Pearl Studs", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Pearl Necklaces", backToShop: "Back to Shop", quickBuy: "Buy Now", items: [{ title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }, { title: "Statement Pearl Strand", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Pearl Rings", backToShop: "Back to Shop", quickBuy: "Buy Now", items: [{ title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }, { title: "Royal Pearl Ring", price: "$1,500 - $5,500" }] },
         "custom-orders": { title: "Custom Masterpieces", backToShop: "Back to Shop", quickBuy: "Inquire", items: [
           { title: "Bespoke Royal Tiara", price: "Upon Request" },
           { title: "Custom Anniversary Strand", price: "Upon Request" },
@@ -374,7 +374,7 @@ const baseTranslations = {
       backToShop: "Back to Shop",
       sortBy: "Sort By",
       quickBuy: "Quick View",
-      items: Array(24).fill({ title: "New South Sea Gem", price: "$1,200 - $8,000" })
+      items: [{ title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }, { title: "New South Sea Gem", price: "$1,200 - $8,000" }]
     },
     projects: {
       badge: "Our Initiatives",
@@ -923,11 +923,11 @@ const baseTranslations = {
         conciergeSub: "Diperlukan Pemegang Akun Elit"
       },
       categoryPages: {
-        "loose-pearl": { title: "Mutiara Lepas", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }) },
-        "south-sea-pearl-baracelets": { title: "Gelang Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }) },
-        "south-sea-pearl-earring": { title: "Anting Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }) },
-        "south-sea-pearl-necklace": { title: "Kalung Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }) },
-        "south-sea-pearl-ring": { title: "Cincin Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: Array(12).fill({ title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }) },
+        "loose-pearl": { title: "Mutiara Lepas", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: [{ title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }, { title: "Mutiara Laut Selatan Unset", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Gelang Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: [{ title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }, { title: "Gelang Mutiara Elegan", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Anting Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: [{ title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }, { title: "Anting Stud Berkilau", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Kalung Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: [{ title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }, { title: "Kalung Mutiara Mewah", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Cincin Mutiara", backToShop: "Kembali ke Toko", quickBuy: "Beli Sekarang", items: [{ title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }, { title: "Cincin Mutiara Royal", price: "$1,500 - $5,500" }] },
         "custom-orders": { title: "Mahakarya Pesanan", backToShop: "Kembali ke Toko", quickBuy: "Tanyakan", items: [
           { title: "Mahkota Royal Bespoke", price: "Berdasarkan Permintaan" },
           { title: "Kalung Ulang Tahun Kustom", price: "Berdasarkan Permintaan" },
@@ -3210,11 +3210,11 @@ const baseTranslations = {
         conciergeSub: "يتطلب حساب نخبة"
       },
       categoryPages: {
-        "loose-pearl": { title: "لآلئ مفردة", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: Array(12).fill({ title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }) },
-        "south-sea-pearl-baracelets": { title: "أساور اللؤلؤ", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: Array(12).fill({ title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }) },
-        "south-sea-pearl-earring": { title: "أقراط اللؤلؤ", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: Array(12).fill({ title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }) },
-        "south-sea-pearl-necklace": { title: "قلائد اللؤلؤ", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: Array(12).fill({ title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }) },
-        "south-sea-pearl-ring": { title: "خواتم اللؤلؤ", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: Array(12).fill({ title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }) },
+        "loose-pearl": { title: "لآلئ مفردة", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: [{ title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }, { title: "لؤلؤة بحر جنوب غير مركبة", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "أساور اللؤلؤ", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: [{ title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }, { title: "سوار لؤلؤ أنيق", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "أقراط اللؤلؤ", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: [{ title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }, { title: "أقراط لؤلؤ لامعة", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "قلائد اللؤلؤ", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: [{ title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }, { title: "عقد لؤلؤ بارز", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "خواتم اللؤلؤ", backToShop: "العودة إلى المتجر", quickBuy: "اشتر الآن", items: [{ title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }, { title: "خاتم لؤلؤ ملكي", price: "$1,500 - $5,500" }] },
         "custom-orders": { title: "روائع حسب الطلب", backToShop: "العودة إلى المتجر", quickBuy: "استفسار", items: [
           { title: "تاج ملكي حسب الطلب", price: "عند الطلب" },
           { title: "عقد ذكرى سنوي مخصص", price: "عند الطلب" },
@@ -3338,7 +3338,7 @@ const baseTranslations = {
       backToShop: "العودة إلى المتجر",
       sortBy: "ترتيب حسب",
       quickBuy: "عرض سريع",
-      items: Array(24).fill({ title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" })
+      items: [{ title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }, { title: "لؤلؤة بحر جنوب جديدة", price: "$1,200 - $8,000" }]
     },
     projects: {
       badge: "مبادراتنا",
@@ -3887,11 +3887,11 @@ const baseTranslations = {
         conciergeSub: "Требуется элитный аккаунт"
       },
       categoryPages: {
-        "loose-pearl": { title: "Рассыпные жемчужины", backToShop: "Назад в магазин", quickBuy: "Купить", items: Array(12).fill({ title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }) },
-        "south-sea-pearl-baracelets": { title: "Жемчужные браслеты", backToShop: "Назад в магазин", quickBuy: "Купить", items: Array(12).fill({ title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }) },
-        "south-sea-pearl-earring": { title: "Жемчужные серьги", backToShop: "Назад в магазин", quickBuy: "Купить", items: Array(12).fill({ title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }) },
-        "south-sea-pearl-necklace": { title: "Жемчужные ожерелья", backToShop: "Назад в магазин", quickBuy: "Купить", items: Array(12).fill({ title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }) },
-        "south-sea-pearl-ring": { title: "Жемчужные кольца", backToShop: "Назад в магазин", quickBuy: "Купить", items: Array(12).fill({ title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }) },
+        "loose-pearl": { title: "Рассыпные жемчужины", backToShop: "Назад в магазин", quickBuy: "Купить", items: [{ title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }, { title: "Неоправленная жемчужина Южных морей", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Жемчужные браслеты", backToShop: "Назад в магазин", quickBuy: "Купить", items: [{ title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }, { title: "Элегантный жемчужный браслет", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Жемчужные серьги", backToShop: "Назад в магазин", quickBuy: "Купить", items: [{ title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }, { title: "Сияющие жемчужные пусеты", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Жемчужные ожерелья", backToShop: "Назад в магазин", quickBuy: "Купить", items: [{ title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }, { title: "Яркое жемчужное ожерелье", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Жемчужные кольца", backToShop: "Назад в магазин", quickBuy: "Купить", items: [{ title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }, { title: "Королевское жемчужное кольцо", price: "$1,500 - $5,500" }] },
         "custom-orders": { title: "Индивидуальные шедевры", backToShop: "Назад в магазин", quickBuy: "Запросить", items: [
           { title: "Королевская тиара на заказ", price: "По запросу" },
           { title: "Индивидуальное юбилейное ожерелье", price: "По запросу" },
@@ -4015,7 +4015,7 @@ const baseTranslations = {
       backToShop: "Назад в магазин",
       sortBy: "Сортировать по",
       quickBuy: "Быстрый просмотр",
-      items: Array(24).fill({ title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" })
+      items: [{ title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }, { title: "Новая жемчужина Южных морей", price: "$1,200 - $8,000" }]
     },
     projects: {
       badge: "Наши инициативы",
@@ -4564,11 +4564,11 @@ const baseTranslations = {
         conciergeSub: "엘리트 계정 필요"
       },
       categoryPages: {
-        "loose-pearl": { title: "루즈 펄", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: Array(12).fill({ title: "남양진주 원석", price: "$800 - $3,500" }) },
-        "south-sea-pearl-baracelets": { title: "진주 팔찌", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: Array(12).fill({ title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }) },
-        "south-sea-pearl-earring": { title: "진주 귀걸이", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: Array(12).fill({ title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }) },
-        "south-sea-pearl-necklace": { title: "진주 목걸이", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: Array(12).fill({ title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }) },
-        "south-sea-pearl-ring": { title: "진주 반지", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: Array(12).fill({ title: "로열 진주 링", price: "$1,500 - $5,500" }) },
+        "loose-pearl": { title: "루즈 펄", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: [{ title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }, { title: "남양진주 원석", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "진주 팔찌", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: [{ title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }, { title: "우아한 진주 팔찌", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "진주 귀걸이", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: [{ title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }, { title: "빛나는 진주 스터드", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "진주 목걸이", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: [{ title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }, { title: "스테이트먼트 진주 스트랜드", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "진주 반지", backToShop: "샵으로 돌아가기", quickBuy: "지금 구매", items: [{ title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }, { title: "로열 진주 링", price: "$1,500 - $5,500" }] },
         "custom-orders": { title: "맞춤 마스터피스", backToShop: "샵으로 돌아가기", quickBuy: "문의", items: [
           { title: "맞춤 로열 티아라", price: "요청 시" },
           { title: "맞춤 기념 스트랜드", price: "요청 시" },
@@ -4692,7 +4692,7 @@ const baseTranslations = {
       backToShop: "샵으로 돌아가기",
       sortBy: "정렬 기준",
       quickBuy: "빠른 보기",
-      items: Array(24).fill({ title: "신규 남양진주", price: "$1,200 - $8,000" })
+      items: [{ title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }, { title: "신규 남양진주", price: "$1,200 - $8,000" }]
     },
     projects: {
       badge: "우리의 이니셔티브",
@@ -5241,11 +5241,11 @@ const baseTranslations = {
         conciergeSub: "Account elite richiesto"
       },
       categoryPages: {
-        "loose-pearl": { title: "Perle sciolte", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: Array(12).fill({ title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }) },
-        "south-sea-pearl-baracelets": { title: "Bracciali di perle", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: Array(12).fill({ title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }) },
-        "south-sea-pearl-earring": { title: "Orecchini di perle", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: Array(12).fill({ title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }) },
-        "south-sea-pearl-necklace": { title: "Collane di perle", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: Array(12).fill({ title: "Collana statement di perle", price: "$4,500 - $15,000" }) },
-        "south-sea-pearl-ring": { title: "Anelli di perle", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: Array(12).fill({ title: "Anello perla reale", price: "$1,500 - $5,500" }) },
+        "loose-pearl": { title: "Perle sciolte", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: [{ title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }, { title: "Perla dei Mari del Sud non montata", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "Bracciali di perle", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: [{ title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }, { title: "Bracciale di perle elegante", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "Orecchini di perle", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: [{ title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }, { title: "Orecchini a lobo luminosi", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "Collane di perle", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: [{ title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }, { title: "Collana statement di perle", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "Anelli di perle", backToShop: "Torna al negozio", quickBuy: "Acquista ora", items: [{ title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }, { title: "Anello perla reale", price: "$1,500 - $5,500" }] },
         "custom-orders": { title: "Capolavori su misura", backToShop: "Torna al negozio", quickBuy: "Richiedi", items: [
           { title: "Tiara reale su misura", price: "Su richiesta" },
           { title: "Collana anniversario su misura", price: "Su richiesta" },
@@ -5369,7 +5369,7 @@ const baseTranslations = {
       backToShop: "Torna al negozio",
       sortBy: "Ordina per",
       quickBuy: "Vista rapida",
-      items: Array(24).fill({ title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" })
+      items: [{ title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }, { title: "Nuova gemma dei Mari del Sud", price: "$1,200 - $8,000" }]
     },
     projects: {
       badge: "Le nostre iniziative",
@@ -6460,10 +6460,166 @@ const baseTranslations = {
       ctaButton: "टेक्निकल स्पेक्स देखें"
     }
   },
-  TR: { 
-    nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "Yatırımcı" }, 
-    common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
-    rarePearlExchange: { priceTitle: "BU AY İNCİ FİYATI", buyPriceTitle: "ALIŞ FİYATI", sellPriceTitle: "SATIŞ FİYATI", cta: "Pazaryerini Görüntüle", startNow: "Şimdi Başla", monthlyPriceValue: "12-14mm AAA+ Seçimi", buyPriceValue: "USD 32,500 / Adet", sellPriceValue: "USD 26,000 / Adet" },
+  TR: {
+    nav: {
+      home: "Ana Sayfa",
+      about: "Hakkımızda",
+      news: "Haberler",
+      contact: "Yol Haritası",
+      investor: "İş Ortakları",
+      projects: "Projeler",
+      governance: "Yönetişim",
+      getStarted: "Yatırımcı",
+      shop: "MAĞAZA",
+      services: "Hizmetler",
+      profile: "Profil",
+      login: "Giriş",
+      register: "Kayıt Ol",
+      logout: "Çıkış Yap",
+      admin: "Yönetici Portalı"
+    },
+    common: {
+      backToTop: "YUKARI",
+      back: "Geri",
+      previousSlide: "Önceki slayt",
+      nextSlide: "Sonraki slayt",
+      approve: "Onayla",
+      reject: "Reddet",
+      view: "Görüntüle",
+      status: "Durum",
+      searchPlaceholder: "Varlıkları veya kullanıcıları ara...",
+      live: "Canlı",
+      completed: "TAMAMLANDI",
+      respond: "Yanıtla"
+    },
+    rarePearlExchange: {
+      badge: "Küresel Pazaryeri",
+      title: "Nadir İnci Borsası",
+      description: "Elit inci ticareti ve dijital lüks varlıklar için dünyanın en gelişmiş platformunu deneyimleyin.",
+      cta: "Pazaryerini Gör",
+      startNow: "Şimdi Başla",
+      openProfile: "Profili Aç",
+      priceTitle: "BU AY İNCİ FİYATI",
+      buyPriceTitle: "ALIŞ FİYATI",
+      sellPriceTitle: "SATIŞ FİYATI",
+      monthlyPriceValue: "12-14mm AAA+ Seçimi",
+      buyPriceValue: "USD 32,500 / Adet",
+      sellPriceValue: "USD 26,000 / Adet",
+      accountLevelLabel: "Seviyeniz",
+      availableBalanceLabel: "Kullanılabilir Bakiye",
+      swapStatusLabel: "SWAP Durumu",
+      swapReadyLabel: "Hazır",
+      swapAwaitingLabel: "Denetim Bekliyor",
+      features: [
+        { title: "Kimlik Doğrulama", desc: "Her taşın gerçek zamanlı doğrulanması blockchain ile yapılır." },
+        { title: "Şeffaflık", desc: "Okyanustan sahibine kadar tam provenans takibi." },
+        { title: "Güvenlik", desc: "Varlık destekli istikrar ve güvenli dijital ikiz saklama." }
+      ]
+    },
+    admin: {
+      title: "Yönetici Kontrol Merkezi",
+      badge: "Sistem Otoritesi",
+      description: "Ekosistem doğrulamaları, müşteri talepleri ve küresel varlık dağıtımını yönetin.",
+      stats: {
+        totalInvestors: "Toplam Yatırımcı",
+        pendingVerifications: "Bekleyen Doğrulamalar",
+        activeProducts: "Aktif Ürünler",
+        revenueVolume: "Ekosistem Hacmi"
+      },
+      tabs: {
+        verifications: "Kullanıcı Doğrulamaları",
+        inquiries: "Müşteri Talepleri",
+        inventory: "Envanter Yönetimi"
+      },
+      inventory: {
+        title: "Ürün Envanteri",
+        addItem: "Yeni Ürün Ekle",
+        name: "Ürün Adı",
+        price: "Fiyat (IDR/USD)",
+        category: "Kategori",
+        description: "Kısa Açıklama",
+        imageUrl: "Görsel URL / Seç",
+        submit: "Ürün Yükle",
+        preview: "Ürün Önizleme",
+        noProducts: "Henüz ürün yüklenmedi.",
+        table: {
+          product: "Ürün",
+          price: "Fiyat",
+          category: "Kategori",
+          actions: "İşlemler"
+        },
+        success: "Ürün mağazaya başarıyla yüklendi."
+      },
+      verificationTable: {
+        user: "Kullanıcı / E-posta",
+        tlpNumber: "Tlp Numarası",
+        idPhoto: "Belge",
+        date: "Başvuru Tarihi",
+        password: "Şifre",
+        actions: "İşlemler",
+        noDocument: "Belge eklenmedi"
+      },
+      inquiryTable: {
+        sender: "Gönderen",
+        subject: "Konu / Ürün",
+        message: "Mesaj Önizleme",
+        date: "Alındı"
+      },
+      empty: "Bekleyen kayıt bulunamadı.",
+      confirmAction: "Eylemi Onayla",
+      confirmDesc: "Bu isteği işlemek istediğinize emin misiniz? Bu işlem blokzincir denetim günlüğüne kaydedilecektir."
+    },
+    hero: {
+      badge: "Dijital Zarafeti Yeniden Tanımlamak",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
+      description: "PT. Genesis Digital Pearl, 17 yıl önce Endonezya takımadalarının deniz zenginliklerini keşfetmede öncü olarak yolculuğuna başladı. Küçük teknelerle yapılan ilk seferlerden geleneksel dalgıçlar ve yerel topluluklarla yakın iş birliğine kadar, uzun vadeli vizyonumuzu şekillendiren doğal inciler, miras inciler ve nadir deniz hazineleri keşfettik.\n\n2010'ların ortalarında Lombok sularında inci yetiştirme ortaklıkları kurduk ve stratejik ağımızı Endonezya'nın önde gelen inci ticaret birliklerinden birinin parçası olacak şekilde genişlettik. O zamandan beri sektördeki zorluklar, gerçek, şeffaf ve dünya standartlarında inci ticaretine olan bağlılığımızı daha da güçlendirdi.\n\nBugün, **Genesis Digital Pearl**, Endonezya'nın doğal lüksünü küresel pazarlar ve yatırımcılarla buluşturan bir dijital ekosisteme dönüştü. Biz sadece bir inci şirketi değil, entegre, sürdürülebilir ve teknoloji destekli lüks ticaret için ileri görüşlü bir platformuz—yatırımcılara dünya sahnesinde yeni bir bölümde yer alma fırsatı sunuyoruz.",
+      ctaPrimary: "Çok Satanlar",
+      ctaSecondary: "Projeler",
+      missionLabel: "Temel Değerler",
+      missionText: "• Her ürünü üreticiden tüketiciye güvenilir izlenebilirlik teknolojisiyle koruruz.\n• NFT tabanlı dijital sertifikasyonla inci sektörünün dönüşümüne öncülük ederiz.\n• Şeffaflık, güven ve uzun vadeli önemle varlık değerini güçlendiririz."
+    },
+    about: {
+      legacy: "Şirket Profili",
+      title: "Genesis Digital Pearl",
+      description: "PT. Genesis Digital Pearl, Endonezya incilerinin mirasını korurken ileri blockchain provenansını entegre etmeye adanmış lüks varlık ekosisteminin öncüsüdür.",
+      description2: "Misyonumuz, inci endüstrisinde özgünlük ve değer için yeni bir küresel standart belirlemek, geleneksel zanaatkarlık ile modern dijital finans arasında bir köprü kurmaktır.",
+      values: {
+        integrity: { title: "Provenans", desc: "Koleksiyonumuzdaki her mücevher, okyanustan sahibine kadar yolculuğunu tamamen belgeleyen değiştirilemez bir dijital ikizle desteklenir." },
+        excellence: { title: "Yetiştiricilik", desc: "Lombok takımadalarındaki uzman yetiştiricilerle iş birliği yaparak olağanüstü parlaklık ve kaliteye sahip inciler yetiştiriyoruz." },
+        digitalTransformation: { title: "İnovasyon", desc: "Tokenizasyon ve güvenli saklama yoluyla yüksek değerli varlıkların dijital çağa geçişine liderlik ediyoruz." },
+        stability: { title: "RWA Ekosistemi", desc: "Fiziksel incileri Real World Asset (RWA) çerçeveleri ile istikrarlı dijital varlıklara dönüştürüyoruz." },
+        businessPartner: { title: "Küresel Genişleme", desc: "Endonezya lüksünü seçkin küresel pazarlara bağlayan stratejik uluslararası bir ağ kuruyoruz." }
+      },
+      readMore: "Devamını Oku",
+      boardOfDirectors: "Yönetim Kurulu",
+      governanceTitle: "Kurumsal Yönetişim",
+      legalCompany: "Hukuki Uyum",
+      companyDeed: "Kuruluş Senedi",
+      visionTitle: "Vizyon ve Misyon",
+      visionText: "Vizyon:\nEndonezya mirasıyla yeniden tanımlanan entegre lüks dijital varlıklar için dünyanın lider ekosistemi olmak.\n\nMisyon:\n• Blockchain entegrasyonu ile tavizsiz özgünlük sağlamak.\n• Yerel yetiştiricileri küresel pazarlara erişimle güçlendirmek.\n• Uzun vadeli yatırımcılar için sürdürülebilir değer oluşturmak.",
+      integrationTitle: "RFID Teknolojisi Entegrasyonu",
+      rfidText: "**Genesis Digital Pearl (GDP)**, inci izlenebilirliğini devrimleştirmek için gelişmiş RFID teknolojisini entegre eder.\n\nHer inci, yaşam döngüsünün erken aşamalarında mikro-RFID çipiyle işaretlenir. Bu güvenli dijital kimlik, yetiştirme sürecinin sorunsuz izlenmesini sağlar, ticaret noktasında mutlak doğrulama sunar ve fiziksel mücevher ile blokzincirdeki dijital provenansı arasında kurcalamaya dayanıklı bir bağlantı oluşturur.",
+      historyTitle: "Kuruluş",
+      teamTitle: "Ağ",
+      features: {
+        security: { title: "Varlık Güvenliği", desc: "Hem fiziksel inciler hem de dijital temsil için kurumsal düzey koruma." },
+        precision: { title: "Pazar Hassasiyeti", desc: "AI destekli değerleme modelleriyle doğru ve şeffaf fiyat ölçütleri." }
+      },
+      systemBadge: "Teknolojik Temel",
+      systemTitle: "GDP SİSTEMİ"
+    },
+    services: {
+      description: "Okyanusun doğal ihtişamı ile modern dijital pazarların verimliliği arasında köprü kuruyoruz.",
+      ctaTitle: "Hizmetlerimiz",
+      items: [
+        { title: "Varlık Tokenizasyonu", desc: "Fiziksel inci stoklarını parçalı veya tam dijital varlıklara dönüştürürüz.", subDesc: "**RWA çerçevemiz** sayesinde yatırımcılar, elit inci hasatlarından paylara likidite ve şeffaflıkla sahip olabilir." },
+        { title: "Dijital Saklama", desc: "Yüksek değerli dijital sertifikalar için güvenli saklama ve yönetim.", subDesc: "**Node tabanlı mimarimiz** mülkiyet kayıtlarınızın değiştirilemez ve küresel olarak erişilebilir olmasını sağlar." },
+        { title: "Ekosistem Entegrasyonu", desc: "Yetiştiriciler ve tüccarlar için dijital ekonomiye geçiş araçları.", subDesc: "Akıllı sözleşme tabanlı ticaret platformları ve lojistik izleme dahil **B2B çözümleri** sunarız." },
+        { title: "Küresel Concierge", desc: "Seçkin yatırımcılar için özel ticaret ve doğrulama hizmetleri.", subDesc: "Lüks dijital emtia portföyü oluşturmak isteyenlere **varlık yönetimi** desteği." },
+        { title: "Provenans Takibi", desc: "RFID ve blockchain ile tam yaşam döngüsü şeffaflığı.", subDesc: "**Lombok sularından** koleksiyonunuza kadar her temas noktası doğrulanır ve kaydedilir." }
+      ]
+    },
     contact: {
       badge: "İletişime Geçin",
       title: "Bize Ulaşın",
@@ -6481,7 +6637,505 @@ const baseTranslations = {
         whatsapp: "WHATSAPP"
       }
     },
-    about: { systemTitle: "GDP SİSTEMİ", systemBadge: "Teknolojik Temel" }
+    shop: {
+      badge: "Koleksiyon",
+      title: "Küratörlü Lüks",
+      description: "Doğa ile teknolojinin rafine buluşmasını yansıtan elit inci ve dijital varlık koleksiyonumuzu keşfedin.",
+      buyNow: "Seç",
+      categories: {
+        newArrivals: "Yeni Gelenler",
+        shopAll: "Tümünü Gör",
+        shopAllItems: ["DÖKME İNCİLER", "GÜNEY DENİZİ İNCİ BİLEZİKLERİ", "GÜNEY DENİZİ İNCİ KÜPELERİ", "GÜNEY DENİZİ İNCİ KOLYELERİ", "GÜNEY DENİZİ İNCİ YÜZÜKLERİ"],
+        collections: "Koleksiyonlar",
+        bestSeller: "Çok Satan",
+        bespoke: "Kişiye Özel Mücevher Hizmetleri"
+      },
+      items: [
+        { name: "Güney Denizi İnci Kolyesi", price: "$4,500", desc: "12-14mm incilerden bir başyapıt." },
+        { name: "Obsidyen Düğüm İnci", price: "$1,200", desc: "Entegre dijital varlık incisi." },
+        { name: "Lombok Kökenli Küpeler", price: "$2,800", desc: "Olağanüstü parlaklık ve form uyumu." },
+        { name: "Dijital İkiz Mücevher", price: "$850", desc: "Rezerv stokta paylı mülkiyet." }
+      ],
+      collectionSection: {
+        label: "Seçkin Seçim",
+        title: "GALLERY GDP 88",
+        description: "Dünyanın en nadir Güney Denizi incileri için bir sığınak. Gallery GDP 88 koleksiyonumuz, doğal lüksün en seçkin meraklıları için parlaklık, boyut ve estetik mükemmelliğin zirvesini temsil eder.",
+        button: "Koleksiyonu Keşfet"
+      },
+      papillionSection: {
+        label: "Seçkin Seçim",
+        title: "OTANTİKLİK SERTİFİKASI",
+        description: "Mutlak provenans güvenceniz. Papillion koleksiyonundaki her parça, blokzincir destekli güvenli bir dijital kimlikle sunulur ve yatırımınızı modern teknolojinin en yüksek standartlarıyla korur.",
+        button: "Koleksiyonu Keşfet"
+      },
+      storeLocator: {
+        title: "Mağaza Bulucu",
+        countryPlaceholder: "Ülke Seç",
+        regionPlaceholder: "Bölge Seç",
+        zipPlaceholder: "Posta Kodu",
+        search: "ARA",
+        currentLocation: "Konumumu Kullan",
+        tel: "Tel",
+        directions: "Yol Tarifi",
+        countries: [
+          { value: "id", label: "Endonezya" },
+          { value: "us", label: "Amerika Birleşik Devletleri" },
+          { value: "sg", label: "Singapur" },
+          { value: "fr", label: "Fransa" },
+          { value: "it", label: "İtalya" }
+        ],
+        regions: [
+          { value: "west", label: "Lombok / NTB" },
+          { value: "jkt", label: "Cakarta" },
+          { value: "ny", label: "New York" },
+          { value: "paris", label: "Paris" }
+        ],
+        stores: [
+          { name: "GDP Lombok Flagship", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDP Jakarta Boutique", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
+          { name: "GDP Singapore Node", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
+          { name: "GDP Paris Salon", address: "22 Place Vendôme, 75001 Paris, France", phone: "+33 1 23 45 67 89" },
+          { name: "GDP New York Suite", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
+          { name: "GDP Milan Atelier", address: "Via Montenapoleone, 8, 20121 Milano MI, Italy", phone: "+39 02 1234 5678" }
+        ]
+      },
+      inquiry: {
+        title: "Otantiklik Sertifikası - Genesis Digital Pearl (GDP)",
+        subtitle: "Yüksek değerli varlıklarınız için dijital kimlik.",
+        conciergeLabel: "Concierge Durumu",
+        conciergeSub: "Elite Hesap Sahibi Gerekli"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "Dökme İnciler", backToShop: "Mağazaya Dön", quickBuy: "Şimdi Al", items: [{ title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }, { title: "Montajsız Güney Denizi İncisi", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "İnci Bilezikleri", backToShop: "Mağazaya Dön", quickBuy: "Şimdi Al", items: [{ title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }, { title: "Zarif İnci Bilezik", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "İnci Küpeleri", backToShop: "Mağazaya Dön", quickBuy: "Şimdi Al", items: [{ title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }, { title: "Parlak İnci Küpe", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "İnci Kolyeler", backToShop: "Mağazaya Dön", quickBuy: "Şimdi Al", items: [{ title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }, { title: "Gösterişli İnci Dizi", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "İnci Yüzükler", backToShop: "Mağazaya Dön", quickBuy: "Şimdi Al", items: [{ title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }, { title: "Asil İnci Yüzük", price: "$1,500 - $5,500" }] },
+        "custom-orders": { title: "Özel Başyapıtlar", backToShop: "Mağazaya Dön", quickBuy: "Talep Et", items: [
+          { title: "Özel Kraliyet Tacı", price: "Talep üzerine" },
+          { title: "Özel Yıl Dönümü Kolyesi", price: "Talep üzerine" },
+          { title: "Zanaatkar Miras Broş", price: "Talep üzerine" }
+        ]}
+      }
+    },
+    login: {
+      title: "Özel Erişim",
+      description: "Özel yatırımcı portalınıza giriş yapın.",
+      emailLabel: "Kullanıcı adı veya E-posta",
+      emailPlaceholder: "Kimlik bilgilerini girin",
+      passwordLabel: "Güvenlik Anahtarı",
+      passwordPlaceholder: "••••••••",
+      signIn: "Erişimi Doğrula",
+      forgotPassword: "Anahtarı Sıfırla?",
+      noAccount: "Yeni ortak?",
+      requestAccess: "Erişim Talep Et",
+      securePortal: "256-bit Şifreli Oturum",
+      registeredSuccess: "Kayıt başarılı! Hesabınız aktif, lütfen giriş yapın.",
+      invalid: "Geçersiz kimlik bilgileri. Erişim reddedildi."
+    },
+    register: {
+      title: "Ortak Kaydı",
+      description: "GDP lüks ekosistemine erişim için başvurun.",
+      usernameLabel: "Benzersiz Kullanıcı Adı",
+      usernamePlaceholder: "ör. Sterling_Asset",
+      nameLabel: "Yasal Ad Soyad",
+      namePlaceholder: "Kimlik belgesindeki gibi",
+      emailLabel: "Kurumsal E-posta",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "İletişim Numarası",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "Kimlik Doğrulama (KTP/Pasaport)",
+      passwordLabel: "Güvenlik Anahtarı",
+      passwordPlaceholder: "Güçlü şifre oluştur",
+      passwordHint: "En az 8 karakter, büyük harf ve sayı içerir.",
+      confirmPasswordLabel: "Anahtarı Onayla",
+      confirmPasswordPlaceholder: "Şifreyi tekrar girin",
+      referralLabel: "Referans Kodu (Opsiyonel)",
+      referralPlaceholder: "ör. GDP-12345",
+      terms: "Başvurarak hizmet şartlarımızı ve iş etiği protokollerimizi kabul edersiniz.",
+      signUp: "Başvuruyu Gönder",
+      hasAccount: "Zaten ortak mısınız?",
+      signIn: "Buradan giriş yapın",
+      passwordMismatch: "Şifreler uyuşmuyor.",
+      passwordTooShort: "Kayıt Başarısız: Şifre en az 8 karakter olmalıdır.",
+      idPhotoMissing: "Lütfen kimlik fotoğrafınızı ekleyin.",
+      duplicateAccount: "Kullanıcı adı veya e-posta zaten kayıtlı.",
+      successTitle: "Kayıt Başarılı!",
+      successDesc: "Hesabınız doğrulama bekliyor. Lütfen giriş yapın.",
+      fileSizeError: "Dosya boyutu çok büyük (Maks 2MB)",
+      photoSelected: "Fotoğraf Seçildi",
+      clickToUpload: "Kimlik fotoğrafını yüklemek için tıklayın"
+    },
+    profile: {
+      backToHome: "Kontrol Paneline Dön",
+      badge: "Hesap Kimliği",
+      title: "Ortak Profili",
+      description: "Kimlik bilgilerinizi yönetin ve varlıklarınızı görüntüleyin.",
+      statusActive: "Doğrulandı",
+      statusPending: "Denetim Bekliyor",
+      email: "Birincil İletişim",
+      username: "Kullanıcı Adı",
+      assetsTitle: "Dijital Portföy",
+      assetsEmpty: "Şu anda emanet edilen varlık yok.",
+      valuationTitle: "Portföy Değerlemesi",
+      balanceTitle: "Kullanılabilir Bakiye",
+      swapTitle: "SWAP",
+      purchaseValue: "Toplam Yatırım",
+      assetCount: "Varlık Sayısı",
+      marketStatus: "Piyasa Durumu",
+      logout: "Oturumu Sonlandır",
+      docAttached: "Belge Eklendi",
+      guest: "Misafir Kullanıcı"
+    },
+    checkout: {
+      title: "Güvenli Ödeme",
+      badge: "Garanti İşlem",
+      shippingTitle: "Kargo ve İşleme",
+      orderSummary: "Sipariş Özeti",
+      product: "Varlık",
+      subtotal: "Değer",
+      shipping: "Lojistik",
+      total: "Toplam Yatırım",
+      placeOrder: "Satın Alımı Onayla",
+      successTitle: "Varlık Alındı!",
+      successDesc: "Lüks satın alımınız hazırlanıyor ve bir dijital ikiz basılıyor.",
+      backToShop: "Koleksiyona Devam Et",
+      fullName: "Ad Soyad",
+      address: "Teslimat Adresi",
+      city: "Şehir",
+      zip: "Posta Kodu",
+      phone: "Telefon Numarası",
+      paymentMethod: "Edinim Yöntemi",
+      bankTransfer: "Banka Havalesi",
+      crypto: "Dijital Para (USDT)",
+      orderNote: "Özel Talepler"
+    },
+    footer: {
+      rights: "Tüm hakları saklıdır. Hassasiyet ve zarafetle hazırlanmıştır.",
+      links: {
+        home: "Ana Sayfa",
+        about: "Hakkımızda",
+        contact: "YOL HARİTASI",
+        directors: "Yönetim Kurulu"
+      }
+    },
+    bestSellerPage: {
+      title: "En Çok İstenenler",
+      backToShop: "Mağazaya Dön",
+      quickBuy: "Parçayı Gör",
+      items: [
+        { title: "Güney Denizi İnci Küpeler", price: "$2,800" },
+        { title: "Genesis Core Yüzük", price: "$1,500" },
+        { title: "Lombok Pride Kolye", price: "$5,200" }
+      ]
+    },
+    newArrivals: {
+      title: "Taze Hasat",
+      backToShop: "Mağazaya Dön",
+      sortBy: "Sırala",
+      quickBuy: "Hızlı Görünüm",
+      items: [{ title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }, { title: "Yeni Güney Denizi Mücevheri", price: "$1,200 - $8,000" }]
+    },
+    projects: {
+      badge: "Girişimlerimiz",
+      title: "Mevcut Projeler",
+      description: "Lüks inci endüstrisini yenilikçi teknoloji ve sürdürülebilir uygulamalarla nasıl dönüştürdüğümüzü keşfedin.",
+      viewDetails: "Detayları Gör",
+      items: [
+        { title: "Varlık Tokenizasyonu (RWA)", desc: "Fiziksel stokları dijital varlıklara dönüştürmek.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "Küresel lüks ticareti kolaylaştırmak.", slug: "cryptocurrency" },
+        { title: "GDP İnci Müzesi", desc: "Deniz mirasını korumak.", slug: "gdp-museum-creation" },
+        { title: "NFT Sertifikasyonu", desc: "Fiziksel mücevherler için dijital provenans.", slug: "pearl-certification" },
+        { title: "Küresel Ticaret Platformu", desc: "Lombok'u dünyaya bağlamak.", slug: "pearl-trading" }
+      ]
+    },
+    pearlDetails: {
+      backToHome: "Ana Sayfaya Dön",
+      title: "İNCİ KÖKENİ VE ZANAAT",
+      subtitle: "Doğanın Simyası",
+      intro: "Güney Denizi incileri, olağanüstü boyutları, kalın sedef katmanı ve derin parlaklıkları nedeniyle 'İncilerin Kraliçesi' olarak bilinir. GDP'de bu mucizevi yaratımın her adımını belgeliyoruz.",
+      karakteristikHeader: "Temel Özellikler",
+      characteristicsList: [
+        { title: "Parlaklık", desc: "Yüksek kaliteli inciyi tanımlayan ayna benzeri yansıma." },
+        { title: "Sedef", desc: "Dayanıklılık ve derinlik sağlayan derin kristal katmanlar." },
+        { title: "Yüzey", desc: "İnci dış yüzeyinin pürüzsüzlüğü ve saflığı." },
+        { title: "Şekil", desc: "Mükemmel yuvarlaklardan sanatsal baroklara kadar." }
+      ],
+      sections: [
+        { title: "Yetiştirme Döngüsü", content: "İncilerimiz Lombok'un el değmemiş, besin açısından zengin sularında büyür. Pinctada Maxima istiridyesi, sedef üretimi için en iyi sağlık ve ortamı sağlamak üzere 3 yıla kadar usta dalgıçlar tarafından özenle bakılır." },
+        {
+          title: "Teknolojik İzlenebilirlik",
+          content: "Her GDP incisi bir 'Akıllı Mücevher'dir. Kaynakta RFID teknolojisini entegre ederek, incinin oluşumundan sorumlu istiridyeyi, çiftliği ve teknisyeni doğrulayabiliriz.",
+          subTitle: "Genesis Dijital Doğrulama",
+          subContent: "Özel sertifikasyon sistemimiz, fiziksel inciyi benzersiz bir NFT'ye bağlar. Bu dijital sertifika tüm özellik verilerini ve provenans kayıtlarını içerir ve ikincil piyasadaki sahtecilik riskini ortadan kaldırır."
+        }
+      ]
+    },
+    news: {
+      title: "Ekosistem Güncellemeleri",
+      description: "Sürdürülebilir yetiştirme, blockchain kilometre taşları ve küresel lüks ticaretindeki en son gelişmelerden haberdar olun.",
+      readMore: "Raporu Gör",
+      visitCaption: "BPPMHKP (Deniz ve Balıkçılık Ürünleri Kalite Kontrol ve Güvenlik Kurumu) tarafından Güney Denizi İnci işleme tesisimize yapılan resmi teknik ziyaret.",
+      items: [
+        { date: "12 Eki 2024", title: "Lombok Yetiştirme Kilometre Taşı", desc: "AI destekli su kalitesi izleme sistemleriyle rekor hasat verimliliği sağlandı." },
+        { date: "28 Eyl 2024", title: "RWA Genişlemesi", desc: "Avrupa pazarları için ikinci seri tokenlaştırılmış yüksek mücevher varlıklarının lansmanı." },
+        { date: "15 Eyl 2024", title: "Sürdürülebilirlik Ödülü", desc: "GDP, okyanus güvenli yetiştirme uygulamaları ve yerel toplulukları güçlendirme için tanındı." }
+      ]
+    },
+    financials: {
+      backToIRDeck: "IR Deck'e Dön",
+      badge: "Finansal Metrikler",
+      title: "Finansal Performans",
+      description: "Gelir akışlarımız, varlık değerlemesi ve ekosistem hacminin ayrıntılı analizi.",
+      metrics: {
+        revenue: "Gelir Artışı", revenueDesc: "Lüks ticarette yıl bazında istikrarlı büyüme.",
+        ebitda: "EBITDA Marjı", ebitdaDesc: "Verimli operasyonel ölçeklenme ve yalın altyapı.",
+        assets: "Toplam Varlıklar", assetsDesc: "Doğrulanmış Güney Denizi İnci rezerv stoğu.",
+        efficiency: "Verimlilik Oranı", efficiencyDesc: "Okyanus teknolojisiyle yetiştirme optimizasyonu."
+      },
+      strategy: {
+        title: "Sermaye Stratejisi",
+        content: "Sermaye tahsisimizi Lombok'taki yetiştirme alanımızı genişletmeye ve blockchain altyapımızı güçlendirmeye önceliklendiriyoruz. Varlık destekli dijital emtialarımızın uzun vadeli istikrarı için muhafazakar bir kaldıraç oranı koruyoruz.",
+        tags: ["Düşük Kaldıraç", "Yüksek Likidite", "Sürdürülebilir ROI"]
+      }
+    },
+    governance: {
+      backToIRDeck: "Hakkımızda'ya Dön",
+      badge: "Hesap Verebilirlik",
+      title: "Kurumsal Yönetişim",
+      description: "Etik liderlik ve şeffaf iş uygulamalarına olan bağlılığımız.",
+      items: [
+        { title: "Kurul Gözetimi", desc: "Bağımsız firmalar tarafından düzenli denetimler tam mali şeffaflık sağlar." },
+        { title: "Etik Tedarik", desc: "Yetiştirme sahalarımızda deniz yasalarına ve adil işçilik uygulamalarına sıkı uyum." },
+        { title: "Blockchain Denetimleri", desc: "Önde gelen siber güvenlik firmaları tarafından yapılan değişmez akıllı sözleşme denetimleri." },
+        { title: "Uyum Çerçevesi", desc: "Uluslararası lüks ticaret ve dijital varlık düzenlemelerine tam uyum." }
+      ]
+    },
+    legal: {
+      backToAbout: "Hakkımızda'ya Dön",
+      title: "Hukuki Bilgiler",
+      subtitle: "Düzenleyici Çerçeve ve Uyum",
+      legalInfo: "Kuruluş Detayları",
+      compliance: "Şeffaflık",
+      complianceDesc: "Operasyonlarımız düzenli denetimlere tabidir ve geçerli tüm denizcilik ve finans düzenlemelerine uyar.",
+      details: {
+        entity: "PT. Genesis Digital Pearl",
+        year: "Kuruluş: 2018",
+        location: "Merkez: Lombok, Endonezya",
+        association: "Üye: Endonezya İnci Ticaret Birliği"
+      },
+      content: "PT. Genesis Digital Pearl, Endonezya Cumhuriyeti'nde yasal olarak kayıtlı bir kuruluştur. Denizcilik yetiştiriciliği ve lüks varlık ticareti için sıkı lisanslar altında faaliyet gösteririz. Dijital varlık çerçevemiz, RWA tokenizasyonu için gelişen küresel standartlarla uyumlu olacak şekilde tasarlanmıştır ve tüm paydaşlar için güvenli ve uyumlu bir ortam sağlar."
+    },
+    legalCompany: {
+      backToAbout: "Hakkımızda'ya Dön",
+      title: "Şirket Hukuki Uyumu",
+      subtitle: "Profesyonel Mükemmeliyet Standartları",
+      sections: [
+        { title: "Düzenleyici Uyum", content: "Endonezya denizcilik yasalarına ve uluslararası inci ticaret standartlarına sıkı sıkıya uyar, tüm ihracatların sertifikalı ve yasal olmasını sağlarız." },
+        { title: "Dijital Varlık Çerçevesi", content: "Tokenizasyon sürecimiz en güncel fintech yönergelerini izler ve dijital lüks yatırım için güvenli, düzenlenmiş bir yol sunar." },
+        { title: "Güvenlik Protokolleri", content: "Fiziksel kasalamadan dijital şifrelemeye kadar her varlık sektör lideri güvenlik önlemleriyle korunur." }
+      ],
+      quote: "Operasyonlarımız, varlık güvenliği ve iş ortaklarımızın güveni için ulusal ve uluslararası yasalara tamamen uygundur."
+    },
+    direksi: {
+      subtitle: "Vizyoner Liderlik",
+      backToAbout: "Hakkımızda'ya Dön",
+      items: [
+        { name: "Alex Sterling", role: "İcra Kurulu Başkanı", desc: "Lüks inci sektöründe 20 yıllık deneyime sahip vizyoner lider." },
+        { name: "Sarah Jenkins", role: "Teknoloji Direktörü", desc: "Blockchain mimarisi ve sürdürülebilir okyanus teknolojisi uzmanı." },
+        { name: "Budi Santoso", role: "Operasyon Direktörü", desc: "Lombok çiftliklerinde en yüksek standartları sağlayan kıdemli yetiştirici." }
+      ],
+      quote: "Liderliğimiz dürüstlük, inovasyon ve inci ekosisteminin sürdürülebilirliğine derin bir bağlılık üzerine kuruludur."
+    },
+    farmer: {
+      backToHome: "Ana Sayfaya Dön",
+      badge: "Okyanusun Kalbi",
+      title: "Seçkin Yetiştiriciler",
+      subtitle: "Lombok'un Usta Zanaatkarları",
+      intro: "Başarımız, hayatlarını inci yetiştirme sanatına adamış kıdemli dalgıçların ve bilim insanlarının elleriyle inşa edilmiştir.",
+      sections: [
+        { title: "Okyanus Koruyuculuğu", content: "Ekibimiz Lombok resiflerinin hassas dengesini koruyarak Pinctada Maxima için sürdürülebilir bir ortam sağlar." },
+        { title: "Zanaatkar Nükleasyon", content: "İnci oluşumunu başlatan hassas cerrahi işlem, on yılların deneyimine sahip ustalar tarafından gerçekleştirilir." },
+        { title: "Topluluk Etkisi", content: "Yerel toplulukları elit eğitim ve sürdürülebilir istihdamla güçlendiriyoruz." }
+      ],
+      quote: "Sadece inci yetiştirmiyoruz; takımadaların doğal zenginliğini dünya için büyütüyoruz."
+    },
+    roadmap: {
+      badge: "Stratejik Yol Haritası",
+      title: "Geleceğe Yönelmek",
+      description: "Endonezya mirasından küresel dijital lüks ve güven ekosistemine uzanan yolculuğumuz.",
+      items: [
+        { title: "Temel ve Yetiştiricilik", desc: "Lombok'ta inci yetiştirme merkezlerimizi kurmak ve takımadalar genelinde temel ortaklık ağını geliştirmek." },
+        { title: "Dijital Dönüşüm", desc: "NFT tabanlı provenans sistemi ve sürdürülebilir çiftlik yönetimi için AI destekli izleme başlatmak." },
+        { title: "Küresel Ekosistem Genişlemesi", desc: "Dijital ticaret platformumuzu Avrupa pazarlarına genişletmek ve Singapur'da elit concierge hizmetlerini başlatmak." },
+        { title: "Dijital Para Entegrasyonu", desc: "Küresel işlemler ve sadakat ödülleri için yerel utility tokenımızı uygulamak." },
+        { title: "Gelecek İnovasyonu", desc: "Yeni nesil lüks dijital varlıklara öncülük etmek ve sürdürülebilir okyanus teknolojisini küresel finansla tamamen entegre etmek." }
+      ]
+    },
+    investor: {
+      badge: "Ekosistem Ortaklıkları",
+      title: "Stratejik İş Ağı",
+      description: "Lüks emtia tüccarları, teknoloji sağlayıcıları ve kurumsal yatırımcılardan oluşan küresel ittifakımıza katılın.",
+      cta: "EKOSİSTEMİ KEŞFET",
+      ecosystem: {
+        blockchain: "Güvenli dijital defter teknolojisi.",
+        rwa: "Fiziksel varlık tokenizasyonu.",
+        cultivation: "Lombok'ta seçkin inci yetiştiriciliği.",
+        museum: "İnci tarihini ve mirasını korumak.",
+        marketplace: "Küresel lüks ticaret platformu."
+      },
+      stats: {
+        growth: "Küresel Erişim", growthVal: "24+", growthDesc: "Dünya çapında stratejik düğüm ortakları.",
+        security: "Varlık Saklama", securityVal: "100%", securityDesc: "Sigortalı fiziksel ve dijital saklama.",
+        returns: "Öngörülen Getiri", returnsVal: "18.5%", returnsDesc: "Yıllık ekosistem hacmi büyümesi."
+      },
+      transparency: {
+        title: "Şeffaflık ve Güven",
+        description: "Kayıtlı tüm iş ortakları için kapsamlı raporlama ve gerçek zamanlı varlık izleme sağlıyoruz.",
+        interestTitle: "Yatırımcı İlişkileri",
+        interestDesc: "Güvenli belge merkezimizde ayrıntılı mali raporlarımıza, stratejik yol haritalarımıza ve yönetişim çerçevelerimize erişin.",
+        downloadCta: "IR DECK'E ERİŞ"
+      }
+    },
+    projectDetails: {
+      rwa: {
+        badge: "Varlık Evrimi",
+        title: "Gerçek Dünya Varlığı (RWA) Tokenizasyonu",
+        subtitle: "Likid Lüksün Geleceği",
+        narrativeHeader: "Seçkin Emtiaları Demokratikleştirmek",
+        narrative: "RWA projemiz fiziksel Güney Denizi inci stoğunu yüksek likiditeli dijital varlıklara dönüştürür. Büyük ölçekli hasatları parçalı tokenlaştırarak, kurumsal ve bireysel yatırımcıların lüks emtiaların değer artışına fiziksel depolama ve sigorta yükü olmadan katılmasını sağlarız.",
+        narrativeBadges: ["Blockchain Destekli", "Anında Mutabakat"],
+        budgetTitle: "Sermaye Tahsisi",
+        budgetText: "Teknoloji ve güvenli fiziksel kasalama altyapısına stratejik yatırım.",
+        budgetList: [
+          { cost: "$1.5M", item: "Teknoloji Altyapısı", desc: "Akıllı sözleşmeler ve RWA basım platformu geliştirme." },
+          { cost: "$800K", item: "Güvenlik ve Kasalama", desc: "A sınıfı fiziksel depolama ve rezerv stok sigortası." }
+        ],
+        benefitsTitle: "Ekosistem Faydaları",
+        benefitsText: "Yatırımcılar ve üreticiler için değer açığa çıkarır.",
+        benefitsList: [
+          { title: "7/24 Likidite", desc: "Fiziksel incilerin dijital ikizlerini ikincil piyasalarda işlem yapın." },
+          { title: "Varlık İstikrarı", desc: "Somut, lüks emtialarla enflasyona karşı korunma." }
+        ],
+        ctaTitle: "RWA Hareketine Katılın",
+        ctaButton: "Ortaklık Ekibiyle İletişime Geç"
+      },
+      crypto: {
+        badge: "Ekosistem Kullanımı",
+        title: "GDP Utility Token Entegrasyonu",
+        subtitle: "Küresel Ticaret Standardı",
+        narrativeHeader: "Sürtünmesiz Lüks Ticaret",
+        narrative: "GDP Token, yetiştiriciler, mücevher evleri ve koleksiyonerler arasında sınır ötesi ticareti kolaylaştırmak için tasarlanmış ekosistemimizin yerel para birimidir. Banka gecikmelerini ve yüksek ücretleri ortadan kaldırarak Endonezya Güney Denizi incileri için gerçek anlamda küresel bir pazar oluştururuz.",
+        narrativeBadges: ["Ekosistem Yereli", "Hızlı Ticaret"],
+        budgetTitle: "Geliştirme Bütçesi",
+        budgetText: "Güvenlik, uyum ve erişilebilirliğe öncelik.",
+        budgetList: [
+          { cost: "$2.2M", item: "Tokenomik ve Uyum", desc: "Düzenleyici lisanslama ve ekonomik model doğrulaması." },
+          { cost: "$1.2M", item: "Likidite Havuzları", desc: "Lüks pazaryerinde istikrarlı kur oranları sağlama." }
+        ],
+        benefitsTitle: "Token Kullanımı",
+        benefitsText: "Küresel lüks ticarette verimliliği artırır.",
+        benefitsList: [
+          { title: "Sıfır Ücret", desc: "GDP ekosistemindeki yerel işlemler ücreti yoktur." },
+          { title: "Staking Ödülleri", desc: "Ekosistem istikrarını destekleyerek ödüller kazanın." }
+        ],
+        ctaTitle: "GDP Para Birimini Keşfet",
+        ctaButton: "Whitepaper'ı Gör"
+      },
+      museum: {
+        badge: "Deniz Mirası",
+        title: "GDP İnci Müzesi",
+        subtitle: "Doğal Mirası Korumak",
+        narrativeHeader: "Eğitim ve İlham",
+        narrative: "Lombok'un kalbinde yer alan GDP İnci Müzesi, inci yetiştiriciliğinin tarihi, bilimi ve sanatına adanmış son teknoloji bir tesistir. Endonezya takımadalarının deniz mirasını korumayı ve sektörün teknolojik geleceğini sergilemeyi amaçlıyoruz.",
+        narrativeBadges: ["Kültürel Merkez", "Küresel Turizm"],
+        budgetTitle: "Proje Finansmanı",
+        budgetText: "Çok aşamalı inşaat ve kürasyon stratejisi.",
+        budgetList: [
+          { cost: "$3.5M", item: "Tesis İnşaatı", desc: "Mimari tasarım ve sürdürülebilir yapı malzemeleri." },
+          { cost: "$1.2M", item: "Kürasyon ve Teknoloji", desc: "Etkileşimli sergiler ve tarihi eser edinimi." }
+        ],
+        benefitsTitle: "Etki ve Topluluk",
+        benefitsText: "Lombok'u güçlendirmek ve Endonezya tarihini korumak.",
+        benefitsList: [
+          { title: "Küresel Turizm", desc: "Lombok'un kıyı bölgesine uluslararası ziyaretçi çekmek." },
+          { title: "Eğitim", desc: "Yeni nesil deniz biyologları ve dalgıçlar için eğitim." }
+        ],
+        ctaTitle: "Mirası Ziyaret Et",
+        ctaButton: "Sanal Tur Ayırt"
+      },
+      pearlCertification: {
+        badge: "Mutlak Güven",
+        title: "NFT Provenans Sertifikası",
+        subtitle: "Her Mücevher için Dijital DNA",
+        narrativeHeader: "Sahteciliği Ortadan Kaldırmak",
+        narrative: "Her GDP incisi güvenli bir NFT sertifikası ile düzenlenir. Bu 'Dijital Doğum Sertifikası', istiridye nükleasyonundan nihai satışa kadar her temas noktasını takip eder ve alıcılara yatırımın özgünlüğü ve kalitesi konusunda tam güven sağlar.",
+        narrativeBadges: ["Kurcalamaya Dayanıklı", "Değişmez Defter"],
+        budgetTitle: "Teknik Bütçe",
+        budgetText: "Mikro-RFID ve blockchain bağlantı protokollerinin geliştirilmesi.",
+        budgetList: [
+          { cost: "$900K", item: "Ar-Ge Protokolü", desc: "Genç istiridyeler için mikro-RFID entegrasyonu." },
+          { cost: "$600K", item: "Basım Sistemi", desc: "Otomatik yüksek hacimli NFT basım platformu." }
+        ],
+        benefitsTitle: "Sertifikasyon Neden Önemli",
+        benefitsText: "Yüksek değerli varlıkların bütünlüğünü korur.",
+        benefitsList: [
+          { title: "Yeniden Satış Değeri", desc: "Kanıtlanmış özgünlük ikincil piyasalarda değeri artırır." },
+          { title: "Küresel Güven", desc: "Uluslararası ticaret uyumu için tanınan standart." }
+        ],
+        ctaTitle: "Mücevherinizi Doğrulayın",
+        ctaButton: "Doğrulayıcıya Git"
+      },
+      pearlTrading: {
+        badge: "Küresel Düğüm",
+        title: "B2B Ticaret Platformu",
+        subtitle: "Lombok'u Dünyaya Bağlamak",
+        narrativeHeader: "Doğrudan Ticaret Verimliliği",
+        narrative: "Ticaret platformumuz tedarik zincirindeki aracılara son verir ve mücevher evleri ile koleksiyonerlerin kaynaktan doğrudan satın almasını sağlar. Entegre lojistik ve otomatik gümrük dokümantasyonu ile GDP, lüks deniz ticaretinin yeni standardıdır.",
+        narrativeBadges: ["Doğrudan Tedarik", "AI Lojistik"],
+        budgetTitle: "Uygulama Bütçesi",
+        budgetText: "Dijital ve fiziksel lojistik ayak izimizi genişletiyoruz.",
+        budgetList: [
+          { cost: "$1.8M", item: "Platform Motoru", desc: "AI destekli sipariş eşleştirme ve lojistik otomasyonu." },
+          { cost: "$700K", item: "Küresel Düğümler", desc: "Singapur ve Paris'te bölgesel lojistik merkezleri." }
+        ],
+        benefitsTitle: "Ticaret Gücü",
+        benefitsText: "Daha hızlı, daha güvenli ve daha şeffaf işlemler.",
+        benefitsList: [
+          { title: "Adil Fiyat", desc: "Üretici ve alıcılar için piyasa odaklı fiyat ölçütleri." },
+          { title: "Anında Ticaret", desc: "Entegre blockchain hatlarıyla saniyeler içinde mutabakat." }
+        ],
+        ctaTitle: "Ticarete Başla",
+        ctaButton: "Ortak Hesap Başvurusu"
+      }
+    },
+    irDeck: {
+      backToInvestor: "İş Ortaklarına Dön",
+      documentHub: "Belge Merkezi",
+      title: "Yatırımcı İlişkileri Deck",
+      description: "Kayıtlı ortaklar için mali raporlar, stratejik yol haritaları ve kurumsal yönetişim belgelerinin kapsamlı kütüphanesi.",
+      sections: {
+        financials: "Mali Performans", financialsDesc: "Gelir analizi ve ekosistem metrikleri.",
+        roadmap: "Stratejik Yol", roadmapDesc: "Dijital lüks büyümesi için 10 yıllık vizyonumuz.",
+        governance: "Denetim ve Etik", governanceDesc: "Blockchain destekli şeffaflık ve etik protokoller."
+      },
+      downloadNotice: "Belge indirme için yetkili erişim gerekir. Tüm faaliyetler güvenlik denetimi için kaydedilir."
+    },
+    digitalTransformationPage: {
+      backToHome: "Ana Sayfaya Dön",
+      badge: "Endüstri 4.0",
+      title: "Dijital Dönüşüm",
+      subtitle: "Genesis Protokolü",
+      intro: "Genesis Digital Pearl, yüksek değerli deniz emtialarını merkeziyetsiz defter teknolojisiyle birleştirmenin ön saflarında yer alır.",
+      sections: [
+        { title: "Blockchain DNA", content: "Her fiziksel mücevhere benzersiz bir kriptografik kimlik atayarak tam şeffaflık sağlarız." },
+        { title: "RWA Likiditesi", content: "İnci rezervlerinin parçalı mülkiyetini mümkün kılarak küresel sermaye piyasalarını açarız." },
+        { title: "Akıllı Sözleşmeler", content: "Hızlı ve güvenli küresel mutabakat için lüks ticaret protokollerini otomatikleştiririz." },
+        { title: "IoT İzleme", content: "Yetiştirmeyi ve çevresel sağlığı optimize etmek için gerçek zamanlı okyanus sensörleri kullanırız." }
+      ],
+      ctaTitle: "Geleceği Deneyimleyin",
+      ctaButton: "Teknik Özellikleri Gör"
+    }
   },
   VI: { 
     nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "Nhà đầu tư" }, 
@@ -6882,8 +7536,33 @@ const baseTranslations = {
   },
   NL: { 
     nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "Investeerder" }, 
-    common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
-    rarePearlExchange: { priceTitle: "PARELPRIJS DEZE MAAND", buyPriceTitle: "KOOPPRIJS", sellPriceTitle: "VERKOOPPRIJS", cta: "Bekijk Marktplaats", startNow: "Nu Beginnen", monthlyPriceValue: "12-14mm AAA+ Selectie", buyPriceValue: "USD 32,500 / Stuk", sellPriceValue: "USD 26,000 / Stuk" },
+    common: {
+      back: "Terug",
+      status: "Status",
+      completed: "VOLTOOID",
+      searchPlaceholder: "Zoek naar assets of gebruikers...",
+      live: "Live",
+      respond: "Reageren"
+    },
+    rarePearlExchange: {
+      badge: "Wereldwijde marktplaats",
+      title: "Rare Pearl Exchange",
+      description: "Ervaar het meest geavanceerde platform ter wereld voor exclusieve parelhandel en digitale luxegoederen.",
+      priceTitle: "PARELPRIJS DEZE MAAND",
+      buyPriceTitle: "KOOPPRIJS",
+      sellPriceTitle: "VERKOOPPRIJS",
+      cta: "Bekijk Marktplaats",
+      startNow: "Nu Beginnen",
+      openProfile: "Open Profiel",
+      monthlyPriceValue: "12-14mm AAA+ Selectie",
+      buyPriceValue: "USD 32,500 / Stuk",
+      sellPriceValue: "USD 26,000 / Stuk",
+      accountLevelLabel: "Uw Niveau",
+      availableBalanceLabel: "Beschikbaar Saldo",
+      swapStatusLabel: "SWAP-status",
+      swapReadyLabel: "Klaar",
+      swapAwaitingLabel: "In afwachting van audit"
+    },
     contact: {
       badge: "Neem contact op",
       title: "Contact",
@@ -6905,8 +7584,33 @@ const baseTranslations = {
   },
   SV: { 
     nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "Investerare" }, 
-    common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
-    rarePearlExchange: { priceTitle: "PÄRLPRIS DENNA MÅNAD", buyPriceTitle: "INKÖPSPRIS", sellPriceTitle: "FÖRSÄLJNINGSPRIS", cta: "Visa Marknadsplats", startNow: "Börja Nu", monthlyPriceValue: "12-14mm AAA+ Urval", buyPriceValue: "USD 32,500 / Styck", sellPriceValue: "USD 26,000 / Styck" },
+    common: {
+      back: "Tillbaka",
+      status: "Status",
+      completed: "SLUTFÖRD",
+      searchPlaceholder: "Sök efter tillgångar eller användare...",
+      live: "Live",
+      respond: "Svara"
+    },
+    rarePearlExchange: {
+      badge: "Global marknadsplats",
+      title: "Rare Pearl Exchange",
+      description: "Upplev världens mest sofistikerade plattform för exklusiv pärlhandel och digitala lyxtillgångar.",
+      priceTitle: "PÄRLPRIS DENNA MÅNAD",
+      buyPriceTitle: "INKÖPSPRIS",
+      sellPriceTitle: "FÖRSÄLJNINGSPRIS",
+      cta: "Visa Marknadsplats",
+      startNow: "Börja Nu",
+      openProfile: "Öppna Profil",
+      monthlyPriceValue: "12-14mm AAA+ Urval",
+      buyPriceValue: "USD 32,500 / Styck",
+      sellPriceValue: "USD 26,000 / Styck",
+      accountLevelLabel: "Din Nivå",
+      availableBalanceLabel: "Tillgängligt Saldo",
+      swapStatusLabel: "SWAP-status",
+      swapReadyLabel: "Redo",
+      swapAwaitingLabel: "Väntar på revision"
+    },
     contact: {
       badge: "Hör av dig",
       title: "Kontakta oss",
@@ -6928,8 +7632,33 @@ const baseTranslations = {
   },
   PL: { 
     nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "Inwestor" }, 
-    common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
-    rarePearlExchange: { priceTitle: "CENA PEREŁ W TYM MIESIĄCU", buyPriceTitle: "CENA KUPNA", sellPriceTitle: "CENA SPRZEDAŻY", cta: "Zobacz Rynek", startNow: "Zacznij Teraz", monthlyPriceValue: "Selekt AAA+ 12-14mm", buyPriceValue: "32,500 USD / Sztuka", sellPriceValue: "26,000 USD / Sztuka" },
+    common: {
+      back: "Wstecz",
+      status: "Status",
+      completed: "ZAKOŃCZONO",
+      searchPlaceholder: "Szukaj aktywów lub użytkowników...",
+      live: "Na żywo",
+      respond: "Odpowiedz"
+    },
+    rarePearlExchange: {
+      badge: "Globalny rynek",
+      title: "Rare Pearl Exchange",
+      description: "Poznaj najbardziej zaawansowaną platformę handlu luksusowymi perłami i cyfrowymi aktywami premium.",
+      priceTitle: "CENA PEREŁ W TYM MIESIĄCU",
+      buyPriceTitle: "CENA KUPNA",
+      sellPriceTitle: "CENA SPRZEDAŻY",
+      cta: "Zobacz Rynek",
+      startNow: "Zacznij Teraz",
+      openProfile: "Otwórz Profil",
+      monthlyPriceValue: "Selekt AAA+ 12-14mm",
+      buyPriceValue: "32,500 USD / Sztuka",
+      sellPriceValue: "26,000 USD / Sztuka",
+      accountLevelLabel: "Twój Poziom",
+      availableBalanceLabel: "Dostępne Saldo",
+      swapStatusLabel: "Status SWAP",
+      swapReadyLabel: "Gotowe",
+      swapAwaitingLabel: "Oczekuje na audyt"
+    },
     contact: {
       badge: "Skontaktuj się",
       title: "Kontakt",
@@ -6951,8 +7680,33 @@ const baseTranslations = {
   },
   MS: { 
     nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "Pelabur" }, 
-    common: { back: "Kembali", status: "Status", completed: "SELESAI" },
-    rarePearlExchange: { priceTitle: "HARGA MUTIARA BULAN INI", buyPriceTitle: "HARGA BELI", sellPriceTitle: "HARGA JUAL", cta: "Lihat Pasaran", startNow: "Mula Sekarang", monthlyPriceValue: "Pilihan AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Butir", sellPriceValue: "USD 26,000 / Butir" },
+    common: {
+      back: "Kembali",
+      status: "Status",
+      completed: "SELESAI",
+      searchPlaceholder: "Cari aset atau pengguna...",
+      live: "Langsung",
+      respond: "Balas"
+    },
+    rarePearlExchange: {
+      badge: "Pasaran Global",
+      title: "Rare Pearl Exchange",
+      description: "Alami platform paling sofistikated untuk dagangan mutiara premium dan aset mewah digital.",
+      priceTitle: "HARGA MUTIARA BULAN INI",
+      buyPriceTitle: "HARGA BELI",
+      sellPriceTitle: "HARGA JUAL",
+      cta: "Lihat Pasaran",
+      startNow: "Mula Sekarang",
+      openProfile: "Buka Profil",
+      monthlyPriceValue: "Pilihan AAA+ 12-14mm",
+      buyPriceValue: "USD 32,500 / Butir",
+      sellPriceValue: "USD 26,000 / Butir",
+      accountLevelLabel: "Tahap Anda",
+      availableBalanceLabel: "Baki Tersedia",
+      swapStatusLabel: "Status SWAP",
+      swapReadyLabel: "Sedia",
+      swapAwaitingLabel: "Menunggu Audit"
+    },
     contact: {
       badge: "Hubungi Kami",
       title: "Hubungi Kami",
@@ -6974,8 +7728,33 @@ const baseTranslations = {
   },
   UK: { 
     nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "Інвестор" }, 
-    common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    rarePearlExchange: { priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ", buyPriceTitle: "ЦІНА КУПІВЛІ", sellPriceTitle: "ЦІНА ПРОДАЖУ", cta: "Переглянути Маркетплейс", startNow: "Почати Зараз", monthlyPriceValue: "Відбір AAA+ 12-14мм", buyPriceValue: "32,500 USD / шт.", sellPriceValue: "26,000 USD / шт." },
+    common: {
+      back: "Назад",
+      status: "Статус",
+      completed: "ЗАВЕРШЕНО",
+      searchPlaceholder: "Пошук активів або користувачів...",
+      live: "Наживо",
+      respond: "Відповісти"
+    },
+    rarePearlExchange: {
+      badge: "Глобальний маркетплейс",
+      title: "Rare Pearl Exchange",
+      description: "Скористайтеся найсучаснішою платформою для торгівлі елітними перлами та цифровими люкс-активами.",
+      priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ",
+      buyPriceTitle: "ЦІНА КУПІВЛІ",
+      sellPriceTitle: "ЦІНА ПРОДАЖУ",
+      cta: "Переглянути Маркетплейс",
+      startNow: "Почати Зараз",
+      openProfile: "Відкрити Профіль",
+      monthlyPriceValue: "Відбір AAA+ 12-14мм",
+      buyPriceValue: "32,500 USD / шт.",
+      sellPriceValue: "26,000 USD / шт.",
+      accountLevelLabel: "Ваш Рівень",
+      availableBalanceLabel: "Доступний Баланс",
+      swapStatusLabel: "Статус SWAP",
+      swapReadyLabel: "Готово",
+      swapAwaitingLabel: "Очікує аудит"
+    },
     contact: {
       badge: "Зв'яжіться з нами",
       title: "Контакти",
@@ -6997,8 +7776,33 @@ const baseTranslations = {
   },
   EL: { 
     nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "Επενδυτής" }, 
-    common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
-    rarePearlExchange: { priceTitle: "ΤΙΜΗ ΜΑΡΓΑΡΙΤΑΡΙΟΥ ΑΥΤΟΝ ΤΟΝ ΜΗΝΑ", buyPriceTitle: "ΤΙΜΗ ΑΓΟΡΑΣ", sellPriceTitle: "ΤΙΜΗ ΠΩΛΗΣΗΣ", cta: "Δείτε την Αγορά", startNow: "Ξεκινήστε Τώρα", monthlyPriceValue: "Επιλογή AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Τεμάχιο", sellPriceValue: "USD 26,000 / Τεμάχιο" },
+    common: {
+      back: "Πίσω",
+      status: "Κατάσταση",
+      completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ",
+      searchPlaceholder: "Αναζήτηση περιουσιακών στοιχείων ή χρηστών...",
+      live: "Ζωντανά",
+      respond: "Απάντηση"
+    },
+    rarePearlExchange: {
+      badge: "Παγκόσμια αγορά",
+      title: "Rare Pearl Exchange",
+      description: "Γνωρίστε την πιο προηγμένη πλατφόρμα για εμπορία εκλεκτών μαργαριταριών και ψηφιακών πολυτελών περιουσιακών στοιχείων.",
+      priceTitle: "ΤΙΜΗ ΜΑΡΓΑΡΙΤΑΡΙΟΥ ΑΥΤΟΝ ΤΟΝ ΜΗΝΑ",
+      buyPriceTitle: "ΤΙΜΗ ΑΓΟΡΑΣ",
+      sellPriceTitle: "ΤΙΜΗ ΠΩΛΗΣΗΣ",
+      cta: "Δείτε την Αγορά",
+      startNow: "Ξεκινήστε Τώρα",
+      openProfile: "Άνοιγμα Προφίλ",
+      monthlyPriceValue: "Επιλογή AAA+ 12-14mm",
+      buyPriceValue: "USD 32,500 / Τεμάχιο",
+      sellPriceValue: "USD 26,000 / Τεμάχιο",
+      accountLevelLabel: "Το Επίπεδό σας",
+      availableBalanceLabel: "Διαθέσιμο Υπόλοιπο",
+      swapStatusLabel: "Κατάσταση SWAP",
+      swapReadyLabel: "Έτοιμο",
+      swapAwaitingLabel: "Σε αναμονή ελέγχου"
+    },
     contact: {
       badge: "Ελάτε σε επαφή",
       title: "Επικοινωνήστε μαζί μας",
