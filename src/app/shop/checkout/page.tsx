@@ -8,14 +8,39 @@ import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
-import { ArrowLeft, ShieldCheck, CheckCircle2, CreditCard, Coins, Truck, Building2 } from "lucide-react";
+import { 
+  ArrowLeft, 
+  ShieldCheck, 
+  CheckCircle2, 
+  CreditCard, 
+  Coins, 
+  Truck, 
+  Building2, 
+  Shield,
+  FileCheck
+} from "lucide-react";
+import { 
+  Dialog, 
+  DialogContent, 
+  DialogHeader, 
+  DialogTitle, 
+  DialogTrigger 
+} from "@/components/ui/dialog";
 import Link from "next/link";
 import Image from "next/image";
 import { useToast } from "@/hooks/use-toast";
 import { useRouter } from "next/navigation";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 export default function CheckoutPage() {
   const { t } = useLanguage();
@@ -32,9 +57,25 @@ export default function CheckoutPage() {
   if (!mounted) return null;
 
   const data = t.checkout;
+  const productThumb = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
+  const necklaceImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    
+    // Check if user is authenticated
+    const isAuthenticated = typeof window !== "undefined" && localStorage.getItem("user_auth") === "true";
+    
+    if (!isAuthenticated) {
+      toast({
+        variant: "destructive",
+        title: data.authRequiredTitle,
+        description: data.authRequiredDesc,
+      });
+      router.push("/login");
+      return;
+    }
+
     setIsProcessing(true);
     
     // Simulate API call
@@ -142,32 +183,163 @@ export default function CheckoutPage() {
                   </CardContent>
                 </Card>
 
+                {/* Main Product Slider */}
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
-                  <CardHeader className="p-8 md:p-10 border-b border-primary/5">
+                  <CardHeader className="p-8 border-b border-primary/5">
                     <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
-                      <CreditCard className="w-6 h-6 text-secondary" />
+                      <Shield className="w-6 h-6 text-secondary" />
+                      {data.productDetailTitle}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="p-8 space-y-8">
+                    <div className="relative group">
+                      <Carousel className="w-full">
+                        <CarouselContent>
+                          <CarouselItem>
+                            <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-white border border-primary/5 flex items-center justify-center p-8 group/item">
+                              <Image 
+                                src={necklaceImage.imageUrl} 
+                                alt="Main Product Preview" 
+                                fill 
+                                className="object-contain transition-transform duration-1000 group-hover/item:scale-105"
+                              />
+                            </div>
+                          </CarouselItem>
+                          <CarouselItem>
+                            <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-white border border-primary/5 flex items-center justify-center p-8 group/item">
+                              <Image 
+                                src={productThumb.imageUrl} 
+                                alt="Product Detail Preview" 
+                                fill 
+                                className="object-contain transition-transform duration-1000 group-hover/item:scale-105"
+                              />
+                            </div>
+                          </CarouselItem>
+                          <CarouselItem>
+                            <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-black border border-primary/5">
+                              <video 
+                                className="w-full h-full object-cover"
+                                autoPlay
+                                muted
+                                loop
+                                playsInline
+                              >
+                                <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
+                              </video>
+                            </div>
+                          </CarouselItem>
+                        </CarouselContent>
+                        
+                        <CarouselPrevious type="button" className="absolute left-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
+                        <CarouselNext type="button" className="absolute right-6 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full border-none bg-black/5 hover:bg-black/10 text-primary opacity-40 group-hover:opacity-100 transition-opacity z-30" />
+                      </Carousel>
+                    </div>
+
+                    <div className="text-center space-y-4 max-w-xl mx-auto">
+                      <div className="flex flex-wrap items-center justify-center gap-3">
+                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-[10px] font-bold uppercase tracking-widest">
+                          <CheckCircle2 className="w-3 h-3" />
+                          Authenticated by GDP Protocol
+                        </div>
+
+                        <Dialog>
+                          <DialogTrigger asChild>
+                            <Button variant="outline" size="sm" className="h-7 px-3 rounded-full text-[10px] font-bold uppercase tracking-widest border-primary/10 hover:bg-primary hover:text-white transition-all">
+                              View Detail
+                            </Button>
+                          </DialogTrigger>
+                          <DialogContent className="max-w-md rounded-[2rem] bg-white/95 backdrop-blur-md border-none shadow-2xl p-8">
+                            <DialogHeader>
+                              <DialogTitle className="text-xl font-light text-primary uppercase tracking-widest mb-4">Asset Specifications</DialogTitle>
+                            </DialogHeader>
+                            <div className="space-y-6">
+                              <div className="grid grid-cols-2 gap-6 py-6 border-y border-primary/5">
+                                <div className="space-y-1">
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Origin</p>
+                                  <p className="text-sm font-medium text-primary">Lombok, Indonesia</p>
+                                </div>
+                                <div className="space-y-1">
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Species</p>
+                                  <p className="text-sm font-medium text-primary">Pinctada Maxima</p>
+                                </div>
+                                <div className="space-y-1">
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Grade</p>
+                                  <p className="text-sm font-medium text-emerald-600">AAA+ (Elite)</p>
+                                </div>
+                                <div className="space-y-1">
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Luster</p>
+                                  <p className="text-sm font-medium text-primary">Exceptional</p>
+                                </div>
+                              </div>
+                              <div className="space-y-3">
+                                <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Technical Signature</p>
+                                <p className="text-[10px] font-mono text-primary/60 break-all bg-primary/5 p-4 rounded-2xl italic leading-relaxed">
+                                  RFID-UID: 88x-GDP-LOMBOK-V01<br/>
+                                  DNA-HASH: 0x9f7a23e1b7c4d5f2...
+                                </p>
+                              </div>
+                            </div>
+                          </DialogContent>
+                        </Dialog>
+                      </div>
+                      
+                      <p className="text-xs text-muted-foreground italic leading-relaxed">
+                        Visual ID: 88x-GDP-LOMBOK • Digital DNA Hash: 0x9f...a23e
+                      </p>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                {/* Acquisition Method Card - Rebranded as Ownership Certificate */}
+                <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
+                  <CardHeader className="p-8 border-b border-primary/5">
+                    <CardTitle className="text-lg font-light text-primary uppercase tracking-widest flex items-center gap-3">
+                      <FileCheck className="w-5 h-5 text-secondary" />
                       {data.paymentMethod}
                     </CardTitle>
                   </CardHeader>
-                  <CardContent className="p-8 md:p-10">
-                    <RadioGroup defaultValue="bank" className="grid md:grid-cols-2 gap-4">
-                      <Label
-                        htmlFor="bank"
-                        className="flex flex-col items-center justify-between rounded-[1.5rem] border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
-                      >
-                        <RadioGroupItem value="bank" id="bank" className="sr-only" />
-                        <Building2 className="mb-4 h-8 w-8 text-secondary" />
-                        <span className="text-xs font-bold uppercase tracking-widest">{data.bankTransfer}</span>
-                      </Label>
-                      <Label
-                        htmlFor="crypto"
-                        className="flex flex-col items-center justify-between rounded-[1.5rem] border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5"
-                      >
-                        <RadioGroupItem value="crypto" id="crypto" className="sr-only" />
-                        <Coins className="mb-4 h-8 w-8 text-emerald-500" />
-                        <span className="text-xs font-bold uppercase tracking-widest">{data.crypto}</span>
-                      </Label>
-                    </RadioGroup>
+                  <CardContent className="p-8 space-y-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pb-8 border-b border-primary/5">
+                      <div className="space-y-3">
+                        <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Official Issue Status</p>
+                        <div className="flex items-center gap-2">
+                          <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                          <span className="text-xs font-medium text-emerald-600 italic">Authenticity Verified</span>
+                        </div>
+                      </div>
+                      <div className="space-y-1">
+                        <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Technical DNA Signature</p>
+                        <p className="text-[10px] font-mono text-primary/40 break-all">88x-GDP-LOMBOK-V01_0x9f7a...a23e</p>
+                      </div>
+                    </div>
+
+                    <div className="space-y-4">
+                      <p className="text-[10px] font-bold text-secondary uppercase tracking-[0.2em] text-center">Pilih Jalur Akuisisi Sertifikat:</p>
+                      <RadioGroup defaultValue="bank" className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <Label
+                          htmlFor="bank"
+                          className="flex items-center gap-4 rounded-2xl border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5 group"
+                        >
+                          <RadioGroupItem value="bank" id="bank" className="sr-only" />
+                          <Building2 className="h-6 w-6 text-secondary shrink-0 group-hover:scale-110 transition-transform" />
+                          <div className="flex flex-col gap-0.5">
+                            <span className="text-[10px] font-bold uppercase tracking-widest leading-tight">{data.bankTransfer}</span>
+                            <span className="text-[8px] text-muted-foreground italic uppercase">Hard-Copy Edition</span>
+                          </div>
+                        </Label>
+                        <Label
+                          htmlFor="crypto"
+                          className="flex items-center gap-4 rounded-2xl border-2 border-primary/5 bg-white p-6 hover:bg-primary/5 hover:border-secondary transition-all cursor-pointer [&:has([data-state=checked])]:border-secondary [&:has([data-state=checked])]:bg-primary/5 group"
+                        >
+                          <RadioGroupItem value="crypto" id="crypto" className="sr-only" />
+                          <Coins className="h-6 w-6 text-emerald-500 shrink-0 group-hover:scale-110 transition-transform" />
+                          <div className="flex flex-col gap-0.5">
+                            <span className="text-[10px] font-bold uppercase tracking-widest leading-tight">{data.crypto}</span>
+                            <span className="text-[8px] text-muted-foreground italic uppercase">Mint Digital Twin</span>
+                          </div>
+                        </Label>
+                      </RadioGroup>
+                    </div>
                   </CardContent>
                 </Card>
               </div>
@@ -190,30 +362,30 @@ export default function CheckoutPage() {
                       <div className="w-full h-px bg-white/5" />
                       <div className="space-y-4">
                         <div className="flex justify-between text-xs md:text-sm">
-                          <span className="text-white/60 font-light uppercase tracking-widest">{data.subtotal}</span>
-                          <span className="font-light">$4,500.00</span>
-                        </div>
-                        <div className="flex justify-between text-xs md:text-sm">
                           <span className="text-white/60 font-light uppercase tracking-widest">{data.shipping}</span>
                           <span className="font-light text-emerald-400">FREE</span>
+                        </div>
+                        <div className="flex justify-between text-xs md:text-sm">
+                          <span className="text-white/60 font-light uppercase tracking-widest">{data.certificate}</span>
+                          <span className="font-light">{data.certificateValue}</span>
                         </div>
                       </div>
                     </div>
                     
-                    {/* Total Investment Section - Optimized to prevent text clipping */}
-                    <div className="pt-8 border-t border-white/10 space-y-2">
+                    {/* Total Investment Section */}
+                    <div className="pt-8 border-t border-white/10 space-y-2 text-center">
                       <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary">
                         {data.total}
                       </p>
                       <p className="text-3xl md:text-4xl font-light tracking-tight">
-                        $4,500.00
+                        $4,750.00
                       </p>
                     </div>
 
                     <Button 
                       type="submit" 
                       disabled={isProcessing}
-                      className="w-full bg-secondary hover:bg-secondary/90 text-primary rounded-full py-6 md:py-8 h-auto font-bold text-xs md:text-sm uppercase tracking-widest shadow-2xl transition-all active:scale-95 disabled:opacity-50"
+                      className="w-full bg-secondary hover:bg-secondary/90 text-primary rounded-full py-3 md:py-3.5 h-auto font-bold text-[10px] md:text-xs uppercase tracking-widest shadow-2xl transition-all active:scale-95 disabled:opacity-50"
                     >
                       {isProcessing ? "Authenticating..." : data.placeOrder}
                     </Button>
