@@ -145,10 +145,10 @@ export default function RealWorldAssetDetail() {
 
             {/* Call to Action */}
             <div className="mt-32 text-center animate-fade-in [animation-delay:800ms]">
-              <div className="bg-primary rounded-[4rem] p-16 text-white relative overflow-hidden shadow-2xl">
+              <div className="bg-primary rounded-[2rem] md:rounded-[4rem] p-8 md:p-16 text-white relative overflow-hidden shadow-2xl">
                 <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                <h2 className="text-3xl md:text-4xl font-light mb-8 text-secondary tracking-widest uppercase">{rwaData.ctaTitle}</h2>
-                <Button asChild size="lg" variant="secondary" className="rounded-full px-12 py-8 h-auto text-xl gap-3 font-light">
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-light mb-8 text-secondary tracking-widest uppercase">{rwaData.ctaTitle}</h2>
+                <Button asChild size="lg" variant="secondary" className="rounded-full px-6 py-4 md:px-12 md:py-8 h-auto text-base md:text-xl gap-3 font-light whitespace-normal text-center">
                   <Link href="/investor">
                     {rwaData.ctaButton}
                   </Link>
