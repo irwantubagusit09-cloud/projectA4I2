@@ -146,7 +146,8 @@ const EN = {
         precision: { title: "Market Precision", desc: "AI-driven valuation models providing accurate and transparent pricing benchmarks." }
       },
       systemBadge: "Technological Foundation",
-      systemTitle: "THE GDP SYSTEM"
+      systemTitle: "THE GDP SYSTEM",
+      videoFallback: "Your browser does not support the video tag."
     },
     services: {
       description: "Bridging the gap between the natural splendor of the ocean and the efficiency of modern digital markets.",
@@ -1152,25 +1153,111 @@ const baseTranslations = {
     }
   },
   ZH: { 
-    nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资者" }, 
-    common: { back: "返回", previousSlide: "上一张幻灯片", nextSlide: "下一张幻灯片", status: "状态", completed: "已完成" },
-    rarePearlExchange: { priceTitle: "本月珍珠价格", buyPriceTitle: "买入价", sellPriceTitle: "卖出价", cta: "查看市场", startNow: "现在开始", monthlyPriceValue: "12-14mm AAA+ 级", buyPriceValue: "USD 32,500 / 粒", sellPriceValue: "USD 26,000 / 粒" },
+    nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", governance: "公司治理", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资者", admin: "管理门户" }, 
+    common: { backToTop: "顶部", back: "返回", previousSlide: "上一张幻灯片", nextSlide: "下一张幻灯片", approve: "批准", reject: "拒绝", view: "查看", status: "状态", searchPlaceholder: "搜索资产或用户...", live: "实时", completed: "已完成", respond: "回复" },
+    hero: {
+      badge: "重塑数字优雅",
+      title1: "GENESIS",
+      title2: "DIGITAL PEARL",
+      description: "PT. Genesis Digital Pearl 于 17 年前起步，率先发掘印尼群岛的海洋财富。从早期的小船出海，到与传统潜水员和本地社区的深度协作，我们发现了天然珍珠、传承珍珠以及稀有海洋珍宝，这些共同塑造了我们的长期愿景。\n\n2010 年代中期，我们已在龙目海域建立珍珠养殖合作，并拓展战略网络，成为印尼主要珍珠贸易协会的重要成员。此后，行业挑战进一步坚定了我们对真实、透明、世界级珍珠贸易的承诺。\n\n如今，**Genesis Digital Pearl** 已演进为连接印尼自然奢华与全球市场、投资者的数字生态。我们不仅是一家珍珠公司，更是一个面向未来的综合型平台，以可持续与技术驱动的方式重构高端贸易，为投资者开启全球舞台的新机遇。",
+      ctaPrimary: "热销精选",
+      ctaSecondary: "项目",
+      missionLabel: "核心价值",
+      missionText: "• 以可信溯源技术保障产品从生产者到消费者的全链路安全。\n• 通过 NFT 数字认证推动珍珠产业升级。\n• 以更高透明度与信任度提升资产的长期价值。"
+    },
+    rarePearlExchange: {
+      badge: "全球市场",
+      title: "稀有珍珠交易所",
+      description: "体验全球领先的高端珍珠与数字奢侈资产交易平台。",
+      cta: "查看市场",
+      startNow: "立即开始",
+      openProfile: "打开个人中心",
+      priceTitle: "本月珍珠价格",
+      buyPriceTitle: "买入价",
+      sellPriceTitle: "卖出价",
+      monthlyPriceValue: "12-14mm AAA+ 甄选",
+      buyPriceValue: "USD 32,500 / 粒",
+      sellPriceValue: "USD 26,000 / 粒",
+      accountLevelLabel: "您的等级",
+      availableBalanceLabel: "可用余额",
+      swapStatusLabel: "SWAP 状态",
+      swapReadyLabel: "可执行",
+      swapAwaitingLabel: "等待审计",
+      features: [
+        { title: "认证", desc: "通过区块链对每一颗珍珠进行实时核验。" },
+        { title: "透明", desc: "从海域到持有者，全流程可追溯。" },
+        { title: "安全", desc: "资产支撑稳定性与数字孪生安全托管。" }
+      ]
+    },
     shop: {
       badge: "甄选系列",
       title: "精选奢华",
+      description: "探索我们的精英珍珠与数字资产系列，每一件都体现自然与科技的精致交汇点。",
       buyNow: "选择",
       categories: {
         newArrivals: "新品",
         shopAll: "查看全部",
+        shopAllItems: ["散珠", "南洋珍珠手链", "南洋珍珠耳环", "南洋珍珠项链", "南洋珍珠戒指"],
         collections: "系列",
-        bestSeller: "畅销精选"
+        bestSeller: "畅销精选",
+        bespoke: "定制珠宝服务"
       },
-      collectionSection: { label: "臻选珍藏", button: "浏览系列" },
-      papillionSection: { label: "安全认证", title: "真实性证书", button: "浏览系列" },
-      storeLocator: { title: "门店位置", currentLocation: "使用我的位置", directions: "路线" },
+      items: [
+        { name: "南洋珍珠项链", price: "$4,500", desc: "12-14mm 珍珠珍品。" },
+        { name: "黑曜石节点珍珠", price: "$1,200", desc: "数字资产整合珍珠。" },
+        { name: "龙目起源耳环", price: "$2,800", desc: "卓越光泽与形状匹配。" },
+        { name: "数字孪生宝石", price: "$850", desc: "储备库存分割所有权。" }
+      ],
+      collectionSection: { label: "臻选珍藏", title: "GDP 88 画廊", description: "全球最稀有南洋珍珠的圣地。我们的 Gallery GDP 88 系列代表光泽、尺寸和美学完美的巅峰，专为最挑剔的天然奢华鉴赏家而设。", button: "浏览系列" },
+      papillionSection: { label: "安全认证", title: "真实性证书", description: "您对绝对溯源的保证。Papillion 系列中的每一件作品均配有安全的区块链支撑数字身份，确保您的投资受到现代技术最高标准的保护。", button: "浏览系列" },
+      storeLocator: {
+        title: "门店位置",
+        countryPlaceholder: "选择国家",
+        regionPlaceholder: "选择地区",
+        zipPlaceholder: "邮政编码",
+        search: "搜索",
+        currentLocation: "使用我的位置",
+        tel: "电话",
+        directions: "路线",
+        countries: [
+          { value: "id", label: "印度尼西亚" },
+          { value: "us", label: "美国" },
+          { value: "sg", label: "新加坡" },
+          { value: "fr", label: "法国" },
+          { value: "it", label: "意大利" }
+        ],
+        regions: [
+          { value: "west", label: "龙目岛 / NTB" },
+          { value: "jkt", label: "雅加达" },
+          { value: "ny", label: "纽约" },
+          { value: "paris", label: "巴黎" }
+        ],
+        stores: [
+          { name: "GDP 龙目旗舰店", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDP 雅加达精品店", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
+          { name: "GDP 新加坡节点", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
+          { name: "GDP 巴黎沙龙", address: "22 Place Vendome, 75001 Paris, France", phone: "+33 1 23 45 67 89" },
+          { name: "GDP 纽约套间", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
+          { name: "GDP 米兰工作室", address: "Via Montenapoleone, 8, 20121 Milano MI, Italy", phone: "+39 02 1234 5678" }
+        ]
+      },
       inquiry: {
-        title: "Genesis Digital Pearl (GDP) 真实性证书",
-        subtitle: "为您的高价值资产提供数字身份。"
+        title: "真实性证书 - Genesis Digital Pearl (GDP)",
+        subtitle: "为您的高价值资产提供数字身份。",
+        conciergeLabel: "礼宾状态",
+        conciergeSub: "需要精英账户持有人"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "散珠", backToShop: "返回商店", quickBuy: "立即购买", items: [{ title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }, { title: "未镶嵌南洋珍珠", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "珍珠手链", backToShop: "返回商店", quickBuy: "立即购买", items: [{ title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }, { title: "优雅珍珠手链", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "珍珠耳环", backToShop: "返回商店", quickBuy: "立即购买", items: [{ title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }, { title: "光泽珍珠耳钉", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "珍珠项链", backToShop: "返回商店", quickBuy: "立即购买", items: [{ title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }, { title: "珍珠长链", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "珍珠戒指", backToShop: "返回商店", quickBuy: "立即购买", items: [{ title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }, { title: "皇家珍珠戒指", price: "$1,500 - $5,500" }] },
+        "custom-orders": { title: "定制杰作", backToShop: "返回商店", quickBuy: "咨询", items: [
+          { title: "定制皇家头冠", price: "按需报价" },
+          { title: "定制周年纪念链", price: "按需报价" },
+          { title: "工匠传承胸针", price: "按需报价" }
+        ]}
       }
     },
     contact: {
@@ -1218,7 +1305,8 @@ const baseTranslations = {
         precision: { title: "市场精度", desc: "AI 驱动估值模型，提供准确透明的定价基准。" }
       },
       systemTitle: "GDP 系统",
-      systemBadge: "技术基础"
+      systemBadge: "技术基础",
+      videoFallback: "您的浏览器不支持视频播放。"
     },
     footer: {
       rights: "版权所有。以精准与优雅铸造。",
@@ -1349,7 +1437,7 @@ const baseTranslations = {
         title: "NFT 溯源认证",
         subtitle: "每颗宝石的数字 DNA",
         narrativeHeader: "杜绝仿冒",
-        narrative: "每颗 GDP 珍珠都会配发安全的 NFT 证书。这份“数字出生证”从核植入到最终销售记录每一次触点，确保买家对真实性与品质拥有绝对信心。",
+        narrative: "每颗 GDP 珍珠都会配发安全的 NFT 证书。这份「数字出生证」从核植入到最终销售记录每一次触点，确保买家对真实性与品质拥有绝对信心。",
         narrativeBadges: ["防篡改", "不可变账本"],
         budgetTitle: "技术预算",
         budgetText: "微型 RFID 与区块链关联协议的研发。",
@@ -1388,6 +1476,319 @@ const baseTranslations = {
         ctaTitle: "开始交易",
         ctaButton: "申请合作账户"
       }
+    },
+    admin: {
+      title: "管理控制中心",
+      badge: "系统权限",
+      description: "管理生态验证、客户咨询及全球资产分配。",
+      stats: {
+        totalInvestors: "总投资者",
+        pendingVerifications: "待审核验证",
+        activeProducts: "有效产品",
+        revenueVolume: "生态交易量"
+      },
+      tabs: {
+        verifications: "用户验证",
+        inquiries: "客户咨询",
+        inventory: "库存管理"
+      },
+      inventory: {
+        title: "产品库存",
+        addItem: "添加新产品",
+        name: "产品名称",
+        price: "价格（IDR/USD）",
+        category: "类别",
+        description: "简短描述",
+        imageUrl: "图片链接 / 选择",
+        submit: "上传产品",
+        preview: "产品预览",
+        noProducts: "暂无已上传产品。",
+        table: {
+          product: "产品",
+          price: "价格",
+          category: "类别",
+          actions: "操作"
+        },
+        success: "产品已成功上传至商店。"
+      },
+      verificationTable: {
+        user: "用户 / 邮箱",
+        tlpNumber: "电话号码",
+        idPhoto: "证件",
+        date: "申请日期",
+        password: "密码",
+        actions: "操作",
+        noDocument: "未附上任何文件"
+      },
+      inquiryTable: {
+        sender: "发件人",
+        subject: "主题 / 产品",
+        message: "消息预览",
+        date: "收到时间"
+      },
+      empty: "暂无待处理记录。",
+      confirmAction: "确认操作",
+      confirmDesc: "您确定要处理此请求吗？此操作将被记录在区块链审计日志中。"
+    },
+    services: {
+      description: "连接海洋的自然壮观与现代数字市场的效率。",
+      ctaTitle: "我们的服务",
+      items: [
+        { title: "资产代币化", desc: "将实体珍珠库存转化为分割或整体数字资产。", subDesc: "通过我们的 **RWA 框架**，投资者可以以流动性和透明度持有精英珍珠收获的份额。" },
+        { title: "数字托管", desc: "高价值数字证书的安全存储与管理。", subDesc: "我们的**节点架构**确保您的所有权记录不可篡改，并可全球访问。" },
+        { title: "生态整合", desc: "为养殖者和交易商提供加入数字经济的工具。", subDesc: "我们提供一套 **B2B 解决方案**，包括智能合约驱动的交易平台和物流追踪。" },
+        { title: "全球礼宾", desc: "面向精英投资者的专属贸易与验证服务。", subDesc: "为希望构建多元化奢侈数字商品组合的人士提供专属**资产管理**。" },
+        { title: "溯源追踪", desc: "使用 RFID 和区块链实现全生命周期透明。", subDesc: "从**龙目海域**到您的收藏，每一个接触点均已核验并记录。" }
+      ]
+    },
+    login: {
+      title: "专属访问",
+      description: "登录您的私人投资者门户。",
+      emailLabel: "用户名或邮箱",
+      emailPlaceholder: "输入凭据",
+      passwordLabel: "安全密钥",
+      passwordPlaceholder: "••••••••",
+      signIn: "验证访问",
+      forgotPassword: "重置密钥？",
+      noAccount: "新合作伙伴？",
+      requestAccess: "申请进入",
+      securePortal: "256 位加密会话",
+      registeredSuccess: "注册成功！您的账户已激活，请登录。",
+      invalid: "凭据无效。访问被拒绝。"
+    },
+    register: {
+      title: "合作伙伴注册",
+      description: "申请访问 GDP 奢华生态系统。",
+      usernameLabel: "唯一用户名",
+      usernamePlaceholder: "例如 Sterling_Asset",
+      nameLabel: "法定全名",
+      namePlaceholder: "与证件一致",
+      emailLabel: "企业邮箱",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "联系电话",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "身份验证（KTP/护照）",
+      passwordLabel: "安全密钥",
+      passwordPlaceholder: "创建强密码",
+      passwordHint: "最少 8 位，含大写字母和数字。",
+      confirmPasswordLabel: "确认密钥",
+      confirmPasswordPlaceholder: "重复密码",
+      referralLabel: "推荐码（可选）",
+      referralPlaceholder: "例如 GDP-12345",
+      terms: "提交申请即表示您同意我们的服务条款和商业道德协议。",
+      signUp: "提交申请",
+      hasAccount: "已是合作伙伴？",
+      signIn: "在此登录",
+      passwordMismatch: "密码不一致。",
+      passwordTooShort: "注册失败：密码至少需要 8 位字符。",
+      idPhotoMissing: "请上传您的证件照片。",
+      duplicateAccount: "用户名或邮箱已被注册。",
+      successTitle: "注册成功！",
+      successDesc: "您的账户正在等待验证，请登录。",
+      fileSizeError: "文件过大（最大 2MB）",
+      photoSelected: "已选择照片",
+      clickToUpload: "点击上传证件照片"
+    },
+    profile: {
+      backToHome: "返回控制台",
+      badge: "账户身份",
+      title: "合作伙伴资料",
+      description: "管理您的凭据并查看资产持仓。",
+      statusActive: "已验证",
+      statusPending: "等待审核",
+      email: "主要联系方式",
+      username: "用户名",
+      assetsTitle: "数字投资组合",
+      assetsEmpty: "当前暂无托管资产。",
+      valuationTitle: "组合估值",
+      balanceTitle: "可用余额",
+      swapTitle: "SWAP",
+      purchaseValue: "总投资额",
+      assetCount: "持有资产",
+      marketStatus: "市场状态",
+      logout: "终止会话",
+      docAttached: "文件已附上",
+      guest: "访客用户"
+    },
+    checkout: {
+      title: "安全结账",
+      badge: "交易保障",
+      shippingTitle: "运输与处理",
+      orderSummary: "订单概览",
+      product: "资产",
+      subtotal: "金额",
+      shipping: "物流",
+      total: "总投资额",
+      placeOrder: "确认收购",
+      successTitle: "资产已收购！",
+      successDesc: "您的奢华收购正在准备中，数字孪生正在铸造。",
+      backToShop: "继续浏览系列",
+      fullName: "全名",
+      address: "收货地址",
+      city: "城市",
+      zip: "邮政编码",
+      phone: "电话号码",
+      paymentMethod: "收购方式",
+      bankTransfer: "银行转账",
+      crypto: "数字货币（USDT）",
+      orderNote: "特殊要求"
+    },
+    bestSellerPage: {
+      title: "最受追捧",
+      backToShop: "返回商店",
+      quickBuy: "查看",
+      items: [
+        { title: "南洋珍珠耳环", price: "$2,800" },
+        { title: "Genesis 核心戒指", price: "$1,500" },
+        { title: "龙目荣耀项链", price: "$5,200" }
+      ]
+    },
+    newArrivals: {
+      title: "新鲜收获",
+      backToShop: "返回商店",
+      sortBy: "排序方式",
+      quickBuy: "快速查看",
+      items: [{ title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }, { title: "新南洋珍珠", price: "$1,200 - $8,000" }]
+    },
+    projects: {
+      badge: "我们的项目",
+      title: "当前项目",
+      description: "了解我们如何通过创新技术和可持续实践转型奢华珍珠产业。",
+      viewDetails: "查看详情",
+      items: [
+        { title: "资产代币化（RWA）", desc: "将实体库存转化为数字资产。", slug: "real-world-asset" },
+        { title: "GDP 实用代币", desc: "促进全球奢侈品贸易。", slug: "cryptocurrency" },
+        { title: "GDP 珍珠博物馆", desc: "守护海洋遗产。", slug: "gdp-museum-creation" },
+        { title: "NFT 认证", desc: "实体珍珠的数字溯源。", slug: "pearl-certification" },
+        { title: "全球交易平台", desc: "连接龙目岛与世界。", slug: "pearl-trading" }
+      ]
+    },
+    pearlDetails: {
+      backToHome: "返回首页",
+      title: "珍珠来源与工艺",
+      subtitle: "自然的炼金术",
+      intro: "南洋珍珠因其卓越的尺寸、厚实的珍珠层和深邃光泽而被称为「珍珠皇后」。在 GDP，我们记录这一奇迹创造的每一个步骤。",
+      karakteristikHeader: "核心特性",
+      characteristicsList: [
+        { title: "光泽", desc: "定义高品质珍珠的镜面反射。" },
+        { title: "珍珠层", desc: "提供耐久性和深度的深层结晶层。" },
+        { title: "表面", desc: "珍珠外皮的光滑度和纯净度。" },
+        { title: "形状", desc: "从完美圆形到艺术巴洛克形。" }
+      ],
+      sections: [
+        { title: "养殖周期", content: "我们的珍珠生长在龙目岛原始、营养丰富的海域。珍达马西玛贝在长达 3 年的时间里，由专业潜水员精心呵护，确保珍珠层生成的最佳健康和环境。" },
+        {
+          title: "技术溯源",
+          content: "每颗 GDP 珍珠都是一颗「智能宝石」。通过在源头集成 RFID 技术，我们可以核验负责其诞生的确切贝类、养殖场和技术人员。",
+          subTitle: "Genesis 数字认证",
+          subContent: "我们的专有认证系统将实体珍珠与唯一 NFT 关联。该数字证书包含所有特性数据和溯源记录，消除了二级市场中的仿冒风险。"
+        }
+      ]
+    },
+    news: {
+      title: "生态动态",
+      description: "了解我们在可持续养殖、区块链里程碑和全球奢侈品贸易方面的最新进展。",
+      readMore: "查看报告",
+      visitCaption: "BPPMHKP（海洋与渔业产品质量控制和安全局）官员对我们的南洋珍珠加工设施进行正式技术访问。",
+      items: [
+        { date: "2024年10月12日", title: "龙目养殖里程碑", desc: "通过全新 AI 驱动水质监测系统，实现创纪录的收获效率。" },
+        { date: "2024年9月28日", title: "RWA 扩展", desc: "第二系列代币化高级珠宝资产面向欧洲市场发布。" },
+        { date: "2024年9月15日", title: "可持续发展奖", desc: "GDP 因海洋安全养殖实践和本地社区赋能而获得认可。" }
+      ]
+    },
+    financials: {
+      backToIRDeck: "返回 IR 资料",
+      badge: "财务指标",
+      title: "财务表现",
+      description: "对我们的收入来源、资产估值和生态交易量的详细分析。",
+      metrics: {
+        revenue: "收入增长", revenueDesc: "奢侈品贸易的持续逐年扩张。",
+        ebitda: "EBITDA 利润率", ebitdaDesc: "高效的运营扩张和精简基础设施。",
+        assets: "总资产", assetsDesc: "经核验南洋珍珠的储备库存。",
+        efficiency: "产量效率", efficiencyDesc: "通过海洋科技优化养殖。"
+      },
+      strategy: {
+        title: "资本策略",
+        content: "我们的资本配置优先用于扩大龙目岛养殖规模并增强区块链基础设施。我们保持保守的杠杆比率，以确保资产支撑数字商品的长期稳定性。",
+        tags: ["低杠杆", "高流动性", "可持续回报"]
+      }
+    },
+    farmer: {
+      backToHome: "返回首页",
+      badge: "海洋之心",
+      title: "精英养殖者",
+      subtitle: "龙目岛的匠心工匠",
+      intro: "我们的成功建立在资深潜水员和科学家的双手之上，他们将一生奉献给了珍珠培育艺术。",
+      sections: [
+        { title: "海洋守护", content: "我们的团队维护龙目珊瑚礁的微妙平衡，为珍达马西玛贝提供可持续的生长环境。" },
+        { title: "匠艺植核", content: "一项由拥有数十年经验的大师执行的精密外科手术，启动珍珠的创造过程。" },
+        { title: "社区影响", content: "我们通过提供精英培训和珍珠产业的可持续就业机会，赋能当地社区。" }
+      ],
+      quote: "我们不只是培育珍珠；我们在孕育群岛的自然财富，让世界看见它的价值。"
+    },
+    roadmap: {
+      badge: "战略路线图",
+      title: "迈向未来",
+      description: "我们从印尼传承走向全球奢华与信任数字生态的历程。",
+      items: [
+        { title: "基础与养殖", desc: "在龙目岛建立珍珠养殖中心，并在群岛各地发展核心合作伙伴网络。" },
+        { title: "数字化转型", desc: "推出基于 NFT 的溯源系统和 AI 驱动监测，实现可持续农场管理。" },
+        { title: "全球生态扩展", desc: "将数字贸易平台拓展至欧洲市场，并在新加坡推出精英礼宾服务。" },
+        { title: "数字货币整合", desc: "推出原生实用代币，促进珍珠生态系统内无缝全球交易和忠诚度奖励。" },
+        { title: "未来创新", desc: "引领下一代奢华数字资产，将可持续海洋科技与全球金融完全整合。" }
+      ]
+    },
+    investor: {
+      badge: "生态合作",
+      title: "战略商业网络",
+      description: "加入我们的全球奢侈品大宗商品交易商、技术提供商和机构投资者联盟。",
+      cta: "探索生态系统",
+      ecosystem: {
+        blockchain: "安全数字账本技术。",
+        rwa: "实体资产代币化。",
+        cultivation: "龙目岛精英珍珠养殖。",
+        museum: "守护珍珠历史与遗产。",
+        marketplace: "全球奢侈品贸易平台。"
+      },
+      stats: {
+        growth: "全球覆盖", growthVal: "24+", growthDesc: "全球战略节点合作伙伴。",
+        security: "资产托管", securityVal: "100%", securityDesc: "有保险的实体和数字托管。",
+        returns: "预期收益", returnsVal: "18.5%", returnsDesc: "年度生态交易量增长。"
+      },
+      transparency: {
+        title: "透明与信任",
+        description: "我们为所有注册商业合作伙伴提供全面报告和实时资产监控。",
+        interestTitle: "投资者关系",
+        interestDesc: "在我们的安全文档中心访问详细的财务报告、战略路线图和治理框架。",
+        downloadCta: "访问 IR 资料"
+      }
+    },
+    irDeck: {
+      backToInvestor: "返回商业伙伴",
+      documentHub: "文件中心",
+      title: "投资者关系资料",
+      description: "我们为注册合作伙伴提供的财务报告、战略路线图和公司治理文件综合库。",
+      sections: {
+        financials: "财务表现", financialsDesc: "详细收入分析与生态指标。",
+        roadmap: "战略路径", roadmapDesc: "我们的数字奢华增长十年愿景。",
+        governance: "审计与伦理", governanceDesc: "区块链支撑的透明度与道德规范。"
+      },
+      downloadNotice: "文件下载需要授权访问。所有活动均有安全审计记录。"
+    },
+    digitalTransformationPage: {
+      backToHome: "返回首页",
+      badge: "工业 4.0",
+      title: "数字化转型",
+      subtitle: "Genesis 协议",
+      intro: "Genesis Digital Pearl 处于将高价值海洋商品与去中心化账本技术融合的前沿。",
+      sections: [
+        { title: "区块链 DNA", content: "我们为每一件实体珍宝赋予唯一密码学身份，确保完全透明。" },
+        { title: "RWA 流动性", content: "实现珍珠储备的分割所有权，解锁全球资本市场。" },
+        { title: "智能合约", content: "自动化奢侈品贸易协议，实现快速、安全的全球结算。" },
+        { title: "物联网监控", content: "使用实时海洋传感器优化养殖和环境健康。" }
+      ],
+      ctaTitle: "体验未来",
+      ctaButton: "查看技术规格"
     }
   },
   ES: { 

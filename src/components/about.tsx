@@ -92,7 +92,7 @@ export function About({ isHomePage = false }: AboutProps) {
                 src="/media/whatsapp-video-2026-02-10-190324.mp4" 
                 type="video/mp4" 
               />
-              Your browser does not support the video tag.
+              {t.about.videoFallback}
             </video>
           </div>
         </div>
