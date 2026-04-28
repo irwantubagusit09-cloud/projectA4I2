@@ -24,7 +24,12 @@ export default function ProductCategoryPage() {
   if (!mounted) return null;
 
   // Find category data based on slug
-  const categoryData = t.shop.categoryPages?.[category as string];
+  const categoryKey = Array.isArray(category) ? category[0] : category;
+  const categoryPages = t.shop.categoryPages;
+  const categoryData =
+    categoryKey && Object.prototype.hasOwnProperty.call(categoryPages, categoryKey)
+      ? categoryPages[categoryKey as keyof typeof categoryPages]
+      : undefined;
 
   if (!categoryData) {
     return (
@@ -80,13 +85,14 @@ export default function ProductCategoryPage() {
               return (
                 <div key={i} className="flex flex-col group animate-fade-in" style={{ animationDelay: `${(i % 6) * 100}ms` }}>
                   {/* Image Container */}
-                  <div className="relative aspect-square overflow-hidden bg-white mb-8">
+                  <div className="relative aspect-square overflow-hidden rounded-[1.75rem] border border-primary/10 bg-[linear-gradient(180deg,rgba(255,255,255,1)_0%,rgba(248,245,239,0.9)_100%)] p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.35)] mb-8 transition-all duration-500 group-hover:-translate-y-1 group-hover:shadow-[0_30px_80px_-32px_rgba(15,23,42,0.45)] md:p-6">
                     {imageSrc && (
                       <Image 
                         src={imageSrc} 
                         alt={item.title} 
                         fill 
-                        className="object-contain p-4 transition-transform duration-1000 group-hover:scale-105"
+                        className="object-contain p-4 transition-transform duration-1000 group-hover:scale-105 md:p-6"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                       />
                     )}
                   </div>

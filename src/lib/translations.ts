@@ -327,6 +327,8 @@ export const translations = {
       product: "Asset",
       subtotal: "Value",
       shipping: "Logistics",
+      certificate: "Certificate",
+      certificateValue: "$250.00",
       total: "Total Investment",
       placeOrder: "Confirm Acquisition",
       successTitle: "Asset Acquired!",
@@ -337,10 +339,14 @@ export const translations = {
       city: "City",
       zip: "Postal Code",
       phone: "Phone Number",
-      paymentMethod: "Acquisition Method",
-      bankTransfer: "Bank Transfer",
-      crypto: "Digital Currency (USDT)",
-      orderNote: "Special Requests"
+      paymentMethod: "OWNERSHIP CERTIFICATION",
+      bankTransfer: "Exclusive Physical Certificate",
+      crypto: "Digital-Twin NFT Minting",
+      orderNote: "Special Requests",
+      productDetailTitle: "Product Verification",
+      productPreview: "Authenticated Asset Preview",
+      authRequiredTitle: "Authentication Required",
+      authRequiredDesc: "Please login or register to complete your acquisition."
     },
     footer: {
       rights: "All rights reserved. Crafted with precision and elegance.",
@@ -784,7 +790,7 @@ export const translations = {
       legacy: "Profil Perusahaan",
       title: "Genesis Digital Pearl",
       description: "PT. Genesis Digital Pearl adalah kekuatan pionir dalam ekosistem aset mewah, berdedikasi untuk melestarikan warisan mutiara Indonesia sambil mengintegrasikan provenans blockchain mutakhir.",
-      description2: "Misi kami adalah menetapkan standar global baru untuk autentisitas dan nilai dalam industri mutiara, menciptakan jembatan antara keahlian tradisional dan keuangan digital modern.",
+      description2: "Our mission is to establish a new global standard for authenticity and value in the pearl industry, creating a bridge between traditional craftsmanship and modern digital finance.",
       values: {
         integrity: { title: "Provenans", desc: "Setiap permata dalam koleksi kami didukung oleh kembaran digital yang tidak dapat diubah, memastikan perjalanannya dari laut ke pemilik terdokumentasi sepenuhnya." },
         excellence: { title: "Budidaya", desc: "Kami bermitra dengan pembudidaya lokal di kepulauan Lombok untuk memelihara mutiara dengan kilau dan kualitas luar biasa." },
@@ -948,7 +954,7 @@ export const translations = {
       idPhotoLabel: "Identifikasi Verifikasi (KTP/Paspor)",
       passwordLabel: "Security Key",
       passwordPlaceholder: "Buat kata sandi kuat",
-      passwordHint: "Min 8 karakter, dengan huruf besar dan angka.",
+      passwordHint: "Min 8 karakter, with huruf besar dan angka.",
       confirmPasswordLabel: "Konfirmasi Kunci",
       confirmPasswordPlaceholder: "Ulangi kata sandi",
       referralLabel: "Kode Referal (Opsional)",
@@ -995,7 +1001,9 @@ export const translations = {
       orderSummary: "Ringkasan Pesanan",
       product: "Aset",
       subtotal: "Nilai",
-      shipping: "Logistik",
+      shipping: "Logistics",
+      certificate: "Sertifikat",
+      certificateValue: "$250.00",
       total: "Total Investasi",
       placeOrder: "Konfirmasi Akuisisi",
       successTitle: "Aset Berhasil Diakuisisi!",
@@ -1006,10 +1014,14 @@ export const translations = {
       city: "Kota",
       zip: "Kode Pos",
       phone: "Nomor Telepon",
-      paymentMethod: "Metode Akuisisi",
-      bankTransfer: "Transfer Bank",
-      crypto: "Mata Uang Digital (USDT)",
-      orderNote: "Permintaan Khusus"
+      paymentMethod: "SERTIFIKAT KEPEMILIKAN",
+      bankTransfer: "AKUISISI VIA SERTIFIKAT FISIK",
+      crypto: "AKUISISI VIA SERTIFIKAT DIGITAL NFT",
+      orderNote: "Permintaan Khusus",
+      productDetailTitle: "Verifikasi Produk",
+      productPreview: "Pratinjau Aset Terautentikasi",
+      authRequiredTitle: "Otentikasi Diperlukan",
+      authRequiredDesc: "Silakan login atau daftar untuk menyelesaikan akuisisi Anda."
     },
     footer: {
       rights: "Seluruh hak cipta dilindungi. Dibuat dengan presisi dan keanggunan.",
@@ -1020,465 +1032,5 @@ export const translations = {
         directors: "Dewan Direksi",
       }
     }
-  },
-  ZH: { 
-    nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资" }, 
-    common: { back: "返回", status: "状态", completed: "已完成" },
-    rarePearlExchange: { priceTitle: "本月珍珠价格", buyPriceTitle: "买入价", sellPriceTitle: "卖出价", cta: "查看市场", startNow: "现在开始", monthlyPriceValue: "12-14mm AAA+ 级", buyPriceValue: "USD 32,500 / 粒", sellPriceValue: "USD 26,000 / 粒" },
-    contact: {
-      badge: "保持联系",
-      title: "联系我们",
-      description: "我们的礼宾团队随时为您提供资产验证、私人收购和全球贸易咨询服务。",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "官方查询",
-        phone: "礼宾热线",
-        visit: "总部",
-        headOffice: "总部办公室",
-        pearlFarm: "珍珠养殖场",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "GDP 系统", systemBadge: "技术基础" }
-  },
-  ES: { 
-    nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "INVERSOR" }, 
-    common: { back: "Volver", status: "Estado", completed: "COMPLETADO" },
-    rarePearlExchange: { priceTitle: "PRECIO DE LA PERLA ESTE MES", buyPriceTitle: "PRECIO DE COMPRA", sellPriceTitle: "PRECIO DE VENTA", cta: "Ver Mercado", startNow: "Empezar Ahora", monthlyPriceValue: "Selección AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Unidad", sellPriceValue: "USD 26,000 / Unidad" },
-    contact: {
-      badge: "Ponte en contacto",
-      title: "Contáctenos",
-      description: "Nuestro equipo de conserjería está disponible para asistirlo con la verificación de activos, adquisiciones privadas y consultas comerciales globales.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Consulta oficial",
-        phone: "Línea de conserjería",
-        visit: "Sede central",
-        headOffice: "OFICINA CENTRAL",
-        pearlFarm: "GRANJA DE PERLAS",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "EL SISTEMA GDP", systemBadge: "Fundación Tecnológica" }
-  },
-  FR: { 
-    nav: { home: "Accueil", about: "À Propos", news: "Actualités", contact: "Feuille de Route", investor: "Partenaires", projects: "Projets", shop: "Boutique", services: "Services", profile: "Profil", login: "Connexion", register: "S'inscrire", logout: "Déconnexion", getStarted: "INVESTISSEUR" }, 
-    common: { back: "Retour", status: "Statut", completed: "TERMINÉ" },
-    rarePearlExchange: { priceTitle: "PRIX DE LA PERLE CE MOIS-CI", buyPriceTitle: "PRIX D'ACHAT", sellPriceTitle: "PRIX D'VENTE", cta: "Voir le Marché", startNow: "Commencer Maintenant", monthlyPriceValue: "Sélection AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Pièce", sellPriceValue: "USD 26,000 / Pièce" },
-    contact: {
-      badge: "Entrer en contact",
-      title: "Contactez-nous",
-      description: "Notre équipe de conciergerie est à votre disposition pour vous aider dans la vérification des actifs, les acquisitions privées et les demandes de commerce mondial.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Demande officielle",
-        phone: "Ligne de conciergerie",
-        visit: "Siège social",
-        headOffice: "SIÈGE SOCIAL",
-        pearlFarm: "FERME PERLIÈRE",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "LE SYSTÈME GDP", systemBadge: "Fondation Technologique" }
-  },
-  JA: { 
-    nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
-    common: { back: "戻る", status: "ステータス", completed: "完了" },
-    rarePearlExchange: { priceTitle: "今月のパールの価格", buyPriceTitle: "購入価格", sellPriceTitle: "販売価格", cta: "市場を見る", startNow: "今すぐ始める", monthlyPriceValue: "12-14mm AAA+ セレクション", buyPriceValue: "USD 32,500 / 粒", sellPriceValue: "USD 26,000 / 粒" },
-    contact: {
-      badge: "お問い合わせ",
-      title: "お問い合わせ",
-      description: "私たちのコンシェルジュチームは、資産検証、個人買収、およびグローバルな貿易に関するお問い合わせをサポートします。",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "公式なおお問い合わせ",
-        phone: "コンシェルジュライン",
-        visit: "本部",
-        headOffice: "ヘッドオフィス",
-        pearlFarm: "真珠養殖場",
-        whatsapp: "ワッツアップ"
-      }
-    },
-    about: { systemTitle: "GDPシステム", systemBadge: "技術基盤" }
-  },
-  DE: { 
-    nav: { home: "Startseite", about: "Über uns", news: "Neuigkeiten", contact: "Roadmap", investor: "Partner", projects: "Projekte", shop: "Shop", services: "Dienste", profile: "Profil", login: "Anmelden", register: "Registrieren", logout: "Abmelden", getStarted: "INVESTOR" }, 
-    common: { back: "Zurück", status: "Status", completed: "ABGESCHLOSSEN" },
-    rarePearlExchange: { priceTitle: "PERLENPREIS DIESEN MONAT", buyPriceTitle: "KAUFPREIS", sellPriceTitle: "VERKAUFSPREIS", cta: "Marktplatz ansehen", startNow: "Jetzt Starten", monthlyPriceValue: "12-14mm AAA+ Selektion", buyPriceValue: "USD 32,500 / Stück", sellPriceValue: "USD 26,000 / Stück" },
-    contact: {
-      badge: "Kontakt aufnehmen",
-      title: "Kontaktieren Sie uns",
-      description: "Unser Concierge-Team steht Ihnen bei der Überprüfung von Vermögenswerten, privaten Akquisitionen und globalen Handelsanfragen zur Verfügung.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Offizielle Anfrage",
-        phone: "Concierge-Leitung",
-        visit: "Hauptsitz",
-        headOffice: "HAUPTSITZ",
-        pearlFarm: "PERLENFARM",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "DAS GDP-SYSTEM", systemBadge: "Technologische Grundlage" }
-  },
-  AR: { 
-    nav: { home: "الرئيسية", about: "عنا", news: "الأخبار", contact: "خارطة الطريق", investor: "شركاء العمل", projects: "المشاريع", shop: "المتجر", services: "الخدمات", profile: "الملف الشخصي", login: "دخول", register: "تسجيل", logout: "خروج", getStarted: "مستثمر" }, 
-    common: { back: "رجوع", status: "الحالة", completed: "مكتمل" },
-    rarePearlExchange: { priceTitle: "سعر اللؤلؤ هذا الشهر", buyPriceTitle: "سعر الشراء", sellPriceTitle: "سعر البيع", cta: "عرض السوق", startNow: "ابدأ الآن", monthlyPriceValue: "اختيار AAA+ 12-14 ملم", buyPriceValue: "32,500 دولار / للحبة", sellPriceValue: "26,000 دولار / للحبة" },
-    contact: {
-      badge: "تواصل معنا",
-      title: "اتصل بنا",
-      description: "فريق الكونسيرج لدينا متاح لمساعدتك في التحقق من الأصول والاستحواذات الخاصة واستفسارات التجارة العالمية.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "استفسار رسمي",
-        phone: "خط الكونسيرج",
-        visit: "المقر الرئيسي",
-        headOffice: "المكتب الرئيسي",
-        pearlFarm: "مزرعة اللؤلؤ",
-        whatsapp: "واتساب"
-      }
-    },
-    about: { systemTitle: "نظام GDP", systemBadge: "الأساس التكنولوجي" }
-  },
-  RU: { 
-    nav: { home: "Главная", about: "О нас", news: "Новости", contact: "План развития", investor: "Партнеры", projects: "Проекты", shop: "Магазин", services: "Услуги", profile: "Профиль", login: "Войти", register: "Регистрация", logout: "Выйти", getStarted: "ИНВЕСТОР" }, 
-    common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    rarePearlExchange: { priceTitle: "ЦЕНА ЖЕМЧУГА В ЭТОМ МЕСЯЦЕ", buyPriceTitle: "ЦЕНА ПОКУПКИ", sellPriceTitle: "ЦЕНА ПРОДАЖИ", cta: "Посмотреть Маркетплейс", startNow: "Начать Сейчас", monthlyPriceValue: "Отбор AAA+ 12-14мм", buyPriceValue: "32 500 USD / шт.", sellPriceValue: "26 000 USD / шт." },
-    contact: {
-      badge: "Связаться с нами",
-      title: "Контакты",
-      description: "Наша консьерж-служба готова помочь вам с проверкой активов, частными приобретениями и вопросами глобальной торговли.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Официальный запрос",
-        phone: "Линия консьержа",
-        visit: "Штаб-квартира",
-        headOffice: "ГОЛОВНОЙ ОФИС",
-        pearlFarm: "ЖЕМЧУЖНАЯ ФЕРМА",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологический фундамент" }
-  },
-  KO: { 
-    nav: { home: "홈", about: "소개", news: "뉴스", contact: "로드맵", investor: "파트너", projects: "프로젝트", shop: "쇼핑", services: "서비스", profile: "프로필", login: "로그인", register: "가입", logout: "로그아웃", getStarted: "투자자" }, 
-    common: { back: "뒤로", status: "상태", completed: "완료" },
-    rarePearlExchange: { priceTitle: "이번 달 진주 가격", buyPriceTitle: "매입 가격", sellPriceTitle: "판매 가격", cta: "마켓플레이스 보기", startNow: "지금 시작하기", monthlyPriceValue: "12-14mm AAA+ 선별", buyPriceValue: "USD 32,500 / 개", sellPriceValue: "USD 26,000 / 개" },
-    contact: {
-      badge: "문의하기",
-      title: "연락처",
-      description: "저희 컨시어지 팀은 자산 검증, 개인 인수 및 글로벌 무역 문의에 대해 도움을 드릴 수 있습니다.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Korea",
-      labels: {
-        email: "공식 문의",
-        phone: "컨시어지 라인",
-        visit: "본사",
-        headOffice: "본사 사무실",
-        pearlFarm: "진주 양식장",
-        whatsapp: "왓츠앱"
-      }
-    },
-    about: { systemTitle: "GDP 시스템", systemBadge: "기술 기반" }
-  },
-  IT: { 
-    nav: { home: "Home", about: "Chi Siamo", news: "News", contact: "Roadmap", investor: "Partner", projects: "Progetti", shop: "Negozio", services: "Servizi", profile: "Profilo", login: "Accedi", register: "Registrati", logout: "Esci", getStarted: "INVESTITORE" }, 
-    common: { back: "Indietro", status: "Stato", completed: "COMPLETATO" },
-    rarePearlExchange: { priceTitle: "PREZZO DELLA PERLA QUESTO MESE", buyPriceTitle: "PREZZO DI ACQUISTO", sellPriceTitle: "PREZZO DI VENDITA", cta: "Vedi Mercato", startNow: "Inizia Ora", monthlyPriceValue: "Selezione AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Pezzo", sellPriceValue: "USD 26,000 / Pezzo" },
-    contact: {
-      badge: "Mettiti in contatto",
-      title: "Contattaci",
-      description: "Il nostro team di concierge è a disposizione per assistervi nella verifica dei beni, nelle acquisizioni private e nelle richieste di commercio globale.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Richiesta ufficiale",
-        phone: "Linea concierge",
-        visit: "Sede centrale",
-        headOffice: "SEDE CENTRALE",
-        pearlFarm: "FATTORIA PERLIFERA",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "IL SISTEMA GDP", systemBadge: "Fondazione Tecnologica" }
-  },
-  PT: { 
-    nav: { home: "Início", about: "Sobre", news: "Notícias", contact: "Roteiro", investor: "Parceiros", projects: "Projetos", shop: "Loja", services: "Serviços", profile: "Perfil", login: "Entrar", register: "Cadastrar", logout: "Sair", getStarted: "INVESTIDOR" }, 
-    common: { back: "Volver", status: "Status", completed: "CONCLUÍDO" },
-    rarePearlExchange: { priceTitle: "PREÇO DA PÉROLA ESTE MÊS", buyPriceTitle: "PREÇO DE COMPRA", sellPriceTitle: "PREÇO DE VENDA", cta: "Ver Marketplace", startNow: "Começar Agora", monthlyPriceValue: "Seleção AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Unidade", sellPriceValue: "USD 26,000 / Unidade" },
-    contact: {
-      badge: "Entre em contato",
-      title: "Fale Conosco",
-      description: "Nossa equipe de concierge está disponible para ajudá-lo com verificação de ativos, aquisições privadas e consultas de comércio global.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Consulta oficial",
-        phone: "Linha de concierge",
-        visit: "Sede",
-        headOffice: "ESCRITÓRIO CENTRAL",
-        pearlFarm: "FAZENDA DE PÉROLAS",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "O SISTEMA GDP", systemBadge: "Fundação Tecnológica" }
-  },
-  HI: { 
-    nav: { home: "होम", about: "हमारे बारे में", news: "समाचार", contact: "रोड मैप", investor: "साझेदार", projects: "परियोजनाएं", shop: "दुकan", services: "सेवाएं", profile: "प्रोफ़ाइल", login: "लॉगिन", register: "पंजीकरण", logout: "लॉग आउट", getStarted: "निवेशक" }, 
-    common: { back: "पीछे", status: "स्थिति", completed: "पूर्ण" },
-    rarePearlExchange: { priceTitle: "इस महीने मोती की कीमत", buyPriceTitle: "खरीद मूल्य", sellPriceTitle: "बिक्री मूल्य", cta: "मार्केटप्लेस देखें", startNow: "अभी शुरू करें", monthlyPriceValue: "12-14mm AAA+ चयन", buyPriceValue: "USD 32,500 / दाना", sellPriceValue: "USD 26,000 / दाना" },
-    contact: {
-      badge: "संपर्क करें",
-      title: "हमसे संपर्क करें",
-      description: "हमारी द्वारपाल टीम संपत्ति सत्यापन, निजी अधिग्रहण और वैश्विक व्यापार पूछताछ में आपकी सहायता के लिए उपलब्ध है।",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "आधिकारिक पूछताछ",
-        phone: "द्वारपाल लाइन",
-        visit: "मुख्यालय",
-        headOffice: "प्रधान कार्यालय",
-        pearlFarm: "पर्ル फार्म",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "GDP प्रणाली", systemBadge: "तकनीकी आधार" }
-  },
-  TR: { 
-    nav: { home: "Ana Sayfa", about: "Hakkımızda", news: "Haberler", contact: "Yol Haritası", investor: "İş Ortakları", projects: "Projeler", shop: "Mağaza", services: "Hizmetler", profile: "Profil", login: "Giriş", register: "Kayıt Ol", logout: "Çıkış Yap", getStarted: "YATIRIMCI" }, 
-    common: { back: "Geri", status: "Durum", completed: "TAMAMLANDI" },
-    rarePearlExchange: { priceTitle: "BU AY İNCİ FİYATI", buyPriceTitle: "SATIŞ FİYATI", sellPriceTitle: "SATIŞ FİYATI", cta: "Pazaryerini Görüntüle", startNow: "Şimdi Başla", monthlyPriceValue: "12-14mm AAA+ Seçimi", buyPriceValue: "USD 32,500 / Adet", sellPriceValue: "USD 26,000 / Adet" },
-    contact: {
-      badge: "İletişime Geçin",
-      title: "Bize Ulaşın",
-      description: "Concierge ekibimiz varlık doğrulama, özel satın almalar ve küresel ticaret sorgularında size yardımcı olmaya hazırdır.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Resmi Sorgu",
-        phone: "Concierge Hattı",
-        visit: "Genel Merkez",
-        headOffice: "ANA OFİS",
-        pearlFarm: "İNCİ ÇİFTLİĞİ",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "GDP SİSTEMİ", systemBadge: "Teknolojik Temel" }
-  },
-  VI: { 
-    nav: { home: "Trang chủ", about: "Về chúng tôi", news: "Tin tức", contact: "Lộ trình", investor: "Đối tác", projects: "Dự án", shop: "Cửa hàng", services: "Dịch vụ", profile: "Hồ sơ", login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất", getStarted: "NHÀ ĐẦU TƯ" }, 
-    common: { back: "Quay lại", status: "Trạng thái", completed: "HOÀN THÀNH" },
-    rarePearlExchange: { priceTitle: "GIÁ NGỌC TRAI THÁNG NÀY", buyPriceTitle: "GIÁ MUA", sellPriceTitle: "GIÁ BÁN", cta: "Xem Chợ Mua Bán", startNow: "Bắt Đầu Ngay", monthlyPriceValue: "Tuyển chọn AAA+ 12-14mm", buyPriceValue: "32,500 USD / Viên", sellPriceValue: "26,000 USD / Viên" },
-    contact: {
-      badge: "Giữ liên lạc",
-      title: "Liên hệ với chúng tôi",
-      description: "Đội ngũ quản gia của chúng tôi sẵn sàng hỗ trợ bạn trong việc xác minh tài sản, mua lại tư nhân và các yêu cầu thương mại toàn cầu.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Yêu cầu chính thức",
-        phone: "Đường dây quản gia",
-        visit: "Trụ sở chính",
-        headOffice: "VĂN PHÒNG CHÍNH",
-        pearlFarm: "TRANG TRẠI NGỌC TRAI",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "HỆ THỐNG GDP", systemBadge: "Nền tảng công nghệ" }
-  },
-  TH: { 
-    nav: { home: "หน้าแรก", about: "เกี่ยวกับเรา", news: "ข่าวสาร", contact: "แผนงาน", investor: "พันธมิตร", projects: "โครงการ", shop: "ร้านค้า", services: "บริการ", profile: "โปรไฟล์", login: "เข้าสู่ระบบ", register: "ลงทะเบียน", logout: "ออกจากระบบ", getStarted: "นักลงทุน" }, 
-    common: { back: "กลับ", status: "สถานะ", completed: "เสร็จสมบูรณ์" },
-    rarePearlExchange: { priceTitle: "ราคาไข่มุกประจำเดือนนี้", buyPriceTitle: "ราคาซื้อ", sellPriceTitle: "ราคาขาย", cta: "ดูตลาดซื้อขาย", startNow: "เริ่มเลย", monthlyPriceValue: "คัดสรรเกรด AAA+ 12-14มม.", buyPriceValue: "32,500 USD / เม็ด", sellPriceValue: "26,000 USD / เม็ด" },
-    contact: {
-      badge: "ติดต่อเรา",
-      title: "ติดต่อสอบถาม",
-      description: "ทีมงานดูแลลูกค้าของเราพร้อมให้บริการคุณในการตรวจสอบทรัพย์สิน การเข้าซื้อกิจการส่วนตัว และการสอบถามข้อมูลการค้าทั่วโลก",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "สอบถามอย่างเป็นทางการ",
-        phone: "สายบริการดูแลลูกค้า",
-        visit: "สำนักงานใหญ่",
-        headOffice: "สำนักงานใหญ่",
-        pearlFarm: "ฟาร์มไข่มุก",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "ระบบ GDP", systemBadge: "รากฐานทางเทคโนโลยี" }
-  },
-  NL: { 
-    nav: { home: "Home", about: "Over ons", news: "Nieuws", contact: "Roadmap", investor: "Partners", projects: "Projecten", shop: "Winkel", services: "Diensten", profile: "Profiel", login: "Inloggen", register: "Registreren", logout: "Uitloggen", getStarted: "INVESTEERDER" }, 
-    common: { back: "Terug", status: "Status", completed: "VOLTOOID" },
-    rarePearlExchange: { priceTitle: "PARELPRIJS DEZE MAAND", buyPriceTitle: "KOOPPRIJS", sellPriceTitle: "VERKOOPPRIJS", cta: "Bekijk Marktplaats", startNow: "Nu Beginnen", monthlyPriceValue: "12-14mm AAA+ Selectie", buyPriceValue: "USD 32,500 / Stuk", sellPriceValue: "USD 26,000 / Stuk" },
-    contact: {
-      badge: "Neem contact op",
-      title: "Contact",
-      description: "Ons conciërgeteam is beschikbaar om u te helpen bij activaverificatie, privé-overnames en wereldwijde handelsvragen.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Officiële aanvraag",
-        phone: "Conciërgelijn",
-        visit: "Hoofdkwartier",
-        headOffice: "HOOFDKANTOOR",
-        pearlFarm: "PARELBOERDERIJ",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "HET GDP-SYSTEEM", systemBadge: "Technologische Basis" }
-  },
-  SV: { 
-    nav: { home: "Hem", about: "Om oss", news: "Nyheter", contact: "Roadmap", investor: "Partners", projects: "Projekt", shop: "Butik", services: "Tjänster", profile: "Profil", login: "Logga in", register: "Registrera", logout: "Logga ut", getStarted: "INVESTERARE" }, 
-    common: { back: "Tillbaka", status: "Status", completed: "SLUTFÖRD" },
-    rarePearlExchange: { priceTitle: "PÄRLPRIS DENNA MÅNAD", buyPriceTitle: "INKÖPSPRIS", sellPriceTitle: "FÖRSÄLJNINGSPRIS", cta: "Visa Marknadsplats", startNow: "Börja Nu", monthlyPriceValue: "12-14mm AAA+ Urval", buyPriceValue: "USD 32,500 / Styck", sellPriceValue: "USD 26,000 / Styck" },
-    contact: {
-      badge: "Hör av dig",
-      title: "Kontakta oss",
-      description: "Vårt conciergeteam är tillgängligt för att hjälpa dig med verifiering av tillgångar, privata förvärv och globala handelsförfrågningar.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Officiell förfrågan",
-        phone: "Conciergelinje",
-        visit: "Huvudkontor",
-        headOffice: "HUVUDKONTOR",
-        pearlFarm: "PÄRLFARM",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "GDP-SYSTEMET", systemBadge: "Teknologisk grund" }
-  },
-  PL: { 
-    nav: { home: "Główna", about: "O nas", news: "Wiadomości", contact: "Mapa drogowa", investor: "Partnerzy", projects: "Projekty", shop: "Sklep", services: "Usługi", profile: "Profil", login: "Zaloguj", register: "Zarejestruj", logout: "Wyloguj", getStarted: "INWESTOR" }, 
-    common: { back: "Wstecz", status: "Status", completed: "ZAKOŃCZONO" },
-    rarePearlExchange: { priceTitle: "CENA PEREŁ W TYM MIESIĄCU", buyPriceTitle: "CENA KUPNA", sellPriceTitle: "CENA SPRZEDAŻY", cta: "Zobacz Rynek", startNow: "Zacznij Teraz", monthlyPriceValue: "Selekt AAA+ 12-14mm", buyPriceValue: "32,500 USD / Sztuka", sellPriceValue: "26,000 USD / Sztuka" },
-    contact: {
-      badge: "Skontaktuj się",
-      title: "Kontakt",
-      description: "Nasz zespół concierge jest dostępny, aby pomóc w weryfikacji aktywów, prywatnych przejęciach i zapytaniach dotyczących globalnego handlu.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Zapytanie oficjalne",
-        phone: "Linia concierge",
-        visit: "Siedziba",
-        headOffice: "BIURO GŁÓWNE",
-        pearlFarm: "FARMA PEREŁ",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "SYSTEM GDP", systemBadge: "Fundament technologiczny" }
-  },
-  MS: { 
-    nav: { home: "Utama", about: "Tentang Kami", news: "Berita", contact: "Peta Jalan", investor: "Rakan Niaga", projects: "Projek", shop: "Produk", services: "Perkhidmatan", profile: "Profil", login: "Log Masuk", register: "Daftar", logout: "Log Keluar", getStarted: "PELABUR" }, 
-    common: { back: "Kembali", status: "Status", completed: "SELESAI" },
-    rarePearlExchange: { priceTitle: "HARGA MUTIARA BULAN INI", buyPriceTitle: "HARGA BELI", sellPriceTitle: "HARGA JUAL", cta: "Lihat Pasaran", startNow: "Mula Sekarang", monthlyPriceValue: "Pilihan AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Butir", sellPriceValue: "USD 26,000 / Butir" },
-    contact: {
-      badge: "Hubungi Kami",
-      title: "Hubungi Kami",
-      description: "Pasukan concierge kami sedia membantu anda dengan pengesahan aset, pemerolehan peribadi dan pertanyaan perdagangan global.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Pertanyaan Rasmi",
-        phone: "Talian Concierge",
-        visit: "Ibu Pejabat",
-        headOffice: "PEJABAT UTAMA",
-        pearlFarm: "LADANG MUTIARA",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "SISTEM GDP", systemBadge: "Asas Teknologi" }
-  },
-  UK: { 
-    nav: { home: "Головна", about: "Про нас", news: "Новини", contact: "Дорожня карта", investor: "Партнери", projects: "Проєкти", shop: "Магазин", services: "Послуги", profile: "Профіль", login: "Увійти", register: "Реєстрація", logout: "Вийти", getStarted: "ІНВЕСТОР" }, 
-    common: { back: "Назад", status: "Статус", completed: "ЗАВЕРШЕНО" },
-    rarePearlExchange: { priceTitle: "ЦІНА ПЕРЛІВ ЦЬОГО МІСЯЦЯ", buyPriceTitle: "ЦІНА КУПІВЛІ", sellPriceTitle: "ЦЕНА ПРОДАЖУ", cta: "Переглянути Маркетплейс", startNow: "Почати Зараз", monthlyPriceValue: "Відбір AAA+ 12-14мм", buyPriceValue: "32,500 USD / шт.", sellPriceValue: "26,000 USD / шт." },
-    contact: {
-      badge: "Зв'яжіться з нами",
-      title: "Контакти",
-      description: "Наша консьєрж-служба готова допомогти вам із перевіркою активів, приватними придбаннями та питаннями глобальної торгівлі.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Офіційний запит",
-        phone: "Лінія консьєржа",
-        visit: "Штаб-квартира",
-        headOffice: "ГОЛОВНИЙ ОФІС",
-        pearlFarm: "ПЕРЛИННА ФЕРМА",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "СИСТЕМА GDP", systemBadge: "Технологічний фундамент" }
-  },
-  EL: { 
-    nav: { home: "Αρχική", about: "Σχετικά", news: "Νέα", contact: "Χάρτης", investor: "Συνεργάτες", projects: "Έργα", shop: "Κατάστημα", services: "Υπηρεσίες", profile: "Προφίλ", login: "Σύνδεση", register: "Εγγραφή", logout: "Αποσύνδεση", getStarted: "ΕΠΕΝΔΥΤΗΣ" }, 
-    common: { back: "Πίσω", status: "Κατάσταση", completed: "ΟΛΟΚΛΗΡΩΘΗΚΕ" },
-    rarePearlExchange: { priceTitle: "ΤΙΜΗ ΜΑΡΓΑΡΙΤΑΡΙΟΥ ΑΥΤΟΝ ΤΟΝ ΜΗΝΑ", buyPriceTitle: "ΤΙΜΗ ΑΓΟΡΑΣ", sellPriceTitle: "ΤΙΜΗ ΠΩΛΗΣΗΣ", cta: "Δείτε την Αγορά", startNow: "Ξεκινήστε Τώρα", monthlyPriceValue: "Επιλογή AAA+ 12-14mm", buyPriceValue: "USD 32,500 / Τεμάχιο", sellPriceValue: "USD 26,000 / Τεμάχιο" },
-    contact: {
-      badge: "Ελάτε σε επαφή",
-      title: "Επικοινωνήστε μαζί μας",
-      description: "Η ομάδα concierge είναι διαθέσιμη για να σας βοηθήσει με την επαλήθευση περιουσιακών στοιχείων, ιδιωτικές εξαγορές και ερωτήσεις παγκόσμιου εμπορίου.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
-      visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
-      pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
-      labels: {
-        email: "Επίσημη ερώτηση",
-        phone: "Γραμμή Concierge",
-        visit: "Κεντρικά Γραφεία",
-        headOffice: "ΚΕΝΤΡΙΚΟ ΓΡΑΦΕΙΟ",
-        pearlFarm: "ΦΑΡΜΑ ΜΑΡΓΑΡΙΤΑΡΙΩΝ",
-        whatsapp: "WHATSAPP"
-      }
-    },
-    about: { systemTitle: "ΤΟ ΣΥΣΤΗΜΑ GDP", systemBadge: "Τεχνολογική Βάση" }
   }
 };

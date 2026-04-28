@@ -1,14 +1,48 @@
 
 "use client";
 
+import { useEffect, useState } from "react";
 import { useLanguage } from "@/context/language-context";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ShieldCheck, Wallet } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import { formatCurrency, normalizePortfolio } from "@/lib/portfolio";
 
 export function RarePearlExchange() {
   const { t } = useLanguage();
   const data = t.rarePearlExchange;
+  const [userData, setUserData] = useState<any>(null);
+
+  useEffect(() => {
+    const loadUserData = () => {
+      const loggedInUsername = localStorage.getItem("username");
+      if (!loggedInUsername) {
+        setUserData(null);
+        return;
+      }
+
+      if (loggedInUsername === "Admin") {
+        setUserData({
+          username: "Admin",
+          status: "approved",
+          level: "PLATINUM",
+          balance: 125000,
+          totalInvestment: 125000,
+        });
+        return;
+      }
+
+      const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
+      setUserData(accounts.find((account: any) => account.username === loggedInUsername) || null);
+    };
+
+    loadUserData();
+    window.addEventListener("storage", loadUserData);
+    return () => window.removeEventListener("storage", loadUserData);
+  }, []);
+
+  const portfolio = normalizePortfolio(userData);
+  const isApproved = userData?.status === "approved";
 
   return (
     <section className="pt-8 pb-16 bg-background relative overflow-hidden">
@@ -82,6 +116,28 @@ export function RarePearlExchange() {
         </div>
       </div>
 
+      {userData && (
+        <div className="container mx-auto px-6 mt-8">
+          <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="rounded-3xl border border-primary/10 bg-white/80 p-5 text-center shadow-lg">
+              <ShieldCheck className="w-5 h-5 text-secondary mx-auto mb-2" />
+              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">Your Level</p>
+              <p className="text-primary font-light tracking-widest">{portfolio.level}</p>
+            </div>
+            <div className="rounded-3xl border border-primary/10 bg-white/80 p-5 text-center shadow-lg">
+              <Wallet className="w-5 h-5 text-blue-600 mx-auto mb-2" />
+              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">Available Balance</p>
+              <p className="text-primary font-light">{formatCurrency(portfolio.balance)}</p>
+            </div>
+            <div className="rounded-3xl border border-primary/10 bg-white/80 p-5 text-center shadow-lg">
+              <ArrowRight className="w-5 h-5 text-emerald-600 mx-auto mb-2" />
+              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">SWAP Status</p>
+              <p className="text-primary font-light">{isApproved ? "Ready" : "Awaiting Audit"}</p>
+            </div>
+          </div>
+        </div>
+      )}
+
       <div className="container mx-auto px-6 relative z-10 pt-16">
         <div className="flex flex-col sm:flex-row gap-5 justify-center animate-fade-in [animation-delay:600ms]">
           <Button asChild size="lg" className="rounded-full px-8 py-4 h-auto text-sm font-light uppercase tracking-[0.2em] group bg-primary hover:bg-primary/90 shadow-xl shadow-primary/10 transition-all duration-300 active:scale-95 w-full sm:w-auto">
@@ -90,8 +146,8 @@ export function RarePearlExchange() {
             </Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-primary/20 text-primary hover:bg-primary hover:text-white rounded-full px-8 py-4 h-auto text-sm font-light uppercase tracking-[0.2em] transition-all duration-300 active:scale-95 w-full sm:w-auto">
-            <Link href="/register">
-              {data.startNow}
+            <Link href={userData ? "/profile" : "/register"}>
+              {userData ? "Open Profile" : data.startNow}
             </Link>
           </Button>
         </div>

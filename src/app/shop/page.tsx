@@ -70,7 +70,7 @@ export default function ShopPage() {
           <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
             <div className="flex justify-center animate-fade-in">
               <div className="w-48 h-48 rounded-full bg-white flex items-center justify-center border-2 border-secondary shadow-2xl overflow-hidden transition-transform hover:scale-105 relative">
-                <Image src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" alt="Logo" fill className="object-cover" priority />
+                <Image src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" alt="Logo" fill className="object-cover" priority sizes="192px" />
               </div>
             </div>
 
@@ -138,13 +138,14 @@ export default function ShopPage() {
             {displayItems.slice(0, 4).map((product: any, i: number) => {
               return (
                 <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
-                  <div className="relative aspect-square overflow-hidden bg-white transition-all duration-700 hover:shadow-2xl">
+                  <div className="relative aspect-square overflow-hidden rounded-[2rem] border border-primary/10 bg-[linear-gradient(180deg,rgba(255,255,255,1)_0%,rgba(248,245,239,0.9)_100%)] p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.35)] transition-all duration-700 hover:-translate-y-1 hover:shadow-[0_30px_80px_-32px_rgba(15,23,42,0.45)] md:p-6">
                     <Image 
                       src={product.imageUrl} 
                       alt={product.name} 
                       fill 
-                      className="object-cover transition-transform duration-[2500ms] ease-out group-hover:scale-110" 
+                      className="object-contain p-4 transition-transform duration-[2500ms] ease-out group-hover:scale-105 md:p-6" 
                       priority={i < 4} 
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                     />
                     <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-700 pointer-events-none" />
                     
@@ -181,6 +182,7 @@ export default function ShopPage() {
                     alt="Gallery GDP 88"
                     fill
                     className="object-contain transition-transform duration-[2000ms] hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, 50vw"
                   />
                 </div>
               </div>
@@ -236,6 +238,7 @@ export default function ShopPage() {
                     alt="Certificate of Authenticity"
                     fill
                     className="object-contain transition-transform duration-[2000ms] hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, 50vw"
                   />
                 </div>
               </div>

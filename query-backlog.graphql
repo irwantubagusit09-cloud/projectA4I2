@@ -1,0 +1,39 @@
+query {
+  user(login: "Apinkgo") {
+    projectV2(number: 7) {
+      items(first: 50) {
+        nodes {
+          id
+          content {
+            __typename
+            ... on Issue {
+              title
+              state
+              url
+            }
+            ... on PullRequest {
+              title
+              state
+              url
+            }
+            ... on DraftIssue {
+              title
+            }
+          }
+          fieldValues(first: 20) {
+            nodes {
+              ... on ProjectV2ItemFieldSingleSelectValue {
+                field {
+                  ... on ProjectV2SingleSelectField {
+                    fieldName: name
+                  }
+                }
+                optionName: name
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -7,8 +7,17 @@ import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import { 
-  User, 
   Mail, 
   IdCard, 
   ShieldCheck, 
@@ -16,7 +25,6 @@ import {
   Gem, 
   Clock, 
   FileImage, 
-  TrendingUp, 
   DollarSign, 
   Package, 
   Wallet,
@@ -38,11 +46,15 @@ import {
 import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
+import { formatCurrency, getLevelDescription, getLevelLimit, normalizePortfolio } from "@/lib/portfolio";
 
 export default function ProfilePage() {
   const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
   const [userData, setUserData] = useState<any>(null);
+  const [swapOpen, setSwapOpen] = useState(false);
+  const [swapAmount, setSwapAmount] = useState("1000");
+  const [swapMessage, setSwapMessage] = useState("");
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const loadUserData = useCallback(() => {
@@ -56,12 +68,24 @@ export default function ProfilePage() {
             id: "GDP-ADMIN-001",
             status: "approved",
             username: "Admin",
-            profilePic: null
+            profilePic: null,
+            level: "PLATINUM",
+            balance: 125000,
+            totalInvestment: 125000,
+            assets: [
+              {
+                id: "GDP-ADMIN-CORE",
+                name: "Institutional Pearl Reserve",
+                category: "Custody",
+                value: 125000
+              }
+            ],
+            swapHistory: []
           });
         } else {
           const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
           const found = accounts.find((acc: any) => acc.username === loggedInUsername);
-          setUserData(found);
+          setUserData(found || null);
         }
       }
     }
@@ -101,17 +125,84 @@ export default function ProfilePage() {
     }
   };
 
+  const persistUserData = (nextUserData: any) => {
+    setUserData(nextUserData);
+
+    if (nextUserData?.username && nextUserData.username !== "Admin") {
+      const accounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
+      const updatedAccounts = accounts.map((acc: any) =>
+        acc.username === nextUserData.username ? nextUserData : acc
+      );
+      localStorage.setItem("gdp_accounts", JSON.stringify(updatedAccounts));
+      window.dispatchEvent(new Event("storage"));
+    }
+  };
+
   if (!mounted) return null;
 
   const profileData = t.profile;
   const exchangeData = t.rarePearlExchange;
+  const portfolio = normalizePortfolio(userData);
+  const portfolioValue = portfolio.assets.reduce((sum, asset) => sum + asset.value, 0);
+  const levelLimit = getLevelLimit(portfolio.level);
+  const isApproved = userData?.status === "approved";
+  const canSwap = Boolean(userData) && isApproved && portfolio.balance > 0;
 
   const topStats = [
-    { label: profileData.valuationTitle, value: "$0.00", icon: DollarSign, color: "text-secondary" },
-    { label: profileData.assetCount, value: "0", icon: Package, color: "text-primary" },
-    { label: profileData.marketStatus, value: "Active", icon: TrendingUp, color: "text-emerald-600", isStatus: true },
-    { label: profileData.swapTitle, value: "Execute", icon: RefreshCw, color: "text-blue-600" }
+    { label: profileData.valuationTitle, value: formatCurrency(portfolioValue), icon: DollarSign, color: "text-secondary" },
+    { label: profileData.assetCount, value: String(portfolio.assets.length), icon: Package, color: "text-primary" },
+    { label: "User Level", value: portfolio.level, icon: ShieldCheck, color: "text-emerald-600" },
+    { label: profileData.swapTitle, value: canSwap ? "Ready" : "Locked", icon: RefreshCw, color: canSwap ? "text-blue-600" : "text-muted-foreground", isStatus: true }
   ];
+
+  const handleSwap = () => {
+    setSwapMessage("");
+
+    if (!userData) {
+      setSwapMessage("Please sign in before using SWAP.");
+      return;
+    }
+
+    if (!isApproved) {
+      setSwapMessage("Your account is still awaiting audit approval.");
+      return;
+    }
+
+    const amount = Number(swapAmount);
+    if (!Number.isFinite(amount) || amount <= 0) {
+      setSwapMessage("Enter a valid swap amount.");
+      return;
+    }
+
+    if (amount > portfolio.balance) {
+      setSwapMessage("Insufficient available balance.");
+      return;
+    }
+
+    if (amount > levelLimit) {
+      setSwapMessage(`${portfolio.level} accounts can swap up to ${formatCurrency(levelLimit)} per transaction.`);
+      return;
+    }
+
+    const nextSwap = {
+      id: `SWAP-${Date.now()}`,
+      from: "USD",
+      to: "GDP Pearl Credit",
+      amount,
+      status: "completed" as const,
+      date: new Date().toISOString(),
+    };
+    const nextUserData = {
+      ...userData,
+      balance: portfolio.balance - amount,
+      totalInvestment: portfolio.totalInvestment + amount,
+      swapHistory: [nextSwap, ...portfolio.swapHistory],
+    };
+
+    persistUserData(nextUserData);
+    setSwapAmount("1000");
+    setSwapMessage(`Swap completed for ${formatCurrency(amount)}.`);
+  };
 
   return (
     <main className="min-h-screen bg-background">
@@ -230,7 +321,7 @@ export default function ProfilePage() {
                         </div>
                         <div className="text-xs">
                           <p className="text-primary/40 font-bold uppercase tracking-widest">STATUS</p>
-                          <p className="text-primary font-bold uppercase tracking-widest text-secondary">Platinum</p>
+                          <p className="font-bold uppercase tracking-widest text-secondary">{portfolio.level}</p>
                         </div>
                       </div>
                     )}
@@ -253,7 +344,7 @@ export default function ProfilePage() {
               <div className="md:col-span-2 space-y-8">
                 {/* Portfolio Summary Dashboard */}
                 <div className="space-y-4">
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     {topStats.map((stat, i) => (
                       <Card key={i} className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
                         <div className="flex flex-col items-center text-center gap-3">
@@ -266,7 +357,7 @@ export default function ProfilePage() {
                               {stat.isStatus && (
                                 <span className={cn(
                                   "w-2 h-2 rounded-full animate-pulse",
-                                  stat.value === "Active" ? "bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.6)]" : "bg-destructive shadow-[0_0_8px_rgba(239,68,68,0.6)]"
+                                  stat.value === "Ready" ? "bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.6)]" : "bg-destructive shadow-[0_0_8px_rgba(239,68,68,0.6)]"
                                 )} />
                               )}
                               <p className="text-lg font-light text-primary tracking-tight">{stat.value}</p>
@@ -286,40 +377,63 @@ export default function ProfilePage() {
                         </div>
                         <div>
                           <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{profileData.balanceTitle}</p>
-                          <p className="text-2xl font-light text-primary tracking-tight">$0.00</p>
+                          <p className="text-2xl font-light text-primary tracking-tight">{formatCurrency(portfolio.balance)}</p>
                         </div>
                       </div>
                       
-                      <DropdownMenu modal={false}>
-                        <DropdownMenuTrigger asChild>
-                          <Button variant="ghost" className="text-[10px] font-bold uppercase tracking-widest text-secondary hover:text-primary gap-2 h-auto px-4 py-2 rounded-full border border-primary/5">
-                            Top Up <ChevronDown className="w-3 h-3" />
-                          </Button>
-                        </DropdownMenuTrigger>
-                        <DropdownMenuContent align="end" className="w-64 rounded-[1.5rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200">
-                          <p className="px-3 py-2 text-[8px] font-bold text-muted-foreground uppercase tracking-widest">Select Provider</p>
-                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
-                            <Building2 className="w-4 h-4 text-secondary" />
-                            Bank Central Asia (BCA)
-                          </DropdownMenuItem>
-                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
-                            <Building2 className="w-4 h-4 text-secondary" />
-                            Bank Mandiri
-                          </DropdownMenuItem>
-                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
-                            <Building2 className="w-4 h-4 text-secondary" />
-                            Bank Negara Indonesia (BNI)
-                          </DropdownMenuItem>
-                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary border-t border-primary/5 mt-1">
-                            <CreditCard className="w-4 h-4 text-secondary" />
-                            Global Transfer (SWIFT)
-                          </DropdownMenuItem>
-                          <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
-                            <Coins className="w-4 h-4 text-secondary" />
-                            Cryptocurrency (USDT)
-                          </DropdownMenuItem>
-                        </DropdownMenuContent>
-                      </DropdownMenu>
+                      <div className="flex flex-col sm:flex-row gap-2">
+                        <Button
+                          onClick={() => setSwapOpen(true)}
+                          disabled={!canSwap}
+                          className="text-[10px] font-bold uppercase tracking-widest gap-2 h-auto px-4 py-2 rounded-full bg-primary hover:bg-primary/90"
+                        >
+                          SWAP <RefreshCw className="w-3 h-3" />
+                        </Button>
+                        <DropdownMenu modal={false}>
+                          <DropdownMenuTrigger asChild>
+                            <Button variant="ghost" className="text-[10px] font-bold uppercase tracking-widest text-secondary hover:text-primary gap-2 h-auto px-4 py-2 rounded-full border border-primary/5">
+                              Top Up <ChevronDown className="w-3 h-3" />
+                            </Button>
+                          </DropdownMenuTrigger>
+                          <DropdownMenuContent align="end" className="w-64 rounded-[1.5rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200">
+                            <p className="px-3 py-2 text-[8px] font-bold text-muted-foreground uppercase tracking-widest">Select Provider</p>
+                            <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
+                              <Building2 className="w-4 h-4 text-secondary" />
+                              Bank Central Asia (BCA)
+                            </DropdownMenuItem>
+                            <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
+                              <Building2 className="w-4 h-4 text-secondary" />
+                              Bank Mandiri
+                            </DropdownMenuItem>
+                            <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
+                              <Building2 className="w-4 h-4 text-secondary" />
+                              Bank Negara Indonesia (BNI)
+                            </DropdownMenuItem>
+                            <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary border-t border-primary/5 mt-1">
+                              <CreditCard className="w-4 h-4 text-secondary" />
+                              Global Transfer (SWIFT)
+                            </DropdownMenuItem>
+                            <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
+                              <Coins className="w-4 h-4 text-secondary" />
+                              Cryptocurrency (USDT)
+                            </DropdownMenuItem>
+                          </DropdownMenuContent>
+                        </DropdownMenu>
+                      </div>
+                    </div>
+                  </Card>
+
+                  <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                      <div className="space-y-1">
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Account Tier</p>
+                        <h3 className="text-2xl font-light text-primary tracking-widest">{portfolio.level}</h3>
+                        <p className="text-xs text-muted-foreground font-light italic">{getLevelDescription(portfolio.level)}</p>
+                      </div>
+                      <div className="text-left md:text-right">
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Swap Limit</p>
+                        <p className="text-lg font-light text-secondary">{formatCurrency(levelLimit)}</p>
+                      </div>
                     </div>
                   </Card>
 
@@ -357,21 +471,43 @@ export default function ProfilePage() {
                       {profileData.assetsTitle}
                     </CardTitle>
                     <div className="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center">
-                      <span className="text-primary font-bold">0</span>
+                      <span className="text-primary font-bold">{portfolio.assets.length}</span>
                     </div>
                   </CardHeader>
-                  <CardContent className="p-20 text-center flex flex-col items-center justify-center space-y-6">
-                    <div className="w-20 h-20 rounded-3xl bg-primary/5 flex items-center justify-center mb-2">
-                      <Gem className="w-10 h-10 text-primary/10" />
-                    </div>
-                    <p className="text-muted-foreground font-light italic text-lg">
-                      {profileData.assetsEmpty}
-                    </p>
-                    <Button asChild variant="outline" className="rounded-full px-10 border-primary/20 hover:bg-primary hover:text-white transition-all">
-                      <Link href="/shop">
-                        {t.nav.shop}
-                      </Link>
-                    </Button>
+                  <CardContent className={cn(
+                    "space-y-4",
+                    portfolio.assets.length ? "p-8" : "p-20 text-center flex flex-col items-center justify-center"
+                  )}>
+                    {portfolio.assets.length ? (
+                      portfolio.assets.map((asset) => (
+                        <div key={asset.id} className="flex items-center justify-between gap-4 rounded-3xl border border-primary/5 bg-primary/[0.02] p-5">
+                          <div className="flex items-center gap-4">
+                            <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
+                              <Gem className="w-5 h-5 text-secondary" />
+                            </div>
+                            <div>
+                              <p className="text-sm font-bold text-primary uppercase tracking-wider">{asset.name}</p>
+                              <p className="text-[10px] text-muted-foreground uppercase tracking-widest">{asset.category}</p>
+                            </div>
+                          </div>
+                          <p className="text-sm font-light text-primary">{formatCurrency(asset.value)}</p>
+                        </div>
+                      ))
+                    ) : (
+                      <>
+                        <div className="w-20 h-20 rounded-3xl bg-primary/5 flex items-center justify-center mb-2">
+                          <Gem className="w-10 h-10 text-primary/10" />
+                        </div>
+                        <p className="text-muted-foreground font-light italic text-lg">
+                          {profileData.assetsEmpty}
+                        </p>
+                        <Button asChild variant="outline" className="rounded-full px-10 border-primary/20 hover:bg-primary hover:text-white transition-all">
+                          <Link href="/shop">
+                            {t.nav.shop}
+                          </Link>
+                        </Button>
+                      </>
+                    )}
                   </CardContent>
                 </Card>
               </div>
@@ -379,6 +515,58 @@ export default function ProfilePage() {
           </div>
         </div>
       </section>
+
+      <Dialog open={swapOpen} onOpenChange={setSwapOpen}>
+        <DialogContent className="rounded-[2rem] border-primary/10 bg-white p-8">
+          <DialogHeader>
+            <DialogTitle className="text-2xl font-light text-primary uppercase tracking-widest">SWAP</DialogTitle>
+            <DialogDescription className="font-light italic">
+              Convert available balance into GDP Pearl Credit. Limit: {formatCurrency(levelLimit)} per transaction.
+            </DialogDescription>
+          </DialogHeader>
+          <div className="space-y-5 py-2">
+            <div className="grid grid-cols-2 gap-3">
+              <div className="rounded-2xl bg-primary/5 p-4">
+                <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">Balance</p>
+                <p className="text-lg font-light text-primary">{formatCurrency(portfolio.balance)}</p>
+              </div>
+              <div className="rounded-2xl bg-secondary/10 p-4">
+                <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">Level</p>
+                <p className="text-lg font-light text-primary">{portfolio.level}</p>
+              </div>
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="swap-amount" className="text-[10px] font-bold uppercase tracking-widest text-primary/50">
+                Amount
+              </Label>
+              <Input
+                id="swap-amount"
+                type="number"
+                min="1"
+                value={swapAmount}
+                onChange={(event) => setSwapAmount(event.target.value)}
+                className="h-12 rounded-2xl border-primary/10"
+              />
+            </div>
+            {swapMessage && (
+              <p className={cn(
+                "rounded-2xl px-4 py-3 text-xs font-bold uppercase tracking-wider",
+                swapMessage.includes("completed") ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700"
+              )}>
+                {swapMessage}
+              </p>
+            )}
+          </div>
+          <DialogFooter>
+            <Button variant="outline" onClick={() => setSwapOpen(false)} className="rounded-full">
+              Close
+            </Button>
+            <Button onClick={handleSwap} className="rounded-full bg-primary px-8">
+              Execute SWAP
+            </Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
 
       <Footer />
     </main>
