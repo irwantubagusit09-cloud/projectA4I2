@@ -2580,8 +2580,8 @@ const baseTranslations = {
     }
   },
   JA: { 
-    nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家" }, 
-    common: { back: "戻る", previousSlide: "前のスライド", nextSlide: "次のスライド", status: "ステータス", completed: "完了" },
+    nav: { home: "ホーム", about: "会社概要", news: "ニュース", contact: "ロードマップ", investor: "パートナー", projects: "プロジェクト", governance: "ガバナンス", shop: "ショップ", services: "サービス", profile: "プロフィール", login: "ログイン", register: "登録", logout: "ログアウト", getStarted: "投資家", admin: "管理ポータル" }, 
+    common: { backToTop: "TOP", back: "戻る", previousSlide: "前のスライド", nextSlide: "次のスライド", approve: "承認", reject: "却下", view: "確認", status: "ステータス", searchPlaceholder: "資産またはユーザーを検索...", live: "ライブ", completed: "完了", respond: "返信" },
     hero: {
       badge: "デジタル・エレガンスの再定義",
       title1: "GENESIS",
@@ -2619,20 +2619,264 @@ const baseTranslations = {
     shop: {
       badge: "コレクション",
       title: "厳選されたラグジュアリー",
+      description: "自然とテクノロジーの洗練された交差点を体現する、最高級の真珠とデジタル資産のコレクションをご覧ください。",
       buyNow: "選択する",
       categories: {
         newArrivals: "新着商品",
         shopAll: "すべて見る",
+        shopAllItems: ["ルース・パール", "南洋真珠ブレスレット", "南洋真珠イヤリング", "南洋真珠ネックレス", "南洋真珠リング"],
         collections: "コレクション",
-        bestSeller: "ベストセラー"
+        bestSeller: "ベストセラー",
+        bespoke: "ビスポーク・ジュエリーサービス"
       },
-      collectionSection: { label: "珠玉のセレクション", button: "コレクションを見る" },
-      papillionSection: { label: "安全な認証", title: "真正性証明書", button: "コレクションを見る" },
-      storeLocator: { title: "店舗検索", currentLocation: "現在地を使用", directions: "道順" },
+      items: [
+        { name: "南洋真珠ネックレス", price: "$4,500", desc: "12-14mmの傑作パール。" },
+        { name: "オブシディアン・ノード・パール", price: "$1,200", desc: "デジタル資産統合型パール。" },
+        { name: "ロンボク原産イヤリング", price: "$2,800", desc: "卓越した光沢と形状。" },
+        { name: "デジタル・ツイン・ジェム", price: "$850", desc: "準備在庫の分割所有権。" }
+      ],
+      collectionSection: { label: "珠玉のセレクション", title: "ギャラリー GDP 88", description: "世界で最も希少な南洋真珠の聖地。Gallery GDP 88 コレクションは、光沢・サイズ・美の頂点を体現し、天然ラグジュアリーの最も洗練されたコノワシュールのために厳選されています。", button: "コレクションを見る" },
+      papillionSection: { label: "安全な認証", title: "真正性証明書", description: "絶対的な来歴の保証。Papillion コレクションの各作品には、安全なブロックチェーン裏付きのデジタルIDが発行され、最高水準の現代技術で投資を保護します。", button: "コレクションを見る" },
+      storeLocator: {
+        title: "店舗検索",
+        countryPlaceholder: "国を選択",
+        regionPlaceholder: "地域を選択",
+        zipPlaceholder: "郵便番号",
+        search: "検索",
+        currentLocation: "現在地を使用",
+        tel: "電話",
+        directions: "道順",
+        countries: [
+          { value: "id", label: "インドネシア" },
+          { value: "us", label: "アメリカ合衆国" },
+          { value: "sg", label: "シンガポール" },
+          { value: "fr", label: "フランス" },
+          { value: "it", label: "イタリア" }
+        ],
+        regions: [
+          { value: "west", label: "ロンボク / NTB" },
+          { value: "jkt", label: "ジャカルタ" },
+          { value: "ny", label: "ニューヨーク" },
+          { value: "paris", label: "パリ" }
+        ],
+        stores: [
+          { name: "GDPロンボク旗艦店", address: "Kawasan Wisata Senggigi, Batu Layar, Lombok Barat, NTB 83355, Indonesia", phone: "+62 370 123 456" },
+          { name: "GDPジャカルタ ブティック", address: "Plaza Indonesia, Level 1, Jl. M.H. Thamrin No.28-30, Jakarta Pusat 10350", phone: "+62 21 987 6543" },
+          { name: "GDPシンガポール ノード", address: "Marina Bay Sands, The Shoppes, 10 Bayfront Ave, Singapore 018956", phone: "+65 6789 0123" },
+          { name: "GDPパリ サロン", address: "22 Place Vendome, 75001 Paris, France", phone: "+33 1 23 45 67 89" },
+          { name: "GDPニューヨーク スイート", address: "730 5th Ave, New York, NY 10019, USA", phone: "+1 212 555 0199" },
+          { name: "GDPミラノ アトリエ", address: "Via Montenapoleone, 8, 20121 Milano MI, Italy", phone: "+39 02 1234 5678" }
+        ]
+      },
       inquiry: {
         title: "真正性証明書 - Genesis Digital Pearl (GDP)",
-        subtitle: "高価値資産のためのデジタル識別情報。"
+        subtitle: "高価値資産のためのデジタル識別情報。",
+        conciergeLabel: "コンシェルジュ ステータス",
+        conciergeSub: "エリートアカウント保有者が必要"
+      },
+      categoryPages: {
+        "loose-pearl": { title: "ルース・パール", backToShop: "ショップに戻る", quickBuy: "今すぐ購入", items: [{ title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }, { title: "未設定 南洋真珠", price: "$800 - $3,500" }] },
+        "south-sea-pearl-baracelets": { title: "真珠ブレスレット", backToShop: "ショップに戻る", quickBuy: "今すぐ購入", items: [{ title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }, { title: "エレガント 真珠ブレスレット", price: "$1,800 - $4,200" }] },
+        "south-sea-pearl-earring": { title: "真珠イヤリング", backToShop: "ショップに戻る", quickBuy: "今すぐ購入", items: [{ title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }, { title: "光沢 真珠スタッド", price: "$1,200 - $3,800" }] },
+        "south-sea-pearl-necklace": { title: "真珠ネックレス", backToShop: "ショップに戻る", quickBuy: "今すぐ購入", items: [{ title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }, { title: "ステートメント 真珠ストランド", price: "$4,500 - $15,000" }] },
+        "south-sea-pearl-ring": { title: "真珠リング", backToShop: "ショップに戻る", quickBuy: "今すぐ購入", items: [{ title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }, { title: "ロイヤル 真珠リング", price: "$1,500 - $5,500" }] },
+        "custom-orders": { title: "カスタム傑作", backToShop: "ショップに戻る", quickBuy: "お問い合わせ", items: [
+          { title: "ビスポーク ロイヤル ティアラ", price: "要問合せ" },
+          { title: "カスタム記念日ストランド", price: "要問合せ" },
+          { title: "職人伝統ブローチ", price: "要問合せ" }
+        ]}
       }
+    },
+    admin: {
+      title: "管理コントロールセンター",
+      badge: "システム権限",
+      description: "エコシステムの検証、顧客からの問い合わせ、グローバルな資産配布を管理します。",
+      stats: {
+        totalInvestors: "総投資家数",
+        pendingVerifications: "保留中の認証",
+        activeProducts: "有効な製品",
+        revenueVolume: "エコシステム量"
+      },
+      tabs: {
+        verifications: "ユーザー認証",
+        inquiries: "顧客問い合わせ",
+        inventory: "在庫管理"
+      },
+      inventory: {
+        title: "製品在庫",
+        addItem: "新製品を追加",
+        name: "製品名",
+        price: "価格（IDR/USD）",
+        category: "カテゴリー",
+        description: "簡単な説明",
+        imageUrl: "画像URL / 選択",
+        submit: "製品をアップロード",
+        preview: "製品プレビュー",
+        noProducts: "まだ製品がアップロードされていません。",
+        table: {
+          product: "製品",
+          price: "価格",
+          category: "カテゴリー",
+          actions: "操作"
+        },
+        success: "製品がショップに正常にアップロードされました。"
+      },
+      verificationTable: {
+        user: "ユーザー / メール",
+        tlpNumber: "電話番号",
+        idPhoto: "書類",
+        date: "申請日",
+        password: "パスワード",
+        actions: "操作",
+        noDocument: "書類が添付されていません"
+      },
+      inquiryTable: {
+        sender: "送信者",
+        subject: "件名 / 製品",
+        message: "メッセージプレビュー",
+        date: "受信日"
+      },
+      empty: "保留中のレコードはありません。",
+      confirmAction: "操作の確認",
+      confirmDesc: "このリクエストを処理してよろしいですか？この操作はブロックチェーン監査ログに記録されます。"
+    },
+    login: {
+      title: "限定アクセス",
+      description: "プライベート投資家ポータルにサインインします。",
+      emailLabel: "ユーザー名またはメール",
+      emailPlaceholder: "認証情報を入力",
+      passwordLabel: "セキュリティキー",
+      passwordPlaceholder: "••••••••",
+      signIn: "アクセスを認証",
+      forgotPassword: "キーをリセット？",
+      noAccount: "新しいパートナー？",
+      requestAccess: "エントリーをリクエスト",
+      securePortal: "256ビット暗号化セッション",
+      registeredSuccess: "登録成功！アカウントが有効になりました。サインインしてください。",
+      invalid: "認証情報が無効です。アクセスが拒否されました。"
+    },
+    register: {
+      title: "パートナー登録",
+      description: "GDPラグジュアリーエコシステムへのアクセスを申請します。",
+      usernameLabel: "ユニークユーザー名",
+      usernamePlaceholder: "例：Sterling_Asset",
+      nameLabel: "法的氏名",
+      namePlaceholder: "身分証明書の通り",
+      emailLabel: "企業メール",
+      emailPlaceholder: "name@company.com",
+      tlpLabel: "連絡先電話番号",
+      tlpPlaceholder: "+62...",
+      idPhotoLabel: "本人確認（KTP/パスポート）",
+      passwordLabel: "セキュリティキー",
+      passwordPlaceholder: "強力なパスワードを作成",
+      passwordHint: "最低8文字、大文字と数字を含めること。",
+      confirmPasswordLabel: "キーの確認",
+      confirmPasswordPlaceholder: "パスワードを繰り返す",
+      referralLabel: "紹介コード（任意）",
+      referralPlaceholder: "例：GDP-12345",
+      terms: "申請することで、利用規約およびビジネス倫理プロトコルに同意したことになります。",
+      signUp: "申請を提出",
+      hasAccount: "すでにパートナーですか？",
+      signIn: "こちらからサインイン",
+      passwordMismatch: "パスワードが一致しません。",
+      passwordTooShort: "登録失敗：パスワードは最低8文字必要です。",
+      idPhotoMissing: "身分証明書の写真を添付してください。",
+      duplicateAccount: "ユーザー名またはメールはすでに登録されています。",
+      successTitle: "登録成功！",
+      successDesc: "アカウントは認証待ちです。サインインしてください。",
+      fileSizeError: "ファイルサイズが大きすぎます（最大2MB）",
+      photoSelected: "写真が選択されました",
+      clickToUpload: "身分証明書の写真をアップロードするにはクリック"
+    },
+    profile: {
+      backToHome: "ダッシュボードに戻る",
+      badge: "アカウントID",
+      title: "パートナープロフィール",
+      description: "認証情報を管理し、資産保有状況を確認します。",
+      statusActive: "認証済み",
+      statusPending: "審査待ち",
+      email: "主要連絡先",
+      username: "ユーザー名",
+      assetsTitle: "デジタルポートフォリオ",
+      assetsEmpty: "現在保管中の資産はありません。",
+      valuationTitle: "ポートフォリオ評価",
+      balanceTitle: "利用可能残高",
+      swapTitle: "SWAP",
+      purchaseValue: "総投資額",
+      assetCount: "保有資産",
+      marketStatus: "市場ステータス",
+      logout: "セッションを終了",
+      docAttached: "書類が添付されています",
+      guest: "ゲストユーザー"
+    },
+    checkout: {
+      title: "安全なチェックアウト",
+      badge: "取引保証",
+      shippingTitle: "配送と取り扱い",
+      orderSummary: "注文概要",
+      product: "資産",
+      subtotal: "金額",
+      shipping: "物流",
+      total: "総投資額",
+      placeOrder: "取得を確認",
+      successTitle: "資産を取得しました！",
+      successDesc: "ラグジュアリーな取得品が準備中で、デジタルツインがミントされています。",
+      backToShop: "コレクションへ続く",
+      fullName: "氏名",
+      address: "配送先住所",
+      city: "市区町村",
+      zip: "郵便番号",
+      phone: "電話番号",
+      paymentMethod: "取得方法",
+      bankTransfer: "銀行振込",
+      crypto: "デジタル通貨（USDT）",
+      orderNote: "特別なご要望"
+    },
+    bestSellerPage: {
+      title: "最も求められる",
+      backToShop: "ショップに戻る",
+      quickBuy: "見る",
+      items: [
+        { title: "南洋真珠イヤリング", price: "$2,800" },
+        { title: "Genesis コアリング", price: "$1,500" },
+        { title: "ロンボクプライド ネックレス", price: "$5,200" }
+      ]
+    },
+    newArrivals: {
+      title: "新鮮な収穫",
+      backToShop: "ショップに戻る",
+      sortBy: "並び替え",
+      quickBuy: "クイックビュー",
+      items: [{ title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }, { title: "新南洋真珠", price: "$1,200 - $8,000" }]
+    },
+    financials: {
+      backToIRDeck: "IR Deckに戻る",
+      badge: "財務指標",
+      title: "財務パフォーマンス",
+      description: "収益源、資産評価、エコシステム量の詳細分析。",
+      metrics: {
+        revenue: "収益成長", revenueDesc: "高級品取引の継続的な前年比拡大。",
+        ebitda: "EBITDA マージン", ebitdaDesc: "効率的な運営拡大と精緻なインフラ。",
+        assets: "総資産", assetsDesc: "検証済み南洋真珠の準備在庫。",
+        efficiency: "収量効率", efficiencyDesc: "海洋テクノロジーによる養殖最適化。"
+      },
+      strategy: {
+        title: "資本戦略",
+        content: "当社の資本配分はロンボクでの養殖拠点拡大とブロックチェーンインフラ強化を優先しています。資産裏付けデジタルコモディティの長期安定を確保するため、保守的なレバレッジ比率を維持しています。",
+        tags: ["低レバレッジ", "高流動性", "持続可能なROI"]
+      }
+    },
+    irDeck: {
+      backToInvestor: "パートナーに戻る",
+      documentHub: "ドキュメントハブ",
+      title: "投資家向け資料",
+      description: "登録パートナー向けの財務報告、戦略ロードマップ、コーポレートガバナンス文書の総合ライブラリ。",
+      sections: {
+        financials: "財務パフォーマンス", financialsDesc: "詳細な収益分析とエコシステム指標。",
+        roadmap: "戦略的な道筋", roadmapDesc: "デジタルラグジュアリー成長に向けた10年ビジョン。",
+        governance: "監査と倫理", governanceDesc: "ブロックチェーン裏付けの透明性と倫理プロトコル。"
+      },
+      downloadNotice: "文書のダウンロードには認証されたアクセスが必要です。すべての活動はセキュリティ監査のために記録されます。"
     },
     contact: {
       badge: "お問い合わせ",
@@ -2679,7 +2923,8 @@ const baseTranslations = {
         precision: { title: "市場精度", desc: "AI駆動の評価モデルにより、正確で透明性の高い価格基準を提供します。" }
       },
       systemTitle: "GDPシステム",
-      systemBadge: "技術基盤"
+      systemBadge: "技術基盤",
+      videoFallback: "お使いのブラウザはビデオタグに対応していません。"
     },
     footer: {
       rights: "無断転載を禁じます。精密さと優雅さをもって構築されています。",
