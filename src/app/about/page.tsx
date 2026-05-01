@@ -9,7 +9,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 
 export default function AboutPage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -25,6 +25,92 @@ export default function AboutPage() {
   };
 
   const backgroundImage = "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2016.05.24.jpeg";
+  const technicalFlow = language === "ID"
+    ? [
+        {
+          stage: "01",
+          title: "Asal Lombok",
+          meta: "Origin Ref",
+          desc: "Aset dimulai dari sumber budidaya yang jelas dan dapat dirujuk sebagai origin awal."
+        },
+        {
+          stage: "02",
+          title: "Identitas RFID",
+          meta: "RFID UID",
+          desc: "Setiap mutiara diberi UID RFID agar aset fisik memiliki identitas unik yang bisa dilacak."
+        },
+        {
+          stage: "03",
+          title: "Catatan Provenans",
+          meta: "Event Log",
+          desc: "Touchpoint penting seperti budidaya, verifikasi kualitas, dan kesiapan perdagangan dicatat konsisten."
+        },
+        {
+          stage: "04",
+          title: "Verifikasi Blockchain",
+          meta: "Hash Anchor",
+          desc: "Data penting di-hash dan ditautkan ke catatan digital untuk menjaga integritas riwayat aset."
+        },
+        {
+          stage: "05",
+          title: "Bukti Teknis",
+          meta: "Proof Screen",
+          desc: "User melihat origin, RFID-UID, DNA-HASH, dan status verifikasi pada layar proof artifact."
+        }
+      ]
+    : [
+        {
+          stage: "01",
+          title: "Lombok Origin",
+          meta: "Origin Ref",
+          desc: "The asset starts from a clear cultivation source that can be referenced as the initial origin point."
+        },
+        {
+          stage: "02",
+          title: "RFID Identity",
+          meta: "RFID UID",
+          desc: "Each pearl receives a unique RFID UID so the physical asset has a trackable identity."
+        },
+        {
+          stage: "03",
+          title: "Provenance Record",
+          meta: "Event Log",
+          desc: "Key touchpoints such as cultivation, quality verification, and trade readiness are logged consistently."
+        },
+        {
+          stage: "04",
+          title: "Blockchain Verification",
+          meta: "Hash Anchor",
+          desc: "Critical records are hashed and linked to a digital record to protect asset history integrity."
+        },
+        {
+          stage: "05",
+          title: "Technical Proof",
+          meta: "Proof Screen",
+          desc: "The user sees origin, RFID-UID, DNA-HASH, and verification status on the proof artifact screen."
+        }
+      ];
+  const flowTitle = language === "ID" ? "Diagram Teknis Provenans" : "Technical Provenance Diagram";
+  const flowSubtitle = language === "ID"
+    ? "Dari sumber budidaya hingga layar bukti teknis, alur ini menunjukkan bagaimana RFID dan blockchain bekerja bersama."
+    : "From cultivation source to proof screen, this flow shows how RFID and blockchain work together.";
+  const proofTitle = language === "ID" ? "Output Yang Dilihat User" : "User-Facing Output";
+  const proofItems = language === "ID"
+    ? ["Origin", "RFID-UID", "DNA-HASH", "Authenticity Verified", "Mint Digital Twin"]
+    : ["Origin", "RFID-UID", "DNA-HASH", "Authenticity Verified", "Mint Digital Twin"];
+  const proofConsole = language === "ID"
+    ? [
+        { label: "Origin", value: "Lombok Selatan / Farm Cluster 04" },
+        { label: "RFID-UID", value: "88X-GDP-LOMBOK-V01" },
+        { label: "DNA-HASH", value: "0xA71C...9F23" },
+        { label: "Status", value: "Authenticity Verified" }
+      ]
+    : [
+        { label: "Origin", value: "South Lombok / Farm Cluster 04" },
+        { label: "RFID-UID", value: "88X-GDP-LOMBOK-V01" },
+        { label: "DNA-HASH", value: "0xA71C...9F23" },
+        { label: "Status", value: "Authenticity Verified" }
+      ];
 
   return (
     <main className="min-h-screen bg-background relative">
@@ -86,11 +172,78 @@ export default function AboutPage() {
         {/* Additional Values/Vision Section */}
         <section className="py-24 bg-primary/80 text-white backdrop-blur-md">
           <div className="container mx-auto px-6">
-            <div className="grid md:grid-cols-2 gap-16 items-center">
+            <div className="grid xl:grid-cols-[minmax(0,1.35fr)_minmax(320px,0.65fr)] gap-16 items-start">
               <div className="space-y-8 animate-fade-in">
                 <h2 className="text-2xl md:text-3xl font-light text-secondary tracking-widest uppercase">{t.about.integrationTitle}</h2>
                 <div className="text-primary-foreground/90 text-lg leading-relaxed font-light italic text-justify whitespace-pre-line">
                   {renderRfidText(t.about.rfidText)}
+                </div>
+                <div className="rounded-[2rem] border border-white/15 bg-black/10 p-6 md:p-8 space-y-6">
+                  <div className="space-y-2">
+                    <p className="text-xs font-bold uppercase tracking-[0.22em] text-secondary">{flowTitle}</p>
+                    <p className="text-sm leading-7 text-primary-foreground/75 font-light not-italic">{flowSubtitle}</p>
+                  </div>
+                  <div className="relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.02))] p-5 md:p-6">
+                    <div
+                      className="absolute inset-0 opacity-30"
+                      style={{
+                        backgroundImage:
+                          "linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px)",
+                        backgroundSize: "24px 24px",
+                      }}
+                    />
+                    <div className="relative">
+                      <div className="absolute bottom-6 left-[1.1rem] top-6 w-px bg-gradient-to-b from-secondary/20 via-secondary/70 to-secondary/20 xl:left-12 xl:right-12 xl:top-[3.05rem] xl:h-px xl:w-auto" />
+                      <div className="grid gap-5 xl:grid-cols-5 xl:gap-4">
+                        {technicalFlow.map((step, index) => (
+                          <div key={step.title} className="relative pl-10 xl:pl-0 xl:pt-10">
+                            <div className="absolute left-0 top-7 flex h-9 w-9 items-center justify-center rounded-full border border-secondary/40 bg-primary text-[10px] font-bold tracking-[0.18em] text-secondary shadow-[0_0_0_6px_rgba(255,255,255,0.04)] xl:left-1/2 xl:top-0 xl:-translate-x-1/2">
+                              {step.stage}
+                            </div>
+                            <div className="rounded-[1.4rem] border border-white/15 bg-white/10 p-5 backdrop-blur-sm min-h-full">
+                              <div className="mb-3 flex items-center justify-between gap-3">
+                                <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-secondary/80">{step.meta}</p>
+                                <span className="h-px flex-1 bg-gradient-to-r from-secondary/30 to-transparent" />
+                              </div>
+                              <h3 className="text-sm font-bold uppercase tracking-[0.16em] text-white">{step.title}</h3>
+                              <p className="mt-3 text-sm leading-7 text-primary-foreground/80 font-light not-italic">{step.desc}</p>
+                              {index === technicalFlow.length - 1 && (
+                                <div className="mt-5 rounded-[1rem] border border-secondary/20 bg-slate-950/70 p-4 shadow-inner shadow-black/20">
+                                  <div className="flex items-center gap-2 border-b border-white/10 pb-3">
+                                    <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
+                                    <span className="h-2.5 w-2.5 rounded-full bg-amber-300/80" />
+                                    <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
+                                    <span className="ml-2 text-[10px] font-bold uppercase tracking-[0.22em] text-white/45">proof artifact</span>
+                                  </div>
+                                  <div className="mt-4 space-y-2.5 font-mono text-[11px] leading-6 text-emerald-200/90">
+                                    {proofConsole.map((item) => (
+                                      <div key={item.label} className="flex items-start justify-between gap-4 border-b border-white/5 pb-2 last:border-b-0 last:pb-0">
+                                        <span className="text-white/45">{item.label}</span>
+                                        <span className="text-right text-emerald-200">{item.value}</span>
+                                      </div>
+                                    ))}
+                                  </div>
+                                </div>
+                              )}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="rounded-[1.5rem] border border-secondary/20 bg-white/10 p-5 space-y-4">
+                    <p className="text-xs font-bold uppercase tracking-[0.22em] text-secondary">{proofTitle}</p>
+                    <div className="flex flex-wrap gap-2">
+                      {proofItems.map((item) => (
+                        <span
+                          key={item}
+                          className="rounded-full border border-white/15 bg-primary/30 px-3 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-white"
+                        >
+                          {item}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
                 </div>
                 <div className="grid grid-cols-2 gap-8 pt-8">
                   <div className="space-y-2">
