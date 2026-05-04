@@ -1,0 +1,33 @@
+export const SIMULATION_STATE_VERSION = 1;
+
+export interface SimulationPurchase {
+  id: string;
+  productId: string;
+  productName: string;
+  priceLabel: string;
+  amountValue: number | null;
+  certificateUrl: string | null;
+  purchasedAt: string;
+  status: "simulated";
+}
+
+export interface SimulationState {
+  version: number;
+  updatedAt: string | null;
+  purchases: SimulationPurchase[];
+}
+
+export interface SimulationPurchaseInput {
+  productId: string;
+  productName: string;
+  priceLabel: string;
+  amountValue?: number | null;
+  certificateUrl?: string | null;
+  purchasedAt?: string;
+}
+
+export interface SimulationSummary {
+  purchaseCount: number;
+  ownedProductIds: string[];
+  lastPurchasedAt: string | null;
+}

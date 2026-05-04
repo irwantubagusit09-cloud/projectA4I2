@@ -47,11 +47,18 @@ import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { formatCurrency, getLevelDescription, getLevelLimit, normalizePortfolio } from "@/lib/portfolio";
+import { getStoredSimulationSummary } from "@/lib/simulation/client";
+import type { SimulationSummary } from "@/lib/simulation/types";
 
 export default function ProfilePage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [mounted, setMounted] = useState(false);
   const [userData, setUserData] = useState<any>(null);
+  const [simulationSummary, setSimulationSummary] = useState<SimulationSummary>({
+    purchaseCount: 0,
+    ownedProductIds: [],
+    lastPurchasedAt: null,
+  });
   const [swapOpen, setSwapOpen] = useState(false);
   const [swapAmount, setSwapAmount] = useState("1000");
   const [swapMessage, setSwapMessage] = useState("");
@@ -91,13 +98,26 @@ export default function ProfilePage() {
     }
   }, []);
 
+  const loadSimulationSummary = useCallback(() => {
+    if (typeof window === "undefined") {
+      return;
+    }
+
+    setSimulationSummary(getStoredSimulationSummary(window.localStorage));
+  }, []);
+
   useEffect(() => {
     setMounted(true);
     loadUserData();
+    loadSimulationSummary();
     
     window.addEventListener("storage", loadUserData);
-    return () => window.removeEventListener("storage", loadUserData);
-  }, [loadUserData]);
+    window.addEventListener("storage", loadSimulationSummary);
+    return () => {
+      window.removeEventListener("storage", loadUserData);
+      window.removeEventListener("storage", loadSimulationSummary);
+    };
+  }, [loadSimulationSummary, loadUserData]);
 
   const handleAvatarClick = () => {
     fileInputRef.current?.click();
@@ -142,6 +162,29 @@ export default function ProfilePage() {
 
   const profileData = t.profile;
   const exchangeData = t.rarePearlExchange;
+  const simulationCardText = language === "ID"
+    ? {
+        title: "Status Simulasi",
+        purchases: "Pembelian Simulasi",
+        owned: "Produk Tersimpan",
+        lastSync: "Sinkronisasi Terakhir",
+        empty: "Belum ada transaksi simulasi"
+      }
+    : language === "ZH"
+      ? {
+          title: "模拟状态",
+          purchases: "模拟购买",
+          owned: "已记录产品",
+          lastSync: "最后同步",
+          empty: "尚无模拟交易"
+        }
+      : {
+          title: "Simulation State",
+          purchases: "Simulated Purchases",
+          owned: "Tracked Products",
+          lastSync: "Last Sync",
+          empty: "No simulated transactions yet"
+        };
   const portfolio = normalizePortfolio(userData);
   const portfolioValue = portfolio.assets.reduce((sum, asset) => sum + asset.value, 0);
   const levelLimit = getLevelLimit(portfolio.level);
@@ -367,6 +410,35 @@ export default function ProfilePage() {
                       </Card>
                     ))}
                   </div>
+
+                  <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                      <div className="space-y-1">
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.title}</p>
+                        <h3 className="text-2xl font-light text-primary tracking-tight">{simulationSummary.purchaseCount}</h3>
+                        <p className="text-sm text-muted-foreground font-light">
+                          {simulationSummary.purchaseCount > 0
+                            ? `${simulationCardText.owned}: ${simulationSummary.ownedProductIds.join(", ")}`
+                            : simulationCardText.empty}
+                        </p>
+                      </div>
+
+                      <div className="grid grid-cols-2 gap-4 text-right">
+                        <div className="space-y-1">
+                          <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.purchases}</p>
+                          <p className="text-lg font-light text-primary tracking-tight">{simulationSummary.purchaseCount}</p>
+                        </div>
+                        <div className="space-y-1">
+                          <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.lastSync}</p>
+                          <p className="text-sm font-light text-primary tracking-tight">
+                            {simulationSummary.lastPurchasedAt
+                              ? new Date(simulationSummary.lastPurchasedAt).toLocaleDateString()
+                              : "-"}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </Card>
                   
                   {/* Balance card */}
                   <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
