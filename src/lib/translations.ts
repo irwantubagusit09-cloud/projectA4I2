@@ -29,7 +29,8 @@ const EN = {
       searchPlaceholder: "Search assets or users...",
       live: "Live",
       completed: "COMPLETED",
-      respond: "Respond"
+      respond: "Respond",
+      download: "Download"
     },
     rarePearlExchange: {
       badge: "Global Marketplace",
@@ -147,7 +148,28 @@ const EN = {
       },
       systemBadge: "Technological Foundation",
       systemTitle: "THE GDP SYSTEM",
-      videoFallback: "Your browser does not support the video tag."
+      videoFallback: "Your browser does not support the video tag.",
+      legalDocuments: "Legal Documents",
+      legalDocumentsDesc: "Download official company documents and certifications",
+      legalDocumentsDisclaimer: "All documents are official and regularly updated. For the latest versions, please contact us.",
+      documents: {
+        aktaPendirian: {
+          title: "Company Establishment Deed",
+          desc: "Official deed of incorporation approved by the Ministry of Law and Human Rights"
+        },
+        suratDomisili: {
+          title: "Company Domicile Certificate",
+          desc: "Official certificate of company address issued by local government"
+        },
+        nib: {
+          title: "Business Identification Number (NIB)",
+          desc: "Business licensing certificate from the Online Single Submission (OSS) system"
+        },
+        sertifikatCompliance: {
+          title: "Compliance Certificate",
+          desc: "Industry compliance and quality assurance documentation"
+        }
+      }
     },
     services: {
       description: "Bridging the gap between the natural splendor of the ocean and the efficiency of modern digital markets.",
@@ -330,11 +352,16 @@ const EN = {
     checkout: {
       title: "Secure Checkout",
       badge: "Guaranteed Transaction",
+      authRequiredTitle: "Authentication Required",
+      authRequiredDesc: "Please log in to continue with your purchase",
       shippingTitle: "Shipping & Handling",
       orderSummary: "Order Overview",
       product: "Asset",
+      productDetailTitle: "Product Details",
       subtotal: "Value",
       shipping: "Logistics",
+      certificate: "Certificate",
+      certificateValue: "Authenticity Certificate Included",
       total: "Total Investment",
       placeOrder: "Confirm Acquisition",
       successTitle: "Asset Acquired!",
@@ -661,6 +688,27 @@ const EN = {
       },
       downloadNotice: "Authorized access required for document download. All activities are recorded for security audit."
     },
+    tracking: {
+      title: "Pearl Provenance Tracking",
+      subtitle: "Verify authenticity and origin",
+      badge: "Authentication System",
+      origin: "Origin",
+      rfidUid: "RFID UID",
+      dnaHash: "DNA-HASH",
+      status: "Status",
+      timestamp: "Verified On",
+      verified: "Authenticity Verified",
+      pending: "Verification Pending",
+      unverified: "Unverified",
+      notFound: "Pearl ID not found in our system",
+      notFoundDesc: "The ID you entered does not match any pearl in our database. Please check the ID and try again.",
+      viewDetails: "View Full Details",
+      backToHome: "Back to Home",
+      provenanceTimeline: "Provenance Timeline",
+      stage: "Stage",
+      allStagesComplete: "All verification stages completed",
+      stagesInProgress: "Verification in progress"
+    },
     digitalTransformationPage: {
       backToHome: "Back to Home",
       badge: "Industry 4.0",
@@ -710,7 +758,8 @@ const baseTranslations = {
       searchPlaceholder: "Cari aset atau pengguna...",
       live: "Live",
       completed: "SELESAI",
-      respond: "Balas"
+      respond: "Balas",
+      download: "Unduh"
     },
     rarePearlExchange: {
       badge: "Pasar Global",
@@ -827,7 +876,50 @@ const baseTranslations = {
         precision: { title: "Presisi Pasar", desc: "Model valuasi berbasis AI yang menyediakan tolok ukur harga yang akurat dan transparan." }
       },
       systemBadge: "Landasan Teknologi",
-      systemTitle: "SISTEM GDP"
+      systemTitle: "SISTEM GDP",
+      videoFallback: "Browser Anda tidak mendukung tag video.",
+      legalDocuments: "Dokumen Legal",
+      legalDocumentsDesc: "Unduh dokumen resmi dan sertifikasi perusahaan",
+      legalDocumentsDisclaimer: "Semua dokumen adalah resmi dan diperbarui secara berkala. Untuk versi terbaru, silakan hubungi kami.",
+      documents: {
+        aktaPendirian: {
+          title: "Akta Pendirian Perusahaan",
+          desc: "Akta pendirian resmi yang disetujui oleh Kementerian Hukum dan HAM"
+        },
+        suratDomisili: {
+          title: "Surat Keterangan Domisili",
+          desc: "Sertifikat resmi alamat perusahaan yang dikeluarkan oleh pemerintah setempat"
+        },
+        nib: {
+          title: "Nomor Induk Berusaha (NIB)",
+          desc: "Sertifikat perizinan usaha dari sistem Online Single Submission (OSS)"
+        },
+        sertifikatCompliance: {
+          title: "Sertifikat Compliance",
+          desc: "Dokumentasi kepatuhan industri dan jaminan kualitas"
+        }
+      }
+    },
+    tracking: {
+      title: "Pelacakan Provenans Mutiara",
+      subtitle: "Verifikasi keaslian dan asal",
+      badge: "Sistem Autentikasi",
+      origin: "Asal",
+      rfidUid: "RFID UID",
+      dnaHash: "DNA-HASH",
+      status: "Status",
+      timestamp: "Diverifikasi Pada",
+      verified: "Keaslian Terverifikasi",
+      pending: "Verifikasi Tertunda",
+      unverified: "Belum Terverifikasi",
+      notFound: "ID Mutiara tidak ditemukan dalam sistem kami",
+      notFoundDesc: "ID yang Anda masukkan tidak cocok dengan mutiara mana pun di database kami. Silakan periksa ID dan coba lagi.",
+      viewDetails: "Lihat Detail Lengkap",
+      backToHome: "Kembali ke Beranda",
+      provenanceTimeline: "Timeline Provenans",
+      stage: "Tahap",
+      allStagesComplete: "Semua tahap verifikasi selesai",
+      stagesInProgress: "Verifikasi sedang berlangsung"
     },
     services: {
       description: "Menjembatani celah antara kemegahan alami lautan dan efisiensi pasar digital modern.",
@@ -1010,11 +1102,16 @@ const baseTranslations = {
     checkout: {
       title: "Pembayaran Aman",
       badge: "Transaksi Terjamin",
+      authRequiredTitle: "Autentikasi Diperlukan",
+      authRequiredDesc: "Silakan masuk untuk melanjutkan pembelian Anda",
       shippingTitle: "Pengiriman & Logistik",
       orderSummary: "Ringkasan Pesanan",
       product: "Aset",
+      productDetailTitle: "Detail Produk",
       subtotal: "Nilai",
       shipping: "Logistik",
+      certificate: "Sertifikat",
+      certificateValue: "Sertifikat Keaslian Tersedia",
       total: "Total Investasi",
       placeOrder: "Konfirmasi Akuisisi",
       successTitle: "Aset Berhasil Diakuisisi!",

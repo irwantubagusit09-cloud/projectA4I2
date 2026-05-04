@@ -43,7 +43,7 @@ import {
 } from "@/components/ui/carousel";
 
 export default function CheckoutPage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const { toast } = useToast();
   const router = useRouter();
   const [mounted, setMounted] = useState(false);
@@ -57,6 +57,83 @@ export default function CheckoutPage() {
   if (!mounted) return null;
 
   const data = t.checkout;
+  const checkoutUi = language === "ID"
+    ? {
+        authenticatedBy: "Diautentikasi oleh GDP Protocol",
+        productDetailTitle: "Detail Produk",
+        viewDetail: "Lihat Detail",
+        assetSpecifications: "Spesifikasi Aset",
+        origin: "Asal",
+        species: "Spesies",
+        grade: "Grade",
+        luster: "Kilau",
+        technicalSignature: "Tanda Tangan Teknis",
+        visualId: "ID Visual",
+        digitalDnaHash: "DNA Hash Digital",
+        officialIssueStatus: "Status Penerbitan Resmi",
+        authenticityVerified: "Keaslian Terverifikasi",
+        technicalDnaSignature: "Tanda Tangan DNA Teknis",
+        acquisitionTrack: "Pilih Jalur Akuisisi Sertifikat:",
+        hardCopyEdition: "Edisi Hard-Copy",
+        mintDigitalTwin: "Mint Digital Twin",
+        productName: "Premium South Sea Gem",
+        certificate: "Sertifikat",
+        certificateValue: "Sertifikat Keaslian Tersedia",
+        free: "GRATIS",
+        authenticating: "Mengautentikasi...",
+        encryptedAcquisition: "Akuisisi Terenkripsi",
+      }
+    : language === "ZH"
+      ? {
+          authenticatedBy: "由 GDP 协议认证",
+          productDetailTitle: "产品详情",
+          viewDetail: "查看详情",
+          assetSpecifications: "资产规格",
+          origin: "产地",
+          species: "品种",
+          grade: "等级",
+          luster: "光泽",
+          technicalSignature: "技术签名",
+          visualId: "可视化 ID",
+          digitalDnaHash: "数字 DNA 哈希",
+          officialIssueStatus: "正式发行状态",
+          authenticityVerified: "真伪已验证",
+          technicalDnaSignature: "技术 DNA 签名",
+          acquisitionTrack: "选择证书获取路径：",
+          hardCopyEdition: "纸质版本",
+          mintDigitalTwin: "铸造数字孪生",
+          productName: "Premium South Sea Gem",
+          certificate: "证书",
+          certificateValue: "附带真伪证书",
+          free: "免费",
+          authenticating: "认证中...",
+          encryptedAcquisition: "加密收购",
+        }
+      : {
+          authenticatedBy: "Authenticated by GDP Protocol",
+          productDetailTitle: "Product Details",
+          viewDetail: "View Detail",
+          assetSpecifications: "Asset Specifications",
+          origin: "Origin",
+          species: "Species",
+          grade: "Grade",
+          luster: "Luster",
+          technicalSignature: "Technical Signature",
+          visualId: "Visual ID",
+          digitalDnaHash: "Digital DNA Hash",
+          officialIssueStatus: "Official Issue Status",
+          authenticityVerified: "Authenticity Verified",
+          technicalDnaSignature: "Technical DNA Signature",
+          acquisitionTrack: "Choose Certificate Acquisition Path:",
+          hardCopyEdition: "Hard-Copy Edition",
+          mintDigitalTwin: "Mint Digital Twin",
+          productName: "Premium South Sea Gem",
+          certificate: "Certificate",
+          certificateValue: "Authenticity Certificate Included",
+          free: "FREE",
+          authenticating: "Authenticating...",
+          encryptedAcquisition: "Encrypted Acquisition",
+        };
   const productThumb = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
   const necklaceImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
 
@@ -188,7 +265,7 @@ export default function CheckoutPage() {
                   <CardHeader className="p-8 border-b border-primary/5">
                     <CardTitle className="text-xl font-light text-primary uppercase tracking-widest flex items-center gap-3">
                       <Shield className="w-6 h-6 text-secondary" />
-                      {data.productDetailTitle}
+                      {checkoutUi.productDetailTitle}
                     </CardTitle>
                   </CardHeader>
                   <CardContent className="p-8 space-y-8">
@@ -201,6 +278,7 @@ export default function CheckoutPage() {
                                 src={necklaceImage.imageUrl} 
                                 alt="Main Product Preview" 
                                 fill 
+                                sizes="(max-width: 768px) 100vw, 66vw"
                                 className="object-contain transition-transform duration-1000 group-hover/item:scale-105"
                               />
                             </div>
@@ -211,6 +289,7 @@ export default function CheckoutPage() {
                                 src={productThumb.imageUrl} 
                                 alt="Product Detail Preview" 
                                 fill 
+                                sizes="(max-width: 768px) 100vw, 66vw"
                                 className="object-contain transition-transform duration-1000 group-hover/item:scale-105"
                               />
                             </div>
@@ -239,40 +318,40 @@ export default function CheckoutPage() {
                       <div className="flex flex-wrap items-center justify-center gap-3">
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-[10px] font-bold uppercase tracking-widest">
                           <CheckCircle2 className="w-3 h-3" />
-                          Authenticated by GDP Protocol
+                          {checkoutUi.authenticatedBy}
                         </div>
 
                         <Dialog>
                           <DialogTrigger asChild>
                             <Button variant="outline" size="sm" className="h-7 px-3 rounded-full text-[10px] font-bold uppercase tracking-widest border-primary/10 hover:bg-primary hover:text-white transition-all">
-                              View Detail
+                              {checkoutUi.viewDetail}
                             </Button>
                           </DialogTrigger>
                           <DialogContent className="max-w-md rounded-[2rem] bg-white/95 backdrop-blur-md border-none shadow-2xl p-8">
                             <DialogHeader>
-                              <DialogTitle className="text-xl font-light text-primary uppercase tracking-widest mb-4">Asset Specifications</DialogTitle>
+                              <DialogTitle className="text-xl font-light text-primary uppercase tracking-widest mb-4">{checkoutUi.assetSpecifications}</DialogTitle>
                             </DialogHeader>
                             <div className="space-y-6">
                               <div className="grid grid-cols-2 gap-6 py-6 border-y border-primary/5">
                                 <div className="space-y-1">
-                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Origin</p>
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.origin}</p>
                                   <p className="text-sm font-medium text-primary">Lombok, Indonesia</p>
                                 </div>
                                 <div className="space-y-1">
-                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Species</p>
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.species}</p>
                                   <p className="text-sm font-medium text-primary">Pinctada Maxima</p>
                                 </div>
                                 <div className="space-y-1">
-                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Grade</p>
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.grade}</p>
                                   <p className="text-sm font-medium text-emerald-600">AAA+ (Elite)</p>
                                 </div>
                                 <div className="space-y-1">
-                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Luster</p>
+                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.luster}</p>
                                   <p className="text-sm font-medium text-primary">Exceptional</p>
                                 </div>
                               </div>
                               <div className="space-y-3">
-                                <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">Technical Signature</p>
+                                <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.technicalSignature}</p>
                                 <p className="text-[10px] font-mono text-primary/60 break-all bg-primary/5 p-4 rounded-2xl italic leading-relaxed">
                                   RFID-UID: 88x-GDP-LOMBOK-V01<br/>
                                   DNA-HASH: 0x9f7a23e1b7c4d5f2...
@@ -284,7 +363,7 @@ export default function CheckoutPage() {
                       </div>
                       
                       <p className="text-xs text-muted-foreground italic leading-relaxed">
-                        Visual ID: 88x-GDP-LOMBOK • Digital DNA Hash: 0x9f...a23e
+                        {checkoutUi.visualId}: 88x-GDP-LOMBOK • {checkoutUi.digitalDnaHash}: 0x9f...a23e
                       </p>
                     </div>
                   </CardContent>
@@ -301,20 +380,20 @@ export default function CheckoutPage() {
                   <CardContent className="p-8 space-y-8">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pb-8 border-b border-primary/5">
                       <div className="space-y-3">
-                        <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Official Issue Status</p>
+                        <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.officialIssueStatus}</p>
                         <div className="flex items-center gap-2">
                           <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                          <span className="text-xs font-medium text-emerald-600 italic">Authenticity Verified</span>
+                          <span className="text-xs font-medium text-emerald-600 italic">{checkoutUi.authenticityVerified}</span>
                         </div>
                       </div>
                       <div className="space-y-1">
-                        <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Technical DNA Signature</p>
+                        <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.technicalDnaSignature}</p>
                         <p className="text-[10px] font-mono text-primary/40 break-all">88x-GDP-LOMBOK-V01_0x9f7a...a23e</p>
                       </div>
                     </div>
 
                     <div className="space-y-4">
-                      <p className="text-[10px] font-bold text-secondary uppercase tracking-[0.2em] text-center">Pilih Jalur Akuisisi Sertifikat:</p>
+                      <p className="text-[10px] font-bold text-secondary uppercase tracking-[0.2em] text-center">{checkoutUi.acquisitionTrack}</p>
                       <RadioGroup defaultValue="bank" className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <Label
                           htmlFor="bank"
@@ -324,7 +403,7 @@ export default function CheckoutPage() {
                           <Building2 className="h-6 w-6 text-secondary shrink-0 group-hover:scale-110 transition-transform" />
                           <div className="flex flex-col gap-0.5">
                             <span className="text-[10px] font-bold uppercase tracking-widest leading-tight">{data.bankTransfer}</span>
-                            <span className="text-[8px] text-muted-foreground italic uppercase">Hard-Copy Edition</span>
+                            <span className="text-[8px] text-muted-foreground italic uppercase">{checkoutUi.hardCopyEdition}</span>
                           </div>
                         </Label>
                         <Label
@@ -335,7 +414,7 @@ export default function CheckoutPage() {
                           <Coins className="h-6 w-6 text-emerald-500 shrink-0 group-hover:scale-110 transition-transform" />
                           <div className="flex flex-col gap-0.5">
                             <span className="text-[10px] font-bold uppercase tracking-widest leading-tight">{data.crypto}</span>
-                            <span className="text-[8px] text-muted-foreground italic uppercase">Mint Digital Twin</span>
+                            <span className="text-[8px] text-muted-foreground italic uppercase">{checkoutUi.mintDigitalTwin}</span>
                           </div>
                         </Label>
                       </RadioGroup>
@@ -355,7 +434,7 @@ export default function CheckoutPage() {
                       <div className="flex justify-between items-start gap-4">
                         <div className="space-y-1">
                           <p className="text-[10px] font-bold uppercase tracking-widest text-secondary">{data.product}</p>
-                          <p className="text-base md:text-lg font-light italic leading-tight">Premium South Sea Gem</p>
+                          <p className="text-base md:text-lg font-light italic leading-tight">{checkoutUi.productName}</p>
                         </div>
                         <p className="text-base md:text-lg font-light shrink-0">$4,500.00</p>
                       </div>
@@ -363,11 +442,11 @@ export default function CheckoutPage() {
                       <div className="space-y-4">
                         <div className="flex justify-between text-xs md:text-sm">
                           <span className="text-white/60 font-light uppercase tracking-widest">{data.shipping}</span>
-                          <span className="font-light text-emerald-400">FREE</span>
+                          <span className="font-light text-emerald-400">{checkoutUi.free}</span>
                         </div>
                         <div className="flex justify-between text-xs md:text-sm">
-                          <span className="text-white/60 font-light uppercase tracking-widest">{data.certificate}</span>
-                          <span className="font-light">{data.certificateValue}</span>
+                          <span className="text-white/60 font-light uppercase tracking-widest">{checkoutUi.certificate}</span>
+                          <span className="font-light">{checkoutUi.certificateValue}</span>
                         </div>
                       </div>
                     </div>
@@ -387,12 +466,12 @@ export default function CheckoutPage() {
                       disabled={isProcessing}
                       className="w-full bg-secondary hover:bg-secondary/90 text-primary rounded-full py-3 md:py-3.5 h-auto font-bold text-[10px] md:text-xs uppercase tracking-widest shadow-2xl transition-all active:scale-95 disabled:opacity-50"
                     >
-                      {isProcessing ? "Authenticating..." : data.placeOrder}
+                      {isProcessing ? checkoutUi.authenticating : data.placeOrder}
                     </Button>
 
                     <div className="flex items-center justify-center gap-2 text-[9px] md:text-[10px] text-white/30 uppercase tracking-widest font-bold">
                       <ShieldCheck className="w-3 h-3" />
-                      Encrypted Acquisition
+                      {checkoutUi.encryptedAcquisition}
                     </div>
                   </CardContent>
                 </Card>

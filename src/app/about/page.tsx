@@ -103,7 +103,7 @@ export default function AboutPage() {
         { label: "Origin", value: "Lombok Selatan / Farm Cluster 04" },
         { label: "RFID-UID", value: "88X-GDP-LOMBOK-V01" },
         { label: "DNA-HASH", value: "0xA71C...9F23" },
-        { label: "Status", value: "Authenticity Verified" }
+        { label: "Status", value: "Keaslian Terverifikasi" }
       ]
     : [
         { label: "Origin", value: "South Lombok / Farm Cluster 04" },
@@ -111,6 +111,7 @@ export default function AboutPage() {
         { label: "DNA-HASH", value: "0xA71C...9F23" },
         { label: "Status", value: "Authenticity Verified" }
       ];
+  const proofArtifactLabel = language === "ID" ? "artefak bukti" : "proof artifact";
 
   return (
     <main className="min-h-screen bg-background relative">
@@ -122,6 +123,7 @@ export default function AboutPage() {
           src={backgroundImage}
           alt="About Background"
           fill
+          sizes="100vw"
           className="object-cover opacity-100"
           priority
         />
@@ -140,6 +142,7 @@ export default function AboutPage() {
                     src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                     alt="Genesis Digital Pearl Logo" 
                     fill
+                    sizes="224px"
                     className="object-cover"
                     priority
                   />
@@ -213,7 +216,7 @@ export default function AboutPage() {
                                     <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
                                     <span className="h-2.5 w-2.5 rounded-full bg-amber-300/80" />
                                     <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
-                                    <span className="ml-2 text-[10px] font-bold uppercase tracking-[0.22em] text-white/45">proof artifact</span>
+                                    <span className="ml-2 text-[10px] font-bold uppercase tracking-[0.22em] text-white/45">{proofArtifactLabel}</span>
                                   </div>
                                   <div className="mt-4 space-y-2.5 font-mono text-[11px] leading-6 text-emerald-200/90">
                                     {proofConsole.map((item) => (
