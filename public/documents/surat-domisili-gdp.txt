@@ -1,0 +1,24 @@
+===================================
+GENESIS DIGITAL PEARL
+SURAT KETERANGAN DOMISILI
+Company Domicile Certificate
+===================================
+
+[PLACEHOLDER DOCUMENT FOR MVP]
+
+This is a placeholder file for the company domicile certificate.
+In production, this should be replaced with the actual PDF scan of:
+- Surat Keterangan Domisili Perusahaan
+- Issued by local government (Kelurahan/Kecamatan)
+- Valid company address verification
+
+Document Details:
+- Document Type: Surat Domisili
+- Company: PT Genesis Digital Pearl
+- Status: Placeholder for MVP Testing
+- Date: 2026-05-04
+
+For the actual document, please contact:
+legal@genesisdigitalpearl.com
+
+===================================
