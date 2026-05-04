@@ -114,6 +114,11 @@ export default function AboutPage() {
         { label: "Status", value: "Authenticity Verified" }
       ];
   const proofArtifactLabel = language === "ID" ? "artefak bukti" : "proof artifact";
+  const legalPlaceholderLabel = language === "ID"
+    ? "Placeholder MVP"
+    : language === "ZH"
+      ? "MVP 占位文件"
+      : "MVP Placeholder";
   const legalDocuments = [
     {
       key: "aktaPendirian",
@@ -219,7 +224,7 @@ export default function AboutPage() {
                         </div>
 
                         <div className="mt-auto flex items-center justify-between gap-3 border-t border-white/10 pt-4">
-                          <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-secondary/85">MVP Placeholder</span>
+                          <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-secondary/85">{legalPlaceholderLabel}</span>
                           <Button asChild variant="secondary" className="gap-2 rounded-full bg-white text-primary hover:bg-secondary hover:text-primary">
                             <a href={document.href} download>
                               <Download className="h-4 w-4" />

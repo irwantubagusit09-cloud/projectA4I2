@@ -1251,7 +1251,7 @@ const baseTranslations = {
   },
   ZH: { 
     nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", governance: "公司治理", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资者", admin: "管理门户" }, 
-    common: { backToTop: "顶部", back: "返回", previousSlide: "上一张幻灯片", nextSlide: "下一张幻灯片", approve: "批准", reject: "拒绝", view: "查看", status: "状态", searchPlaceholder: "搜索资产或用户...", live: "实时", completed: "已完成", respond: "回复" },
+    common: { backToTop: "顶部", back: "返回", previousSlide: "上一张幻灯片", nextSlide: "下一张幻灯片", approve: "批准", reject: "拒绝", view: "查看", status: "状态", searchPlaceholder: "搜索资产或用户...", live: "实时", completed: "已完成", respond: "回复", download: "下载" },
     hero: {
       badge: "重塑数字优雅",
       title1: "GENESIS",
@@ -1403,7 +1403,28 @@ const baseTranslations = {
       },
       systemTitle: "GDP 系统",
       systemBadge: "技术基础",
-      videoFallback: "您的浏览器不支持视频播放。"
+      videoFallback: "您的浏览器不支持视频播放。",
+      legalDocuments: "法律文件",
+      legalDocumentsDesc: "下载公司官方文件与认证资料",
+      legalDocumentsDisclaimer: "当前文件为 MVP 占位版本并会定期更新。如需最新正式版本，请直接联系我们。",
+      documents: {
+        aktaPendirian: {
+          title: "公司设立契约",
+          desc: "经印尼法律与人权部批准的正式公司设立文件"
+        },
+        suratDomisili: {
+          title: "公司住所证明",
+          desc: "由当地政府签发的公司注册地址证明文件"
+        },
+        nib: {
+          title: "商业识别编号（NIB）",
+          desc: "来自 OSS 系统的企业经营许可识别文件"
+        },
+        sertifikatCompliance: {
+          title: "合规证书",
+          desc: "行业合规与质量保障相关文件"
+        }
+      }
     },
     footer: {
       rights: "版权所有。以精准与优雅铸造。",
