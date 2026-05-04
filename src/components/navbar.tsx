@@ -254,6 +254,7 @@ export function Navbar() {
               alt="Genesis Digital Pearl Logo" 
               width={44} 
               height={44} 
+                priority
               className="object-cover w-full h-full"
             />
           </div>
