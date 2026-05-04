@@ -17,6 +17,80 @@ export default function PearlDetailPage() {
   const { t, language } = useLanguage();
   const params = useParams();
   const id = params.id as string;
+  const detailText = language === "ID"
+    ? {
+        invalidTitle: "Mutiara tidak ditemukan",
+        invalidDesc: "ID mutiara yang Anda cari tidak tersedia dalam koleksi kami.",
+        browseCollection: "Lihat Koleksi",
+        backToTracking: "Kembali ke Tracking",
+        quality: "Kualitas",
+        size: "Ukuran",
+        luster: "Kilau",
+        premiumCollection: "Koleksi Premium",
+        perPiece: "per butir",
+        specifications: "Spesifikasi",
+        pearlId: "ID Mutiara",
+        color: "Warna",
+        shape: "Bentuk",
+        weight: "Berat",
+        authenticityVerified: "Keaslian Terverifikasi",
+        downloadCertificate: "Unduh Sertifikat",
+        contactConcierge: "Hubungi Concierge",
+        provenanceHistory: "Lihat Riwayat Provenans",
+        authenticityGuaranteed: "Garansi Keaslian",
+        blockchainTracked: "Pelacakan Blockchain",
+        insuranceAvailable: "Asuransi Tersedia",
+        worldwideShipping: "Pengiriman Global"
+      }
+    : language === "ZH"
+      ? {
+          invalidTitle: "未找到珍珠",
+          invalidDesc: "您查找的珍珠 ID 不在当前收藏中。",
+          browseCollection: "浏览系列",
+          backToTracking: "返回追踪",
+          quality: "品质",
+          size: "尺寸",
+          luster: "光泽",
+          premiumCollection: "高级藏品",
+          perPiece: "每颗",
+          specifications: "规格",
+          pearlId: "珍珠 ID",
+          color: "颜色",
+          shape: "形状",
+          weight: "重量",
+          authenticityVerified: "真伪已验证",
+          downloadCertificate: "下载证书",
+          contactConcierge: "联系礼宾团队",
+          provenanceHistory: "查看溯源记录",
+          authenticityGuaranteed: "真品保障",
+          blockchainTracked: "区块链追踪",
+          insuranceAvailable: "可提供保险",
+          worldwideShipping: "全球配送"
+        }
+      : {
+          invalidTitle: "Pearl not found",
+          invalidDesc: "The pearl ID you are looking for does not exist in our collection.",
+          browseCollection: "Browse Collection",
+          backToTracking: "Back to Tracking",
+          quality: "Quality",
+          size: "Size",
+          luster: "Luster",
+          premiumCollection: "Premium Collection",
+          perPiece: "per piece",
+          specifications: "Specifications",
+          pearlId: "Pearl ID",
+          color: "Color",
+          shape: "Shape",
+          weight: "Weight",
+          authenticityVerified: "Authenticity Verified",
+          downloadCertificate: "Download Certificate",
+          contactConcierge: "Contact Concierge",
+          provenanceHistory: "View Provenance History",
+          authenticityGuaranteed: "Authenticity Guaranteed",
+          blockchainTracked: "Blockchain Tracked",
+          insuranceAvailable: "Insurance Available",
+          worldwideShipping: "Worldwide Shipping"
+        };
 
   // Get data based on language
   const dataSource = language === "ID" ? TRACKING_DATA_ID : TRACKING_DATA;
@@ -39,10 +113,10 @@ export default function PearlDetailPage() {
               </Button>
 
               <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border p-16 space-y-8">
-                <h1 className="text-3xl font-light text-primary">Pearl not found</h1>
-                <p className="text-muted-foreground">The pearl ID you are looking for does not exist in our collection.</p>
+                <h1 className="text-3xl font-light text-primary">{detailText.invalidTitle}</h1>
+                <p className="text-muted-foreground">{detailText.invalidDesc}</p>
                 <Button asChild className="bg-primary hover:bg-primary/90">
-                  <Link href="/shop">Browse Collection</Link>
+                  <Link href="/shop">{detailText.browseCollection}</Link>
                 </Button>
               </div>
             </div>
@@ -71,7 +145,7 @@ export default function PearlDetailPage() {
             <Button asChild variant="ghost" className="mb-8 gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 font-light">
               <Link href={`/tracking/${id}`}>
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-                {language === "ID" ? "Kembali ke Tracking" : "Back to Tracking"}
+                {detailText.backToTracking}
               </Link>
             </Button>
             
@@ -101,7 +175,7 @@ export default function PearlDetailPage() {
                       <Award className="w-6 h-6 mx-auto text-secondary" />
                       <p className="text-2xl font-light text-primary">{details.quality}</p>
                       <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                        {language === "ID" ? "Kualitas" : "Quality"}
+                        {detailText.quality}
                       </p>
                     </CardContent>
                   </Card>
@@ -111,7 +185,7 @@ export default function PearlDetailPage() {
                       <TrendingUp className="w-6 h-6 mx-auto text-secondary" />
                       <p className="text-2xl font-light text-primary">{details.size}</p>
                       <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                        {language === "ID" ? "Ukuran" : "Size"}
+                        {detailText.size}
                       </p>
                     </CardContent>
                   </Card>
@@ -121,7 +195,7 @@ export default function PearlDetailPage() {
                       <ShieldCheck className="w-6 h-6 mx-auto text-secondary" />
                       <p className="text-2xl font-light text-primary">{details.luster}</p>
                       <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                        {language === "ID" ? "Kilau" : "Luster"}
+                        {detailText.luster}
                       </p>
                     </CardContent>
                   </Card>
@@ -132,7 +206,7 @@ export default function PearlDetailPage() {
               <div className="space-y-8">
                 <div className="space-y-4">
                   <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-xs font-light uppercase tracking-widest">
-                    <span>{language === "ID" ? "Koleksi Premium" : "Premium Collection"}</span>
+                    <span>{detailText.premiumCollection}</span>
                   </div>
                   
                   <h1 className="text-4xl md:text-5xl font-light text-primary leading-tight tracking-wide">
@@ -142,7 +216,7 @@ export default function PearlDetailPage() {
                   <div className="flex items-baseline gap-3">
                     <p className="text-4xl font-light text-secondary">{details.price}</p>
                     <span className="text-sm text-muted-foreground">
-                      {language === "ID" ? "per butir" : "per piece"}
+                      {detailText.perPiece}
                     </span>
                   </div>
                   
@@ -155,13 +229,13 @@ export default function PearlDetailPage() {
                 <Card className="border-2 border-primary/10">
                   <CardContent className="p-8 space-y-4">
                     <h3 className="text-xl font-medium text-primary mb-4 uppercase tracking-wider">
-                      {language === "ID" ? "Spesifikasi" : "Specifications"}
+                      {detailText.specifications}
                     </h3>
                     
                     <div className="grid grid-cols-2 gap-4">
                       <div className="space-y-1">
                         <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                          {language === "ID" ? "ID Mutiara" : "Pearl ID"}
+                          {detailText.pearlId}
                         </p>
                         <p className="font-mono text-sm font-medium text-primary">{pearlData.id}</p>
                       </div>
@@ -175,21 +249,21 @@ export default function PearlDetailPage() {
                       
                       <div className="space-y-1">
                         <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                          {language === "ID" ? "Warna" : "Color"}
+                          {detailText.color}
                         </p>
                         <p className="text-sm font-light text-primary">{details.color}</p>
                       </div>
                       
                       <div className="space-y-1">
                         <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                          {language === "ID" ? "Bentuk" : "Shape"}
+                          {detailText.shape}
                         </p>
                         <p className="text-sm font-light text-primary">{details.shape}</p>
                       </div>
                       
                       <div className="space-y-1">
                         <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                          {language === "ID" ? "Berat" : "Weight"}
+                          {detailText.weight}
                         </p>
                         <p className="text-sm font-light text-primary">{details.weight}</p>
                       </div>
@@ -213,7 +287,7 @@ export default function PearlDetailPage() {
                       </div>
                       <div>
                         <h4 className="font-medium text-primary">
-                          {language === "ID" ? "Keaslian Terverifikasi" : "Authenticity Verified"}
+                          {detailText.authenticityVerified}
                         </h4>
                         <p className="text-xs text-muted-foreground">
                           {t.tracking.dnaHash}: {pearlData.dnaHash}
@@ -225,7 +299,7 @@ export default function PearlDetailPage() {
                       <Button variant="outline" size="sm" asChild className="w-full gap-2">
                         <a href={details.certificateUrl} download>
                           <Download className="w-4 h-4" />
-                          {language === "ID" ? "Unduh Sertifikat" : "Download Certificate"}
+                          {detailText.downloadCertificate}
                         </a>
                       </Button>
                     )}
@@ -235,12 +309,12 @@ export default function PearlDetailPage() {
                 {/* CTA Buttons */}
                 <div className="space-y-3 pt-4">
                   <Button size="lg" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 text-lg shadow-lg shadow-primary/20">
-                    {language === "ID" ? "Hubungi Concierge" : "Contact Concierge"}
+                    {detailText.contactConcierge}
                   </Button>
                   
                   <Button asChild size="lg" variant="outline" className="w-full rounded-full py-6 text-lg">
                     <Link href={`/tracking/${id}`}>
-                      {language === "ID" ? "Lihat Riwayat Provenans" : "View Provenance History"}
+                      {detailText.provenanceHistory}
                     </Link>
                   </Button>
                 </div>
@@ -248,16 +322,16 @@ export default function PearlDetailPage() {
                 {/* Trust Badges */}
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-border">
                   <Badge variant="outline" className="text-xs">
-                    {language === "ID" ? "Garansi Keaslian" : "Authenticity Guaranteed"}
+                    {detailText.authenticityGuaranteed}
                   </Badge>
                   <Badge variant="outline" className="text-xs">
-                    {language === "ID" ? "Pelacakan Blockchain" : "Blockchain Tracked"}
+                    {detailText.blockchainTracked}
                   </Badge>
                   <Badge variant="outline" className="text-xs">
-                    {language === "ID" ? "Asuransi Tersedia" : "Insurance Available"}
+                    {detailText.insuranceAvailable}
                   </Badge>
                   <Badge variant="outline" className="text-xs">
-                    {language === "ID" ? "Pengiriman Global" : "Worldwide Shipping"}
+                    {detailText.worldwideShipping}
                   </Badge>
                 </div>
               </div>
