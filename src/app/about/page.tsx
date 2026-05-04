@@ -5,8 +5,10 @@ import { Footer } from "@/components/footer";
 import { About } from "@/components/about";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import { Download, FileText } from "lucide-react";
 
 export default function AboutPage() {
   const { t, language } = useLanguage();
@@ -112,6 +114,24 @@ export default function AboutPage() {
         { label: "Status", value: "Authenticity Verified" }
       ];
   const proofArtifactLabel = language === "ID" ? "artefak bukti" : "proof artifact";
+  const legalDocuments = [
+    {
+      key: "aktaPendirian",
+      href: "/documents/akta-pendirian-gdp.txt",
+    },
+    {
+      key: "suratDomisili",
+      href: "/documents/surat-domisili-gdp.txt",
+    },
+    {
+      key: "nib",
+      href: "/documents/nib-gdp.txt",
+    },
+    {
+      key: "sertifikatCompliance",
+      href: "/documents/sertifikat-compliance-gdp.txt",
+    },
+  ] as const;
 
   return (
     <main className="min-h-screen bg-background relative">
@@ -171,6 +191,52 @@ export default function AboutPage() {
         <div className="bg-transparent">
           <About isHomePage={false} />
         </div>
+
+        <section className="pb-24 bg-transparent">
+          <div className="container mx-auto px-6">
+            <div className="max-w-5xl mx-auto rounded-[2.5rem] border border-white/15 bg-primary/75 p-8 md:p-10 backdrop-blur-md shadow-2xl">
+              <div className="space-y-3 text-center">
+                <p className="text-xs font-bold uppercase tracking-[0.28em] text-secondary">{t.about.legalDocuments}</p>
+                <h2 className="text-2xl md:text-3xl font-light tracking-widest uppercase text-white">{t.about.legalDocuments}</h2>
+                <p className="text-sm md:text-base font-light italic leading-relaxed text-white/80">{t.about.legalDocumentsDesc}</p>
+              </div>
+
+              <div className="mt-8 grid gap-4 md:grid-cols-2">
+                {legalDocuments.map((document) => {
+                  const documentCopy = t.about.documents[document.key];
+
+                  return (
+                    <Card key={document.key} className="border-white/10 bg-white/10 backdrop-blur-sm text-white shadow-lg">
+                      <CardContent className="flex h-full flex-col gap-5 p-6">
+                        <div className="flex items-start gap-4">
+                          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-secondary/30 bg-primary/60">
+                            <FileText className="h-5 w-5 text-secondary" />
+                          </div>
+                          <div className="space-y-2">
+                            <h3 className="text-base font-semibold uppercase tracking-[0.14em] text-white">{documentCopy.title}</h3>
+                            <p className="text-sm leading-7 font-light text-white/75">{documentCopy.desc}</p>
+                          </div>
+                        </div>
+
+                        <div className="mt-auto flex items-center justify-between gap-3 border-t border-white/10 pt-4">
+                          <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-secondary/85">MVP Placeholder</span>
+                          <Button asChild variant="secondary" className="gap-2 rounded-full bg-white text-primary hover:bg-secondary hover:text-primary">
+                            <a href={document.href} download>
+                              <Download className="h-4 w-4" />
+                              {t.common.download}
+                            </a>
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  );
+                })}
+              </div>
+
+              <p className="mt-6 text-center text-xs font-light leading-6 text-white/65">{t.about.legalDocumentsDisclaimer}</p>
+            </div>
+          </div>
+        </section>
 
         {/* Additional Values/Vision Section */}
         <section className="py-24 bg-primary/80 text-white backdrop-blur-md">
