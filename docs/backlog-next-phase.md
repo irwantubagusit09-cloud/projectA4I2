@@ -134,6 +134,7 @@ Replace all placeholder assets dengan data real untuk production deployment.
   - Surat Domisili GDP
   - NIB (Nomor Induk Berusaha)
   - Sertifikat Compliance GDP
+- [ ] Add certificate PDF assets for `GDP001`, `GDP002`, and `GDP003` because current pearl-details download links resolve to 404 during QA
 - [ ] Verify file sizes & formats
 - [ ] Test all download links
 

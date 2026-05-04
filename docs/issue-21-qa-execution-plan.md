@@ -216,3 +216,79 @@ Copilot harus konfirmasi ke user sebelum lanjut jika:
 ## Suggested Next Step
 
 Eksekusi langsung `Phase 0: Preflight`, lalu rangkum hasil pass/fail sebelum masuk bug fixing.
+
+## QA Progress Update
+
+Updated: 2026-05-04
+
+### Completed so far
+
+- `npm run typecheck`: pass
+- `npm run test:e2e`: pass
+- Manual smoke pass completed for:
+	- `/tracking/GDP001`
+	- `/tracking/GDP002`
+	- `/tracking/GDP003`
+	- `/tracking/INVALID`
+	- `/pearl-details/GDP001`
+	- `/pearl-details/GDP002`
+	- `/pearl-details/GDP003`
+	- `/pearl-details/INVALID`
+	- `/about`
+	- `/shop/checkout`
+- Locale fixes already applied and pushed for tracking, about, checkout, and pearl-details routes.
+
+### Current findings
+
+#### Major: certificate download links on pearl-details are broken
+
+Routes:
+
+- `/pearl-details/GDP001`
+- `/pearl-details/GDP002`
+- `/pearl-details/GDP003`
+
+Reproduction:
+
+1. Open any pearl details route.
+2. Click `Download Certificate` / `Unduh Sertifikat`.
+3. Route resolves to `/documents/certificate-GDP00x.pdf`.
+
+Actual result:
+
+- All three certificate URLs return `404: This page could not be found`.
+
+Likely root cause:
+
+- `src/lib/tracking-data.ts` references certificate files that do not exist in `public/documents/`.
+- Current placeholder document folder only contains legal placeholder `.txt` files, not pearl certificate PDFs.
+
+Suggested routing:
+
+- Route this finding to issue `#23` production-readiness / asset replacement.
+- Treat it as an asset dependency, not a local QA-only code fix.
+
+#### Minor: larger viewport verification is still partially pending
+
+Status:
+
+- Mobile overflow checks are already clean on priority routes.
+- Tablet/desktop intent was tested in the integrated browser, but the embedded page width stayed constrained around mobile width during those checks.
+
+Suggested routing:
+
+- Re-run larger viewport verification in a dedicated browser window or Playwright assertion pass if issue `#21` needs strict desktop evidence.
+
+### Current QA summary
+
+- Typecheck: PASS
+- E2E baseline: PASS
+- Functional route coverage: PASS for current route matrix
+- Locale regression on priority routes: IMPROVED and revalidated
+- Blocking findings remaining: 1 major
+- Recommendation: GO WITH FIXES
+
+### Dependency routing
+
+- Broken certificate downloads on `/pearl-details/[id]` are now routed to issue `#23` (`Production: Replace Placeholder Assets & Deploy Readiness`).
+- Issue `#21` should keep this as an open dependency note until placeholder or real certificate assets are provided.
