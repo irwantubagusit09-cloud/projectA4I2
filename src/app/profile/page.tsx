@@ -47,7 +47,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { formatCurrency, getLevelDescription, getLevelLimit, normalizePortfolio } from "@/lib/portfolio";
-import { getStoredSimulationSummary } from "@/lib/simulation/client";
+import { getStoredSimulationSummary, resetStoredSimulationState } from "@/lib/simulation/client";
 import { getSimulationMembershipSummary } from "@/lib/simulation/membershipService";
 import type { SimulationSummary } from "@/lib/simulation/types";
 
@@ -63,6 +63,7 @@ export default function ProfilePage() {
   const [swapOpen, setSwapOpen] = useState(false);
   const [swapAmount, setSwapAmount] = useState("1000");
   const [swapMessage, setSwapMessage] = useState("");
+  const [simulationMessage, setSimulationMessage] = useState("");
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const loadUserData = useCallback(() => {
@@ -159,6 +160,22 @@ export default function ProfilePage() {
     }
   };
 
+  const handleSimulationReset = () => {
+    if (typeof window === "undefined") {
+      return;
+    }
+
+    resetStoredSimulationState(window.localStorage);
+    setSimulationMessage(
+      language === "ID"
+        ? "Status simulasi direset untuk pengujian ulang."
+        : language === "ZH"
+          ? "模拟状态已重置，可重新测试。"
+          : "Simulation state reset for retesting.",
+    );
+    window.dispatchEvent(new Event("storage"));
+  };
+
   if (!mounted) return null;
 
   const profileData = t.profile;
@@ -170,7 +187,8 @@ export default function ProfilePage() {
         owned: "Produk Tersimpan",
         lastSync: "Sinkronisasi Terakhir",
         empty: "Belum ada transaksi simulasi",
-        openCertificate: "Buka Sertifikat"
+        openCertificate: "Buka Sertifikat",
+        reset: "Reset Simulasi"
       }
     : language === "ZH"
       ? {
@@ -179,7 +197,8 @@ export default function ProfilePage() {
           owned: "已记录产品",
           lastSync: "最后同步",
           empty: "尚无模拟交易",
-          openCertificate: "打开证书"
+          openCertificate: "打开证书",
+          reset: "重置模拟"
         }
       : {
           title: "Simulation State",
@@ -187,7 +206,8 @@ export default function ProfilePage() {
           owned: "Tracked Products",
           lastSync: "Last Sync",
           empty: "No simulated transactions yet",
-          openCertificate: "Open Certificate"
+          openCertificate: "Open Certificate",
+          reset: "Reset Simulation"
         };
   const portfolio = normalizePortfolio(userData);
   const portfolioValue = portfolio.assets.reduce((sum, asset) => sum + asset.value, 0);
@@ -482,6 +502,9 @@ export default function ProfilePage() {
                             ))}
                           </div>
                         )}
+                        {simulationMessage && (
+                          <p className="pt-2 text-xs font-light text-secondary">{simulationMessage}</p>
+                        )}
                       </div>
 
                       <div className="grid grid-cols-2 gap-4 text-right">
@@ -497,6 +520,19 @@ export default function ProfilePage() {
                               : "-"}
                           </p>
                         </div>
+                        {simulationSummary.purchaseCount > 0 && (
+                          <div className="col-span-2 pt-2">
+                            <Button
+                              type="button"
+                              variant="outline"
+                              size="sm"
+                              onClick={handleSimulationReset}
+                              className="rounded-full border-primary/10 text-[10px] font-bold uppercase tracking-widest"
+                            >
+                              {simulationCardText.reset}
+                            </Button>
+                          </div>
+                        )}
                       </div>
                     </div>
                   </Card>

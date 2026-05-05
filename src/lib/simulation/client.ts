@@ -4,6 +4,7 @@ import {
   getSimulationSummary,
 } from "@/lib/simulation/purchaseService";
 import {
+  clearSimulationState,
   readSimulationState,
   writeSimulationState,
 } from "@/lib/simulation/storage";
@@ -34,4 +35,10 @@ export function simulatePurchase(
   const purchase = createSimulationPurchase(input);
   const state = readSimulationState(storage);
   return writeSimulationState(storage, addPurchase(state, purchase));
+}
+
+export function resetStoredSimulationState(
+  storage: StorageLike | null | undefined,
+): void {
+  clearSimulationState(storage);
 }
