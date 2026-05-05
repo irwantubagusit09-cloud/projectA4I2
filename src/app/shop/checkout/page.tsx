@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect } from "react";
+import { Suspense, useState, useEffect } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -46,7 +46,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 
-export default function CheckoutPage() {
+function CheckoutContent() {
   const { t, language } = useLanguage();
   const { toast } = useToast();
   const router = useRouter();
@@ -670,5 +670,13 @@ export default function CheckoutPage() {
 
       <Footer />
     </main>
+  );
+}
+
+export default function CheckoutPage() {
+  return (
+    <Suspense fallback={null}>
+      <CheckoutContent />
+    </Suspense>
   );
 }
