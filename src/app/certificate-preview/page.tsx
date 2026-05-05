@@ -41,7 +41,7 @@ function getPreviewFontSize(
 
 export default function CertificatePreviewPage() {
   const searchParams = useSearchParams();
-  const [certificate, setCertificate] = useState<SimulationCertificate | null>(null);
+  const [certificate, setCertificate] = useState<SimulationCertificate | null | undefined>(undefined);
   const [qrCodeUrl, setQrCodeUrl] = useState<string>("");
   const requestedId = searchParams.get("id");
 
@@ -92,7 +92,9 @@ export default function CertificatePreviewPage() {
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_320px] items-start">
             <Card className="border border-[#cfa84f]/20 bg-[#081811] shadow-2xl">
               <CardContent className="p-4 md:p-8">
-                {certificate ? (
+                {certificate === undefined ? (
+                  <div className="py-24 text-center text-white/70">Loading certificate preview...</div>
+                ) : certificate ? (
                   <div className="mx-auto w-full max-w-[760px]">
                     <div
                       className="relative aspect-[1054/1492] w-full overflow-hidden rounded-[24px] bg-cover bg-center shadow-[0_24px_80px_rgba(0,0,0,0.35)]"
