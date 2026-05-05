@@ -34,6 +34,8 @@ import Image from "next/image";
 import { useToast } from "@/hooks/use-toast";
 import { useRouter } from "next/navigation";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { simulatePurchase } from "@/lib/simulation/client";
+import { TRACKING_DATA } from "@/lib/tracking-data";
 import {
   Carousel,
   CarouselContent,
@@ -49,6 +51,8 @@ export default function CheckoutPage() {
   const [mounted, setMounted] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const checkoutProduct = TRACKING_DATA.GDP001;
+  const checkoutDetails = checkoutProduct.details!;
 
   useEffect(() => {
     setMounted(true);
@@ -82,6 +86,9 @@ export default function CheckoutPage() {
         free: "GRATIS",
         authenticating: "Mengautentikasi...",
         encryptedAcquisition: "Akuisisi Terenkripsi",
+        simulationSaved: "Pembelian simulasi disimpan ke profil dan sertifikat digital.",
+        viewProfile: "Lihat Profil",
+        viewCertificate: "Lihat Sertifikat",
       }
     : language === "ZH"
       ? {
@@ -108,6 +115,9 @@ export default function CheckoutPage() {
           free: "免费",
           authenticating: "认证中...",
           encryptedAcquisition: "加密收购",
+          simulationSaved: "模拟购买已保存到个人资料和数字证书流程。",
+          viewProfile: "查看资料",
+          viewCertificate: "查看证书",
         }
       : {
           authenticatedBy: "Authenticated by GDP Protocol",
@@ -133,9 +143,14 @@ export default function CheckoutPage() {
           free: "FREE",
           authenticating: "Authenticating...",
           encryptedAcquisition: "Encrypted Acquisition",
+          simulationSaved: "This simulated purchase is now saved to profile and certificate flow.",
+          viewProfile: "View Profile",
+          viewCertificate: "View Certificate",
         };
   const productThumb = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
   const necklaceImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
+  const productName = language === "ID" ? checkoutDetails.nameID : checkoutDetails.name;
+  const productPrice = checkoutDetails.price.replace("USD ", "$" );
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -157,6 +172,14 @@ export default function CheckoutPage() {
     
     // Simulate API call
     setTimeout(() => {
+      simulatePurchase(window.localStorage, {
+        productId: checkoutProduct.id,
+        productName,
+        priceLabel: checkoutDetails.price,
+        amountValue: 4750,
+        certificateUrl: checkoutDetails.certificateUrl ?? null,
+      });
+      window.dispatchEvent(new Event("storage"));
       setIsProcessing(false);
       setIsSuccess(true);
       toast({
@@ -179,10 +202,16 @@ export default function CheckoutPage() {
             <div className="space-y-4">
               <h1 className="text-3xl font-light text-primary uppercase tracking-widest">{data.successTitle}</h1>
               <p className="text-muted-foreground font-light italic leading-relaxed">{data.successDesc}</p>
+              <p className="text-sm text-secondary uppercase tracking-widest">{checkoutUi.simulationSaved}</p>
             </div>
-            <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 font-bold uppercase tracking-widest">
-              <Link href="/shop">{data.backToShop}</Link>
-            </Button>
+            <div className="grid gap-3">
+              <Button asChild className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-7 font-bold uppercase tracking-widest">
+                <Link href="/profile">{checkoutUi.viewProfile}</Link>
+              </Button>
+              <Button asChild variant="outline" className="w-full rounded-full py-7 font-bold uppercase tracking-widest border-primary/10">
+                <Link href={`/pearl-details/${checkoutProduct.id}`}>{checkoutUi.viewCertificate}</Link>
+              </Button>
+            </div>
           </Card>
         </section>
         <Footer />
@@ -434,9 +463,9 @@ export default function CheckoutPage() {
                       <div className="flex justify-between items-start gap-4">
                         <div className="space-y-1">
                           <p className="text-[10px] font-bold uppercase tracking-widest text-secondary">{data.product}</p>
-                          <p className="text-base md:text-lg font-light italic leading-tight">{checkoutUi.productName}</p>
+                          <p className="text-base md:text-lg font-light italic leading-tight">{productName}</p>
                         </div>
-                        <p className="text-base md:text-lg font-light shrink-0">$4,500.00</p>
+                        <p className="text-base md:text-lg font-light shrink-0">{productPrice}</p>
                       </div>
                       <div className="w-full h-px bg-white/5" />
                       <div className="space-y-4">

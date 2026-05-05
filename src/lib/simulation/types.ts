@@ -31,3 +31,10 @@ export interface SimulationSummary {
   ownedProductIds: string[];
   lastPurchasedAt: string | null;
 }
+
+export interface SimulationMembershipSummary {
+  status: "approval-required" | "pending-purchase" | "active";
+  tier: "SILVER" | "PREMIUM" | "PLATINUM";
+  hasAccess: boolean;
+  nextStepProductId: string | null;
+}

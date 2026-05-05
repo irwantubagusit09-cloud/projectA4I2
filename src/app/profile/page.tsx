@@ -48,6 +48,7 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { formatCurrency, getLevelDescription, getLevelLimit, normalizePortfolio } from "@/lib/portfolio";
 import { getStoredSimulationSummary } from "@/lib/simulation/client";
+import { getSimulationMembershipSummary } from "@/lib/simulation/membershipService";
 import type { SimulationSummary } from "@/lib/simulation/types";
 
 export default function ProfilePage() {
@@ -168,7 +169,8 @@ export default function ProfilePage() {
         purchases: "Pembelian Simulasi",
         owned: "Produk Tersimpan",
         lastSync: "Sinkronisasi Terakhir",
-        empty: "Belum ada transaksi simulasi"
+        empty: "Belum ada transaksi simulasi",
+        openCertificate: "Buka Sertifikat"
       }
     : language === "ZH"
       ? {
@@ -176,20 +178,62 @@ export default function ProfilePage() {
           purchases: "模拟购买",
           owned: "已记录产品",
           lastSync: "最后同步",
-          empty: "尚无模拟交易"
+          empty: "尚无模拟交易",
+          openCertificate: "打开证书"
         }
       : {
           title: "Simulation State",
           purchases: "Simulated Purchases",
           owned: "Tracked Products",
           lastSync: "Last Sync",
-          empty: "No simulated transactions yet"
+          empty: "No simulated transactions yet",
+          openCertificate: "Open Certificate"
         };
   const portfolio = normalizePortfolio(userData);
   const portfolioValue = portfolio.assets.reduce((sum, asset) => sum + asset.value, 0);
   const levelLimit = getLevelLimit(portfolio.level);
   const isApproved = userData?.status === "approved";
   const canSwap = Boolean(userData) && isApproved && portfolio.balance > 0;
+  const membershipSummary = getSimulationMembershipSummary({
+    isApproved,
+    tier: portfolio.level,
+    simulation: simulationSummary,
+  });
+  const membershipCardText = language === "ID"
+    ? {
+        title: "Membership",
+        active: "Aktif",
+        pendingPurchase: "Menunggu Pembelian",
+        approvalRequired: "Menunggu Persetujuan",
+        activeDesc: "Akses membership aktif karena akun terverifikasi sudah memiliki aset simulasi.",
+        pendingPurchaseDesc: "Selesaikan satu pembelian simulasi untuk mengaktifkan membership.",
+        approvalRequiredDesc: "Akun perlu lolos verifikasi sebelum membership bisa diaktifkan.",
+        actionShop: "Mulai dari Shop",
+        actionCertificate: "Lihat Sertifikat"
+      }
+    : language === "ZH"
+      ? {
+          title: "Membership",
+          active: "已激活",
+          pendingPurchase: "等待购买",
+          approvalRequired: "等待审核",
+          activeDesc: "已验证账户拥有模拟资产后，会员访问即激活。",
+          pendingPurchaseDesc: "完成一次模拟购买即可激活会员访问。",
+          approvalRequiredDesc: "账户需要先通过审核才能激活会员访问。",
+          actionShop: "前往商店",
+          actionCertificate: "查看证书"
+        }
+      : {
+          title: "Membership",
+          active: "Active",
+          pendingPurchase: "Pending Purchase",
+          approvalRequired: "Approval Required",
+          activeDesc: "Membership access is active because this verified account already holds a simulated asset.",
+          pendingPurchaseDesc: "Complete one simulated purchase to activate membership access.",
+          approvalRequiredDesc: "The account must be approved before membership access can activate.",
+          actionShop: "Start from Shop",
+          actionCertificate: "View Certificate"
+        };
 
   const topStats = [
     { label: profileData.valuationTitle, value: formatCurrency(portfolioValue), icon: DollarSign, color: "text-secondary" },
@@ -421,6 +465,23 @@ export default function ProfilePage() {
                             ? `${simulationCardText.owned}: ${simulationSummary.ownedProductIds.join(", ")}`
                             : simulationCardText.empty}
                         </p>
+                        {simulationSummary.ownedProductIds.length > 0 && (
+                          <div className="flex flex-wrap gap-2 pt-2">
+                            {simulationSummary.ownedProductIds.map((productId) => (
+                              <Button
+                                key={productId}
+                                asChild
+                                variant="outline"
+                                size="sm"
+                                className="rounded-full border-primary/10 text-[10px] font-bold uppercase tracking-widest"
+                              >
+                                <Link href={`/pearl-details/${productId}`}>
+                                  {simulationCardText.openCertificate}: {productId}
+                                </Link>
+                              </Button>
+                            ))}
+                          </div>
+                        )}
                       </div>
 
                       <div className="grid grid-cols-2 gap-4 text-right">
@@ -505,6 +566,54 @@ export default function ProfilePage() {
                       <div className="text-left md:text-right">
                         <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Swap Limit</p>
                         <p className="text-lg font-light text-secondary">{formatCurrency(levelLimit)}</p>
+                      </div>
+                    </div>
+                  </Card>
+
+                  <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                      <div className="space-y-2">
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{membershipCardText.title}</p>
+                        <div className="flex items-center gap-2">
+                          <span className={cn(
+                            "h-2 w-2 rounded-full",
+                            membershipSummary.status === "active"
+                              ? "bg-emerald-500"
+                              : membershipSummary.status === "pending-purchase"
+                                ? "bg-amber-500"
+                                : "bg-muted-foreground"
+                          )} />
+                          <h3 className="text-2xl font-light text-primary tracking-widest">
+                            {membershipSummary.status === "active"
+                              ? membershipCardText.active
+                              : membershipSummary.status === "pending-purchase"
+                                ? membershipCardText.pendingPurchase
+                                : membershipCardText.approvalRequired}
+                          </h3>
+                        </div>
+                        <p className="text-xs text-muted-foreground font-light italic">
+                          {membershipSummary.status === "active"
+                            ? membershipCardText.activeDesc
+                            : membershipSummary.status === "pending-purchase"
+                              ? membershipCardText.pendingPurchaseDesc
+                              : membershipCardText.approvalRequiredDesc}
+                        </p>
+                      </div>
+                      <div className="flex flex-col items-start gap-2 md:items-end">
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Tier</p>
+                        <p className="text-lg font-light text-secondary">{membershipSummary.tier}</p>
+                        <Button
+                          asChild
+                          variant="outline"
+                          size="sm"
+                          className="rounded-full border-primary/10 text-[10px] font-bold uppercase tracking-widest"
+                        >
+                          <Link href={membershipSummary.nextStepProductId ? `/pearl-details/${membershipSummary.nextStepProductId}` : "/shop"}>
+                            {membershipSummary.nextStepProductId
+                              ? membershipCardText.actionCertificate
+                              : membershipCardText.actionShop}
+                          </Link>
+                        </Button>
                       </div>
                     </div>
                   </Card>

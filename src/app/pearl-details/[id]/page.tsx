@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -10,6 +11,7 @@ import { ArrowLeft, ShieldCheck, Download, TrendingUp, Award } from "lucide-reac
 import Link from "next/link";
 import Image from "next/image";
 import { useParams } from "next/navigation";
+import { getStoredSimulationState } from "@/lib/simulation/client";
 import { TRACKING_DATA, TRACKING_DATA_ID } from "@/lib/tracking-data";
 import { cn } from "@/lib/utils";
 
@@ -17,6 +19,7 @@ export default function PearlDetailPage() {
   const { t, language } = useLanguage();
   const params = useParams();
   const id = params.id as string;
+  const [ownedPurchaseDate, setOwnedPurchaseDate] = useState<string | null>(null);
   const detailText = language === "ID"
     ? {
         invalidTitle: "Mutiara tidak ditemukan",
@@ -40,7 +43,11 @@ export default function PearlDetailPage() {
         authenticityGuaranteed: "Garansi Keaslian",
         blockchainTracked: "Pelacakan Blockchain",
         insuranceAvailable: "Asuransi Tersedia",
-        worldwideShipping: "Pengiriman Global"
+        worldwideShipping: "Pengiriman Global",
+        ownershipRecorded: "Kepemilikan simulasi tercatat",
+        ownershipDesc: "Sertifikat ini sudah terhubung dengan pembelian simulasi di profil Anda.",
+        purchasedOn: "Dibeli pada",
+        openProfile: "Buka Profil"
       }
     : language === "ZH"
       ? {
@@ -65,7 +72,11 @@ export default function PearlDetailPage() {
           authenticityGuaranteed: "真品保障",
           blockchainTracked: "区块链追踪",
           insuranceAvailable: "可提供保险",
-          worldwideShipping: "全球配送"
+          worldwideShipping: "全球配送",
+          ownershipRecorded: "模拟所有权已记录",
+          ownershipDesc: "此证书已连接到您个人资料中的模拟购买记录。",
+          purchasedOn: "购买时间",
+          openProfile: "打开资料"
         }
       : {
           invalidTitle: "Pearl not found",
@@ -89,8 +100,33 @@ export default function PearlDetailPage() {
           authenticityGuaranteed: "Authenticity Guaranteed",
           blockchainTracked: "Blockchain Tracked",
           insuranceAvailable: "Insurance Available",
-          worldwideShipping: "Worldwide Shipping"
+          worldwideShipping: "Worldwide Shipping",
+          ownershipRecorded: "Simulated ownership recorded",
+          ownershipDesc: "This certificate is now linked to the simulated purchase stored in your profile.",
+          purchasedOn: "Purchased on",
+          openProfile: "Open Profile"
         };
+
+  useEffect(() => {
+    if (typeof window === "undefined") {
+      return;
+    }
+
+    const loadOwnership = () => {
+      const simulationState = getStoredSimulationState(window.localStorage);
+      const matchedPurchase = simulationState.purchases.find(
+        (purchase) => purchase.productId.toUpperCase() === id.toUpperCase(),
+      );
+
+      setOwnedPurchaseDate(matchedPurchase?.purchasedAt ?? null);
+    };
+
+    loadOwnership();
+    window.addEventListener("storage", loadOwnership);
+    return () => {
+      window.removeEventListener("storage", loadOwnership);
+    };
+  }, [id]);
 
   // Get data based on language
   const dataSource = language === "ID" ? TRACKING_DATA_ID : TRACKING_DATA;
@@ -294,6 +330,20 @@ export default function PearlDetailPage() {
                         </p>
                       </div>
                     </div>
+
+                    {ownedPurchaseDate && (
+                      <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-1">
+                        <p className="text-xs font-bold uppercase tracking-widest text-emerald-700">
+                          {detailText.ownershipRecorded}
+                        </p>
+                        <p className="text-sm text-emerald-800">
+                          {detailText.ownershipDesc}
+                        </p>
+                        <p className="text-xs text-emerald-700">
+                          {detailText.purchasedOn}: {new Date(ownedPurchaseDate).toLocaleDateString()}
+                        </p>
+                      </div>
+                    )}
                     
                     {details.certificateUrl && (
                       <Button variant="outline" size="sm" asChild className="w-full gap-2">
@@ -311,6 +361,14 @@ export default function PearlDetailPage() {
                   <Button size="lg" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 text-lg shadow-lg shadow-primary/20">
                     {detailText.contactConcierge}
                   </Button>
+
+                  {ownedPurchaseDate && (
+                    <Button asChild size="lg" variant="outline" className="w-full rounded-full py-6 text-lg border-emerald-200 text-emerald-700 hover:bg-emerald-50">
+                      <Link href="/profile">
+                        {detailText.openProfile}
+                      </Link>
+                    </Button>
+                  )}
                   
                   <Button asChild size="lg" variant="outline" className="w-full rounded-full py-6 text-lg">
                     <Link href={`/tracking/${id}`}>
