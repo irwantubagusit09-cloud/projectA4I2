@@ -34,9 +34,10 @@ import Image from "next/image";
 import { useToast } from "@/hooks/use-toast";
 import { useRouter, useSearchParams } from "next/navigation";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { simulatePurchase } from "@/lib/simulation/client";
+import { issueSimulationCertificate, simulatePurchase } from "@/lib/simulation/client";
 import { TRACKING_DATA } from "@/lib/tracking-data";
 import { cn } from "@/lib/utils";
+import type { SimulationCertificate } from "@/lib/simulation/types";
 import {
   Carousel,
   CarouselContent,
@@ -53,6 +54,7 @@ export default function CheckoutPage() {
   const [mounted, setMounted] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [issuedCertificate, setIssuedCertificate] = useState<SimulationCertificate | null>(null);
   const [formValues, setFormValues] = useState({
     fullName: "",
     email: "",
@@ -70,6 +72,20 @@ export default function CheckoutPage() {
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  useEffect(() => {
+    if (!isSuccess) {
+      return;
+    }
+
+    const redirectTimer = window.setTimeout(() => {
+      router.push("/profile");
+    }, 1800);
+
+    return () => {
+      window.clearTimeout(redirectTimer);
+    };
+  }, [isSuccess, router]);
 
   if (!mounted) return null;
 
@@ -102,6 +118,7 @@ export default function CheckoutPage() {
         simulationSaved: "Pembelian simulasi disimpan ke profil dan sertifikat digital.",
         viewProfile: "Lihat Profil",
         viewCertificate: "Lihat Sertifikat",
+        verifyCertificate: "Verifikasi Sertifikat",
         localOnly: "Simulasi ini hanya menyimpan data di perangkat Anda.",
         minimalInput: "Input minimum untuk simulasi",
         optional: "Opsional",
@@ -139,6 +156,7 @@ export default function CheckoutPage() {
           simulationSaved: "模拟购买已保存到个人资料和数字证书流程。",
           viewProfile: "查看资料",
           viewCertificate: "查看证书",
+          verifyCertificate: "验证证书",
           localOnly: "此模拟仅将数据保存在您的本地设备中。",
           minimalInput: "模拟仅需最少输入",
           optional: "可选",
@@ -175,6 +193,7 @@ export default function CheckoutPage() {
           simulationSaved: "This simulated purchase is now saved to profile and certificate flow.",
           viewProfile: "View Profile",
           viewCertificate: "View Certificate",
+          verifyCertificate: "Verify Certificate",
           localOnly: "This simulation stores data on this device only.",
           minimalInput: "Minimal input for simulation",
           optional: "Optional",
@@ -252,7 +271,14 @@ export default function CheckoutPage() {
         amountValue: 4750,
         certificateUrl: checkoutDetails.certificateUrl ?? null,
       });
+      const certificate = issueSimulationCertificate(window.localStorage, {
+        ownerName: formValues.fullName,
+        ownerEmail: formValues.email,
+        productId: checkoutProduct.id,
+        productName,
+      });
       window.dispatchEvent(new Event("storage"));
+      setIssuedCertificate(certificate);
       setIsProcessing(false);
       setIsSuccess(true);
       toast({
@@ -278,6 +304,11 @@ export default function CheckoutPage() {
               <p className="text-sm text-primary/60 font-light">
                 {checkoutUi.acquiredAsset}: {productName} ({checkoutProduct.id})
               </p>
+              {issuedCertificate && (
+                <p className="text-sm text-primary/60 font-light">
+                  {issuedCertificate.certificateNumber}
+                </p>
+              )}
               <p className="text-sm text-secondary uppercase tracking-widest">{checkoutUi.simulationSaved}</p>
             </div>
             <div className="grid gap-3">
@@ -287,6 +318,11 @@ export default function CheckoutPage() {
               <Button asChild variant="outline" className="w-full rounded-full py-7 font-bold uppercase tracking-widest border-primary/10">
                 <Link href={`/pearl-details/${checkoutProduct.id}`}>{checkoutUi.viewCertificate}</Link>
               </Button>
+              {issuedCertificate && (
+                <Button asChild variant="outline" className="w-full rounded-full py-7 font-bold uppercase tracking-widest border-primary/10">
+                  <Link href={issuedCertificate.verificationPath}>{checkoutUi.verifyCertificate}</Link>
+                </Button>
+              )}
             </div>
           </Card>
         </section>

@@ -4,11 +4,20 @@ import {
   getSimulationSummary,
 } from "@/lib/simulation/purchaseService";
 import {
+  createCertificate,
+  downloadCertificatePdf,
+  getCertificateById,
+  getCertificates,
+  saveCertificate,
+} from "@/lib/simulation/certificateService";
+import {
   clearSimulationState,
   readSimulationState,
   writeSimulationState,
 } from "@/lib/simulation/storage";
 import type {
+  SimulationCertificate,
+  SimulationCertificateInput,
   SimulationPurchaseInput,
   SimulationState,
   SimulationSummary,
@@ -41,4 +50,33 @@ export function resetStoredSimulationState(
   storage: StorageLike | null | undefined,
 ): void {
   clearSimulationState(storage);
+}
+
+export function issueSimulationCertificate(
+  storage: StorageLike | null | undefined,
+  input: SimulationCertificateInput,
+): SimulationCertificate {
+  const certificate = createCertificate(input);
+  saveCertificate(storage, certificate);
+  return certificate;
+}
+
+export function getStoredCertificates(
+  storage: StorageLike | null | undefined,
+): SimulationCertificate[] {
+  return getCertificates(storage);
+}
+
+export function getStoredCertificateById(
+  storage: StorageLike | null | undefined,
+  id: string,
+): SimulationCertificate | null {
+  return getCertificateById(storage, id);
+}
+
+export async function downloadStoredCertificatePdf(
+  certificate: SimulationCertificate,
+  origin: string,
+): Promise<void> {
+  await downloadCertificatePdf(certificate, origin);
 }

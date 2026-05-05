@@ -47,9 +47,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { formatCurrency, getLevelDescription, getLevelLimit, normalizePortfolio } from "@/lib/portfolio";
-import { getStoredSimulationSummary, resetStoredSimulationState } from "@/lib/simulation/client";
+import {
+  downloadStoredCertificatePdf,
+  getStoredCertificates,
+  getStoredSimulationSummary,
+  resetStoredSimulationState,
+} from "@/lib/simulation/client";
 import { getSimulationMembershipSummary } from "@/lib/simulation/membershipService";
-import type { SimulationSummary } from "@/lib/simulation/types";
+import type { SimulationCertificate, SimulationSummary } from "@/lib/simulation/types";
 
 export default function ProfilePage() {
   const { t, language } = useLanguage();
@@ -64,6 +69,7 @@ export default function ProfilePage() {
   const [swapAmount, setSwapAmount] = useState("1000");
   const [swapMessage, setSwapMessage] = useState("");
   const [simulationMessage, setSimulationMessage] = useState("");
+  const [certificates, setCertificates] = useState<SimulationCertificate[]>([]);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const loadUserData = useCallback(() => {
@@ -108,18 +114,29 @@ export default function ProfilePage() {
     setSimulationSummary(getStoredSimulationSummary(window.localStorage));
   }, []);
 
+  const loadCertificates = useCallback(() => {
+    if (typeof window === "undefined") {
+      return;
+    }
+
+    setCertificates(getStoredCertificates(window.localStorage));
+  }, []);
+
   useEffect(() => {
     setMounted(true);
     loadUserData();
     loadSimulationSummary();
+    loadCertificates();
     
     window.addEventListener("storage", loadUserData);
     window.addEventListener("storage", loadSimulationSummary);
+    window.addEventListener("storage", loadCertificates);
     return () => {
       window.removeEventListener("storage", loadUserData);
       window.removeEventListener("storage", loadSimulationSummary);
+      window.removeEventListener("storage", loadCertificates);
     };
-  }, [loadSimulationSummary, loadUserData]);
+  }, [loadCertificates, loadSimulationSummary, loadUserData]);
 
   const handleAvatarClick = () => {
     fileInputRef.current?.click();
@@ -188,7 +205,12 @@ export default function ProfilePage() {
         lastSync: "Sinkronisasi Terakhir",
         empty: "Belum ada transaksi simulasi",
         openCertificate: "Buka Sertifikat",
-        reset: "Reset Simulasi"
+        reset: "Reset Simulasi",
+        certificatesTitle: "Sertifikat Digital",
+        certificatesEmpty: "Belum ada sertifikat yang diterbitkan.",
+        downloadCertificate: "Unduh PDF",
+        verifyCertificate: "Verifikasi",
+        previewCertificate: "Preview"
       }
     : language === "ZH"
       ? {
@@ -198,7 +220,12 @@ export default function ProfilePage() {
           lastSync: "最后同步",
           empty: "尚无模拟交易",
           openCertificate: "打开证书",
-          reset: "重置模拟"
+          reset: "重置模拟",
+          certificatesTitle: "数字证书",
+          certificatesEmpty: "尚无已签发证书。",
+          downloadCertificate: "下载 PDF",
+          verifyCertificate: "验证",
+          previewCertificate: "预览"
         }
       : {
           title: "Simulation State",
@@ -207,7 +234,12 @@ export default function ProfilePage() {
           lastSync: "Last Sync",
           empty: "No simulated transactions yet",
           openCertificate: "Open Certificate",
-          reset: "Reset Simulation"
+          reset: "Reset Simulation",
+          certificatesTitle: "Digital Certificates",
+          certificatesEmpty: "No certificates issued yet.",
+          downloadCertificate: "Download PDF",
+          verifyCertificate: "Verify",
+          previewCertificate: "Preview"
         };
   const portfolio = normalizePortfolio(userData);
   const portfolioValue = portfolio.assets.reduce((sum, asset) => sum + asset.value, 0);
@@ -534,6 +566,65 @@ export default function ProfilePage() {
                           </div>
                         )}
                       </div>
+                    </div>
+                  </Card>
+
+                  <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                    <div className="space-y-4">
+                      <div className="space-y-1">
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.certificatesTitle}</p>
+                        <h3 className="text-2xl font-light text-primary tracking-tight">{certificates.length}</h3>
+                      </div>
+
+                      {certificates.length > 0 ? (
+                        <div className="space-y-3">
+                          {certificates.map((certificate) => (
+                            <div
+                              key={certificate.id}
+                              className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-3xl border border-primary/5 bg-primary/[0.02] p-4"
+                            >
+                              <div>
+                                <p className="text-sm font-bold text-primary uppercase tracking-wider">{certificate.productName}</p>
+                                <p className="text-[10px] text-muted-foreground uppercase tracking-widest">{certificate.certificateNumber}</p>
+                              </div>
+
+                              <div className="flex flex-wrap gap-2">
+                                <Button
+                                  type="button"
+                                  variant="outline"
+                                  size="sm"
+                                  onClick={() => downloadStoredCertificatePdf(certificate, window.location.origin)}
+                                  className="rounded-full border-primary/10 text-[10px] font-bold uppercase tracking-widest"
+                                >
+                                  {simulationCardText.downloadCertificate}
+                                </Button>
+                                <Button
+                                  asChild
+                                  variant="outline"
+                                  size="sm"
+                                  className="rounded-full border-primary/10 text-[10px] font-bold uppercase tracking-widest"
+                                >
+                                  <Link href={`/certificate-preview?id=${certificate.id}`}>
+                                    {simulationCardText.previewCertificate}
+                                  </Link>
+                                </Button>
+                                <Button
+                                  asChild
+                                  variant="outline"
+                                  size="sm"
+                                  className="rounded-full border-primary/10 text-[10px] font-bold uppercase tracking-widest"
+                                >
+                                  <Link href={certificate.verificationPath}>
+                                    {simulationCardText.verifyCertificate}
+                                  </Link>
+                                </Button>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      ) : (
+                        <p className="text-sm text-muted-foreground font-light">{simulationCardText.certificatesEmpty}</p>
+                      )}
                     </div>
                   </Card>
                   

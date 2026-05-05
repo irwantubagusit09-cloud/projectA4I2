@@ -38,3 +38,27 @@ export interface SimulationMembershipSummary {
   hasAccess: boolean;
   nextStepProductId: string | null;
 }
+
+export interface SimulationCertificate {
+  id: string;
+  certificateNumber: string;
+  ownerName: string;
+  ownerEmail: string;
+  productId: string;
+  productName: string;
+  issuedAt: string;
+  verificationPath: string;
+  status: "valid";
+}
+
+export interface SimulationCertificateInput {
+  ownerName: string;
+  ownerEmail: string;
+  productId: string;
+  productName: string;
+}
+
+export interface SimulationCertificateSummary {
+  count: number;
+  latestIssuedAt: string | null;
+}
