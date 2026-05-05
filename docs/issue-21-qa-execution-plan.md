@@ -256,17 +256,17 @@ Reproduction:
 
 Actual result:
 
-- All three certificate URLs return `404: This page could not be found`.
+- Previously all three certificate URLs returned `404`, but this is now resolved.
 
-Likely root cause:
+Resolution status:
 
-- `src/lib/tracking-data.ts` references certificate files that do not exist in `public/documents/`.
-- Current placeholder document folder only contains legal placeholder `.txt` files, not pearl certificate PDFs.
+- `public/documents/` now includes `certificate-GDP001.pdf`, `certificate-GDP002.pdf`, and `certificate-GDP003.pdf`.
+- Preview deployment verification confirmed `200` responses with `application/pdf` for all three certificate URLs.
+- `/pearl-details/GDP001` on preview now resolves the download CTA to `/documents/certificate-GDP001.pdf` correctly.
 
 Suggested routing:
 
-- Route this finding to issue `#23` production-readiness / asset replacement.
-- Treat it as an asset dependency, not a local QA-only code fix.
+- Treat this finding as closed under issue `#23` production-readiness / asset replacement.
 
 #### Minor: larger viewport verification is still partially pending
 
@@ -285,10 +285,11 @@ Suggested routing:
 - E2E baseline: PASS
 - Functional route coverage: PASS for current route matrix
 - Locale regression on priority routes: IMPROVED and revalidated
-- Blocking findings remaining: 1 major
-- Recommendation: GO WITH FIXES
+- Preview validation after `#23`: PASS on `/about`, `/pearl-details/GDP001`, `/shop`, `/shop/checkout?product=GDP001`, and `/investor`
+- Blocking findings remaining: 0 confirmed from the previous `#23` dependency set
+- Recommendation: READY FOR QA CLOSE-OUT
 
 ### Dependency routing
 
-- Broken certificate downloads on `/pearl-details/[id]` are now routed to issue `#23` (`Production: Replace Placeholder Assets & Deploy Readiness`).
-- Issue `#21` should keep this as an open dependency note until placeholder or real certificate assets are provided.
+- Broken certificate downloads on `/pearl-details/[id]` were routed to issue `#23` (`Production: Replace Placeholder Assets & Deploy Readiness`) and are now resolved in preview.
+- `#21` can now move from dependency-tracking into final close-out / issue comment update.

@@ -66,13 +66,13 @@ Current board status: `In Progress`
 Reason:
 
 - QA baseline sudah berjalan: typecheck, e2e baseline, dan smoke checks sudah terdokumentasi.
-- Preview deployment juga sudah diverifikasi untuk flow sertifikat simulasi.
-- Remaining value issue ini sekarang adalah close-out verification setelah production readiness fixes selesai.
+- Preview deployment juga sudah diverifikasi ulang setelah `#23` push untuk `/about`, `/pearl-details/GDP001`, `/shop`, `/shop/checkout?product=GDP001`, dan `/investor`.
+- Remaining value issue ini sekarang adalah close-out verification note dan board status cleanup, bukan lagi menunggu fix asset/download.
 
 Recommended board action:
 
-- tetap `In Progress`
-- update issue comment/status agar jelas bahwa issue ini sekarang menunggu penutupan gap asset/download di `#23`
+- tetap `In Progress` hanya jika issue masih dipakai untuk final documentation close-out
+- kalau board ingin lebih ketat, issue ini sudah dekat ke `Done` setelah issue comment merangkum hasil preview verification terbaru
 
 #### `#23` Keep open and move to top priority
 
@@ -80,16 +80,16 @@ Current board status: `Todo`
 
 Reason:
 
-- Ini gap production paling nyata yang masih ada di repo.
-- `public/documents/` masih berisi placeholder `.txt` files.
-- About page masih menaut ke `.txt` legal documents.
-- `src/lib/tracking-data.ts` masih merujuk ke `certificate-GDP001.pdf`, `certificate-GDP002.pdf`, dan `certificate-GDP003.pdf` yang belum ada.
+- Slice broken asset/download yang dulu membuat issue ini prioritas sekarang sudah tertutup di repo dan preview deployment.
+- Legal docs di `/about` sudah menaut ke `.pdf`.
+- Static pearl certificate PDFs sudah ada dan merespons `200` di preview.
+- Active pearl/shop/checkout imagery untuk ids prioritas juga sudah diganti dari repeated generic asset ke image yang lebih spesifik.
 
 Recommended board action:
 
-- naikkan sebagai next implementation slice
-- anggap dependency ke `#22` sudah obsolete
-- jadikan output `#23` sebagai input final close-out untuk `#21`
+- pindahkan ke `Done` atau setidaknya `In Review` bila board membutuhkan satu langkah manual sebelum close
+- anggap dependency ke `#22` obsolete
+- jadikan hasil issue ini sebagai evidence final close-out untuk `#21`
 
 #### `#30` Keep open, but mark partial progress
 
