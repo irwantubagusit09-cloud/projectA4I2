@@ -47,7 +47,10 @@ export default function PearlDetailPage() {
         ownershipRecorded: "Kepemilikan simulasi tercatat",
         ownershipDesc: "Sertifikat ini sudah terhubung dengan pembelian simulasi di profil Anda.",
         purchasedOn: "Dibeli pada",
-        openProfile: "Buka Profil"
+        openProfile: "Buka Profil",
+        startBuy: "Mulai Beli Simulasi",
+        continueTracking: "Lihat Tracking",
+        simulationNote: "Tanpa backend, pembayaran, atau wallet nyata. Data hanya disimpan lokal."
       }
     : language === "ZH"
       ? {
@@ -76,7 +79,10 @@ export default function PearlDetailPage() {
           ownershipRecorded: "模拟所有权已记录",
           ownershipDesc: "此证书已连接到您个人资料中的模拟购买记录。",
           purchasedOn: "购买时间",
-          openProfile: "打开资料"
+          openProfile: "打开资料",
+          startBuy: "开始模拟购买",
+          continueTracking: "查看追踪",
+          simulationNote: "无后端、无真实支付、无钱包集成。数据仅保存在本地。"
         }
       : {
           invalidTitle: "Pearl not found",
@@ -104,7 +110,10 @@ export default function PearlDetailPage() {
           ownershipRecorded: "Simulated ownership recorded",
           ownershipDesc: "This certificate is now linked to the simulated purchase stored in your profile.",
           purchasedOn: "Purchased on",
-          openProfile: "Open Profile"
+          openProfile: "Open Profile",
+          startBuy: "Start Simulated Buy",
+          continueTracking: "View Tracking",
+          simulationNote: "No backend, payment, or wallet integration. Data is stored locally only."
         };
 
   useEffect(() => {
@@ -358,9 +367,15 @@ export default function PearlDetailPage() {
 
                 {/* CTA Buttons */}
                 <div className="space-y-3 pt-4">
-                  <Button size="lg" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 text-lg shadow-lg shadow-primary/20">
-                    {detailText.contactConcierge}
+                  <Button asChild size="lg" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full py-6 text-lg shadow-lg shadow-primary/20">
+                    <Link href={ownedPurchaseDate ? "/profile" : `/shop/checkout?product=${id}`}>
+                      {ownedPurchaseDate ? detailText.openProfile : detailText.startBuy}
+                    </Link>
                   </Button>
+
+                  <p className="rounded-2xl bg-primary/5 px-4 py-3 text-xs font-bold uppercase tracking-widest text-muted-foreground">
+                    {detailText.simulationNote}
+                  </p>
 
                   {ownedPurchaseDate && (
                     <Button asChild size="lg" variant="outline" className="w-full rounded-full py-6 text-lg border-emerald-200 text-emerald-700 hover:bg-emerald-50">
@@ -372,7 +387,7 @@ export default function PearlDetailPage() {
                   
                   <Button asChild size="lg" variant="outline" className="w-full rounded-full py-6 text-lg">
                     <Link href={`/tracking/${id}`}>
-                      {detailText.provenanceHistory}
+                      {detailText.continueTracking}
                     </Link>
                   </Button>
                 </div>

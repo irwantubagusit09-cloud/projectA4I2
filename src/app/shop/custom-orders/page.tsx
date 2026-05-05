@@ -10,6 +10,7 @@ import { ArrowLeft, Gem, Sparkles } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { getSimulationCheckoutHref } from "@/lib/simulation/catalog";
 
 export default function CustomOrdersPage() {
   const { t } = useLanguage();
@@ -79,7 +80,7 @@ export default function CustomOrdersPage() {
 
                   <div className="text-center flex flex-col items-center">
                     <Link 
-                      href="/shop/checkout"
+                      href={getSimulationCheckoutHref(i)}
                       className="text-[11px] font-bold tracking-[0.25em] text-primary/70 hover:text-secondary transition-all active:scale-95 uppercase mb-2 cursor-pointer border-b border-primary/10 hover:border-secondary/40 pb-1 outline-none no-underline"
                     >
                       {data.quickBuy}
@@ -108,7 +109,7 @@ export default function CustomOrdersPage() {
               Collaborate with our master designers to create a one-of-a-kind masterpiece that tells your unique story. From loose pearl selection to final setting, every detail is crafted to perfection.
             </p>
             <Button asChild size="lg" className="rounded-full px-12 py-8 h-auto text-lg font-light uppercase tracking-widest group bg-primary hover:bg-primary/90">
-              <Link href="/shop/checkout">
+              <Link href={getSimulationCheckoutHref(0)}>
                 Request Consultation <Sparkles className="ml-2 w-5 h-5 group-hover:scale-110 transition-transform" />
               </Link>
             </Button>

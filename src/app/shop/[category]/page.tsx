@@ -11,6 +11,7 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { getSimulationCheckoutHref } from "@/lib/simulation/catalog";
 
 export default function ProductCategoryPage() {
   const { category } = useParams();
@@ -100,7 +101,7 @@ export default function ProductCategoryPage() {
                   {/* Product Meta */}
                   <div className="text-center flex flex-col items-center">
                     <Link 
-                      href="/shop/checkout"
+                      href={getSimulationCheckoutHref(i)}
                       className="text-[11px] font-bold tracking-[0.25em] text-primary/70 hover:text-secondary transition-all active:scale-95 uppercase mb-2 cursor-pointer border-b border-primary/10 hover:border-secondary/40 pb-1 outline-none no-underline"
                     >
                       {categoryData.quickBuy}

@@ -32,7 +32,7 @@ import {
 import Link from "next/link";
 import Image from "next/image";
 import { useToast } from "@/hooks/use-toast";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { simulatePurchase } from "@/lib/simulation/client";
 import { TRACKING_DATA } from "@/lib/tracking-data";
@@ -48,10 +48,12 @@ export default function CheckoutPage() {
   const { t, language } = useLanguage();
   const { toast } = useToast();
   const router = useRouter();
+  const searchParams = useSearchParams();
   const [mounted, setMounted] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
-  const checkoutProduct = TRACKING_DATA.GDP001;
+  const requestedProductId = searchParams.get("product")?.toUpperCase();
+  const checkoutProduct = (requestedProductId && TRACKING_DATA[requestedProductId]) || TRACKING_DATA.GDP001;
   const checkoutDetails = checkoutProduct.details!;
 
   useEffect(() => {
@@ -89,6 +91,9 @@ export default function CheckoutPage() {
         simulationSaved: "Pembelian simulasi disimpan ke profil dan sertifikat digital.",
         viewProfile: "Lihat Profil",
         viewCertificate: "Lihat Sertifikat",
+        localOnly: "Simulasi ini hanya menyimpan data di perangkat Anda.",
+        minimalInput: "Input minimum untuk simulasi",
+        optional: "Opsional",
       }
     : language === "ZH"
       ? {
@@ -118,6 +123,9 @@ export default function CheckoutPage() {
           simulationSaved: "模拟购买已保存到个人资料和数字证书流程。",
           viewProfile: "查看资料",
           viewCertificate: "查看证书",
+          localOnly: "此模拟仅将数据保存在您的本地设备中。",
+          minimalInput: "模拟仅需最少输入",
+          optional: "可选",
         }
       : {
           authenticatedBy: "Authenticated by GDP Protocol",
@@ -146,6 +154,9 @@ export default function CheckoutPage() {
           simulationSaved: "This simulated purchase is now saved to profile and certificate flow.",
           viewProfile: "View Profile",
           viewCertificate: "View Certificate",
+          localOnly: "This simulation stores data on this device only.",
+          minimalInput: "Minimal input for simulation",
+          optional: "Optional",
         };
   const productThumb = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
   const necklaceImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
@@ -241,6 +252,12 @@ export default function CheckoutPage() {
                   <ShieldCheck className="w-4 h-4" />
                   <span>{data.badge}</span>
                 </div>
+                <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground">
+                  {checkoutUi.localOnly}
+                </p>
+                <p className="text-xs font-bold uppercase tracking-widest text-secondary">
+                  {checkoutUi.minimalInput}
+                </p>
                 <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-wider">
                   {data.title}
                 </h1>
@@ -264,22 +281,22 @@ export default function CheckoutPage() {
                         <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
                       </div>
                       <div className="space-y-2">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.phone}</Label>
-                        <Input type="tel" required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.phone} ({checkoutUi.optional})</Label>
+                        <Input type="tel" className="rounded-xl border-primary/10 bg-white/50 h-12" />
                       </div>
                     </div>
                     <div className="space-y-2">
-                      <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.address}</Label>
-                      <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                      <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.address} ({checkoutUi.optional})</Label>
+                      <Input className="rounded-xl border-primary/10 bg-white/50 h-12" />
                     </div>
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="space-y-2">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.city}</Label>
-                        <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.city} ({checkoutUi.optional})</Label>
+                        <Input className="rounded-xl border-primary/10 bg-white/50 h-12" />
                       </div>
                       <div className="space-y-2">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.zip}</Label>
-                        <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.zip} ({checkoutUi.optional})</Label>
+                        <Input className="rounded-xl border-primary/10 bg-white/50 h-12" />
                       </div>
                     </div>
                     <div className="space-y-2">
@@ -324,16 +341,14 @@ export default function CheckoutPage() {
                             </div>
                           </CarouselItem>
                           <CarouselItem>
-                            <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-black border border-primary/5">
-                              <video 
-                                className="w-full h-full object-cover"
-                                autoPlay
-                                muted
-                                loop
-                                playsInline
-                              >
-                                <source src="/asset%20foto/WhatsApp%20Video%202026-02-10%20at%2017.25.21.mp4" type="video/mp4" />
-                              </video>
+                            <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-white border border-primary/5 flex items-center justify-center p-8 group/item">
+                              <Image 
+                                src={checkoutDetails.image}
+                                alt={`${productName} certificate preview`}
+                                fill 
+                                sizes="(max-width: 768px) 100vw, 66vw"
+                                className="object-contain transition-transform duration-1000 group-hover/item:scale-105"
+                              />
                             </div>
                           </CarouselItem>
                         </CarouselContent>
