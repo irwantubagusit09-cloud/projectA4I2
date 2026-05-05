@@ -36,6 +36,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { simulatePurchase } from "@/lib/simulation/client";
 import { TRACKING_DATA } from "@/lib/tracking-data";
+import { cn } from "@/lib/utils";
 import {
   Carousel,
   CarouselContent,
@@ -52,6 +53,16 @@ export default function CheckoutPage() {
   const [mounted, setMounted] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [formValues, setFormValues] = useState({
+    fullName: "",
+    email: "",
+    phone: "",
+    address: "",
+    city: "",
+    zip: "",
+    orderNote: "",
+  });
+  const [formErrors, setFormErrors] = useState<Partial<Record<keyof typeof formValues, string>>>({});
   const requestedProductId = searchParams.get("product")?.toUpperCase();
   const checkoutProduct = (requestedProductId && TRACKING_DATA[requestedProductId]) || TRACKING_DATA.GDP001;
   const checkoutDetails = checkoutProduct.details!;
@@ -94,6 +105,11 @@ export default function CheckoutPage() {
         localOnly: "Simulasi ini hanya menyimpan data di perangkat Anda.",
         minimalInput: "Input minimum untuk simulasi",
         optional: "Opsional",
+        emailLabel: "Email",
+        nameRequired: "Nama lengkap wajib diisi.",
+        emailRequired: "Email wajib diisi.",
+        emailInvalid: "Masukkan email yang valid.",
+        acquiredAsset: "Aset Tersimulasi",
       }
     : language === "ZH"
       ? {
@@ -126,6 +142,11 @@ export default function CheckoutPage() {
           localOnly: "此模拟仅将数据保存在您的本地设备中。",
           minimalInput: "模拟仅需最少输入",
           optional: "可选",
+          emailLabel: "电子邮箱",
+          nameRequired: "请输入姓名。",
+          emailRequired: "请输入电子邮箱。",
+          emailInvalid: "请输入有效的电子邮箱地址。",
+          acquiredAsset: "已模拟获取资产",
         }
       : {
           authenticatedBy: "Authenticated by GDP Protocol",
@@ -157,14 +178,55 @@ export default function CheckoutPage() {
           localOnly: "This simulation stores data on this device only.",
           minimalInput: "Minimal input for simulation",
           optional: "Optional",
+          emailLabel: "Email",
+          nameRequired: "Full name is required.",
+          emailRequired: "Email is required.",
+          emailInvalid: "Enter a valid email address.",
+          acquiredAsset: "Simulated asset",
         };
   const productThumb = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
   const necklaceImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
   const productName = language === "ID" ? checkoutDetails.nameID : checkoutDetails.name;
   const productPrice = checkoutDetails.price.replace("USD ", "$" );
 
+  const handleFieldChange = (field: keyof typeof formValues, value: string) => {
+    setFormValues((current) => ({ ...current, [field]: value }));
+    setFormErrors((current) => {
+      if (!current[field]) {
+        return current;
+      }
+
+      const nextErrors = { ...current };
+      delete nextErrors[field];
+      return nextErrors;
+    });
+  };
+
+  const validateForm = () => {
+    const nextErrors: Partial<Record<keyof typeof formValues, string>> = {};
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!formValues.fullName.trim()) {
+      nextErrors.fullName = checkoutUi.nameRequired;
+    }
+
+    if (!formValues.email.trim()) {
+      nextErrors.email = checkoutUi.emailRequired;
+    } else if (!emailPattern.test(formValues.email.trim())) {
+      nextErrors.email = checkoutUi.emailInvalid;
+    }
+
+    return nextErrors;
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const nextErrors = validateForm();
+
+    if (Object.keys(nextErrors).length > 0) {
+      setFormErrors(nextErrors);
+      return;
+    }
     
     // Check if user is authenticated
     const isAuthenticated = typeof window !== "undefined" && localStorage.getItem("user_auth") === "true";
@@ -213,6 +275,9 @@ export default function CheckoutPage() {
             <div className="space-y-4">
               <h1 className="text-3xl font-light text-primary uppercase tracking-widest">{data.successTitle}</h1>
               <p className="text-muted-foreground font-light italic leading-relaxed">{data.successDesc}</p>
+              <p className="text-sm text-primary/60 font-light">
+                {checkoutUi.acquiredAsset}: {productName} ({checkoutProduct.id})
+              </p>
               <p className="text-sm text-secondary uppercase tracking-widest">{checkoutUi.simulationSaved}</p>
             </div>
             <div className="grid gap-3">
@@ -264,7 +329,7 @@ export default function CheckoutPage() {
               </div>
             </div>
 
-            <form onSubmit={handleSubmit} className="grid lg:grid-cols-3 gap-12 items-start">
+            <form noValidate onSubmit={handleSubmit} className="grid lg:grid-cols-3 gap-12 items-start">
               {/* Shipping & Payment Form */}
               <div className="lg:col-span-2 space-y-8">
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
@@ -278,30 +343,72 @@ export default function CheckoutPage() {
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="space-y-2">
                         <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.fullName}</Label>
-                        <Input required className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                        <Input
+                          value={formValues.fullName}
+                          onChange={(event) => handleFieldChange("fullName", event.target.value)}
+                          className={cn(
+                            "rounded-xl bg-white/50 h-12",
+                            formErrors.fullName ? "border-destructive" : "border-primary/10"
+                          )}
+                        />
+                        {formErrors.fullName && <p className="text-xs text-destructive ml-1">{formErrors.fullName}</p>}
+                      </div>
+                      <div className="space-y-2">
+                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{checkoutUi.emailLabel}</Label>
+                        <Input
+                          type="email"
+                          value={formValues.email}
+                          onChange={(event) => handleFieldChange("email", event.target.value)}
+                          className={cn(
+                            "rounded-xl bg-white/50 h-12",
+                            formErrors.email ? "border-destructive" : "border-primary/10"
+                          )}
+                        />
+                        {formErrors.email && <p className="text-xs text-destructive ml-1">{formErrors.email}</p>}
                       </div>
                       <div className="space-y-2">
                         <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.phone} ({checkoutUi.optional})</Label>
-                        <Input type="tel" className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                        <Input
+                          type="tel"
+                          value={formValues.phone}
+                          onChange={(event) => handleFieldChange("phone", event.target.value)}
+                          className="rounded-xl border-primary/10 bg-white/50 h-12"
+                        />
                       </div>
                     </div>
                     <div className="space-y-2">
                       <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.address} ({checkoutUi.optional})</Label>
-                      <Input className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                      <Input
+                        value={formValues.address}
+                        onChange={(event) => handleFieldChange("address", event.target.value)}
+                        className="rounded-xl border-primary/10 bg-white/50 h-12"
+                      />
                     </div>
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="space-y-2">
                         <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.city} ({checkoutUi.optional})</Label>
-                        <Input className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                        <Input
+                          value={formValues.city}
+                          onChange={(event) => handleFieldChange("city", event.target.value)}
+                          className="rounded-xl border-primary/10 bg-white/50 h-12"
+                        />
                       </div>
                       <div className="space-y-2">
                         <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.zip} ({checkoutUi.optional})</Label>
-                        <Input className="rounded-xl border-primary/10 bg-white/50 h-12" />
+                        <Input
+                          value={formValues.zip}
+                          onChange={(event) => handleFieldChange("zip", event.target.value)}
+                          className="rounded-xl border-primary/10 bg-white/50 h-12"
+                        />
                       </div>
                     </div>
                     <div className="space-y-2">
                       <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.orderNote}</Label>
-                      <Textarea className="rounded-xl border-primary/10 bg-white/50 resize-none h-24" />
+                      <Textarea
+                        value={formValues.orderNote}
+                        onChange={(event) => handleFieldChange("orderNote", event.target.value)}
+                        className="rounded-xl border-primary/10 bg-white/50 resize-none h-24"
+                      />
                     </div>
                   </CardContent>
                 </Card>
