@@ -63,10 +63,10 @@ Interpretasi:
 
 File utama:
 - `public/documents/README.md`
-- `public/documents/akta-pendirian-gdp.txt`
-- `public/documents/surat-domisili-gdp.txt`
-- `public/documents/nib-gdp.txt`
-- `public/documents/sertifikat-compliance-gdp.txt`
+- `public/documents/akta-pendirian-gdp.pdf`
+- `public/documents/surat-domisili-gdp.pdf`
+- `public/documents/nib-gdp.pdf`
+- `public/documents/sertifikat-compliance-gdp.pdf`
 
 Tujuan:
 - Menyediakan placeholder dokumen legal untuk MVP dan pengujian download.

@@ -80,6 +80,7 @@ export default function InvestorPage() {
                   src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                   alt="Genesis Digital Pearl Logo" 
                   fill
+                  sizes="224px"
                   className="object-cover"
                   priority
                 />
@@ -117,6 +118,7 @@ export default function InvestorPage() {
                           src={item.image} 
                           alt={item.name} 
                           fill 
+                          sizes="(max-width: 768px) 50vw, 20vw"
                           className={cn(
                             "transition-transform duration-[2000ms]",
                             item.name === "ABI PEARL" 

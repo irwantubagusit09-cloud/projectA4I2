@@ -1,263 +1,100 @@
-# Backlog: Next Phase Development
+# Backlog: Branding & Investor Website Priorities
 
-**Status:** 📋 TODO  
-**Created:** 2026-05-04  
-**Updated:** 2026-05-04
-
----
-
-## Overview
-
-Backlog ini berisi roadmap pengembangan berikutnya setelah completion Sprint 1 (Issues #18, #19, #20). Focus pada quality assurance, bug fixes, production readiness, dan Phase 2 features.
+**Source of truth:** GitHub Project 9 `Branding & Investor Website Priorities`  
+**Project URL:** https://github.com/users/Apinkgo/projects/9  
+**Local snapshot updated:** 2026-05-05  
+**Board updated:** 2026-05-05T03:00:30Z
 
 ---
 
-## Issue Tracking
+## Summary
 
-### ✅ Completed (Sprint 1)
-- [x] **#18** - Feature: QR Tracking Basic (CLOSED)
-- [x] **#19** - Feature: PDF Download Akta (CLOSED)
-- [x] **#20** - Enhancement: Dynamic Pearl Details Page (CLOSED)
+Backlog lokal ini merangkum isi board GitHub Project 9. Dokumen ini dipakai sebagai snapshot kerja agar status backlog di repo mengikuti board, bukan backlog sprint lama.
 
----
-
-## 📋 Immediate Priority (Week 1)
-
-### 1. QA & Testing
-**Issue:** [#21 - QA: Comprehensive Testing & Verification Sprint](https://github.com/Apinkgo/projectA4I/issues/21)
-
-**Priority:** 🔴 HIGH  
-**Estimated:** 8-10 hours  
-**Dependencies:** None  
-**Blocks:** #23 (Production Readiness)
-
-**Objectives:**
-- Test all newly implemented features (#18, #19, #20)
-- Verify responsive design (mobile, tablet, desktop)
-- Test language switching (EN/ID)
-- Browser compatibility testing
-- Performance validation
-- Accessibility audit
-
-**Test Coverage:**
-- `/tracking/[id]` - GDP001, GDP002, GDP003, INVALID
-- `/pearl-details/[id]` - GDP001, GDP002, GDP003, INVALID
-- `/about` - Legal documents download
-- Multilingual support across all pages
-- Navigation flows (tracking ↔ pearl details)
-
-**Success Criteria:**
-- [ ] All URLs accessible and functional
-- [ ] Responsive design verified on 3+ devices
-- [ ] Language switching working correctly
-- [ ] No console errors in browser
-- [ ] Page load times < 2s
-- [ ] All links working correctly
+Ringkasan status saat snapshot ini dibuat:
+- Branding and investor foundation `#5` sampai `#17`: **Done**
+- QR, PDF, dan dynamic pearl-details sprint `#18` sampai `#20`: **Done**
+- Simulation flow foundation `#31` sampai `#41`: **Done**
+- Active follow-up saat ini: `#21` **In Progress**
+- Open Todo backlog: `#22` sampai `#30`, `#42` sampai `#46`, dan `#52`
 
 ---
 
-### 2. Bug Fixes
-**Issue:** [#22 - Bug: Fix TypeScript Errors in Checkout Page](https://github.com/Apinkgo/projectA4I/issues/22)
+## Completed On Board
 
-**Priority:** 🔴 HIGH  
-**Type:** Bug Fix  
-**Estimated:** 2-3 hours  
-**Dependencies:** None  
-**Blocks:** #23 (Production Readiness)
+### Branding & Investor Foundation
+- [x] `#5` Define brand message and investor narrative
+- [x] `#6` Approve sitemap priority for branding and investor pages
+- [x] `#7` Prepare core company profile content
+- [x] `#8` Prepare investor content pack
+- [x] `#9` Revise homepage for branding focus
+- [x] `#10` Strengthen about page with company profile content
+- [x] `#11` Revise investor landing page
+- [x] `#12` Revise investor financials page
+- [x] `#13` Revise IR deck and roadmap pages
+- [x] `#14` Strengthen legal and governance pages
+- [x] `#15` Align navigation and CTA flow to investor journey
+- [x] `#16` Review multilingual content for priority pages
+- [x] `#17` Internal review and client presentation check
 
-**Problem:**
-5 TypeScript errors in `/src/app/shop/checkout/page.tsx` due to missing translation keys.
+### QR / PDF / Product Detail Sprint
+- [x] `#18` Feature: Halaman Tracking Basic untuk Scan QR
+- [x] `#19` Feature: PDF Download Akta Perusahaan di Halaman About
+- [x] `#20` Enhancement: Dynamic Pearl Details Page
 
-**Errors:**
-```
-Line 72: Property 'authRequiredTitle' does not exist
-Line 73: Property 'authRequiredDesc' does not exist
-Line 191: Property 'productDetailTitle' does not exist
-Line 369: Property 'certificate' does not exist
-Line 370: Property 'certificateValue' does not exist
-```
-
-**Solution:**
-Add missing keys to `src/lib/translations.ts`:
-
-```typescript
-checkout: {
-  // ... existing keys
-  authRequiredTitle: {
-    EN: "Authentication Required",
-    ID: "Autentikasi Diperlukan"
-  },
-  authRequiredDesc: {
-    EN: "Please log in to proceed with checkout",
-    ID: "Silakan login untuk melanjutkan checkout"
-  },
-  productDetailTitle: {
-    EN: "Product Details",
-    ID: "Detail Produk"
-  },
-  certificate: {
-    EN: "Certificate",
-    ID: "Sertifikat"
-  },
-  certificateValue: {
-    EN: "Authenticity Certificate Included",
-    ID: "Sertifikat Keaslian Disertakan"
-  }
-}
-```
-
-**Success Criteria:**
-- [ ] All 5 TypeScript errors resolved
-- [ ] `npm run typecheck` passes without errors
-- [ ] Checkout page functional
-- [ ] Translations working in both languages
+### Simulation Flow Foundation
+- [x] `#31` Feature: Simulated Buy Flow on Product Page
+- [x] `#32` Feature: Local Purchase State for Simulation Flow
+- [x] `#33` Feature: Profile Page Extension for Simulated Ownership
+- [x] `#34` Feature: Membership Tier Logic for Simulation Flow
+- [x] `#35` Feature: QR Entry to Product Navigation
+- [x] `#36` Feature: Product Detail CTA Integration for Buy Journey
+- [x] `#37` Feature: Certificate Simulation for Purchased Product
+- [x] `#38` Feature: Shop Page Click Flow Coverage
+- [x] `#39` Feature: Basic Form Validation for Buy Simulation
+- [x] `#40` Feature: UI Feedback After Simulated Purchase
+- [x] `#41` Feature: Purchase Persistence Check for Reload Consistency
 
 ---
 
-### 3. Production Readiness
-**Issue:** [#23 - Production: Replace Placeholder Assets & Deploy Readiness](https://github.com/Apinkgo/projectA4I/issues/23)
+## Current Active Item
 
-**Priority:** 🟡 MEDIUM  
-**Estimated:** 6-8 hours  
-**Dependencies:** #21 (QA Testing), #22 (Bug Fixes)  
-**Blocks:** Deploy to Production
-
-**Objectives:**
-Replace all placeholder assets dengan data real untuk production deployment.
-
-**Tasks:**
-
-**A. Replace Placeholder PDFs** (2-3 hours)
-- [ ] Replace `/public/documents/*.txt` dengan PDF files real
-- [ ] Documents needed:
-  - Akta Pendirian GDP
-  - Surat Domisili GDP
-  - NIB (Nomor Induk Berusaha)
-  - Sertifikat Compliance GDP
-- [ ] Add certificate PDF assets for `GDP001`, `GDP002`, and `GDP003` because current pearl-details download links resolve to 404 during QA
-- [ ] Verify file sizes & formats
-- [ ] Test all download links
-
-**B. Replace Pearl Images** (2-3 hours)
-- [ ] Replace placeholder images di tracking-data.ts
-- [ ] High-quality pearl photography (min 1200x1200px)
-- [ ] Optimized for web (WebP format recommended)
-- [ ] Images needed:
-  - GDP001: Golden Premium
-  - GDP002: White Elegance
-  - GDP003: Silver Champagne
-
-**C. Deploy Preparation** (2 hours)
-- [ ] Environment variables setup
-- [ ] Production build test (`npm run build`)
-- [ ] Performance optimization
-- [ ] SEO meta tags review
-- [ ] Analytics integration (if needed)
-
-**Success Criteria:**
-- [ ] All placeholder assets replaced
-- [ ] Production build successful
-- [ ] No broken links or images
-- [ ] Deploy checklist complete
-- [ ] Ready for staging/production deployment
+- [ ] `#21` QA: Comprehensive Testing & Verification Sprint
+  - Board status: `In Progress`
+  - Workflow: `Doing`
 
 ---
 
-## 🚀 Phase 2 Features (Week 2-3)
+## Current Todo Backlog
 
-### 4. Real QR Scanner
-**Issue:** [#24 - Feature: Real QR Scanner with Camera Access](https://github.com/Apinkgo/projectA4I/issues/24)
+### Near-Term Follow-Up
+- [ ] `#22` Bug: Fix TypeScript Errors in Checkout Page
+- [ ] `#23` Production: Replace Placeholder Assets & Deploy Readiness
+- [ ] `#24` Feature: Real QR Scanner with Camera Access
+- [ ] `#25` Feature: Backend API Integration for Tracking Data
+- [ ] `#26` Feature: Shopping Cart Implementation
+- [ ] `#27` Feature: Expand Pearl Inventory (GDP004-GDP020+)
+- [ ] `#28` Feature: Pearl Comparison Tool
+- [ ] `#29` Feature: Search & Filter for Pearl Catalog
+- [ ] `#30` QA: Audit locale multibahasa untuk scope backlog aktif
 
-**Priority:** 🟢 MEDIUM  
-**Estimated:** 12-16 hours  
-**Dependencies:** #18 (QR Tracking - completed)  
-**Phase:** Phase 2 Enhancement
+### Explicit Hold Items
+- [ ] `#42` Feature: HOLD - Backend API Integration for Purchase Sync
+- [ ] `#43` Feature: HOLD - Real Shopping Cart System
+- [ ] `#44` Feature: HOLD - Authentication System for Ownership Access
+- [ ] `#45` Feature: HOLD - Payment or Wallet System
+- [ ] `#46` Feature: HOLD - RFID or Hardware Integration
 
-**Objectives:**
-Implement real QR code scanning functionality dengan camera access.
-
-**Technical Approach:**
-- Library: `html5-qrcode` or `qr-scanner`
-- Camera permission handling
-- QR decode to pearl ID
-- Redirect to `/tracking/[id]` after scan
-
-**Tasks:**
-- [ ] Install & configure QR scanner library
-- [ ] Implement camera UI component
-- [ ] Handle camera permissions
-- [ ] QR decode & validation
-- [ ] Error handling (invalid QR, no camera)
-- [ ] Mobile-first design
-- [ ] Testing on real devices
-
-**User Flow:**
-1. User clicks "Scan QR Code" button
-2. Request camera permission
-3. Camera opens dengan scan overlay
-4. User scans QR code on pearl certificate
-5. System decodes QR → Pearl ID (e.g., GDP001)
-6. Redirect to `/tracking/GDP001`
-
-**Success Criteria:**
-- [ ] Camera access working on mobile & desktop
-- [ ] QR decode accurate
-- [ ] Permission handling graceful
-- [ ] Fallback to manual ID input
-- [ ] Works on iOS & Android
+### Content Backlog
+- [ ] `#52` Content: Generate Project Page Narratives
 
 ---
 
-### 5. Backend API Integration
-**Issue:** [#25 - Feature: Backend API Integration for Tracking Data](https://github.com/Apinkgo/projectA4I/issues/25)
+## Notes
 
-**Priority:** 🟢 MEDIUM  
-**Estimated:** 20-24 hours  
-**Dependencies:** #18 (QR Tracking - completed), #20 (Pearl Details - completed)  
-**Phase:** Phase 2 Infrastructure  
-**Blocks:** Real-time data updates, Inventory management
-
-**Objectives:**
-Replace dummy data dengan real backend API untuk tracking & pearl data.
-
-**Architecture:**
-
-**API Endpoints Needed:**
-```
-GET /api/pearls              → List all pearls
-GET /api/pearls/:id          → Pearl details
-GET /api/tracking/:id        → Tracking/provenance data
-POST /api/tracking/:id/stage → Update stage status
-GET /api/documents/:type     → Legal documents metadata
-```
-
-**Data Models:**
-```typescript
-// Backend Schema
-interface Pearl {
-  id: string;
-  name: string;
-  nameID: string;
-  origin: string;
-  rfidUid: string;
-  dnaHash: string;
-  price: number;
-  currency: string;
-  specifications: {
-    size: string;
-    weight: number;
-    quality: string;
-    color: string;
-    shape: string;
-    luster: string;
-  };
-  images: string[];
-  descriptions: {
-    en: string;
-    id: string;
-  };
-  certificateUrl?: string;
-  status: 'available' | 'sold' | 'reserved';
+- Status di dokumen ini mengikuti field `Status` pada board, bukan interpretasi lokal dari code state.
+- Ada kemungkinan sebagian issue sudah berubah di code tetapi belum dipindahkan statusnya di board; jika terjadi konflik, board tetap dianggap sumber kebenaran sampai status board diperbarui.
+- Helper query repo untuk backlog sekarang diarahkan ke GitHub Project 9 melalui `docs/query-backlog.graphql`.
   createdAt: Date;
   updatedAt: Date;
 }

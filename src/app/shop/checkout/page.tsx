@@ -33,7 +33,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { useToast } from "@/hooks/use-toast";
 import { useRouter, useSearchParams } from "next/navigation";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { issueSimulationCertificate, simulatePurchase } from "@/lib/simulation/client";
 import { TRACKING_DATA } from "@/lib/tracking-data";
 import { cn } from "@/lib/utils";
@@ -47,6 +46,20 @@ import {
 } from "@/components/ui/carousel";
 
 function CheckoutContent() {
+  const checkoutGalleryByProductId: Record<string, string[]> = {
+    GDP001: [
+      "/asset%20foto/download%20(1).jpg",
+      "/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2014.08.08.jpeg",
+    ],
+    GDP002: [
+      "/asset%20foto/id-11134207-7r98q-lowgw4oe7tyyfd.jpg",
+      "/asset%20foto/download%20(1).jpg",
+    ],
+    GDP003: [
+      "/asset%20foto/O1CN01wvH6rP1EaaaJX21lG_!!1717500368.jpg_540x540.jpg",
+      "/asset%20foto/WhatsApp%20Image%202026-01-27%20at%2013.39.25.jpeg",
+    ],
+  };
   const { t, language } = useLanguage();
   const { toast } = useToast();
   const router = useRouter();
@@ -203,10 +216,9 @@ function CheckoutContent() {
           emailInvalid: "Enter a valid email address.",
           acquiredAsset: "Simulated asset",
         };
-  const productThumb = PlaceHolderImages.find(img => img.id === "pearl-formation-detail")!;
-  const necklaceImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
   const productName = language === "ID" ? checkoutDetails.nameID : checkoutDetails.name;
   const productPrice = checkoutDetails.price.replace("USD ", "$" );
+  const galleryImages = checkoutGalleryByProductId[checkoutProduct.id] ?? [checkoutDetails.image, checkoutDetails.image];
 
   const handleFieldChange = (field: keyof typeof formValues, value: string) => {
     setFormValues((current) => ({ ...current, [field]: value }));
@@ -464,7 +476,7 @@ function CheckoutContent() {
                           <CarouselItem>
                             <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-white border border-primary/5 flex items-center justify-center p-8 group/item">
                               <Image 
-                                src={necklaceImage.imageUrl} 
+                                src={galleryImages[0]} 
                                 alt="Main Product Preview" 
                                 fill 
                                 sizes="(max-width: 768px) 100vw, 66vw"
@@ -475,7 +487,7 @@ function CheckoutContent() {
                           <CarouselItem>
                             <div className="relative aspect-square md:aspect-video rounded-3xl overflow-hidden bg-white border border-primary/5 flex items-center justify-center p-8 group/item">
                               <Image 
-                                src={productThumb.imageUrl} 
+                                src={galleryImages[1]} 
                                 alt="Product Detail Preview" 
                                 fill 
                                 sizes="(max-width: 768px) 100vw, 66vw"

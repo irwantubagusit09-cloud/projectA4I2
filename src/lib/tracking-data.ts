@@ -49,7 +49,7 @@ export const TRACKING_DATA: Record<string, TrackingData> = {
       color: 'Golden',
       shape: 'Near Round',
       luster: 'Exceptional',
-      image: '/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg',
+      image: '/asset%20foto/download%20(1).jpg',
       description: 'A masterpiece South Sea pearl with exceptional golden luster and near-perfect spherical shape. Cultivated in the pristine waters of South Lombok, this pearl represents the pinnacle of Indonesian marine craftsmanship.',
       descriptionID: 'Mutiara Laut Selatan dengan kilau emas luar biasa dan bentuk hampir sempurna. Dibudidayakan di perairan jernih Lombok Selatan, mutiara ini mewakili puncak keahlian maritim Indonesia.',
       certificateUrl: '/documents/certificate-GDP001.pdf'
@@ -109,7 +109,7 @@ export const TRACKING_DATA: Record<string, TrackingData> = {
       color: 'White',
       shape: 'Round',
       luster: 'Excellent',
-      image: '/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg',
+      image: '/asset%20foto/id-11134207-7r98q-lowgw4oe7tyyfd.jpg',
       description: 'Classic white South Sea pearl with brilliant luster and perfect round shape. Ideal for luxury jewelry and investment portfolio diversification.',
       descriptionID: 'Mutiara Laut Selatan putih klasik dengan kilau cemerlang dan bentuk bulat sempurna. Ideal untuk perhiasan mewah dan diversifikasi portofolio investasi.',
       certificateUrl: '/documents/certificate-GDP002.pdf'
@@ -169,7 +169,7 @@ export const TRACKING_DATA: Record<string, TrackingData> = {
       color: 'Silver Champagne',
       shape: 'Drop',
       luster: 'Mirror-like',
-      image: '/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg',
+      image: '/asset%20foto/O1CN01wvH6rP1EaaaJX21lG_!!1717500368.jpg_540x540.jpg',
       description: 'Rare silver champagne pearl with extraordinary size and mirror-like luster. The unique drop shape makes it perfect for statement pendant designs.',
       descriptionID: 'Mutiara champagne perak langka dengan ukuran luar biasa dan kilau seperti cermin. Bentuk drop yang unik membuatnya sempurna untuk desain liontin statement.',
       certificateUrl: '/documents/certificate-GDP003.pdf'

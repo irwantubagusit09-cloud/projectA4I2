@@ -26,6 +26,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { getSimulationCheckoutHref } from "@/lib/simulation/catalog";
+import { TRACKING_DATA } from "@/lib/tracking-data";
 import { cn } from "@/lib/utils";
 
 export default function ShopPage() {
@@ -33,6 +34,7 @@ export default function ShopPage() {
   const [mounted, setMounted] = useState(false);
   const [isShopAllOpen, setIsShopAllOpen] = useState(false);
   const [displayItems, setDisplayItems] = useState<any[]>([]);
+  const featuredPearls = [TRACKING_DATA.GDP001, TRACKING_DATA.GDP002, TRACKING_DATA.GDP003];
 
   useEffect(() => {
     setMounted(true);
@@ -45,7 +47,7 @@ export default function ShopPage() {
       name: item.name,
       price: item.price,
       description: item.desc,
-      imageUrl: PlaceHolderImages[i % PlaceHolderImages.length].imageUrl,
+      imageUrl: featuredPearls[i]?.details?.image || PlaceHolderImages[i % PlaceHolderImages.length].imageUrl,
       category: "Default"
     }));
 
