@@ -15,12 +15,24 @@ interface QRScannerLabels {
   invalidQR: string;
   retry: string;
   cameraHint: string;
+  cameraSelectLabel: string;
+  cameraSelectPlaceholder: string;
+  toggleCamera: string;
 }
 
 interface QRScannerProps {
   onScan: (pearlId: string) => void;
   onError?: (message: string) => void;
   labels: QRScannerLabels;
+}
+
+interface CameraDevice {
+  id: string;
+  label: string;
+}
+
+function pickPreferredCamera(cameras: CameraDevice[]) {
+  return cameras.find((camera) => /back|rear|environment/i.test(camera.label)) ?? cameras[0];
 }
 
 export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
@@ -31,6 +43,8 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
   const [status, setStatus] = React.useState<ScannerStatus>("idle");
   const [message, setMessage] = React.useState<string>(labels.loading);
   const [restartKey, setRestartKey] = React.useState(0);
+  const [cameras, setCameras] = React.useState<CameraDevice[]>([]);
+  const [selectedCameraId, setSelectedCameraId] = React.useState<string | null>(null);
 
   const stopScanner = React.useCallback(async () => {
     const scanner = scannerRef.current;
@@ -73,6 +87,36 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
           return;
         }
 
+        const availableCameras = (await Html5Qrcode.getCameras()) as CameraDevice[];
+        if (cancelled) {
+          return;
+        }
+
+        if (!availableCameras.length) {
+          setStatus("unsupported");
+          setMessage(labels.unavailable);
+          onError?.(labels.unavailable);
+          return;
+        }
+
+        setCameras(availableCameras);
+
+        const resolvedCameraId = selectedCameraId && availableCameras.some((camera) => camera.id === selectedCameraId)
+          ? selectedCameraId
+          : pickPreferredCamera(availableCameras)?.id;
+
+        if (!resolvedCameraId) {
+          setStatus("unsupported");
+          setMessage(labels.unavailable);
+          onError?.(labels.unavailable);
+          return;
+        }
+
+        if (selectedCameraId !== resolvedCameraId) {
+          setSelectedCameraId(resolvedCameraId);
+          return;
+        }
+
         const scanner = new Html5Qrcode(containerId, {
           formatsToSupport: [Html5QrcodeSupportedFormats.QR_CODE],
           verbose: false,
@@ -80,7 +124,7 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
         scannerRef.current = scanner;
 
         await scanner.start(
-          { facingMode: "environment" },
+          resolvedCameraId,
           {
             fps: 10,
             qrbox: { width: 220, height: 220 },
@@ -131,7 +175,7 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
       cancelled = true;
       void stopScanner();
     };
-  }, [labels.invalidQR, labels.loading, labels.permissionDenied, labels.scannerReady, labels.unavailable, onError, onScan, restartKey, stopScanner]);
+  }, [containerId, labels.invalidQR, labels.loading, labels.permissionDenied, labels.scannerReady, labels.unavailable, onError, onScan, restartKey, selectedCameraId, stopScanner]);
 
   return (
     <div className="space-y-4">
@@ -147,6 +191,52 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
           </div>
         </div>
       </div>
+
+      {cameras.length > 0 && (
+        <div className="rounded-[1.5rem] border border-primary/10 bg-white px-5 py-4 shadow-sm">
+          <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+            <div className="flex-1 space-y-2">
+              <label htmlFor={`${containerId}-camera`} className="block text-xs font-bold uppercase tracking-[0.2em] text-primary/70">
+                {labels.cameraSelectLabel}
+              </label>
+              <select
+                id={`${containerId}-camera`}
+                value={selectedCameraId ?? ""}
+                onChange={(event) => {
+                  setSelectedCameraId(event.target.value || null);
+                  setStatus("idle");
+                  setMessage(labels.loading);
+                }}
+                className="h-11 w-full rounded-2xl border border-primary/15 bg-background px-4 text-sm text-primary outline-none transition focus:border-primary/40"
+              >
+                <option value="">{labels.cameraSelectPlaceholder}</option>
+                {cameras.map((camera, index) => (
+                  <option key={camera.id} value={camera.id}>
+                    {camera.label || `Camera ${index + 1}`}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            {cameras.length > 1 && (
+              <Button
+                type="button"
+                variant="outline"
+                className="rounded-full border-primary/20 bg-white hover:bg-primary hover:text-white"
+                onClick={() => {
+                  const currentIndex = cameras.findIndex((camera) => camera.id === selectedCameraId);
+                  const nextIndex = currentIndex >= 0 ? (currentIndex + 1) % cameras.length : 0;
+                  setSelectedCameraId(cameras[nextIndex]?.id ?? null);
+                  setStatus("idle");
+                  setMessage(labels.loading);
+                }}
+              >
+                {labels.toggleCamera}
+              </Button>
+            )}
+          </div>
+        </div>
+      )}
 
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-[1.5rem] border border-primary/10 bg-primary/5 px-5 py-4 text-sm text-primary">
         <div className="flex items-center gap-3">

@@ -13,91 +13,10 @@ import { Input } from "@/components/ui/input";
 import { useLanguage } from "@/context/language-context";
 import { extractPearlIdFromScan } from "@/lib/qr-utils";
 
-const scanCopy = {
-  EN: {
-    badge: "QR Entry",
-    title: "Scan Pearl QR Code",
-    subtitle: "Use your camera to jump straight into the provenance tracking flow, or enter a pearl ID manually if scanning is unavailable.",
-    scannerReady: "Camera is ready. Point it at a GDP QR code.",
-    loading: "Requesting camera access and preparing scanner...",
-    permissionDenied: "Camera access was denied. You can still continue with manual pearl ID entry.",
-    unavailable: "Scanner is unavailable on this device or browser. Use manual pearl ID entry instead.",
-    invalidQR: "QR detected, but it does not contain a valid GDP pearl ID.",
-    retry: "Retry Scanner",
-    cameraHint: "Align QR inside frame",
-    manualTitle: "Manual Tracking Entry",
-    manualDesc: "Accepted formats: GDP001 or a full tracking URL that contains a pearl ID.",
-    inputLabel: "Pearl ID",
-    inputPlaceholder: "Enter GDP001",
-    submit: "Open Tracking",
-    helper: "Example: GDP001",
-    invalidManual: "Enter a valid pearl ID such as GDP001.",
-    backToHome: "Back to Home",
-    scanBenefitsTitle: "Why this route",
-    scanBenefits: [
-      "Fast entry into the existing tracking flow",
-      "No backend or account dependency",
-      "Manual fallback when camera access fails",
-    ],
-  },
-  ID: {
-    badge: "Akses QR",
-    title: "Scan QR Mutiara",
-    subtitle: "Gunakan kamera untuk masuk langsung ke alur provenance tracking, atau masukkan ID mutiara secara manual jika scan tidak tersedia.",
-    scannerReady: "Kamera siap. Arahkan ke QR code GDP.",
-    loading: "Meminta akses kamera dan menyiapkan scanner...",
-    permissionDenied: "Akses kamera ditolak. Anda tetap bisa lanjut dengan input ID mutiara manual.",
-    unavailable: "Scanner tidak tersedia di perangkat atau browser ini. Gunakan input ID mutiara manual.",
-    invalidQR: "QR terbaca, tetapi tidak berisi ID mutiara GDP yang valid.",
-    retry: "Coba Lagi",
-    cameraHint: "Posisikan QR di dalam frame",
-    manualTitle: "Input Tracking Manual",
-    manualDesc: "Format yang diterima: GDP001 atau URL tracking lengkap yang memuat ID mutiara.",
-    inputLabel: "ID Mutiara",
-    inputPlaceholder: "Masukkan GDP001",
-    submit: "Buka Tracking",
-    helper: "Contoh: GDP001",
-    invalidManual: "Masukkan ID mutiara valid seperti GDP001.",
-    backToHome: "Kembali ke Beranda",
-    scanBenefitsTitle: "Kenapa route ini",
-    scanBenefits: [
-      "Akses cepat ke flow tracking yang sudah ada",
-      "Tanpa backend atau akun",
-      "Tetap bisa jalan saat akses kamera gagal",
-    ],
-  },
-  ZH: {
-    badge: "扫码入口",
-    title: "扫描珍珠二维码",
-    subtitle: "使用摄像头直接进入溯源追踪流程；如果无法扫描，也可以手动输入珍珠 ID。",
-    scannerReady: "摄像头已准备就绪，请对准 GDP 二维码。",
-    loading: "正在请求摄像头权限并准备扫描器...",
-    permissionDenied: "摄像头权限被拒绝。您仍可通过手动输入珍珠 ID 继续。",
-    unavailable: "当前设备或浏览器不支持扫描器，请改用手动输入。",
-    invalidQR: "已识别二维码，但其中不包含有效的 GDP 珍珠 ID。",
-    retry: "重试扫描",
-    cameraHint: "将二维码置于框内",
-    manualTitle: "手动输入追踪编号",
-    manualDesc: "支持格式：GDP001，或包含珍珠 ID 的完整追踪链接。",
-    inputLabel: "珍珠 ID",
-    inputPlaceholder: "输入 GDP001",
-    submit: "打开追踪页",
-    helper: "示例：GDP001",
-    invalidManual: "请输入有效珍珠 ID，例如 GDP001。",
-    backToHome: "返回首页",
-    scanBenefitsTitle: "为什么使用此入口",
-    scanBenefits: [
-      "快速进入现有追踪流程",
-      "无需后端或账户系统",
-      "摄像头不可用时仍可继续",
-    ],
-  },
-} as const;
-
 export default function ScanPage() {
   const router = useRouter();
-  const { language } = useLanguage();
-  const copy = scanCopy[language as keyof typeof scanCopy] ?? scanCopy.EN;
+  const { t } = useLanguage();
+  const copy = t.scanner;
   const [manualValue, setManualValue] = React.useState("");
   const [manualError, setManualError] = React.useState<string | null>(null);
   const [scannerError, setScannerError] = React.useState<string | null>(null);
@@ -155,6 +74,9 @@ export default function ScanPage() {
                       invalidQR: copy.invalidQR,
                       retry: copy.retry,
                       cameraHint: copy.cameraHint,
+                      cameraSelectLabel: copy.cameraSelectLabel,
+                      cameraSelectPlaceholder: copy.cameraSelectPlaceholder,
+                      toggleCamera: copy.toggleCamera,
                     }}
                     onError={setScannerError}
                     onScan={(pearlId) => openTracking(pearlId)}
