@@ -189,6 +189,7 @@ export function Navbar() {
     { name: t.nav.about, href: "/about" },
     { name: t.nav.services, href: "/services" },
     { name: t.nav.news, href: "/news" },
+    { name: language === "ID" ? "Scan QR" : language === "ZH" ? "扫码" : "Scan QR", href: "/scan" },
     { name: t.nav.shop, href: "/shop" },
     { name: t.nav.investor, href: "/investor" },
   ];
