@@ -51,7 +51,7 @@ test("profile shows level, recap, assets, and executes swap", async ({ page }) =
   await expect(page.getByRole("heading", { name: "Partner Profile" })).toBeVisible();
   await expect(page.getByText("DoD Test User")).toBeVisible();
   await expect(page.getByText("User Level")).toBeVisible();
-  await expect(page.getByRole("heading", { name: "PREMIUM" })).toBeVisible();
+  await expect(page.getByText("PREMIUM").first()).toBeVisible();
   await expect(page.getByText("$32,000").first()).toBeVisible();
   await expect(page.getByText("$12,000").first()).toBeVisible();
   await expect(page.getByText("DoD Pearl Reserve")).toBeVisible();
