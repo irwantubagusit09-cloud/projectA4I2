@@ -2,7 +2,7 @@
 
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
-import { useLanguage } from "@/context/language-context";
+import { useLanguage, type Language } from "@/context/language-context";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -17,6 +17,30 @@ export default function TrackingPage() {
   const { t, language } = useLanguage();
   const params = useParams();
   const id = params.id as string;
+  const localeByLanguage: Record<Language, string> = {
+    EN: "en-US",
+    ID: "id-ID",
+    ZH: "zh-CN",
+    ES: "es-ES",
+    FR: "fr-FR",
+    JA: "ja-JP",
+    DE: "de-DE",
+    AR: "ar-SA",
+    RU: "ru-RU",
+    KO: "ko-KR",
+    IT: "it-IT",
+    PT: "pt-BR",
+    HI: "hi-IN",
+    TR: "tr-TR",
+    VI: "vi-VN",
+    TH: "th-TH",
+    NL: "nl-NL",
+    SV: "sv-SE",
+    PL: "pl-PL",
+    MS: "ms-MY",
+    UK: "uk-UA",
+    EL: "el-GR",
+  };
 
   // Get data based on language
   const dataSource = language === "ID" ? TRACKING_DATA_ID : TRACKING_DATA;
@@ -74,7 +98,7 @@ export default function TrackingPage() {
 
   // Format timestamp
   const formattedDate = new Date(pearlData.timestamp).toLocaleDateString(
-    language === "ID" ? "id-ID" : language === "ZH" ? "zh-CN" : "en-US",
+    localeByLanguage[language] ?? "en-US",
     {
     year: "numeric",
     month: "long",
@@ -86,15 +110,13 @@ export default function TrackingPage() {
 
   // Check if all stages completed
   const allStagesComplete = pearlData.stages.every(stage => stage.completed);
-    const trackingText = t.tracking;
-    const tStages = t.tracking.stages as Array<{ stage: string; title: string; meta: string; desc: string }> | undefined;
-    const stages = language === "ID"
-      ? pearlData.stages
-      : pearlData.stages.map((stage, index) => ({
-          ...stage,
-          title: tStages?.[index]?.title ?? stage.title,
-          desc: tStages?.[index]?.desc ?? stage.desc,
-        }));
+  const trackingText = t.tracking;
+  const tStages = t.tracking.stages as Array<{ stage: string; title: string; meta: string; desc: string }> | undefined;
+  const stages = pearlData.stages.map((stage, index) => ({
+    ...stage,
+    title: tStages?.[index]?.title ?? stage.title,
+    desc: tStages?.[index]?.desc ?? stage.desc,
+  }));
 
   return (
     <main className="min-h-screen bg-background">

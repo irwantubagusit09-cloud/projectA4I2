@@ -57,7 +57,7 @@ import { getSimulationMembershipSummary } from "@/lib/simulation/membershipServi
 import type { SimulationCertificate, SimulationSummary } from "@/lib/simulation/types";
 
 export default function ProfilePage() {
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
   const [userData, setUserData] = useState<any>(null);
   const [simulationSummary, setSimulationSummary] = useState<SimulationSummary>({
@@ -68,6 +68,7 @@ export default function ProfilePage() {
   const [swapOpen, setSwapOpen] = useState(false);
   const [swapAmount, setSwapAmount] = useState("1000");
   const [swapMessage, setSwapMessage] = useState("");
+  const [swapMessageType, setSwapMessageType] = useState<"success" | "error" | null>(null);
   const [simulationMessage, setSimulationMessage] = useState("");
   const [certificates, setCertificates] = useState<SimulationCertificate[]>([]);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -183,64 +184,16 @@ export default function ProfilePage() {
     }
 
     resetStoredSimulationState(window.localStorage);
-    setSimulationMessage(
-      language === "ID"
-        ? "Status simulasi direset untuk pengujian ulang."
-        : language === "ZH"
-          ? "模拟状态已重置，可重新测试。"
-          : "Simulation state reset for retesting.",
-    );
+    setSimulationMessage(t.profile.simulationResetMessage);
     window.dispatchEvent(new Event("storage"));
   };
 
   if (!mounted) return null;
 
   const profileData = t.profile;
+  const swapUi = t.profile.swapUi;
   const exchangeData = t.rarePearlExchange;
-  const simulationCardText = language === "ID"
-    ? {
-        title: "Status Simulasi",
-        purchases: "Pembelian Simulasi",
-        owned: "Produk Tersimpan",
-        lastSync: "Sinkronisasi Terakhir",
-        empty: "Belum ada transaksi simulasi",
-        openCertificate: "Buka Sertifikat",
-        reset: "Reset Simulasi",
-        certificatesTitle: "Sertifikat Digital",
-        certificatesEmpty: "Belum ada sertifikat yang diterbitkan.",
-        downloadCertificate: "Unduh PDF",
-        verifyCertificate: "Verifikasi",
-        previewCertificate: "Preview"
-      }
-    : language === "ZH"
-      ? {
-          title: "模拟状态",
-          purchases: "模拟购买",
-          owned: "已记录产品",
-          lastSync: "最后同步",
-          empty: "尚无模拟交易",
-          openCertificate: "打开证书",
-          reset: "重置模拟",
-          certificatesTitle: "数字证书",
-          certificatesEmpty: "尚无已签发证书。",
-          downloadCertificate: "下载 PDF",
-          verifyCertificate: "验证",
-          previewCertificate: "预览"
-        }
-      : {
-          title: "Simulation State",
-          purchases: "Simulated Purchases",
-          owned: "Tracked Products",
-          lastSync: "Last Sync",
-          empty: "No simulated transactions yet",
-          openCertificate: "Open Certificate",
-          reset: "Reset Simulation",
-          certificatesTitle: "Digital Certificates",
-          certificatesEmpty: "No certificates issued yet.",
-          downloadCertificate: "Download PDF",
-          verifyCertificate: "Verify",
-          previewCertificate: "Preview"
-        };
+  const simulationCardText = t.profile.simulationCard;
   const portfolio = normalizePortfolio(userData);
   const portfolioValue = portfolio.assets.reduce((sum, asset) => sum + asset.value, 0);
   const levelLimit = getLevelLimit(portfolio.level);
@@ -251,75 +204,51 @@ export default function ProfilePage() {
     tier: portfolio.level,
     simulation: simulationSummary,
   });
-  const membershipCardText = language === "ID"
-    ? {
-        title: "Membership",
-        active: "Aktif",
-        pendingPurchase: "Menunggu Pembelian",
-        approvalRequired: "Menunggu Persetujuan",
-        activeDesc: "Akses membership aktif karena akun terverifikasi sudah memiliki aset simulasi.",
-        pendingPurchaseDesc: "Selesaikan satu pembelian simulasi untuk mengaktifkan membership.",
-        approvalRequiredDesc: "Akun perlu lolos verifikasi sebelum membership bisa diaktifkan.",
-        actionShop: "Mulai dari Shop",
-        actionCertificate: "Lihat Sertifikat"
-      }
-    : language === "ZH"
-      ? {
-          title: "Membership",
-          active: "已激活",
-          pendingPurchase: "等待购买",
-          approvalRequired: "等待审核",
-          activeDesc: "已验证账户拥有模拟资产后，会员访问即激活。",
-          pendingPurchaseDesc: "完成一次模拟购买即可激活会员访问。",
-          approvalRequiredDesc: "账户需要先通过审核才能激活会员访问。",
-          actionShop: "前往商店",
-          actionCertificate: "查看证书"
-        }
-      : {
-          title: "Membership",
-          active: "Active",
-          pendingPurchase: "Pending Purchase",
-          approvalRequired: "Approval Required",
-          activeDesc: "Membership access is active because this verified account already holds a simulated asset.",
-          pendingPurchaseDesc: "Complete one simulated purchase to activate membership access.",
-          approvalRequiredDesc: "The account must be approved before membership access can activate.",
-          actionShop: "Start from Shop",
-          actionCertificate: "View Certificate"
-        };
+  const membershipCardText = t.profile.membershipCard;
 
   const topStats = [
     { label: profileData.valuationTitle, value: formatCurrency(portfolioValue), icon: DollarSign, color: "text-secondary" },
     { label: profileData.assetCount, value: String(portfolio.assets.length), icon: Package, color: "text-primary" },
-    { label: "User Level", value: portfolio.level, icon: ShieldCheck, color: "text-emerald-600" },
-    { label: profileData.swapTitle, value: canSwap ? "Ready" : "Locked", icon: RefreshCw, color: canSwap ? "text-blue-600" : "text-muted-foreground", isStatus: true }
+    { label: swapUi.userLevel, value: portfolio.level, icon: ShieldCheck, color: "text-emerald-600" },
+    { label: profileData.swapTitle, value: canSwap ? swapUi.ready : swapUi.locked, icon: RefreshCw, color: canSwap ? "text-blue-600" : "text-muted-foreground", isStatus: true }
   ];
 
   const handleSwap = () => {
     setSwapMessage("");
+    setSwapMessageType(null);
 
     if (!userData) {
-      setSwapMessage("Please sign in before using SWAP.");
+      setSwapMessage(swapUi.signInRequired);
+      setSwapMessageType("error");
       return;
     }
 
     if (!isApproved) {
-      setSwapMessage("Your account is still awaiting audit approval.");
+      setSwapMessage(swapUi.awaitingApproval);
+      setSwapMessageType("error");
       return;
     }
 
     const amount = Number(swapAmount);
     if (!Number.isFinite(amount) || amount <= 0) {
-      setSwapMessage("Enter a valid swap amount.");
+      setSwapMessage(swapUi.validAmount);
+      setSwapMessageType("error");
       return;
     }
 
     if (amount > portfolio.balance) {
-      setSwapMessage("Insufficient available balance.");
+      setSwapMessage(swapUi.insufficientBalance);
+      setSwapMessageType("error");
       return;
     }
 
     if (amount > levelLimit) {
-      setSwapMessage(`${portfolio.level} accounts can swap up to ${formatCurrency(levelLimit)} per transaction.`);
+      setSwapMessage(
+        swapUi.limitExceeded
+          .replace("{tier}", portfolio.level)
+          .replace("{limit}", formatCurrency(levelLimit)),
+      );
+      setSwapMessageType("error");
       return;
     }
 
@@ -340,7 +269,8 @@ export default function ProfilePage() {
 
     persistUserData(nextUserData);
     setSwapAmount("1000");
-    setSwapMessage(`Swap completed for ${formatCurrency(amount)}.`);
+    setSwapMessage(swapUi.swapCompleted.replace("{amount}", formatCurrency(amount)));
+    setSwapMessageType("success");
   };
 
   return (
@@ -414,7 +344,7 @@ export default function ProfilePage() {
                   </div>
                   <div className="space-y-2">
                     <h2 className="text-xl font-bold text-primary uppercase tracking-wide">
-                      {userData?.name || "Guest User"}
+                      {userData?.name || profileData.guest}
                     </h2>
                     {userData?.id && (
                       <p className="text-[10px] font-bold text-secondary uppercase tracking-[0.2em] mt-1">
@@ -434,14 +364,14 @@ export default function ProfilePage() {
                   </div>
                 </CardHeader>
                 <CardContent className="px-8 pb-8 space-y-6">
-                  <div className="pt-6 border-t border-primary/5 space-y-4">
+                  <dl className="pt-6 border-t border-primary/5 space-y-4">
                     <div className="flex items-center gap-3">
                       <div className="w-8 h-8 rounded-lg bg-primary/5 flex items-center justify-center">
                         <Mail className="w-4 h-4 text-secondary" />
                       </div>
                       <div className="text-xs">
-                        <p className="text-primary/40 font-bold uppercase tracking-widest">{profileData.email}</p>
-                        <p className="text-primary font-medium">{userData?.email || "-"}</p>
+                        <dt className="text-primary/40 font-bold uppercase tracking-widest">{profileData.email}</dt>
+                        <dd className="text-primary font-medium">{userData?.email || "-"}</dd>
                       </div>
                     </div>
                     <div className="flex items-center gap-3">
@@ -449,8 +379,8 @@ export default function ProfilePage() {
                         <IdCard className="w-4 h-4 text-secondary" />
                       </div>
                       <div className="text-xs">
-                        <p className="text-primary/40 font-bold uppercase tracking-widest">Username</p>
-                        <p className="text-primary font-medium">@{userData?.username || "-"}</p>
+                        <dt className="text-primary/40 font-bold uppercase tracking-widest">{profileData.username}</dt>
+                        <dd className="text-primary font-medium">@{userData?.username || "-"}</dd>
                       </div>
                     </div>
                     {userData?.status === 'approved' && (
@@ -459,8 +389,8 @@ export default function ProfilePage() {
                           <ShieldCheck className="w-4 h-4 text-secondary" />
                         </div>
                         <div className="text-xs">
-                          <p className="text-primary/40 font-bold uppercase tracking-widest">STATUS</p>
-                          <p className="font-bold uppercase tracking-widest text-secondary">{portfolio.level}</p>
+                          <dt className="text-primary/40 font-bold uppercase tracking-widest">{t.common.status}</dt>
+                          <dd className="font-bold uppercase tracking-widest text-secondary">{portfolio.level}</dd>
                         </div>
                       </div>
                     )}
@@ -470,12 +400,12 @@ export default function ProfilePage() {
                           <FileImage className="w-4 h-4 text-secondary" />
                         </div>
                         <div className="text-xs">
-                          <p className="text-primary/40 font-bold uppercase tracking-widest">{t.register.idPhotoLabel}</p>
-                          <p className="text-emerald-600 font-bold uppercase tracking-tighter">Document Attached</p>
+                          <dt className="text-primary/40 font-bold uppercase tracking-widest">{t.register.idPhotoLabel}</dt>
+                          <dd className="text-emerald-600 font-bold uppercase tracking-tighter">{profileData.docAttached}</dd>
                         </div>
                       </div>
                     )}
-                  </div>
+                  </dl>
                 </CardContent>
               </Card>
 
@@ -483,35 +413,37 @@ export default function ProfilePage() {
               <div className="md:col-span-2 space-y-8">
                 {/* Portfolio Summary Dashboard */}
                 <div className="space-y-4">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     {topStats.map((stat, i) => (
-                      <Card key={i} className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
-                        <div className="flex flex-col items-center text-center gap-3">
-                          <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
-                            <stat.icon className={cn("w-5 h-5", stat.color)} />
-                          </div>
-                          <div>
-                            <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{stat.label}</p>
-                            <div className="flex items-center justify-center gap-2">
-                              {stat.isStatus && (
-                                <span className={cn(
-                                  "w-2 h-2 rounded-full animate-pulse",
-                                  stat.value === "Ready" ? "bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.6)]" : "bg-destructive shadow-[0_0_8px_rgba(239,68,68,0.6)]"
-                                )} />
-                              )}
-                              <p className="text-lg font-light text-primary tracking-tight">{stat.value}</p>
+                      <li key={i} className="list-none">
+                        <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                          <div className="flex flex-col items-center text-center gap-3">
+                            <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
+                              <stat.icon className={cn("w-5 h-5", stat.color)} />
+                            </div>
+                            <div>
+                              <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{stat.label}</p>
+                              <div className="flex items-center justify-center gap-2">
+                                {stat.isStatus && (
+                                  <span className={cn(
+                                    "w-2 h-2 rounded-full animate-pulse",
+                                    stat.value === swapUi.ready ? "bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.6)]" : "bg-destructive shadow-[0_0_8px_rgba(239,68,68,0.6)]"
+                                  )} />
+                                )}
+                                <p className="text-lg font-light text-primary tracking-tight">{stat.value}</p>
+                              </div>
                             </div>
                           </div>
-                        </div>
-                      </Card>
+                        </Card>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
 
                   <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
                     <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                       <div className="space-y-1">
                         <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.title}</p>
-                        <h3 className="text-2xl font-light text-primary tracking-tight">{simulationSummary.purchaseCount}</h3>
+                        <p className="text-2xl font-light text-primary tracking-tight">{simulationSummary.purchaseCount}</p>
                         <p className="text-sm text-muted-foreground font-light">
                           {simulationSummary.purchaseCount > 0
                             ? `${simulationCardText.owned}: ${simulationSummary.ownedProductIds.join(", ")}`
@@ -539,18 +471,18 @@ export default function ProfilePage() {
                         )}
                       </div>
 
-                      <div className="grid grid-cols-2 gap-4 text-right">
+                      <dl className="grid grid-cols-2 gap-4 text-right">
                         <div className="space-y-1">
-                          <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.purchases}</p>
-                          <p className="text-lg font-light text-primary tracking-tight">{simulationSummary.purchaseCount}</p>
+                          <dt className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.purchases}</dt>
+                          <dd className="text-lg font-light text-primary tracking-tight">{simulationSummary.purchaseCount}</dd>
                         </div>
                         <div className="space-y-1">
-                          <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.lastSync}</p>
-                          <p className="text-sm font-light text-primary tracking-tight">
+                          <dt className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.lastSync}</dt>
+                          <dd className="text-sm font-light text-primary tracking-tight">
                             {simulationSummary.lastPurchasedAt
-                              ? new Date(simulationSummary.lastPurchasedAt).toLocaleDateString()
+                              ? <time dateTime={new Date(simulationSummary.lastPurchasedAt).toISOString()}>{new Date(simulationSummary.lastPurchasedAt).toLocaleDateString()}</time>
                               : "-"}
-                          </p>
+                          </dd>
                         </div>
                         {simulationSummary.purchaseCount > 0 && (
                           <div className="col-span-2 pt-2">
@@ -565,7 +497,7 @@ export default function ProfilePage() {
                             </Button>
                           </div>
                         )}
-                      </div>
+                      </dl>
                     </div>
                   </Card>
 
@@ -573,13 +505,13 @@ export default function ProfilePage() {
                     <div className="space-y-4">
                       <div className="space-y-1">
                         <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{simulationCardText.certificatesTitle}</p>
-                        <h3 className="text-2xl font-light text-primary tracking-tight">{certificates.length}</h3>
+                        <p className="text-2xl font-light text-primary tracking-tight">{certificates.length}</p>
                       </div>
 
                       {certificates.length > 0 ? (
-                        <div className="space-y-3">
+                        <ul className="space-y-3">
                           {certificates.map((certificate) => (
-                            <div
+                            <li
                               key={certificate.id}
                               className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-3xl border border-primary/5 bg-primary/[0.02] p-4"
                             >
@@ -619,9 +551,9 @@ export default function ProfilePage() {
                                   </Link>
                                 </Button>
                               </div>
-                            </div>
+                            </li>
                           ))}
-                        </div>
+                        </ul>
                       ) : (
                         <p className="text-sm text-muted-foreground font-light">{simulationCardText.certificatesEmpty}</p>
                       )}
@@ -652,11 +584,11 @@ export default function ProfilePage() {
                         <DropdownMenu modal={false}>
                           <DropdownMenuTrigger asChild>
                             <Button variant="ghost" className="text-[10px] font-bold uppercase tracking-widest text-secondary hover:text-primary gap-2 h-auto px-4 py-2 rounded-full border border-primary/5">
-                              Top Up <ChevronDown className="w-3 h-3" />
+                              {swapUi.topUp} <ChevronDown className="w-3 h-3" />
                             </Button>
                           </DropdownMenuTrigger>
                           <DropdownMenuContent align="end" className="w-64 rounded-[1.5rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200">
-                            <p className="px-3 py-2 text-[8px] font-bold text-muted-foreground uppercase tracking-widest">Select Provider</p>
+                            <p className="px-3 py-2 text-[8px] font-bold text-muted-foreground uppercase tracking-widest">{swapUi.selectProvider}</p>
                             <DropdownMenuItem className="cursor-pointer font-bold text-[10px] uppercase tracking-widest rounded-xl p-3 flex items-center gap-3 hover:bg-primary/5 hover:text-secondary">
                               <Building2 className="w-4 h-4 text-secondary" />
                               Bank Central Asia (BCA)
@@ -686,12 +618,12 @@ export default function ProfilePage() {
                   <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
                     <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                       <div className="space-y-1">
-                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Account Tier</p>
-                        <h3 className="text-2xl font-light text-primary tracking-widest">{portfolio.level}</h3>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{swapUi.accountTier}</p>
+                        <p className="text-2xl font-light text-primary tracking-widest">{portfolio.level}</p>
                         <p className="text-xs text-muted-foreground font-light italic">{getLevelDescription(portfolio.level)}</p>
                       </div>
                       <div className="text-left md:text-right">
-                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Swap Limit</p>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{swapUi.swapLimit}</p>
                         <p className="text-lg font-light text-secondary">{formatCurrency(levelLimit)}</p>
                       </div>
                     </div>
@@ -710,13 +642,13 @@ export default function ProfilePage() {
                                 ? "bg-amber-500"
                                 : "bg-muted-foreground"
                           )} />
-                          <h3 className="text-2xl font-light text-primary tracking-widest">
+                          <p className="text-2xl font-light text-primary tracking-widest">
                             {membershipSummary.status === "active"
                               ? membershipCardText.active
                               : membershipSummary.status === "pending-purchase"
                                 ? membershipCardText.pendingPurchase
                                 : membershipCardText.approvalRequired}
-                          </h3>
+                          </p>
                         </div>
                         <p className="text-xs text-muted-foreground font-light italic">
                           {membershipSummary.status === "active"
@@ -727,7 +659,7 @@ export default function ProfilePage() {
                         </p>
                       </div>
                       <div className="flex flex-col items-start gap-2 md:items-end">
-                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Tier</p>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{swapUi.tier}</p>
                         <p className="text-lg font-light text-secondary">{membershipSummary.tier}</p>
                         <Button
                           asChild
@@ -829,23 +761,23 @@ export default function ProfilePage() {
           <DialogHeader>
             <DialogTitle className="text-2xl font-light text-primary uppercase tracking-widest">SWAP</DialogTitle>
             <DialogDescription className="font-light italic">
-              Convert available balance into GDP Pearl Credit. Limit: {formatCurrency(levelLimit)} per transaction.
+              {swapUi.dialogDescription.replace("{limit}", formatCurrency(levelLimit))}
             </DialogDescription>
           </DialogHeader>
           <div className="space-y-5 py-2">
             <div className="grid grid-cols-2 gap-3">
               <div className="rounded-2xl bg-primary/5 p-4">
-                <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">Balance</p>
+                <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{swapUi.balance}</p>
                 <p className="text-lg font-light text-primary">{formatCurrency(portfolio.balance)}</p>
               </div>
               <div className="rounded-2xl bg-secondary/10 p-4">
-                <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">Level</p>
+                <p className="text-[9px] font-bold uppercase tracking-widest text-muted-foreground">{swapUi.level}</p>
                 <p className="text-lg font-light text-primary">{portfolio.level}</p>
               </div>
             </div>
             <div className="space-y-2">
               <Label htmlFor="swap-amount" className="text-[10px] font-bold uppercase tracking-widest text-primary/50">
-                Amount
+                {swapUi.amount}
               </Label>
               <Input
                 id="swap-amount"
@@ -859,7 +791,7 @@ export default function ProfilePage() {
             {swapMessage && (
               <p className={cn(
                 "rounded-2xl px-4 py-3 text-xs font-bold uppercase tracking-wider",
-                swapMessage.includes("completed") ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700"
+                swapMessageType === "success" ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700"
               )}>
                 {swapMessage}
               </p>
@@ -867,10 +799,10 @@ export default function ProfilePage() {
           </div>
           <DialogFooter>
             <Button variant="outline" onClick={() => setSwapOpen(false)} className="rounded-full">
-              Close
+              {swapUi.close}
             </Button>
             <Button onClick={handleSwap} className="rounded-full bg-primary px-8">
-              Execute SWAP
+              {swapUi.executeSwap}
             </Button>
           </DialogFooter>
         </DialogContent>

@@ -5,6 +5,7 @@ const EN = {
       about: "About",
       news: "News",
       contact: "Roadmap",
+      scanQr: "Scan QR",
       investor: "Business Partners",
       projects: "Projects",
       governance: "Governance",
@@ -158,6 +159,14 @@ const EN = {
         proofTitle: "User-Facing Output",
         proofArtifactLabel: "proof artifact",
         statusVerified: "Authenticity Verified",
+        proofLabels: {
+          origin: "Origin",
+          rfidUid: "RFID-UID",
+          dnaHash: "DNA-HASH",
+          status: "Status",
+          mintDigitalTwin: "Mint Digital Twin"
+        },
+        originValue: "South Lombok / Farm Cluster 04",
         stages: [
           { stage: "01", title: "Lombok Origin", meta: "Origin Ref", desc: "The asset starts from a clear cultivation source that can be referenced as the initial origin point." },
           { stage: "02", title: "RFID Identity", meta: "RFID UID", desc: "Each pearl receives a unique RFID UID so the physical asset has a trackable identity." },
@@ -361,7 +370,55 @@ const EN = {
       marketStatus: "Market Status",
       logout: "Terminate Session",
       docAttached: "Document Attached",
-      guest: "Guest User"
+      guest: "Guest User",
+      simulationResetMessage: "Simulation state reset for retesting.",
+      simulationCard: {
+        title: "Simulation State",
+        purchases: "Simulated Purchases",
+        owned: "Tracked Products",
+        lastSync: "Last Sync",
+        empty: "No simulated transactions yet",
+        openCertificate: "Open Certificate",
+        reset: "Reset Simulation",
+        certificatesTitle: "Digital Certificates",
+        certificatesEmpty: "No certificates issued yet.",
+        downloadCertificate: "Download PDF",
+        verifyCertificate: "Verify",
+        previewCertificate: "Preview"
+      },
+      membershipCard: {
+        title: "Membership",
+        active: "Active",
+        pendingPurchase: "Pending Purchase",
+        approvalRequired: "Approval Required",
+        activeDesc: "Membership access is active because this verified account already holds a simulated asset.",
+        pendingPurchaseDesc: "Complete one simulated purchase to activate membership access.",
+        approvalRequiredDesc: "The account must be approved before membership access can activate.",
+        actionShop: "Start from Shop",
+        actionCertificate: "View Certificate"
+      },
+      swapUi: {
+        userLevel: "User Level",
+        ready: "Ready",
+        locked: "Locked",
+        signInRequired: "Please sign in before using SWAP.",
+        awaitingApproval: "Your account is still awaiting audit approval.",
+        validAmount: "Enter a valid swap amount.",
+        insufficientBalance: "Insufficient available balance.",
+        limitExceeded: "{tier} accounts can swap up to {limit} per transaction.",
+        swapCompleted: "Swap completed for {amount}.",
+        topUp: "Top Up",
+        selectProvider: "Select Provider",
+        accountTier: "Account Tier",
+        swapLimit: "Swap Limit",
+        tier: "Tier",
+        dialogDescription: "Convert available balance into GDP Pearl Credit. Limit: {limit} per transaction.",
+        balance: "Balance",
+        level: "Level",
+        amount: "Amount",
+        close: "Close",
+        executeSwap: "Execute SWAP"
+      }
     },
     checkout: {
       title: "Secure Checkout",
@@ -450,7 +507,38 @@ const EN = {
           subTitle: "Genesis Digital Authentication",
           subContent: "Our proprietary certification system links the physical pearl to a unique NFT. This digital certificate contains all characteristic data and provenance records, eliminating the risk of counterfeits in the secondary market."
         }
-      ]
+      ],
+      detailCard: {
+        invalidTitle: "Pearl not found",
+        invalidDesc: "The pearl ID you are looking for does not exist in our collection.",
+        browseCollection: "Browse Collection",
+        backToTracking: "Back to Tracking",
+        quality: "Quality",
+        size: "Size",
+        luster: "Luster",
+        premiumCollection: "Premium Collection",
+        perPiece: "per piece",
+        specifications: "Specifications",
+        pearlId: "Pearl ID",
+        color: "Color",
+        shape: "Shape",
+        weight: "Weight",
+        authenticityVerified: "Authenticity Verified",
+        downloadCertificate: "Download Certificate",
+        contactConcierge: "Contact Concierge",
+        provenanceHistory: "View Provenance History",
+        authenticityGuaranteed: "Authenticity Guaranteed",
+        blockchainTracked: "Blockchain Tracked",
+        insuranceAvailable: "Insurance Available",
+        worldwideShipping: "Worldwide Shipping",
+        ownershipRecorded: "Simulated ownership recorded",
+        ownershipDesc: "This certificate is now linked to the simulated purchase stored in your profile.",
+        purchasedOn: "Purchased on",
+        openProfile: "Open Profile",
+        startBuy: "Start Simulated Buy",
+        continueTracking: "View Tracking",
+        simulationNote: "No backend, payment, or wallet integration. Data is stored locally only."
+      }
     },
     news: {
       title: "Ecosystem Updates",
@@ -511,6 +599,7 @@ const EN = {
       backToAbout: "Back to About",
       title: "Company Legal Compliance",
       subtitle: "Standards of Professional Excellence",
+      pdfDocument: "PDF Document",
       sections: [
         { title: "Regulatory Compliance", content: "We strictly adhere to Indonesian maritime laws and international pearl trade standards, ensuring all exports are certified and legal." },
         { title: "Digital Asset Framework", content: "Our tokenization process follows the latest fintech guidelines, providing a secure and regulated path for digital luxury investment." },
@@ -844,6 +933,7 @@ const baseTranslations = {
       about: "Tentang Kami",
       news: "Berita",
       contact: "ROAD MAP",
+      scanQr: "Scan QR",
       investor: "Mitra Bisnis",
       projects: "Proyek",
       governance: "Tata Kelola",
@@ -870,6 +960,9 @@ const baseTranslations = {
       completed: "SELESAI",
       respond: "Balas",
       download: "Unduh"
+    },
+    legalCompany: {
+      pdfDocument: "Dokumen PDF"
     },
     rarePearlExchange: {
       badge: "Pasar Global",
@@ -997,6 +1090,14 @@ const baseTranslations = {
         proofTitle: "Output Yang Dilihat User",
         proofArtifactLabel: "artefak bukti",
         statusVerified: "Keaslian Terverifikasi",
+        proofLabels: {
+          origin: "Origin",
+          rfidUid: "RFID-UID",
+          dnaHash: "DNA-HASH",
+          status: "Status",
+          mintDigitalTwin: "Mint Digital Twin"
+        },
+        originValue: "Lombok Selatan / Farm Cluster 04",
         stages: [
           { stage: "01", title: "Asal Lombok", meta: "Origin Ref", desc: "Aset dimulai dari sumber budidaya yang jelas dan dapat dirujuk sebagai origin awal." },
           { stage: "02", title: "Identitas RFID", meta: "RFID UID", desc: "Setiap mutiara diberi UID RFID agar aset fisik memiliki identitas unik yang bisa dilacak." },
@@ -1257,7 +1358,55 @@ const baseTranslations = {
       marketStatus: "Status Pasar",
       logout: "Akhiri Sesi",
       docAttached: "Dokumen Terlampir",
-      guest: "Pengguna Tamu"
+      guest: "Pengguna Tamu",
+      simulationResetMessage: "Status simulasi direset untuk pengujian ulang.",
+      simulationCard: {
+        title: "Status Simulasi",
+        purchases: "Pembelian Simulasi",
+        owned: "Produk Tersimpan",
+        lastSync: "Sinkronisasi Terakhir",
+        empty: "Belum ada transaksi simulasi",
+        openCertificate: "Buka Sertifikat",
+        reset: "Reset Simulasi",
+        certificatesTitle: "Sertifikat Digital",
+        certificatesEmpty: "Belum ada sertifikat yang diterbitkan.",
+        downloadCertificate: "Unduh PDF",
+        verifyCertificate: "Verifikasi",
+        previewCertificate: "Preview"
+      },
+      membershipCard: {
+        title: "Membership",
+        active: "Aktif",
+        pendingPurchase: "Menunggu Pembelian",
+        approvalRequired: "Menunggu Persetujuan",
+        activeDesc: "Akses membership aktif karena akun terverifikasi sudah memiliki aset simulasi.",
+        pendingPurchaseDesc: "Selesaikan satu pembelian simulasi untuk mengaktifkan membership.",
+        approvalRequiredDesc: "Akun perlu lolos verifikasi sebelum membership bisa diaktifkan.",
+        actionShop: "Mulai dari Shop",
+        actionCertificate: "Lihat Sertifikat"
+      },
+      swapUi: {
+        userLevel: "Level Pengguna",
+        ready: "Siap",
+        locked: "Terkunci",
+        signInRequired: "Silakan login sebelum menggunakan SWAP.",
+        awaitingApproval: "Akun Anda masih menunggu persetujuan audit.",
+        validAmount: "Masukkan nominal swap yang valid.",
+        insufficientBalance: "Saldo tersedia tidak mencukupi.",
+        limitExceeded: "Akun {tier} hanya dapat swap hingga {limit} per transaksi.",
+        swapCompleted: "Swap berhasil untuk {amount}.",
+        topUp: "Top Up",
+        selectProvider: "Pilih Provider",
+        accountTier: "Tier Akun",
+        swapLimit: "Batas Swap",
+        tier: "Tier",
+        dialogDescription: "Konversi saldo tersedia ke GDP Pearl Credit. Batas: {limit} per transaksi.",
+        balance: "Saldo",
+        level: "Level",
+        amount: "Nominal",
+        close: "Tutup",
+        executeSwap: "Eksekusi SWAP"
+      }
     },
     checkout: {
       title: "Pembayaran Aman",
@@ -1408,6 +1557,39 @@ const baseTranslations = {
         ctaButton: "Ajukan Akun Mitra"
       }
     },
+    pearlDetails: {
+      detailCard: {
+        invalidTitle: "Mutiara tidak ditemukan",
+        invalidDesc: "ID mutiara yang Anda cari tidak tersedia dalam koleksi kami.",
+        browseCollection: "Lihat Koleksi",
+        backToTracking: "Kembali ke Tracking",
+        quality: "Kualitas",
+        size: "Ukuran",
+        luster: "Kilau",
+        premiumCollection: "Koleksi Premium",
+        perPiece: "per butir",
+        specifications: "Spesifikasi",
+        pearlId: "ID Mutiara",
+        color: "Warna",
+        shape: "Bentuk",
+        weight: "Berat",
+        authenticityVerified: "Keaslian Terverifikasi",
+        downloadCertificate: "Unduh Sertifikat",
+        contactConcierge: "Hubungi Concierge",
+        provenanceHistory: "Lihat Riwayat Provenans",
+        authenticityGuaranteed: "Garansi Keaslian",
+        blockchainTracked: "Pelacakan Blockchain",
+        insuranceAvailable: "Asuransi Tersedia",
+        worldwideShipping: "Pengiriman Global",
+        ownershipRecorded: "Kepemilikan simulasi tercatat",
+        ownershipDesc: "Sertifikat ini sudah terhubung dengan pembelian simulasi di profil Anda.",
+        purchasedOn: "Dibeli pada",
+        openProfile: "Buka Profil",
+        startBuy: "Mulai Beli Simulasi",
+        continueTracking: "Lihat Tracking",
+        simulationNote: "Tanpa backend, pembayaran, atau wallet nyata. Data hanya disimpan lokal."
+      }
+    },
     checkout: {
       authenticatedBy: "Diautentikasi oleh GDP Protocol",
       productDetailTitle: "Detail Produk",
@@ -1447,7 +1629,7 @@ const baseTranslations = {
     }
   },
   ZH: { 
-    nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", investor: "商业伙伴", projects: "项目", governance: "公司治理", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资者", admin: "管理门户" }, 
+    nav: { home: "首页", about: "关于我们", news: "新闻", contact: "路线图", scanQr: "扫码", investor: "商业伙伴", projects: "项目", governance: "公司治理", shop: "商店", services: "服务", profile: "个人资料", login: "登录", register: "注册", logout: "注销", getStarted: "投资者", admin: "管理门户" }, 
     common: { backToTop: "顶部", back: "返回", previousSlide: "上一张幻灯片", nextSlide: "下一张幻灯片", approve: "批准", reject: "拒绝", view: "查看", status: "状态", searchPlaceholder: "搜索资产或用户...", live: "实时", completed: "已完成", respond: "回复", download: "下载" },
     hero: {
       badge: "重塑数字优雅",
@@ -1604,6 +1786,21 @@ const baseTranslations = {
       legalDocuments: "法律文件",
       legalDocumentsDesc: "下载公司官方文件与认证资料",
       legalDocumentsDisclaimer: "当前文件为 MVP 占位版本并会定期更新。如需最新正式版本，请直接联系我们。",
+      provenance: {
+        flowTitle: "技术溯源图",
+        flowSubtitle: "从养殖来源到凭证页面，展示 RFID 与区块链协同运作的完整流程。",
+        proofTitle: "用户可见输出",
+        proofArtifactLabel: "凭证页面",
+        statusVerified: "真伪已验证",
+        proofLabels: {
+          origin: "产地",
+          rfidUid: "RFID-UID",
+          dnaHash: "DNA-HASH",
+          status: "状态",
+          mintDigitalTwin: "铸造数字孪生"
+        },
+        originValue: "南龙目岛 / 养殖集群 04"
+      },
       documents: {
         aktaPendirian: {
           title: "公司设立契约",
@@ -1663,6 +1860,7 @@ const baseTranslations = {
       backToAbout: "返回公司简介",
       title: "公司法律合规",
       subtitle: "专业卓越标准",
+      pdfDocument: "PDF 文件",
       sections: [
         { title: "监管合规", content: "我们严格遵守印尼海事法律与国际珍珠贸易标准，确保所有出口均获得认证并合法合规。" },
         { title: "数字资产框架", content: "我们的代币化流程遵循最新金融科技指引，为数字奢华投资提供安全且受监管的路径。" },
@@ -1923,7 +2121,55 @@ const baseTranslations = {
       marketStatus: "市场状态",
       logout: "终止会话",
       docAttached: "文件已附上",
-      guest: "访客用户"
+      guest: "访客用户",
+      simulationResetMessage: "模拟状态已重置，可重新测试。",
+      simulationCard: {
+        title: "模拟状态",
+        purchases: "模拟购买",
+        owned: "已记录产品",
+        lastSync: "最后同步",
+        empty: "尚无模拟交易",
+        openCertificate: "打开证书",
+        reset: "重置模拟",
+        certificatesTitle: "数字证书",
+        certificatesEmpty: "尚无已签发证书。",
+        downloadCertificate: "下载 PDF",
+        verifyCertificate: "验证",
+        previewCertificate: "预览"
+      },
+      membershipCard: {
+        title: "Membership",
+        active: "已激活",
+        pendingPurchase: "等待购买",
+        approvalRequired: "等待审核",
+        activeDesc: "已验证账户拥有模拟资产后，会员访问即激活。",
+        pendingPurchaseDesc: "完成一次模拟购买即可激活会员访问。",
+        approvalRequiredDesc: "账户需要先通过审核才能激活会员访问。",
+        actionShop: "前往商店",
+        actionCertificate: "查看证书"
+      },
+      swapUi: {
+        userLevel: "用户等级",
+        ready: "就绪",
+        locked: "锁定",
+        signInRequired: "请先登录再使用 SWAP。",
+        awaitingApproval: "您的账户仍在等待审核批准。",
+        validAmount: "请输入有效的兑换金额。",
+        insufficientBalance: "可用余额不足。",
+        limitExceeded: "{tier} 账户每笔最多可兑换 {limit}。",
+        swapCompleted: "已完成 {amount} 的 SWAP。",
+        topUp: "充值",
+        selectProvider: "选择服务商",
+        accountTier: "账户等级",
+        swapLimit: "兑换上限",
+        tier: "等级",
+        dialogDescription: "将可用余额转换为 GDP Pearl Credit。每笔上限：{limit}。",
+        balance: "余额",
+        level: "等级",
+        amount: "金额",
+        close: "关闭",
+        executeSwap: "执行 SWAP"
+      }
     },
     checkout: {
       title: "安全结账",
@@ -1998,7 +2244,38 @@ const baseTranslations = {
           subTitle: "Genesis 数字认证",
           subContent: "我们的专有认证系统将实体珍珠与唯一 NFT 关联。该数字证书包含所有特性数据和溯源记录，消除了二级市场中的仿冒风险。"
         }
-      ]
+      ],
+      detailCard: {
+        invalidTitle: "未找到珍珠",
+        invalidDesc: "您查找的珍珠 ID 不在当前收藏中。",
+        browseCollection: "浏览系列",
+        backToTracking: "返回追踪",
+        quality: "品质",
+        size: "尺寸",
+        luster: "光泽",
+        premiumCollection: "高级藏品",
+        perPiece: "每颗",
+        specifications: "规格",
+        pearlId: "珍珠 ID",
+        color: "颜色",
+        shape: "形状",
+        weight: "重量",
+        authenticityVerified: "真伪已验证",
+        downloadCertificate: "下载证书",
+        contactConcierge: "联系礼宾团队",
+        provenanceHistory: "查看溯源记录",
+        authenticityGuaranteed: "真品保障",
+        blockchainTracked: "区块链追踪",
+        insuranceAvailable: "可提供保险",
+        worldwideShipping: "全球配送",
+        ownershipRecorded: "模拟所有权已记录",
+        ownershipDesc: "此证书已连接到您个人资料中的模拟购买记录。",
+        purchasedOn: "购买时间",
+        openProfile: "打开资料",
+        startBuy: "开始模拟购买",
+        continueTracking: "查看追踪",
+        simulationNote: "无后端、无真实支付、无钱包集成。数据仅保存在本地。"
+      }
     },
     news: {
       title: "生态动态",
@@ -2180,15 +2457,6 @@ const baseTranslations = {
         { stage: "05", title: "技术凭证", meta: "Proof Screen", desc: "用户可在凭证页面查看产地、RFID-UID、DNA-HASH 与验证状态。" }
       ]
     },
-    about: {
-      provenance: {
-        flowTitle: "技术溯源图",
-        flowSubtitle: "从养殖来源到凭证页面，展示 RFID 与区块链协同运作的完整流程。",
-        proofTitle: "用户可见输出",
-        proofArtifactLabel: "凭证页面",
-        statusVerified: "真伪已验证"
-      }
-    }
   },
   ES: { 
     nav: { home: "Inicio", about: "Nosotros", news: "Noticias", contact: "Hoja de Ruta", investor: "Socios", projects: "Proyectos", shop: "Tienda", services: "Servicios", profile: "Perfil", login: "Ingresar", register: "Registro", logout: "Cerrar Sesión", getStarted: "Inversor" }, 
