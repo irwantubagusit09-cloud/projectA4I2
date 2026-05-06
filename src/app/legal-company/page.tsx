@@ -3,15 +3,39 @@
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
-import { Scale, ArrowLeft, ShieldCheck, FileText } from "lucide-react";
+import { Scale, ArrowLeft, ShieldCheck, FileText, Download } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 
 export default function LegalCompanyPage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [mounted, setMounted] = useState(false);
+
+  const legalDocumentLabel = language === "ID"
+    ? "Dokumen PDF"
+    : language === "ZH"
+      ? "PDF 文件"
+      : "PDF Document";
+  const legalDocuments = [
+    {
+      key: "aktaPendirian",
+      href: "/documents/akta-pendirian-gdp.pdf",
+    },
+    {
+      key: "suratDomisili",
+      href: "/documents/surat-domisili-gdp.pdf",
+    },
+    {
+      key: "nib",
+      href: "/documents/nib-gdp.pdf",
+    },
+    {
+      key: "sertifikatCompliance",
+      href: "/documents/sertifikat-compliance-gdp.pdf",
+    },
+  ] as const;
 
   useEffect(() => {
     setMounted(true);
@@ -66,6 +90,48 @@ export default function LegalCompanyPage() {
                       </p>
                     </Card>
                   ))}
+                </div>
+
+                <div className="rounded-[2.5rem] border border-primary/10 bg-primary/5 p-8 md:p-10 shadow-inner">
+                  <div className="space-y-3 text-center">
+                    <p className="text-xs font-bold uppercase tracking-[0.28em] text-secondary">{t.about.legalDocuments}</p>
+                    <h2 className="text-2xl md:text-3xl font-light tracking-widest uppercase text-primary">{t.about.legalDocuments}</h2>
+                    <p className="text-sm md:text-base font-light italic leading-relaxed text-muted-foreground">{t.about.legalDocumentsDesc}</p>
+                  </div>
+
+                  <div className="mt-8 grid gap-4 md:grid-cols-2">
+                    {legalDocuments.map((document) => {
+                      const documentCopy = t.about.documents[document.key];
+
+                      return (
+                        <Card key={document.key} className="border-primary/10 bg-white text-primary shadow-lg">
+                          <CardContent className="flex h-full flex-col gap-5 p-6">
+                            <div className="flex items-start gap-4">
+                              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-secondary/30 bg-primary/5">
+                                <FileText className="h-5 w-5 text-secondary" />
+                              </div>
+                              <div className="space-y-2">
+                                <h3 className="text-base font-semibold uppercase tracking-[0.14em] text-primary">{documentCopy.title}</h3>
+                                <p className="text-sm leading-7 font-light text-muted-foreground">{documentCopy.desc}</p>
+                              </div>
+                            </div>
+
+                            <div className="mt-auto flex items-center justify-between gap-3 border-t border-primary/10 pt-4">
+                              <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-secondary/85">{legalDocumentLabel}</span>
+                              <Button asChild variant="secondary" className="gap-2 rounded-full bg-primary text-white hover:bg-secondary hover:text-primary">
+                                <a href={document.href} download>
+                                  <Download className="h-4 w-4" />
+                                  {t.common.download}
+                                </a>
+                              </Button>
+                            </div>
+                          </CardContent>
+                        </Card>
+                      );
+                    })}
+                  </div>
+
+                  <p className="mt-6 text-center text-xs font-light leading-6 text-muted-foreground">{t.about.legalDocumentsDisclaimer}</p>
                 </div>
 
                 <div className="bg-primary rounded-[3rem] p-12 text-white relative overflow-hidden shadow-xl text-center">

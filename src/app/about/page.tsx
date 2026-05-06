@@ -5,10 +5,8 @@ import { Footer } from "@/components/footer";
 import { About } from "@/components/about";
 import { useLanguage } from "@/context/language-context";
 import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import { useState, useEffect } from "react";
 import Image from "next/image";
-import { Download, FileText } from "lucide-react";
 
 export default function AboutPage() {
   const { t, language } = useLanguage();
@@ -114,29 +112,6 @@ export default function AboutPage() {
         { label: "Status", value: "Authenticity Verified" }
       ];
   const proofArtifactLabel = language === "ID" ? "artefak bukti" : "proof artifact";
-  const legalDocumentLabel = language === "ID"
-    ? "Dokumen PDF"
-    : language === "ZH"
-      ? "PDF 文件"
-      : "PDF Document";
-  const legalDocuments = [
-    {
-      key: "aktaPendirian",
-      href: "/documents/akta-pendirian-gdp.pdf",
-    },
-    {
-      key: "suratDomisili",
-      href: "/documents/surat-domisili-gdp.pdf",
-    },
-    {
-      key: "nib",
-      href: "/documents/nib-gdp.pdf",
-    },
-    {
-      key: "sertifikatCompliance",
-      href: "/documents/sertifikat-compliance-gdp.pdf",
-    },
-  ] as const;
 
   return (
     <main className="min-h-screen bg-background relative">
@@ -197,53 +172,6 @@ export default function AboutPage() {
           <About isHomePage={false} />
         </div>
 
-        <section className="pb-24 bg-transparent">
-          <div className="container mx-auto px-6">
-            <div className="max-w-5xl mx-auto rounded-[2.5rem] border border-white/15 bg-primary/75 p-8 md:p-10 backdrop-blur-md shadow-2xl">
-              <div className="space-y-3 text-center">
-                <p className="text-xs font-bold uppercase tracking-[0.28em] text-secondary">{t.about.legalDocuments}</p>
-                <h2 className="text-2xl md:text-3xl font-light tracking-widest uppercase text-white">{t.about.legalDocuments}</h2>
-                <p className="text-sm md:text-base font-light italic leading-relaxed text-white/80">{t.about.legalDocumentsDesc}</p>
-              </div>
-
-              <div className="mt-8 grid gap-4 md:grid-cols-2">
-                {legalDocuments.map((document) => {
-                  const documentCopy = t.about.documents[document.key];
-
-                  return (
-                    <Card key={document.key} className="border-white/10 bg-white/10 backdrop-blur-sm text-white shadow-lg">
-                      <CardContent className="flex h-full flex-col gap-5 p-6">
-                        <div className="flex items-start gap-4">
-                          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-secondary/30 bg-primary/60">
-                            <FileText className="h-5 w-5 text-secondary" />
-                          </div>
-                          <div className="space-y-2">
-                            <h3 className="text-base font-semibold uppercase tracking-[0.14em] text-white">{documentCopy.title}</h3>
-                            <p className="text-sm leading-7 font-light text-white/75">{documentCopy.desc}</p>
-                          </div>
-                        </div>
-
-                        <div className="mt-auto flex items-center justify-between gap-3 border-t border-white/10 pt-4">
-                          <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-secondary/85">{legalDocumentLabel}</span>
-                          <Button asChild variant="secondary" className="gap-2 rounded-full bg-white text-primary hover:bg-secondary hover:text-primary">
-                            <a href={document.href} download>
-                              <Download className="h-4 w-4" />
-                              {t.common.download}
-                            </a>
-                          </Button>
-                        </div>
-                      </CardContent>
-                    </Card>
-                  );
-                })}
-              </div>
-
-              <p className="mt-6 text-center text-xs font-light leading-6 text-white/65">{t.about.legalDocumentsDisclaimer}</p>
-            </div>
-          </div>
-        </section>
-
-        {/* Additional Values/Vision Section */}
         <section className="py-24 bg-primary/80 text-white backdrop-blur-md">
           <div className="container mx-auto px-6">
             <div className="grid xl:grid-cols-[minmax(0,1.35fr)_minmax(320px,0.65fr)] gap-16 items-start">
@@ -253,58 +181,55 @@ export default function AboutPage() {
                   {renderRfidText(t.about.rfidText)}
                 </div>
                 <div className="rounded-[2rem] border border-white/15 bg-black/10 p-6 md:p-8 space-y-6">
-                  <div className="space-y-2">
-                    <p className="text-xs font-bold uppercase tracking-[0.22em] text-secondary">{flowTitle}</p>
-                    <p className="text-sm leading-7 text-primary-foreground/75 font-light not-italic">{flowSubtitle}</p>
+                  <div className="space-y-3">
+                    <p className="text-xs font-bold uppercase tracking-[0.24em] text-secondary">{t.about.systemBadge}</p>
+                    <h3 className="text-2xl font-light uppercase tracking-[0.2em] text-white">{flowTitle}</h3>
+                    <p className="text-sm md:text-base leading-7 text-primary-foreground/75 font-light italic">{flowSubtitle}</p>
                   </div>
-                  <div className="relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.02))] p-5 md:p-6">
-                    <div
-                      className="absolute inset-0 opacity-30"
-                      style={{
-                        backgroundImage:
-                          "linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px)",
-                        backgroundSize: "24px 24px",
-                      }}
-                    />
-                    <div className="relative">
-                      <div className="absolute bottom-6 left-[1.1rem] top-6 w-px bg-gradient-to-b from-secondary/20 via-secondary/70 to-secondary/20 xl:left-12 xl:right-12 xl:top-[3.05rem] xl:h-px xl:w-auto" />
-                      <div className="grid gap-5 xl:grid-cols-5 xl:gap-4">
-                        {technicalFlow.map((step, index) => (
-                          <div key={step.title} className="relative pl-10 xl:pl-0 xl:pt-10">
-                            <div className="absolute left-0 top-7 flex h-9 w-9 items-center justify-center rounded-full border border-secondary/40 bg-primary text-[10px] font-bold tracking-[0.18em] text-secondary shadow-[0_0_0_6px_rgba(255,255,255,0.04)] xl:left-1/2 xl:top-0 xl:-translate-x-1/2">
-                              {step.stage}
-                            </div>
-                            <div className="rounded-[1.4rem] border border-white/15 bg-white/10 p-5 backdrop-blur-sm min-h-full">
-                              <div className="mb-3 flex items-center justify-between gap-3">
-                                <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-secondary/80">{step.meta}</p>
-                                <span className="h-px flex-1 bg-gradient-to-r from-secondary/30 to-transparent" />
-                              </div>
-                              <h3 className="text-sm font-bold uppercase tracking-[0.16em] text-white">{step.title}</h3>
-                              <p className="mt-3 text-sm leading-7 text-primary-foreground/80 font-light not-italic">{step.desc}</p>
-                              {index === technicalFlow.length - 1 && (
-                                <div className="mt-5 rounded-[1rem] border border-secondary/20 bg-slate-950/70 p-4 shadow-inner shadow-black/20">
-                                  <div className="flex items-center gap-2 border-b border-white/10 pb-3">
-                                    <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
-                                    <span className="h-2.5 w-2.5 rounded-full bg-amber-300/80" />
-                                    <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
-                                    <span className="ml-2 text-[10px] font-bold uppercase tracking-[0.22em] text-white/45">{proofArtifactLabel}</span>
-                                  </div>
-                                  <div className="mt-4 space-y-2.5 font-mono text-[11px] leading-6 text-emerald-200/90">
-                                    {proofConsole.map((item) => (
-                                      <div key={item.label} className="flex items-start justify-between gap-4 border-b border-white/5 pb-2 last:border-b-0 last:pb-0">
-                                        <span className="text-white/45">{item.label}</span>
-                                        <span className="text-right text-emerald-200">{item.value}</span>
-                                      </div>
-                                    ))}
-                                  </div>
-                                </div>
-                              )}
-                            </div>
+
+                  <div className="relative">
+                    <div className="absolute bottom-6 left-[1.1rem] top-6 w-px bg-gradient-to-b from-secondary/20 via-secondary/70 to-secondary/20 xl:left-12 xl:right-12 xl:top-[3.05rem] xl:h-px xl:w-auto" />
+                    <div className="grid gap-5 xl:grid-cols-5 xl:gap-4">
+                      {technicalFlow.map((step, index) => (
+                        <div key={step.title} className="relative pl-10 xl:pl-0 xl:pt-10">
+                          <div className="absolute left-0 top-7 flex h-9 w-9 items-center justify-center rounded-full border border-secondary/40 bg-primary text-[10px] font-bold tracking-[0.18em] text-secondary shadow-[0_0_0_6px_rgba(255,255,255,0.04)] xl:left-1/2 xl:top-0 xl:-translate-x-1/2">
+                            {step.stage}
                           </div>
-                        ))}
-                      </div>
+                          <div className="rounded-[1.4rem] border border-white/15 bg-white/10 p-5 backdrop-blur-sm min-h-full">
+                            <div className="mb-3 flex items-center justify-between gap-3">
+                              <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-secondary/80">{step.meta}</p>
+                              <span className="h-px flex-1 bg-gradient-to-r from-secondary/30 to-transparent" />
+                            </div>
+                            <h3 className="text-sm font-bold uppercase tracking-[0.16em] text-white">{step.title}</h3>
+                            <p className="mt-3 text-sm leading-7 text-primary-foreground/80 font-light not-italic">{step.desc}</p>
+                            {index === technicalFlow.length - 1 && (
+                              <div className="mt-5 rounded-[1rem] border border-secondary/20 bg-slate-950/70 p-4 shadow-inner shadow-black/20">
+                                <div className="flex items-center gap-2 border-b border-white/10 pb-3">
+                                  <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
+                                  <span className="h-2.5 w-2.5 rounded-full bg-amber-300/80" />
+                                  <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
+                                  <span className="ml-2 text-[10px] font-bold uppercase tracking-[0.22em] text-white/45">{proofArtifactLabel}</span>
+                                </div>
+                                <div className="mt-4 space-y-2.5 font-mono text-[11px] leading-6 text-emerald-200/90">
+                                  {proofConsole.map((item) => (
+                                    <div key={item.label} className="flex items-start justify-between gap-4 border-b border-white/5 pb-2 last:border-b-0 last:pb-0">
+                                      <span className="text-white/45">{item.label}</span>
+                                      <span className="text-right text-emerald-200">{item.value}</span>
+                                    </div>
+                                  ))}
+                                </div>
+                              </div>
+                            )}
+                          </div>
+                        </div>
+                      ))}
                     </div>
                   </div>
+                </div>
+              </div>
+
+              <div className="space-y-8 animate-fade-in [animation-delay:200ms]">
+                <div className="rounded-[2rem] border border-white/15 bg-white/10 p-6 md:p-8 backdrop-blur-sm space-y-6">
                   <div className="rounded-[1.5rem] border border-secondary/20 bg-white/10 p-5 space-y-4">
                     <p className="text-xs font-bold uppercase tracking-[0.22em] text-secondary">{proofTitle}</p>
                     <div className="flex flex-wrap gap-2">
@@ -318,33 +243,34 @@ export default function AboutPage() {
                       ))}
                     </div>
                   </div>
-                </div>
-                <div className="grid grid-cols-2 gap-8 pt-8">
-                  <div className="space-y-2">
-                    <p className="text-3xl font-light text-secondary">2018</p>
-                    <p className="text-sm uppercase tracking-widest text-primary-foreground/70 font-light">{t.about.historyTitle}</p>
+
+                  <div className="grid grid-cols-2 gap-8 pt-2">
+                    <div className="space-y-2">
+                      <p className="text-3xl font-light text-secondary">2018</p>
+                      <p className="text-sm uppercase tracking-widest text-primary-foreground/70 font-light">{t.about.historyTitle}</p>
+                    </div>
+                    <div className="space-y-2">
+                      <p className="text-3xl font-light text-secondary">Elite</p>
+                      <p className="text-sm uppercase tracking-widest text-primary-foreground/70 font-light">{t.about.teamTitle}</p>
+                    </div>
                   </div>
-                  <div className="space-y-2">
-                    <p className="text-3xl font-light text-secondary">Elite</p>
-                    <p className="text-sm uppercase tracking-widest text-primary-foreground/70 font-light">{t.about.teamTitle}</p>
-                  </div>
                 </div>
-              </div>
-              
-              <div className="grid gap-6">
-                {[
-                  { title: t.about.features.security.title, desc: t.about.features.security.desc },
-                  { title: t.about.features.precision.title, desc: t.about.features.precision.desc }
-                ].map((item, i) => (
-                  <Card key={i} className="bg-white/10 border-white/20 text-white hover:bg-white/20 transition-colors animate-fade-in backdrop-blur-sm" style={{ animationDelay: `${(i + 1) * 200}ms` }}>
-                    <CardContent className="p-8">
-                      <div>
-                        <h3 className="text-xl font-light mb-2 text-secondary tracking-wider uppercase">{item.title}</h3>
-                        <p className="text-primary-foreground/80 leading-relaxed font-light italic">{item.desc}</p>
-                      </div>
-                    </CardContent>
-                  </Card>
-                ))}
+
+                <div className="grid gap-6">
+                  {[
+                    { title: t.about.features.security.title, desc: t.about.features.security.desc },
+                    { title: t.about.features.precision.title, desc: t.about.features.precision.desc }
+                  ].map((item, i) => (
+                    <Card key={i} className="bg-white/10 border-white/20 text-white hover:bg-white/20 transition-colors animate-fade-in backdrop-blur-sm" style={{ animationDelay: `${(i + 1) * 200}ms` }}>
+                      <CardContent className="p-8">
+                        <div>
+                          <h3 className="text-xl font-light mb-2 text-secondary tracking-wider uppercase">{item.title}</h3>
+                          <p className="text-primary-foreground/80 leading-relaxed font-light italic">{item.desc}</p>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
