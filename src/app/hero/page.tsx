@@ -28,7 +28,7 @@ export default function Hero() {
             alt={heroImageData.description}
             fill
             unoptimized
-            className="object-cover object-center scale-100 group-hover:scale-105 transition-transform duration-[2000ms] ease-out"
+            className="object-cover object-center scale-100 group-hover:scale-105 transition-transform [transition-duration:2000ms] ease-out"
             priority
             data-ai-hint={heroImageData.imageHint}
           />

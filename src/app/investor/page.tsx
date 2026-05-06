@@ -127,7 +127,7 @@ export default function InvestorPage() {
                               fill 
                               sizes="(max-width: 768px) 50vw, 20vw"
                               className={cn(
-                                "transition-transform duration-[2000ms]",
+                                "transition-transform [transition-duration:2000ms]",
                                 item.name === "ABI PEARL" 
                                   ? "object-contain p-4" 
                                   : "object-cover scale-105 group-hover:scale-110"
@@ -166,7 +166,7 @@ export default function InvestorPage() {
                               fill 
                               sizes="(max-width: 768px) 50vw, 20vw"
                               className={cn(
-                                "transition-transform duration-[2000ms]",
+                                "transition-transform [transition-duration:2000ms]",
                                 item.name === "ABI PEARL" 
                                   ? "object-contain p-4" 
                                   : "object-cover scale-105 group-hover:scale-110"

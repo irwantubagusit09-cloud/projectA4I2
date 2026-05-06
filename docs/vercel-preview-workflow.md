@@ -3,7 +3,7 @@
 Target workflow:
 
 ```text
-local workspace -> GitHub repo -> Vercel Preview Deployment
+local workspace -> GitHub repo -> QA Gate (GitHub Actions) -> Vercel Preview/Production
 ```
 
 ## One-Time Setup
@@ -52,9 +52,36 @@ local workspace -> GitHub repo -> Vercel Preview Deployment
 
 4. Open the Preview URL from the Vercel dashboard or GitHub deployment check.
 
+## QA Gate (Required)
+
+This repository now has a GitHub Actions smoke gate:
+
+```text
+.github/workflows/e2e-smoke-gate.yml
+```
+
+The workflow runs these automated checks on PR to `main` and on push to `main`:
+
+```text
+npm run test:e2e:smoke
+```
+
+That command executes the two regression specs:
+
+```text
+tests/e2e/simulation-checkout-flow.spec.ts
+tests/e2e/scan-tracking-flow.spec.ts
+```
+
+Recommended repository policy:
+
+1. Enable branch protection on `main`.
+2. Require the `E2E Smoke Gate / smoke-e2e` status check to pass before merge.
+3. Keep Vercel auto-deploy from `main` enabled.
+
 ## Production Deployment Flow
 
-Push or merge to `main` after preview is accepted:
+Push or merge to `main` after preview is accepted and the QA gate is green:
 
 ```bash
 git checkout main
@@ -79,5 +106,5 @@ npm run vercel:deploy
 But for this project, prefer GitHub-triggered deployments so the source of truth remains:
 
 ```text
-local -> GitHub -> Vercel
+local -> GitHub -> QA Gate -> Vercel
 ```

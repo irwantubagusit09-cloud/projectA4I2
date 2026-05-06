@@ -49,6 +49,7 @@ export default function PearlDetailsPage() {
                       src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                       alt="GDP Logo" 
                       fill
+                      sizes="224px"
                       className="object-cover"
                     />
                   </div>
@@ -90,6 +91,7 @@ export default function PearlDetailsPage() {
                               src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                               alt="GDP Logo" 
                               fill
+                              sizes="64px"
                               className="object-cover"
                             />
                           </div>
@@ -159,6 +161,7 @@ export default function PearlDetailsPage() {
                       src={luxuryShowcaseImage.imageUrl} 
                       alt={luxuryShowcaseImage.description} 
                       fill 
+                      sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                       data-ai-hint={luxuryShowcaseImage.imageHint}
                     />

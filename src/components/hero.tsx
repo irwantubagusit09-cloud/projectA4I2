@@ -38,8 +38,9 @@ export function Hero() {
             src={heroImageData.imageUrl}
             alt={heroImageData.description}
             fill
+            sizes="100vw"
             unoptimized
-            className="object-cover object-center scale-100 group-hover:scale-105 transition-transform duration-[2000ms] ease-out"
+            className="object-cover object-center scale-100 group-hover:scale-105 transition-transform [transition-duration:2000ms] ease-out"
             priority
             data-ai-hint={heroImageData.imageHint}
           />

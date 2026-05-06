@@ -136,6 +136,7 @@ export function About({ isHomePage = false }: AboutProps) {
                                   src={value.imageUrl}
                                   alt={value.title}
                                   fill
+                                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 80vw, 33vw"
                                   className="object-cover"
                                   data-ai-hint={value.imageHint}
                                   priority={i < 3}

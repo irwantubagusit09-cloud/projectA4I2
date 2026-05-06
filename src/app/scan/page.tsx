@@ -19,6 +19,8 @@ export default function ScanPage() {
   const copy = t.scanner;
   const [manualValue, setManualValue] = React.useState("");
   const [manualError, setManualError] = React.useState<string | null>(null);
+  const manualInputRef = React.useRef<HTMLInputElement | null>(null);
+  const manualFormTitleId = "manual-tracking-title";
   const helperTextId = "manual-pearl-id-helper";
   const errorTextId = "manual-pearl-id-error";
 
@@ -27,6 +29,7 @@ export default function ScanPage() {
 
     if (!pearlId) {
       setManualError(copy.invalidManual);
+      manualInputRef.current?.focus();
       return;
     }
 
@@ -65,6 +68,9 @@ export default function ScanPage() {
                     </div>
                   </div>
 
+                  <div aria-live="polite" aria-atomic="true" className="sr-only" role="status">
+                    {/* Scanner status updates for screen readers */}
+                  </div>
                   <QRScanner
                     labels={{
                       loading: copy.loading,
@@ -91,15 +97,22 @@ export default function ScanPage() {
                       <p className="text-xs font-bold uppercase tracking-[0.24em]">{copy.manualTitle}</p>
                     </div>
                     <div className="space-y-2">
-                      <h2 className="text-2xl font-light uppercase tracking-[0.16em]">{copy.manualTitle}</h2>
+                      <h2 id={manualFormTitleId} className="text-2xl font-light uppercase tracking-[0.16em]">{copy.manualTitle}</h2>
                       <p className="text-sm font-light leading-7 text-white/75">{copy.manualDesc}</p>
                     </div>
 
                     <form
+                      aria-labelledby={manualFormTitleId}
                       className="space-y-4"
+                      role="form"
                       onSubmit={(event) => {
                         event.preventDefault();
-                        openTracking(manualValue);
+                        if (manualValue.trim()) {
+                          openTracking(manualValue);
+                        } else {
+                          setManualError(copy.invalidManual);
+                          manualInputRef.current?.focus();
+                        }
                       }}
                     >
                       <div className="space-y-2">
@@ -107,6 +120,7 @@ export default function ScanPage() {
                           {copy.inputLabel}
                         </label>
                         <Input
+                          ref={manualInputRef}
                           id="manual-pearl-id"
                           value={manualValue}
                           aria-describedby={manualError ? `${helperTextId} ${errorTextId}` : helperTextId}
@@ -129,7 +143,11 @@ export default function ScanPage() {
                         </p>
                       )}
 
-                      <Button type="submit" className="h-12 w-full rounded-full bg-secondary text-primary hover:bg-white">
+                      <Button
+                        type="submit"
+                        className="h-12 w-full rounded-full bg-secondary text-primary hover:bg-white"
+                        aria-label={`${copy.submit}: ${manualValue || copy.inputPlaceholder}`}
+                      >
                         {copy.submit}
                       </Button>
                     </form>

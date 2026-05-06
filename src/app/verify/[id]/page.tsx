@@ -56,24 +56,26 @@ export default function VerifyCertificatePage() {
                       <p className="text-sm font-bold uppercase tracking-widest text-emerald-700">VALID (simulation)</p>
                     </div>
 
-                    <div className="grid gap-4 text-left max-w-xl mx-auto rounded-[2rem] border border-primary/5 bg-primary/[0.02] p-6 md:grid-cols-2">
+                    <dl className="grid gap-4 text-left max-w-xl mx-auto rounded-[2rem] border border-primary/5 bg-primary/[0.02] p-6 md:grid-cols-2">
                       <div className="space-y-1">
-                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Owner</p>
-                        <p className="text-base font-light text-primary">{certificate.ownerName}</p>
+                        <dt className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Owner</dt>
+                        <dd className="text-base font-light text-primary">{certificate.ownerName}</dd>
                       </div>
                       <div className="space-y-1">
-                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Product</p>
-                        <p className="text-base font-light text-primary">{certificate.productName}</p>
+                        <dt className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Product</dt>
+                        <dd className="text-base font-light text-primary">{certificate.productName}</dd>
                       </div>
                       <div className="space-y-1">
-                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Certificate Number</p>
-                        <p className="text-base font-light text-primary">{certificate.certificateNumber}</p>
+                        <dt className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Certificate Number</dt>
+                        <dd className="text-base font-light text-primary">{certificate.certificateNumber}</dd>
                       </div>
                       <div className="space-y-1">
-                        <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Issued Date</p>
-                        <p className="text-base font-light text-primary">{new Date(certificate.issuedAt).toLocaleDateString()}</p>
+                        <dt className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Issued Date</dt>
+                        <dd className="text-base font-light text-primary">
+                          <time dateTime={new Date(certificate.issuedAt).toISOString()}>{new Date(certificate.issuedAt).toLocaleDateString()}</time>
+                        </dd>
                       </div>
-                    </div>
+                    </dl>
 
                     <div className="flex flex-col sm:flex-row justify-center gap-3">
                       <Button asChild className="rounded-full bg-primary px-6 uppercase tracking-widest text-xs font-bold">

@@ -80,11 +80,11 @@ export default function ProductCategoryPage() {
           </div>
 
           {/* Product Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20 max-w-[1400px] mx-auto">
+          <ul className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20 max-w-[1400px] mx-auto">
             {categoryData.items.map((item: any, i: number) => {
               const imageSrc = productImages[i % productImages.length];
               return (
-                <div key={i} className="flex flex-col group animate-fade-in" style={{ animationDelay: `${(i % 6) * 100}ms` }}>
+                <li key={i} className="list-none flex flex-col group animate-fade-in" style={{ animationDelay: `${(i % 6) * 100}ms` }}>
                   {/* Image Container */}
                   <div className="relative aspect-square overflow-hidden rounded-[1.75rem] border border-primary/10 bg-[linear-gradient(180deg,rgba(255,255,255,1)_0%,rgba(248,245,239,0.9)_100%)] p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.35)] mb-8 transition-all duration-500 group-hover:-translate-y-1 group-hover:shadow-[0_30px_80px_-32px_rgba(15,23,42,0.45)] md:p-6">
                     {imageSrc && (
@@ -115,10 +115,10 @@ export default function ProductCategoryPage() {
                       </p>
                     </div>
                   </div>
-                </div>
+                </li>
               );
             })}
-          </div>
+          </ul>
 
           <div className="py-20" />
         </div>

@@ -10,14 +10,10 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 
 export default function LegalCompanyPage() {
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
 
-  const legalDocumentLabel = language === "ID"
-    ? "Dokumen PDF"
-    : language === "ZH"
-      ? "PDF 文件"
-      : "PDF Document";
+  const legalDocumentLabel = t.legalCompany.pdfDocument;
   const legalDocuments = [
     {
       key: "aktaPendirian",

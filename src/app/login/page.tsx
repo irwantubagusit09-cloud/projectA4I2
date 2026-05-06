@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect, Suspense } from "react";
+import { useState, useEffect, Suspense, useRef } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -19,12 +19,16 @@ function LoginContent() {
   const { t } = useLanguage();
   const router = useRouter();
   const searchParams = useSearchParams();
+  const loginTitleId = "login-title";
+  const userOrEmailFieldId = "login-user-or-email";
+  const passwordFieldId = "login-password";
   const [mounted, setMounted] = useState(false);
   const [userOrEmail, setUserOrEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
+  const userOrEmailInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     setMounted(true);
@@ -70,6 +74,7 @@ function LoginContent() {
       router.push("/profile");
     } else {
       setError(t.login.invalid);
+      userOrEmailInputRef.current?.focus();
     }
   };
 
@@ -90,13 +95,16 @@ function LoginContent() {
                 src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                 alt="Logo" 
                 fill
+                sizes="96px"
                 className="object-cover"
               />
             </div>
           </div>
           <div className="space-y-2">
             <CardTitle className="text-2xl font-light text-primary uppercase tracking-widest">
-              {t.login.title}
+              <h1 id={loginTitleId} className="text-2xl font-light text-primary uppercase tracking-widest">
+                {t.login.title}
+              </h1>
             </CardTitle>
             <CardDescription className="font-light italic">
               {t.login.description}
@@ -104,7 +112,7 @@ function LoginContent() {
           </div>
         </CardHeader>
         <CardContent className="px-10 pb-12 space-y-6">
-          <form onSubmit={handleLogin} className="space-y-6">
+          <form aria-labelledby={loginTitleId} onSubmit={handleLogin} className="space-y-6">
             {error && (
               <Alert variant="destructive" className="rounded-2xl bg-destructive/5 border-destructive/20 text-destructive">
                 <AlertCircle className="h-4 w-4" />
@@ -122,10 +130,12 @@ function LoginContent() {
               </Alert>
             )}
             <div className="space-y-2">
-              <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+              <Label htmlFor={userOrEmailFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                 {t.login.emailLabel}
               </Label>
               <Input 
+                id={userOrEmailFieldId}
+                ref={userOrEmailInputRef}
                 value={userOrEmail}
                 onChange={(e) => setUserOrEmail(e.target.value)}
                 placeholder={t.login.emailPlaceholder} 
@@ -135,11 +145,12 @@ function LoginContent() {
             </div>
 
             <div className="space-y-2">
-              <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+              <Label htmlFor={passwordFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                 {t.login.passwordLabel}
               </Label>
               <div className="relative group">
                 <Input 
+                  id={passwordFieldId}
                   type={showPassword ? "text" : "password"} 
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
@@ -150,9 +161,10 @@ function LoginContent() {
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
+                  aria-label={showPassword ? "Hide password" : "Show password"}
                   className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
                 >
-                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="h-4 v-4" />}
+                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="h-4 w-4" />}
                 </button>
               </div>
             </div>

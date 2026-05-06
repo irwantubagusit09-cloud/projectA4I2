@@ -227,6 +227,19 @@ const EN = {
       title: "Curated Luxury",
       description: "Explore our collection of elite pearls and digital assets, each expressing the refined meeting point between nature and technology.",
       buyNow: "Select",
+      searchUi: {
+        searchPlaceholder: "Search pearls by name, ID, keyword...",
+        sortLabel: "Sort",
+        categoryLabel: "Category",
+        allCategories: "All Categories",
+        sortFeatured: "Featured",
+        sortNameAsc: "Name (A-Z)",
+        sortPriceAsc: "Price (Low to High)",
+        sortPriceDesc: "Price (High to Low)",
+        clearFilters: "Clear",
+        resultsCount: "results",
+        noResults: "No products match the current search/filter."
+      },
       categories: {
         newArrivals: "New Arrivals",
         shopAll: "Shop All",
@@ -1215,6 +1228,19 @@ const baseTranslations = {
       title: "Kemewahan Terkurasi",
       description: "Jelajahi koleksi mutiara elit dan aset digital kami, masing-masing mewakili perpaduan sempurna antara alam dan teknologi.",
       buyNow: "Pilih",
+      searchUi: {
+        searchPlaceholder: "Cari mutiara berdasarkan nama, ID, kata kunci...",
+        sortLabel: "Urutkan",
+        categoryLabel: "Kategori",
+        allCategories: "Semua Kategori",
+        sortFeatured: "Unggulan",
+        sortNameAsc: "Nama (A-Z)",
+        sortPriceAsc: "Harga (Rendah ke Tinggi)",
+        sortPriceDesc: "Harga (Tinggi ke Rendah)",
+        clearFilters: "Reset",
+        resultsCount: "hasil",
+        noResults: "Tidak ada produk yang cocok dengan pencarian/filter saat ini."
+      },
       categories: {
         newArrivals: "Produk Baru",
         shopAll: "Lihat Semua",
@@ -1670,6 +1696,19 @@ const baseTranslations = {
       title: "精选奢华",
       description: "探索我们的精英珍珠与数字资产系列，每一件都体现自然与科技的精致交汇点。",
       buyNow: "选择",
+      searchUi: {
+        searchPlaceholder: "按名称、ID、关键词搜索珍珠...",
+        sortLabel: "排序",
+        categoryLabel: "类别",
+        allCategories: "全部类别",
+        sortFeatured: "推荐",
+        sortNameAsc: "名称 (A-Z)",
+        sortPriceAsc: "价格 (低到高)",
+        sortPriceDesc: "价格 (高到低)",
+        clearFilters: "清除",
+        resultsCount: "条结果",
+        noResults: "没有符合当前搜索/筛选条件的产品。"
+      },
       categories: {
         newArrivals: "新品",
         shopAll: "查看全部",

@@ -26,16 +26,17 @@ export default function AboutPage() {
 
   const backgroundImage = "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2016.05.24.jpeg";
   const prov = t.about.provenance;
-  const technicalFlow = prov.stages;
+  const technicalFlow = t.tracking.stages;
   const flowTitle = prov.flowTitle;
   const flowSubtitle = prov.flowSubtitle;
   const proofTitle = prov.proofTitle;
-  const proofItems = ["Origin", "RFID-UID", "DNA-HASH", prov.statusVerified, "Mint Digital Twin"];
+  const proofLabels = prov.proofLabels;
+  const proofItems = [proofLabels.origin, proofLabels.rfidUid, proofLabels.dnaHash, prov.statusVerified, proofLabels.mintDigitalTwin];
   const proofConsole = [
-    { label: "Origin", value: language === "ID" ? "Lombok Selatan / Farm Cluster 04" : "South Lombok / Farm Cluster 04" },
-    { label: "RFID-UID", value: "88X-GDP-LOMBOK-V01" },
-    { label: "DNA-HASH", value: "0xA71C...9F23" },
-    { label: "Status", value: prov.statusVerified }
+    { label: proofLabels.origin, value: prov.originValue },
+    { label: proofLabels.rfidUid, value: "88X-GDP-LOMBOK-V01" },
+    { label: proofLabels.dnaHash, value: "0xA71C...9F23" },
+    { label: proofLabels.status, value: prov.statusVerified }
   ];
   const proofArtifactLabel = prov.proofArtifactLabel;
 

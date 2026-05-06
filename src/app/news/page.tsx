@@ -46,8 +46,9 @@ export default function NewsPage() {
                       src={newsLogoImage} 
                       alt="GDP Logo" 
                       fill
-                      className="object-cover"
+                      sizes="256px"
                       priority
+                      className="object-cover"
                     />
                   </div>
                   <h1 className="text-3xl md:text-4xl font-light text-primary leading-tight animate-fade-in [animation-delay:200ms] tracking-widest uppercase">
@@ -65,6 +66,7 @@ export default function NewsPage() {
                       src={visitImage} 
                       alt="Visit BPPMHKP" 
                       fill
+                      sizes="100vw"
                       className="object-cover"
                       priority
                     />
@@ -85,7 +87,7 @@ export default function NewsPage() {
                     {t.pearlDetails.sections.map((section: any, i: number) => (
                       <div key={i} className="space-y-4 p-8 md:p-12 bg-primary/5 rounded-[2.5rem] border border-primary/10 hover:border-secondary/30 transition-colors animate-fade-in [animation-delay:800ms]">
                         <div className="w-16 h-16 bg-transparent flex items-center justify-center overflow-hidden relative rounded-2xl border-none">
-                          <Image src={newsLogoImage} alt="GDP Logo" fill className="object-cover" />
+                          <Image src={newsLogoImage} alt="GDP Logo" fill sizes="64px" className="object-cover" />
                         </div>
                         <h3 className="text-2xl font-bold text-primary tracking-wide">{section.title}</h3>
                         <div className="space-y-4">
@@ -123,7 +125,7 @@ export default function NewsPage() {
                 </div>
 
                 <div className="relative aspect-video rounded-[2.5rem] overflow-hidden bg-transparent mt-12 animate-fade-in [animation-delay:1000ms] border-none">
-                  <Image src={bottomShowcase.imageUrl} alt={bottomShowcase.description} fill className="object-cover" />
+                  <Image src={bottomShowcase.imageUrl} alt={bottomShowcase.description} fill sizes="100vw" className="object-cover" />
                 </div>
               </div>
             </div>

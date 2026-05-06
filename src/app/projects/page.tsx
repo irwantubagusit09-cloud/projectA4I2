@@ -34,7 +34,7 @@ export default function ProjectsPage() {
     PlaceHolderImages.find(img => img.id === "product-obsidian-wallet")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
-    PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "product-heritage-asset")?.imageUrl,
   ];
 
   return (
@@ -82,8 +82,9 @@ export default function ProjectsPage() {
                             src={projectImages[i]} 
                             alt={project.title} 
                             fill 
+                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                             className="object-cover transition-transform duration-1000 group-hover:scale-110"
-                            priority={i === 0}
+                            priority={i < 3}
                           />
                         )}
                         <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />

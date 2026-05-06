@@ -60,27 +60,38 @@ export function Footer() {
             </div>
           </Link>
 
-          <div className="flex flex-wrap justify-center gap-x-8 gap-y-4">
+          <nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-x-8 gap-y-4">
             <Link href="/#home" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.home}</Link>
             <Link href="/about" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.about}</Link>
             <Link href="/investor/roadmap" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.contact}</Link>
             <Link href="/direksi" className="text-sm font-light uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors">{t.footer.links.directors}</Link>
-          </div>
+          </nav>
 
           <div className="flex space-x-4">
             {socialLinks.map((social, i) => (
-              <Link 
-                key={i} 
-                href={social.href} 
-                aria-label={social.label}
-                title={social.label}
-                className={cn(
-                  "w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground transition-all",
-                  social.hoverColor
-                )}
-              >
-                <social.icon size={18} />
-              </Link>
+              social.href === "#" ? (
+                <span
+                  key={i}
+                  aria-label={`${social.label} coming soon`}
+                  title={`${social.label} coming soon`}
+                  className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground opacity-60"
+                >
+                  <social.icon size={18} />
+                </span>
+              ) : (
+                <Link 
+                  key={i} 
+                  href={social.href} 
+                  aria-label={social.label}
+                  title={social.label}
+                  className={cn(
+                    "w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground transition-all",
+                    social.hoverColor
+                  )}
+                >
+                  <social.icon size={18} />
+                </Link>
+              )
             ))}
           </div>
         </div>

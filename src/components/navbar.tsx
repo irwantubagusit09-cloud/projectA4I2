@@ -141,6 +141,8 @@ export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
   const [currentTime, setCurrentTime] = React.useState<Date | null>(null);
   const [loggedInUser, setLoggedInUser] = React.useState<string | null>(null);
+  const mobileMenuId = React.useId();
+  const mobileMenuButtonRef = React.useRef<HTMLButtonElement | null>(null);
   const { language, setLanguage, t } = useLanguage();
   const pathname = usePathname();
   const router = useRouter();
@@ -192,7 +194,7 @@ export function Navbar() {
     { name: t.nav.about, href: "/about" },
     { name: t.nav.services, href: "/services" },
     { name: t.nav.news, href: "/news" },
-    { name: language === "ID" ? "Scan QR" : language === "ZH" ? "扫码" : "Scan QR", href: "/scan" },
+    { name: t.nav.scanQr, href: "/scan" },
     { name: t.nav.shop, href: "/shop" },
     { name: t.nav.investor, href: "/investor" },
   ];
@@ -222,6 +224,15 @@ export function Navbar() {
     router.push("/");
   };
 
+  const handleMobileMenuKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
+    if (event.key !== "Escape") {
+      return;
+    }
+
+    setIsMobileMenuOpen(false);
+    mobileMenuButtonRef.current?.focus();
+  };
+
   // Skip rendering content until mounted to ensure ID stability between server and client
   if (!mounted) {
     return (
@@ -243,6 +254,7 @@ export function Navbar() {
 
   return (
     <nav
+      aria-label="Primary navigation"
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 md:px-6 lg:px-4 xl:px-8",
         isScrolled 
@@ -296,6 +308,7 @@ export function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
+                  aria-current={isActive ? "page" : undefined}
                   className={cn(
                     "text-[12px] xl:text-[15px] font-bold hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
                     isActive ? "text-secondary" : "text-primary"
@@ -369,17 +382,28 @@ export function Navbar() {
         {/* Mobile Menu Trigger */}
         <div className="flex items-center lg:hidden shrink-0">
           <button
+            ref={mobileMenuButtonRef}
+            type="button"
             className="text-primary p-2 transition-transform active:scale-90 hover:text-secondary"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label="Toggle Menu"
+            aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isMobileMenuOpen}
+            aria-controls={mobileMenuId}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
       </div>
 
-      {isMobileMenuOpen && (
-        <div className="absolute top-full left-0 right-0 bg-background border-b animate-in slide-in-from-top duration-300 lg:hidden p-4 flex flex-col space-y-2 shadow-xl rounded-b-3xl">
+      <div
+        id={mobileMenuId}
+        hidden={!isMobileMenuOpen}
+        onKeyDown={handleMobileMenuKeyDown}
+        className={cn(
+          "absolute top-full left-0 right-0 bg-background border-b duration-300 lg:hidden p-4 flex-col space-y-2 shadow-xl rounded-b-3xl",
+          isMobileMenuOpen ? "flex animate-in slide-in-from-top" : "hidden"
+        )}
+      >
           {navLinks.map((link) => {
             const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
             return (
@@ -387,6 +411,7 @@ export function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={() => setIsMobileMenuOpen(false)}
+                aria-current={isActive ? "page" : undefined}
                 className={cn(
                   "text-sm font-bold py-2 px-4 rounded-xl hover:bg-primary/5 transition-all uppercase tracking-widest",
                   isActive ? "text-secondary bg-primary/5" : "text-primary"
@@ -442,8 +467,7 @@ export function Navbar() {
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
-        </div>
-      )}
+      </div>
     </nav>
   );
 }

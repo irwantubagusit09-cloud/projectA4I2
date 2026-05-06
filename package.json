@@ -10,6 +10,7 @@
     "start": "next start",
     "lint": "next lint",
     "test:e2e": "playwright test",
+    "test:e2e:smoke": "playwright test tests/e2e/simulation-checkout-flow.spec.ts tests/e2e/scan-tracking-flow.spec.ts --project=chromium",
     "typecheck": "tsc --noEmit",
     "vercel:login": "vercel login",
     "vercel:link": "vercel link",

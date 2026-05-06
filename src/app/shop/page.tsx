@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useId, useRef, useMemo } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -24,6 +24,7 @@ import {
 } from "@/components/ui/select";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { getSimulationCheckoutHref } from "@/lib/simulation/catalog";
 import { TRACKING_DATA } from "@/lib/tracking-data";
@@ -31,10 +32,44 @@ import { cn } from "@/lib/utils";
 
 export default function ShopPage() {
   const { t } = useLanguage();
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
   const [mounted, setMounted] = useState(false);
-  const [isShopAllOpen, setIsShopAllOpen] = useState(false);
   const [displayItems, setDisplayItems] = useState<any[]>([]);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [sortBy, setSortBy] = useState("featured");
+  const [selectedCategory, setSelectedCategory] = useState("all");
+  const storeLocatorTitleId = useId();
+  const shopAllTriggerRef = useRef<HTMLButtonElement | null>(null);
   const featuredPearls = [TRACKING_DATA.GDP001, TRACKING_DATA.GDP002, TRACKING_DATA.GDP003];
+
+  const searchUi = t.shop.searchUi;
+
+  const toNumericPrice = (value: string) => {
+    const parsed = Number(value.replace(/[^\d.]/g, ""));
+    return Number.isFinite(parsed) ? parsed : 0;
+  };
+
+  const hasActiveFilters = searchQuery.trim().length > 0 || sortBy !== "featured" || selectedCategory !== "all";
+
+  const categoryOptions = useMemo(() => {
+    const entries = new Map<string, string>();
+
+    displayItems.forEach((item) => {
+      const raw = String(item.category ?? "").trim();
+      if (!raw) {
+        return;
+      }
+
+      const value = raw.toLowerCase().replace(/\s+/g, "-");
+      if (!entries.has(value)) {
+        entries.set(value, raw);
+      }
+    });
+
+    return Array.from(entries.entries()).map(([value, label]) => ({ value, label }));
+  }, [displayItems]);
 
   useEffect(() => {
     setMounted(true);
@@ -58,7 +93,101 @@ export default function ShopPage() {
     }
   }, [t.shop.items]);
 
+  useEffect(() => {
+    const nextQuery = searchParams.get("q") ?? "";
+    const nextSort = searchParams.get("sort") ?? "featured";
+    const nextCategory = searchParams.get("cat") ?? "all";
+    setSearchQuery(nextQuery);
+    setSortBy(nextSort);
+    setSelectedCategory(nextCategory);
+  }, [searchParams]);
+
+  useEffect(() => {
+    if (!mounted) {
+      return;
+    }
+
+    const timer = window.setTimeout(() => {
+      const nextParams = new URLSearchParams(searchParams.toString());
+      const normalizedQuery = searchQuery.trim();
+
+      if (normalizedQuery) {
+        nextParams.set("q", normalizedQuery);
+      } else {
+        nextParams.delete("q");
+      }
+
+      if (sortBy !== "featured") {
+        nextParams.set("sort", sortBy);
+      } else {
+        nextParams.delete("sort");
+      }
+
+      if (selectedCategory !== "all") {
+        nextParams.set("cat", selectedCategory);
+      } else {
+        nextParams.delete("cat");
+      }
+
+      const current = searchParams.toString();
+      const next = nextParams.toString();
+
+      if (current !== next) {
+        router.replace(next ? `${pathname}?${next}` : pathname, { scroll: false });
+      }
+    }, 180);
+
+    return () => {
+      window.clearTimeout(timer);
+    };
+  }, [mounted, pathname, router, searchParams, searchQuery, sortBy, selectedCategory]);
+
+  const filteredItems = useMemo(() => {
+    const normalizedQuery = searchQuery.trim().toLowerCase();
+    let nextItems = [...displayItems];
+
+    if (normalizedQuery) {
+      nextItems = nextItems.filter((item) => {
+        const haystack = [item.id, item.name, item.description, item.category]
+          .filter(Boolean)
+          .join(" ")
+          .toLowerCase();
+        return haystack.includes(normalizedQuery);
+      });
+    }
+
+    if (selectedCategory !== "all") {
+      nextItems = nextItems.filter((item) => {
+        const categoryValue = String(item.category ?? "").trim().toLowerCase().replace(/\s+/g, "-");
+        return categoryValue === selectedCategory;
+      });
+    }
+
+    if (sortBy === "name_asc") {
+      nextItems.sort((a, b) => String(a.name).localeCompare(String(b.name)));
+    } else if (sortBy === "price_asc") {
+      nextItems.sort((a, b) => toNumericPrice(String(a.price)) - toNumericPrice(String(b.price)));
+    } else if (sortBy === "price_desc") {
+      nextItems.sort((a, b) => toNumericPrice(String(b.price)) - toNumericPrice(String(a.price)));
+    }
+
+    return nextItems;
+  }, [displayItems, searchQuery, sortBy, selectedCategory]);
+
   if (!mounted) return null;
+
+  const clearFilters = () => {
+    setSearchQuery("");
+    setSortBy("featured");
+    setSelectedCategory("all");
+  };
+
+  const handleShopAllKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
+    if (event.key === "Enter" || event.key === " " || event.key === "ArrowDown") {
+      event.preventDefault();
+      shopAllTriggerRef.current?.click();
+    }
+  };
 
   return (
     <main className="min-h-screen bg-background">
@@ -86,19 +215,123 @@ export default function ShopPage() {
             <p className="text-xl text-foreground font-light leading-relaxed max-w-2xl mx-auto italic">{t.shop.description}</p>
           </div>
 
+          <div className="mt-10 rounded-3xl border border-primary/10 bg-white/80 p-4 backdrop-blur-sm md:p-6">
+            <div className="grid gap-4 md:grid-cols-[1fr_220px_220px_auto] md:items-center">
+              <div className="relative">
+                <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                <Input
+                  value={searchQuery}
+                  onChange={(event) => setSearchQuery(event.target.value)}
+                  placeholder={searchUi.searchPlaceholder}
+                  aria-label={searchUi.searchPlaceholder}
+                  className="h-12 rounded-2xl border-primary/10 pl-10"
+                />
+              </div>
+
+              <Select value={sortBy} onValueChange={setSortBy}>
+                <SelectTrigger className="h-12 rounded-2xl border-primary/10" aria-label={searchUi.sortLabel}>
+                  <SelectValue placeholder={searchUi.sortLabel} />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="featured">{searchUi.sortFeatured}</SelectItem>
+                  <SelectItem value="name_asc">{searchUi.sortNameAsc}</SelectItem>
+                  <SelectItem value="price_asc">{searchUi.sortPriceAsc}</SelectItem>
+                  <SelectItem value="price_desc">{searchUi.sortPriceDesc}</SelectItem>
+                </SelectContent>
+              </Select>
+
+              <Select value={selectedCategory} onValueChange={setSelectedCategory}>
+                <SelectTrigger className="h-12 rounded-2xl border-primary/10" aria-label={searchUi.categoryLabel}>
+                  <SelectValue placeholder={searchUi.categoryLabel} />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="all">{searchUi.allCategories}</SelectItem>
+                  {categoryOptions.map((categoryOption) => (
+                    <SelectItem key={categoryOption.value} value={categoryOption.value}>
+                      {categoryOption.label}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+
+              <Button
+                type="button"
+                variant="outline"
+                className="h-12 rounded-2xl border-primary/10"
+                onClick={clearFilters}
+                disabled={!hasActiveFilters}
+              >
+                {searchUi.clearFilters}
+              </Button>
+            </div>
+
+            <p className="mt-4 text-xs font-bold uppercase tracking-widest text-muted-foreground">
+              {filteredItems.length} {searchUi.resultsCount}
+            </p>
+
+            <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label={searchUi.categoryLabel}>
+              <Button
+                type="button"
+                variant={selectedCategory === "all" ? "default" : "outline"}
+                size="sm"
+                className={cn(
+                  "rounded-full border-primary/20 px-4 text-[10px] font-bold uppercase tracking-[0.15em]",
+                  selectedCategory === "all" ? "bg-primary text-white hover:bg-primary/90" : "hover:bg-primary/5"
+                )}
+                onClick={() => setSelectedCategory("all")}
+              >
+                {searchUi.allCategories}
+              </Button>
+
+              {categoryOptions.map((categoryOption) => {
+                const isActive = selectedCategory === categoryOption.value;
+                return (
+                  <Button
+                    key={categoryOption.value}
+                    type="button"
+                    variant={isActive ? "default" : "outline"}
+                    size="sm"
+                    className={cn(
+                      "rounded-full border-primary/20 px-4 text-[10px] font-bold uppercase tracking-[0.15em]",
+                      isActive ? "bg-primary text-white hover:bg-primary/90" : "hover:bg-primary/5"
+                    )}
+                    onClick={() => setSelectedCategory(categoryOption.value)}
+                  >
+                    {categoryOption.label}
+                  </Button>
+                );
+              })}
+            </div>
+          </div>
+
           {/* Category Tabs Section */}
           <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16 lg:gap-24 mt-20 mb-4 animate-fade-in [animation-delay:400ms]">
-            <Link href="/shop/new-arrivals" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+            <button 
+              type="button"
+              onClick={() => setSelectedCategory("new-arrivals")}
+              className={cn(
+                "text-sm md:text-base font-light tracking-[0.15em] transition-colors uppercase outline-none",
+                selectedCategory === "new-arrivals" 
+                  ? "text-secondary font-medium border-b-2 border-secondary pb-1" 
+                  : "text-primary/80 hover:text-secondary"
+              )}
+            >
               {t.shop.categories.newArrivals}
-            </Link>
+            </button>
             
             {/* SHOP ALL Dropdown - Opens on Hover */}
-            <DropdownMenu open={isShopAllOpen} onOpenChange={setIsShopAllOpen}>
+            <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <button 
-                  className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors border-b border-secondary/30 pb-1 uppercase outline-none cursor-pointer"
-                  onMouseEnter={() => setIsShopAllOpen(true)}
-                  onMouseLeave={() => setIsShopAllOpen(false)}
+                  ref={shopAllTriggerRef}
+                  type="button"
+                  className={cn(
+                    "text-sm md:text-base font-light tracking-[0.15em] transition-colors uppercase outline-none cursor-pointer",
+                    selectedCategory === "all" 
+                      ? "text-secondary font-medium border-b-2 border-secondary pb-1" 
+                      : "text-primary/80 hover:text-secondary border-b border-secondary/30 pb-1"
+                  )}
+                  onKeyDown={handleShopAllKeyDown}
                 >
                   {t.shop.categories.shopAll}
                 </button>
@@ -107,8 +340,17 @@ export default function ShopPage() {
                 align="center" 
                 sideOffset={10}
                 className="bg-white/95 backdrop-blur-md border-primary/5 rounded-[1.25rem] p-2 min-w-[220px] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.2)] animate-in fade-in zoom-in-95 duration-300"
-                onMouseEnter={() => setIsShopAllOpen(true)}
-                onMouseLeave={() => setIsShopAllOpen(false)}
+                onCloseAutoFocus={(event) => {
+                  event.preventDefault();
+                  requestAnimationFrame(() => {
+                    shopAllTriggerRef.current?.focus();
+                  });
+                }}
+                onEscapeKeyDown={() => {
+                  requestAnimationFrame(() => {
+                    shopAllTriggerRef.current?.focus();
+                  });
+                }}
               >
                 {t.shop.categories.shopAllItems.map((item, idx) => {
                   const slug = item.toLowerCase().replace(/ /g, '-');
@@ -118,36 +360,59 @@ export default function ShopPage() {
                       asChild
                       className="text-[10px] font-bold tracking-[0.2em] uppercase py-1.5 px-4 hover:bg-primary/5 cursor-pointer rounded-lg transition-all focus:bg-primary/5 focus:text-secondary"
                     >
-                      <Link href={`/shop/${slug}`}>
+                      <button type="button" onClick={() => setSelectedCategory(slug)} className="w-full text-left">
                         {item}
-                      </Link>
+                      </button>
                     </DropdownMenuItem>
                   );
                 })}
               </DropdownMenuContent>
             </DropdownMenu>
 
-            <Link href="/shop/custom-orders" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+            <button 
+              type="button"
+              onClick={() => setSelectedCategory("custom-orders")}
+              className={cn(
+                "text-sm md:text-base font-light tracking-[0.15em] transition-colors uppercase outline-none",
+                selectedCategory === "custom-orders" 
+                  ? "text-secondary font-medium border-b-2 border-secondary pb-1" 
+                  : "text-primary/80 hover:text-secondary"
+              )}
+            >
               {t.shop.categories.collections}
-            </Link>
+            </button>
 
-            <Link href="/shop/best-seller" className="text-sm md:text-base font-light tracking-[0.15em] text-primary/80 hover:text-secondary transition-colors uppercase">
+            <button 
+              type="button"
+              onClick={() => setSelectedCategory("best-seller")}
+              className={cn(
+                "text-sm md:text-base font-light tracking-[0.15em] transition-colors uppercase outline-none",
+                selectedCategory === "best-seller" 
+                  ? "text-secondary font-medium border-b-2 border-secondary pb-1" 
+                  : "text-primary/80 hover:text-secondary"
+              )}
+            >
               {t.shop.categories.bestSeller}
-            </Link>
+            </button>
           </div>
 
           {/* Large Square Grid - Displaying top 4 items with edge-to-edge compact layout */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2 mt-12 max-w-[2200px] mx-auto">
-            {displayItems.slice(0, 4).map((product: any, i: number) => {
+          {filteredItems.length === 0 ? (
+            <div className="mt-12 rounded-3xl border border-primary/10 bg-white/80 p-10 text-center text-muted-foreground">
+              {searchUi.noResults}
+            </div>
+          ) : (
+            <ul className="grid grid-cols-1 gap-2 mt-12 max-w-[2200px] mx-auto md:grid-cols-2 lg:grid-cols-4">
+            {filteredItems.slice(0, 12).map((product: any, i: number) => {
               return (
-                <div key={i} className="flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
+                <li key={i} className="list-none flex flex-col space-y-4 group animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
                   <div className="relative aspect-square overflow-hidden rounded-[2rem] border border-primary/10 bg-[linear-gradient(180deg,rgba(255,255,255,1)_0%,rgba(248,245,239,0.9)_100%)] p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.35)] transition-all duration-700 hover:-translate-y-1 hover:shadow-[0_30px_80px_-32px_rgba(15,23,42,0.45)] md:p-6">
                     <Image 
                       src={product.imageUrl} 
                       alt={product.name} 
                       fill 
-                      className="object-contain p-4 transition-transform duration-[2500ms] ease-out group-hover:scale-105 md:p-6" 
-                      priority={i < 4} 
+                      className="object-contain p-4 transition-transform [transition-duration:2500ms] ease-out group-hover:scale-105 md:p-6" 
+                      priority={i < 4}
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                     />
                     <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-700 pointer-events-none" />
@@ -169,10 +434,11 @@ export default function ShopPage() {
                       {product.price}
                     </p>
                   </div>
-                </div>
+                </li>
               );
             })}
-          </div>
+            </ul>
+          )}
 
           {/* GALLERY GDP 88 Featured Section - Larger Frame */}
           <section className="mt-48 bg-[#F9F7F2] overflow-hidden -mx-6 md:-mx-12 lg:-mx-24">
@@ -184,7 +450,7 @@ export default function ShopPage() {
                     src={PlaceHolderImages.find(img => img.id === "collection-ophidia")?.imageUrl || ""} 
                     alt="Gallery GDP 88"
                     fill
-                    className="object-contain transition-transform duration-[2000ms] hover:scale-105"
+                    className="object-contain transition-transform [transition-duration:2000ms] hover:scale-105"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                 </div>
@@ -240,7 +506,7 @@ export default function ShopPage() {
                     src={PlaceHolderImages.find(img => img.id === "collection-papillion")?.imageUrl || ""} 
                     alt="Certificate of Authenticity"
                     fill
-                    className="object-contain transition-transform duration-[2000ms] hover:scale-105"
+                    className="object-contain transition-transform [transition-duration:2000ms] hover:scale-105"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                 </div>
@@ -251,15 +517,15 @@ export default function ShopPage() {
           {/* STORE LOCATOR SECTION */}
           <section className="mt-48 max-w-[1400px] mx-auto animate-fade-in">
             <div className="space-y-12">
-              <h2 className="text-3xl font-light italic font-headline text-primary mb-10">
+              <h2 id={storeLocatorTitleId} className="text-3xl font-light italic font-headline text-primary mb-10">
                 {t.shop.storeLocator.title}
               </h2>
 
               {/* Filter Bar */}
-              <div className="flex flex-wrap items-center gap-4 bg-white/50 p-6 rounded-2xl border border-primary/5 backdrop-blur-sm">
+              <form className="flex flex-wrap items-center gap-4 bg-white/50 p-6 rounded-2xl border border-primary/5 backdrop-blur-sm" aria-labelledby={storeLocatorTitleId}>
                 <div className="flex-1 min-w-[200px]">
                   <Select>
-                    <SelectTrigger className="rounded-none border-primary/20 h-12 bg-white">
+                    <SelectTrigger className="rounded-none border-primary/20 h-12 bg-white" aria-label={t.shop.storeLocator.countryPlaceholder}>
                       <SelectValue placeholder={t.shop.storeLocator.countryPlaceholder} />
                     </SelectTrigger>
                     <SelectContent>
@@ -271,7 +537,7 @@ export default function ShopPage() {
                 </div>
                 <div className="flex-1 min-w-[200px]">
                   <Select>
-                    <SelectTrigger className="rounded-none border-primary/20 h-12 bg-white">
+                    <SelectTrigger className="rounded-none border-primary/20 h-12 bg-white" aria-label={t.shop.storeLocator.regionPlaceholder}>
                       <SelectValue placeholder={t.shop.storeLocator.regionPlaceholder} />
                     </SelectTrigger>
                     <SelectContent>
@@ -284,47 +550,47 @@ export default function ShopPage() {
                 <div className="w-40 min-w-[120px]">
                   <Input 
                     placeholder={t.shop.storeLocator.zipPlaceholder} 
+                    aria-label={t.shop.storeLocator.zipPlaceholder}
                     className="rounded-none border-primary/20 h-12 bg-white"
                   />
                 </div>
-                <Button className="rounded-none bg-white border border-primary/20 text-primary hover:bg-primary hover:text-white px-10 h-12 font-bold tracking-widest transition-all">
+                <Button type="submit" className="rounded-none bg-white border border-primary/20 text-primary hover:bg-primary hover:text-white px-10 h-12 font-bold tracking-widest transition-all">
                   {t.shop.storeLocator.search}
                 </Button>
                 <div className="w-px h-12 bg-primary/10 hidden md:block mx-2" />
-                <Button variant="ghost" className="rounded-none border border-primary/20 text-primary hover:bg-primary/5 h-12 gap-3 px-6 font-bold tracking-widest">
+                <Button type="button" variant="ghost" className="rounded-none border border-primary/20 text-primary hover:bg-primary/5 h-12 gap-3 px-6 font-bold tracking-widest">
                   <Navigation className="w-4 h-4" />
                   {t.shop.storeLocator.currentLocation}
                 </Button>
-              </div>
+              </form>
 
               {/* Stores Grid */}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+              <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
                 {t.shop.storeLocator.stores.map((store: any, idx: number) => (
-                  <Card key={idx} className="rounded-none border-none shadow-[0_15px_40px_-10px_rgba(0,0,0,0.05)] bg-white group hover:shadow-xl transition-all duration-500">
-                    <CardContent className="p-10 space-y-6">
-                      <h3 className="text-xl font-headline font-light tracking-widest text-primary uppercase">
-                        {store.name}
-                      </h3>
-                      <div className="space-y-4 text-muted-foreground font-light leading-relaxed">
-                        <p className="text-sm">
-                          {store.address}
-                        </p>
-                        <p className="text-sm font-medium text-primary">
-                          {t.shop.storeLocator.tel} : {store.phone}
-                        </p>
-                      </div>
-                      <div className="pt-4">
-                        <Link 
-                          href="#" 
-                          className="inline-block text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60 border-b border-primary/20 pb-1 hover:text-primary hover:border-primary transition-all"
-                        >
-                          {t.shop.storeLocator.directions}
-                        </Link>
-                      </div>
-                    </CardContent>
-                  </Card>
+                  <li key={idx} className="list-none">
+                    <Card className="rounded-none border-none shadow-[0_15px_40px_-10px_rgba(0,0,0,0.05)] bg-white group hover:shadow-xl transition-all duration-500">
+                      <CardContent className="p-10 space-y-6">
+                        <h3 className="text-xl font-headline font-light tracking-widest text-primary uppercase">
+                          {store.name}
+                        </h3>
+                        <div className="space-y-4 text-muted-foreground font-light leading-relaxed">
+                          <p className="text-sm">
+                            {store.address}
+                          </p>
+                          <p className="text-sm font-medium text-primary">
+                            {t.shop.storeLocator.tel} : {store.phone}
+                          </p>
+                        </div>
+                        <div className="pt-4">
+                          <span className="inline-block text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60 border-b border-primary/20 pb-1">
+                            {t.shop.storeLocator.directions}
+                          </span>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           </section>
 

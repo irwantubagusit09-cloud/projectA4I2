@@ -181,7 +181,13 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
     <div className="space-y-4">
       <div className="overflow-hidden rounded-[2rem] border border-primary/10 bg-black shadow-2xl">
         <div className="relative min-h-[320px] bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.12),transparent_45%),linear-gradient(180deg,#0f172a,#020617)]">
-          <div id={containerId} className="min-h-[320px] [&>video]:min-h-[320px] [&>video]:w-full [&>video]:object-cover" />
+          <div
+            id={containerId}
+            className="min-h-[320px] [&>video]:min-h-[320px] [&>video]:w-full [&>video]:object-cover"
+            role="region"
+            aria-label="QR scanner video stream for pearl ID scanning"
+            aria-live="polite"
+          />
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
             <div className="h-56 w-56 rounded-[2rem] border border-secondary/80 shadow-[0_0_0_9999px_rgba(2,6,23,0.35)]" />
           </div>
@@ -207,7 +213,8 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
                   setStatus("idle");
                   setMessage(labels.loading);
                 }}
-                className="h-11 w-full rounded-2xl border border-primary/15 bg-background px-4 text-sm text-primary outline-none transition focus:border-primary/40"
+                className="h-11 w-full rounded-2xl border border-primary/15 bg-background px-4 text-sm text-primary outline-none transition focus:border-primary/40 focus:ring-2 focus:ring-primary/30"
+                aria-describedby={`${containerId}-camera-hint`}
               >
                 <option value="">{labels.cameraSelectPlaceholder}</option>
                 {cameras.map((camera, index) => (
@@ -216,6 +223,9 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
                   </option>
                 ))}
               </select>
+              <small id={`${containerId}-camera-hint`} className="text-xs text-primary/60 font-light">
+                {cameras.length > 1 ? `${cameras.length} cameras available. Use Space key or button to toggle.` : "Camera available"}
+              </small>
             </div>
 
             {cameras.length > 1 && (
@@ -223,12 +233,19 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
                 type="button"
                 variant="outline"
                 className="rounded-full border-primary/20 bg-white hover:bg-primary hover:text-white"
+                aria-label={`${labels.toggleCamera} - keyboard shortcut: Space`}
                 onClick={() => {
                   const currentIndex = cameras.findIndex((camera) => camera.id === selectedCameraId);
                   const nextIndex = currentIndex >= 0 ? (currentIndex + 1) % cameras.length : 0;
                   setSelectedCameraId(cameras[nextIndex]?.id ?? null);
                   setStatus("idle");
                   setMessage(labels.loading);
+                }}
+                onKeyDown={(e) => {
+                  if (e.code === "Space") {
+                    e.preventDefault();
+                    (e.target as HTMLButtonElement).click();
+                  }
                 }}
               >
                 {labels.toggleCamera}
@@ -259,6 +276,7 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
             type="button"
             variant="outline"
             className="rounded-full border-primary/20 bg-white hover:bg-primary hover:text-white"
+            aria-label={labels.retry}
             onClick={() => {
               setStatus("idle");
               setMessage(labels.loading);

@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -21,6 +21,14 @@ export default function RegisterPage() {
   const { t } = useLanguage();
   const router = useRouter();
   const { toast } = useToast();
+  const registerTitleId = "register-title";
+  const usernameFieldId = "register-username";
+  const fullNameFieldId = "register-full-name";
+  const emailFieldId = "register-email";
+  const phoneFieldId = "register-phone";
+  const passwordFieldId = "register-password";
+  const confirmPasswordFieldId = "register-confirm-password";
+  const referralCodeFieldId = "register-referral-code";
   const [mounted, setMounted] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
@@ -35,6 +43,11 @@ export default function RegisterPage() {
   const [referralCode, setReferralCode] = useState("");
   const [idPhoto, setIdPhoto] = useState<string | null>(null);
   const [error, setError] = useState("");
+  const usernameInputRef = useRef<HTMLInputElement | null>(null);
+  const emailInputRef = useRef<HTMLInputElement | null>(null);
+  const passwordInputRef = useRef<HTMLInputElement | null>(null);
+  const confirmPasswordInputRef = useRef<HTMLInputElement | null>(null);
+  const idPhotoTriggerRef = useRef<HTMLLabelElement | null>(null);
 
   useEffect(() => {
     setMounted(true);
@@ -63,30 +76,39 @@ export default function RegisterPage() {
 
     if (password !== confirmPassword) {
       setError(t.register.passwordMismatch);
+      confirmPasswordInputRef.current?.focus();
       return;
     }
 
     if (password.length < 8) {
       setError(t.register.passwordTooShort);
+      passwordInputRef.current?.focus();
       return;
     }
 
     const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
     if (!passwordRegex.test(password)) {
       setError(t.register.passwordHint);
+      passwordInputRef.current?.focus();
       return;
     }
 
     if (!idPhoto) {
       setError(t.register.idPhotoMissing);
+      idPhotoTriggerRef.current?.focus();
       return;
     }
     
     const existingAccounts = JSON.parse(localStorage.getItem("gdp_accounts") || "[]");
-    const isDuplicate = existingAccounts.some((acc: any) => acc.username === username || acc.email === email);
+    const duplicateAccount = existingAccounts.find((acc: any) => acc.username === username || acc.email === email);
     
-    if (isDuplicate) {
+    if (duplicateAccount) {
       setError(t.register.duplicateAccount);
+      if (duplicateAccount.username === username) {
+        usernameInputRef.current?.focus();
+      } else {
+        emailInputRef.current?.focus();
+      }
       return;
     }
 
@@ -146,13 +168,16 @@ export default function RegisterPage() {
                       src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
                       alt="Logo" 
                       fill
+                      sizes="96px"
                       className="object-cover"
                     />
                   </div>
                 </div>
                 <div className="space-y-2">
                   <CardTitle className="text-2xl font-light text-primary uppercase tracking-widest">
-                    {t.register.title}
+                    <h1 id={registerTitleId} className="text-2xl font-light text-primary uppercase tracking-widest">
+                      {t.register.title}
+                    </h1>
                   </CardTitle>
                   <CardDescription className="font-light italic">
                     {t.register.description}
@@ -160,7 +185,7 @@ export default function RegisterPage() {
                 </div>
               </CardHeader>
               <CardContent className="px-10 pb-12 space-y-6">
-                <form onSubmit={handleRegister} className="space-y-6">
+                <form aria-labelledby={registerTitleId} onSubmit={handleRegister} className="space-y-6">
                   {error && (
                     <Alert variant="destructive" className="rounded-2xl bg-destructive/5 border-destructive/20 text-destructive animate-in fade-in zoom-in-95">
                       <AlertCircle className="h-4 w-4" />
@@ -171,10 +196,12 @@ export default function RegisterPage() {
                   )}
 
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                    <Label htmlFor={usernameFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.usernameLabel}
                     </Label>
                     <Input 
+                      id={usernameFieldId}
+                      ref={usernameInputRef}
                       type="text" 
                       value={username}
                       onChange={(e) => setUsername(e.target.value)}
@@ -184,10 +211,11 @@ export default function RegisterPage() {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                    <Label htmlFor={fullNameFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.nameLabel}
                     </Label>
                     <Input 
+                      id={fullNameFieldId}
                       type="text" 
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
@@ -197,10 +225,12 @@ export default function RegisterPage() {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                    <Label htmlFor={emailFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.emailLabel}
                     </Label>
                     <Input 
+                      id={emailFieldId}
+                      ref={emailInputRef}
                       type="email" 
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
@@ -211,10 +241,11 @@ export default function RegisterPage() {
                   </div>
                   
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                    <Label htmlFor={phoneFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.tlpLabel}
                     </Label>
                     <Input 
+                      id={phoneFieldId}
                       type="tel" 
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
@@ -225,7 +256,7 @@ export default function RegisterPage() {
                   </div>
 
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                    <Label htmlFor="id-photo-upload" className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.idPhotoLabel}
                     </Label>
                     <div className="relative">
@@ -233,12 +264,13 @@ export default function RegisterPage() {
                         type="file" 
                         accept="image/*"
                         onChange={handleFileChange}
-                        className="hidden"
+                        className="sr-only"
                         id="id-photo-upload"
-                        required={!idPhoto}
                       />
                       <label 
+                        ref={idPhotoTriggerRef}
                         htmlFor="id-photo-upload"
+                        tabIndex={0}
                         className="flex items-center justify-between gap-4 w-full h-12 border-b border-primary/10 cursor-pointer hover:border-secondary transition-colors text-xs text-muted-foreground italic"
                       >
                         <span className="truncate">{idPhoto ? t.register.photoSelected : t.register.clickToUpload}</span>
@@ -248,11 +280,13 @@ export default function RegisterPage() {
                   </div>
 
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                    <Label htmlFor={passwordFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.passwordLabel}
                     </Label>
                     <div className="relative group">
                       <Input 
+                        id={passwordFieldId}
+                        ref={passwordInputRef}
                         type={showPassword ? "text" : "password"} 
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
@@ -263,6 +297,7 @@ export default function RegisterPage() {
                       <button
                         type="button"
                         onClick={() => setShowPassword(!showPassword)}
+                        aria-label={showPassword ? "Hide password" : "Show password"}
                         className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
                       >
                         {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -274,11 +309,13 @@ export default function RegisterPage() {
                   </div>
 
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                    <Label htmlFor={confirmPasswordFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.confirmPasswordLabel}
                     </Label>
                     <div className="relative group">
                       <Input 
+                        id={confirmPasswordFieldId}
+                        ref={confirmPasswordInputRef}
                         type={showConfirmPassword ? "text" : "password"} 
                         value={confirmPassword}
                         onChange={(e) => setConfirmPassword(e.target.value)}
@@ -289,6 +326,7 @@ export default function RegisterPage() {
                       <button
                         type="button"
                         onClick={() => setShowConfirmPassword(!showConfirmPassword)}
+                        aria-label={showConfirmPassword ? "Hide password confirmation" : "Show password confirmation"}
                         className="absolute right-0 top-1/2 -translate-y-1/2 text-primary/30 hover:text-secondary transition-colors"
                       >
                         {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -297,10 +335,11 @@ export default function RegisterPage() {
                   </div>
 
                   <div className="space-y-2">
-                    <Label className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
+                    <Label htmlFor={referralCodeFieldId} className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/40 ml-1">
                       {t.register.referralLabel}
                     </Label>
                     <Input 
+                      id={referralCodeFieldId}
                       type="text" 
                       value={referralCode}
                       onChange={(e) => setReferralCode(e.target.value)}

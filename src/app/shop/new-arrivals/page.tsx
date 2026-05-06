@@ -25,11 +25,16 @@ export default function NewArrivalsPage() {
 
   const data = t.newArrivals;
   
-  // Mapping placeholder images to cycle through the products
+  // Use a broader pool of distinct placeholder images so the grid does not repeat the same few sources.
   const productImages = [
     PlaceHolderImages.find(img => img.id === "pearl-formation-detail")?.imageUrl,
-    PlaceHolderImages.find(img => img.id === "product-nft-cert")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "product-heritage-asset")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "product-genesis-core")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "collection-papillion")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "team-meeting")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "ecosystem-blockchain")?.imageUrl,
   ];
 
   return (
@@ -63,11 +68,11 @@ export default function NewArrivalsPage() {
           </div>
 
           {/* Product Grid - 3 Columns with 24 items */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20 max-w-[1400px] mx-auto">
+          <ul className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-20 max-w-[1400px] mx-auto">
             {data.items.map((item: any, i: number) => {
               const imageSrc = productImages[i % productImages.length];
               return (
-                <div key={i} className="flex flex-col group animate-fade-in" style={{ animationDelay: `${(i % 6) * 100}ms` }}>
+                <li key={i} className="list-none flex flex-col group animate-fade-in" style={{ animationDelay: `${(i % 6) * 100}ms` }}>
                   {/* Image Container - Square Aspect */}
                   <div className="relative aspect-square overflow-hidden rounded-[1.75rem] border border-primary/10 bg-[linear-gradient(180deg,rgba(255,255,255,1)_0%,rgba(248,245,239,0.9)_100%)] p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.35)] mb-8 transition-all duration-500 group-hover:-translate-y-1 group-hover:shadow-[0_30px_80px_-32px_rgba(15,23,42,0.45)] md:p-6">
                     {imageSrc && (
@@ -77,6 +82,7 @@ export default function NewArrivalsPage() {
                         fill 
                         className="object-contain p-4 transition-transform duration-1000 group-hover:scale-105 md:p-6"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        priority={i < 3}
                       />
                     )}
                   </div>
@@ -98,10 +104,10 @@ export default function NewArrivalsPage() {
                       </p>
                     </div>
                   </div>
-                </div>
+                </li>
               );
             })}
-          </div>
+          </ul>
 
           {/* Empty Space for Balance */}
           <div className="py-20" />

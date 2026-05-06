@@ -206,12 +206,26 @@ export function CertificatePreviewClient() {
                 </p>
 
                 {certificate && (
-                  <div className="space-y-3 rounded-3xl border border-white/10 bg-white/5 p-4 text-sm text-white/80">
-                    <p><span className="text-[#d6b053]">Owner:</span> {certificate.ownerName}</p>
-                    <p><span className="text-[#d6b053]">Product:</span> {certificate.productName}</p>
-                    <p><span className="text-[#d6b053]">Number:</span> {certificate.certificateNumber}</p>
-                    <p><span className="text-[#d6b053]">Issued:</span> {issueDate}</p>
-                  </div>
+                  <dl className="space-y-3 rounded-3xl border border-white/10 bg-white/5 p-4 text-sm text-white/80">
+                    <div>
+                      <dt className="text-[#d6b053]">Owner</dt>
+                      <dd>{certificate.ownerName}</dd>
+                    </div>
+                    <div>
+                      <dt className="text-[#d6b053]">Product</dt>
+                      <dd>{certificate.productName}</dd>
+                    </div>
+                    <div>
+                      <dt className="text-[#d6b053]">Number</dt>
+                      <dd>{certificate.certificateNumber}</dd>
+                    </div>
+                    <div>
+                      <dt className="text-[#d6b053]">Issued</dt>
+                      <dd>
+                        <time dateTime={new Date(certificate.issuedAt).toISOString()}>{issueDate}</time>
+                      </dd>
+                    </div>
+                  </dl>
                 )}
 
                 <div className="grid gap-3">

@@ -60,6 +60,7 @@ export default function FarmerPage() {
                     src={farmerImage.imageUrl} 
                     alt={farmerImage.description} 
                     fill 
+                    sizes="(max-width: 1024px) 100vw, 80vw"
                     className="object-cover transition-transform duration-1000 group-hover:scale-105"
                     priority
                   />
