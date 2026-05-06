@@ -7,6 +7,11 @@ import { Toaster } from '@/components/ui/toaster';
 export const metadata: Metadata = {
   title: 'Genesis Digital Pearl | Luxury Digital Excellence',
   description: 'Genesis Digital Pearl represents the pinnacle of digital innovation, luxury stability, and sophisticated technological solutions.',
+  icons: {
+    icon: '/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg',
+    shortcut: '/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg',
+    apple: '/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg',
+  },
 };
 
 export default function RootLayout({
