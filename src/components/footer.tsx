@@ -38,10 +38,10 @@ export function Footer() {
   }, []);
 
   const socialLinks = [
-    { icon: XIcon, href: "#", hoverColor: "hover:bg-black hover:text-white" },
-    { icon: TiktokIcon, href: "#", hoverColor: "hover:bg-black hover:text-white" },
-    { icon: Instagram, href: "#", hoverColor: "hover:bg-[#E4405F] hover:text-white" },
-    { icon: Facebook, href: "#", hoverColor: "hover:bg-[#1877F2] hover:text-white" },
+    { label: "X", icon: XIcon, href: "#", hoverColor: "hover:bg-black hover:text-white" },
+    { label: "TikTok", icon: TiktokIcon, href: "#", hoverColor: "hover:bg-black hover:text-white" },
+    { label: "Instagram", icon: Instagram, href: "#", hoverColor: "hover:bg-[#E4405F] hover:text-white" },
+    { label: "Facebook", icon: Facebook, href: "#", hoverColor: "hover:bg-[#1877F2] hover:text-white" },
   ];
 
   return (
@@ -72,6 +72,8 @@ export function Footer() {
               <Link 
                 key={i} 
                 href={social.href} 
+                aria-label={social.label}
+                title={social.label}
                 className={cn(
                   "w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground transition-all",
                   social.hoverColor
