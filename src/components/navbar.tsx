@@ -81,6 +81,7 @@ const LanguageSwitcher = ({
     { code: "UK", name: "Українська" },
     { code: "EL", name: "Ελληνικά" },
   ];
+  const activeLanguageName = languages.find((lang) => lang.code === language)?.name ?? language;
 
   return (
     <DropdownMenu modal={false}>
@@ -88,6 +89,8 @@ const LanguageSwitcher = ({
         <Button 
           variant="ghost" 
           size="sm" 
+          aria-label={`Change language, current language ${activeLanguageName}`}
+          title={`Change language, current language ${activeLanguageName}`}
           className={cn(
             "group flex items-center gap-2 text-primary hover:bg-primary hover:text-secondary h-10 px-4 rounded-full border border-primary/10 transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-sm hover:shadow-md cursor-pointer select-none shrink-0", 
             className
@@ -248,7 +251,7 @@ export function Navbar() {
       )}
     >
       <div className="max-w-[1750px] mx-auto flex items-center justify-between gap-2 md:gap-6">
-        <Link href="/" className="flex items-center group shrink-0">
+        <Link href="/" aria-label="Genesis Digital Pearl home" title="Genesis Digital Pearl home" className="flex items-center group shrink-0">
           <div className="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-white flex items-center justify-center border border-secondary shadow-lg transition-transform group-hover:scale-105 overflow-hidden">
             <Image 
               src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 

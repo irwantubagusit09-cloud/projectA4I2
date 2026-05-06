@@ -48,7 +48,7 @@ export function Footer() {
     <footer className="bg-background py-16 border-t border-border">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-center mb-12 space-y-8 md:space-y-0">
-          <Link href="/" className="flex items-center group">
+          <Link href="/" aria-label="Genesis Digital Pearl home" title="Genesis Digital Pearl home" className="flex items-center group">
             <div className="w-9 h-9 rounded-lg bg-white flex items-center justify-center border border-secondary shadow overflow-hidden">
               <Image 
                 src="/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg" 
