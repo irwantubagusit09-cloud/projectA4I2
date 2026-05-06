@@ -114,7 +114,10 @@ function CheckoutContent() {
   const zipFieldId = "checkout-zip";
   const orderNoteFieldId = "checkout-order-note";
   const checkoutUi = t.checkout;
-  const productName = language === "ID" ? checkoutDetails.nameID : checkoutDetails.name;
+  const localizedProductNameByLanguage: Record<string, string> = {
+    ID: checkoutDetails.nameID,
+  };
+  const productName = localizedProductNameByLanguage[language] ?? checkoutDetails.name;
   const productPrice = checkoutDetails.price.replace("USD ", "$" );
   const galleryImages = checkoutGalleryByProductId[checkoutProduct.id] ?? [checkoutDetails.image, checkoutDetails.image];
 

@@ -41,9 +41,12 @@ export default function TrackingPage() {
     UK: "uk-UA",
     EL: "el-GR",
   };
+  const dataSourceByLanguage: Partial<Record<Language, typeof TRACKING_DATA>> = {
+    ID: TRACKING_DATA_ID,
+  };
 
   // Get data based on language
-  const dataSource = language === "ID" ? TRACKING_DATA_ID : TRACKING_DATA;
+  const dataSource = dataSourceByLanguage[language] ?? TRACKING_DATA;
   const pearlData = dataSource[id.toUpperCase()];
 
   // Check if pearl not found
