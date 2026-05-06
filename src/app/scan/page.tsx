@@ -19,6 +19,8 @@ export default function ScanPage() {
   const copy = t.scanner;
   const [manualValue, setManualValue] = React.useState("");
   const [manualError, setManualError] = React.useState<string | null>(null);
+  const helperTextId = "manual-pearl-id-helper";
+  const errorTextId = "manual-pearl-id-error";
 
   const openTracking = React.useCallback((value: string) => {
     const pearlId = extractPearlIdFromScan(value);
@@ -107,6 +109,8 @@ export default function ScanPage() {
                         <Input
                           id="manual-pearl-id"
                           value={manualValue}
+                          aria-describedby={manualError ? `${helperTextId} ${errorTextId}` : helperTextId}
+                          aria-invalid={manualError ? "true" : "false"}
                           onChange={(event) => {
                             setManualValue(event.target.value.toUpperCase());
                             if (manualError) {
@@ -116,10 +120,14 @@ export default function ScanPage() {
                           placeholder={copy.inputPlaceholder}
                           className="h-12 rounded-2xl border-white/15 bg-white/10 text-white placeholder:text-white/45"
                         />
-                        <p className="text-xs font-light text-white/55">{copy.helper}</p>
+                        <p id={helperTextId} className="text-xs font-light text-white/55">{copy.helper}</p>
                       </div>
 
-                      {manualError && <p className="text-sm font-light text-secondary">{manualError}</p>}
+                      {manualError && (
+                        <p id={errorTextId} className="text-sm font-light text-secondary" aria-live="assertive">
+                          {manualError}
+                        </p>
+                      )}
 
                       <Button type="submit" className="h-12 w-full rounded-full bg-secondary text-primary hover:bg-white">
                         {copy.submit}
