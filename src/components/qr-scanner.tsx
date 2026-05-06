@@ -239,7 +239,11 @@ export function QRScanner({ onScan, onError, labels }: QRScannerProps) {
       )}
 
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-[1.5rem] border border-primary/10 bg-primary/5 px-5 py-4 text-sm text-primary">
-        <div className="flex items-center gap-3">
+        <div
+          className="flex items-center gap-3"
+          role={status === "error" || status === "unsupported" ? "alert" : "status"}
+          aria-live={status === "error" || status === "unsupported" ? "assertive" : "polite"}
+        >
           {status === "error" || status === "unsupported" ? (
             <AlertCircle className="h-5 w-5 text-destructive" />
           ) : status === "ready" ? (

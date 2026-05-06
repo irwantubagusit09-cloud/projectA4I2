@@ -19,7 +19,6 @@ export default function ScanPage() {
   const copy = t.scanner;
   const [manualValue, setManualValue] = React.useState("");
   const [manualError, setManualError] = React.useState<string | null>(null);
-  const [scannerError, setScannerError] = React.useState<string | null>(null);
 
   const openTracking = React.useCallback((value: string) => {
     const pearlId = extractPearlIdFromScan(value);
@@ -30,7 +29,6 @@ export default function ScanPage() {
     }
 
     setManualError(null);
-    setScannerError(null);
     router.push(`/tracking/${pearlId}`);
   }, [copy.invalidManual, router]);
 
@@ -78,15 +76,8 @@ export default function ScanPage() {
                       cameraSelectPlaceholder: copy.cameraSelectPlaceholder,
                       toggleCamera: copy.toggleCamera,
                     }}
-                    onError={setScannerError}
                     onScan={(pearlId) => openTracking(pearlId)}
                   />
-
-                  {scannerError && (
-                    <div className="rounded-[1.5rem] border border-destructive/20 bg-destructive/5 px-5 py-4 text-sm font-light text-destructive">
-                      {scannerError}
-                    </div>
-                  )}
                 </CardContent>
               </Card>
 
