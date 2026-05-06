@@ -25,93 +25,19 @@ export default function AboutPage() {
   };
 
   const backgroundImage = "/asset%20foto/WhatsApp%20Image%202026-02-12%20at%2016.05.24.jpeg";
-  const technicalFlow = language === "ID"
-    ? [
-        {
-          stage: "01",
-          title: "Asal Lombok",
-          meta: "Origin Ref",
-          desc: "Aset dimulai dari sumber budidaya yang jelas dan dapat dirujuk sebagai origin awal."
-        },
-        {
-          stage: "02",
-          title: "Identitas RFID",
-          meta: "RFID UID",
-          desc: "Setiap mutiara diberi UID RFID agar aset fisik memiliki identitas unik yang bisa dilacak."
-        },
-        {
-          stage: "03",
-          title: "Catatan Provenans",
-          meta: "Event Log",
-          desc: "Touchpoint penting seperti budidaya, verifikasi kualitas, dan kesiapan perdagangan dicatat konsisten."
-        },
-        {
-          stage: "04",
-          title: "Verifikasi Blockchain",
-          meta: "Hash Anchor",
-          desc: "Data penting di-hash dan ditautkan ke catatan digital untuk menjaga integritas riwayat aset."
-        },
-        {
-          stage: "05",
-          title: "Bukti Teknis",
-          meta: "Proof Screen",
-          desc: "User melihat origin, RFID-UID, DNA-HASH, dan status verifikasi pada layar proof artifact."
-        }
-      ]
-    : [
-        {
-          stage: "01",
-          title: "Lombok Origin",
-          meta: "Origin Ref",
-          desc: "The asset starts from a clear cultivation source that can be referenced as the initial origin point."
-        },
-        {
-          stage: "02",
-          title: "RFID Identity",
-          meta: "RFID UID",
-          desc: "Each pearl receives a unique RFID UID so the physical asset has a trackable identity."
-        },
-        {
-          stage: "03",
-          title: "Provenance Record",
-          meta: "Event Log",
-          desc: "Key touchpoints such as cultivation, quality verification, and trade readiness are logged consistently."
-        },
-        {
-          stage: "04",
-          title: "Blockchain Verification",
-          meta: "Hash Anchor",
-          desc: "Critical records are hashed and linked to a digital record to protect asset history integrity."
-        },
-        {
-          stage: "05",
-          title: "Technical Proof",
-          meta: "Proof Screen",
-          desc: "The user sees origin, RFID-UID, DNA-HASH, and verification status on the proof artifact screen."
-        }
-      ];
-  const flowTitle = language === "ID" ? "Diagram Teknis Provenans" : "Technical Provenance Diagram";
-  const flowSubtitle = language === "ID"
-    ? "Dari sumber budidaya hingga layar bukti teknis, alur ini menunjukkan bagaimana RFID dan blockchain bekerja bersama."
-    : "From cultivation source to proof screen, this flow shows how RFID and blockchain work together.";
-  const proofTitle = language === "ID" ? "Output Yang Dilihat User" : "User-Facing Output";
-  const proofItems = language === "ID"
-    ? ["Origin", "RFID-UID", "DNA-HASH", "Authenticity Verified", "Mint Digital Twin"]
-    : ["Origin", "RFID-UID", "DNA-HASH", "Authenticity Verified", "Mint Digital Twin"];
-  const proofConsole = language === "ID"
-    ? [
-        { label: "Origin", value: "Lombok Selatan / Farm Cluster 04" },
-        { label: "RFID-UID", value: "88X-GDP-LOMBOK-V01" },
-        { label: "DNA-HASH", value: "0xA71C...9F23" },
-        { label: "Status", value: "Keaslian Terverifikasi" }
-      ]
-    : [
-        { label: "Origin", value: "South Lombok / Farm Cluster 04" },
-        { label: "RFID-UID", value: "88X-GDP-LOMBOK-V01" },
-        { label: "DNA-HASH", value: "0xA71C...9F23" },
-        { label: "Status", value: "Authenticity Verified" }
-      ];
-  const proofArtifactLabel = language === "ID" ? "artefak bukti" : "proof artifact";
+  const prov = t.about.provenance;
+  const technicalFlow = prov.stages;
+  const flowTitle = prov.flowTitle;
+  const flowSubtitle = prov.flowSubtitle;
+  const proofTitle = prov.proofTitle;
+  const proofItems = ["Origin", "RFID-UID", "DNA-HASH", prov.statusVerified, "Mint Digital Twin"];
+  const proofConsole = [
+    { label: "Origin", value: language === "ID" ? "Lombok Selatan / Farm Cluster 04" : "South Lombok / Farm Cluster 04" },
+    { label: "RFID-UID", value: "88X-GDP-LOMBOK-V01" },
+    { label: "DNA-HASH", value: "0xA71C...9F23" },
+    { label: "Status", value: prov.statusVerified }
+  ];
+  const proofArtifactLabel = prov.proofArtifactLabel;
 
   return (
     <main className="min-h-screen bg-background relative">

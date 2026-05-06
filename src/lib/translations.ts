@@ -152,6 +152,20 @@ const EN = {
       legalDocuments: "Legal Documents",
       legalDocumentsDesc: "Download official company documents and certifications",
       legalDocumentsDisclaimer: "All documents are official and regularly updated. For the latest versions, please contact us.",
+      provenance: {
+        flowTitle: "Technical Provenance Diagram",
+        flowSubtitle: "From cultivation source to proof screen, this flow shows how RFID and blockchain work together.",
+        proofTitle: "User-Facing Output",
+        proofArtifactLabel: "proof artifact",
+        statusVerified: "Authenticity Verified",
+        stages: [
+          { stage: "01", title: "Lombok Origin", meta: "Origin Ref", desc: "The asset starts from a clear cultivation source that can be referenced as the initial origin point." },
+          { stage: "02", title: "RFID Identity", meta: "RFID UID", desc: "Each pearl receives a unique RFID UID so the physical asset has a trackable identity." },
+          { stage: "03", title: "Provenance Record", meta: "Event Log", desc: "Key touchpoints such as cultivation, quality verification, and trade readiness are logged consistently." },
+          { stage: "04", title: "Blockchain Verification", meta: "Hash Anchor", desc: "Critical records are hashed and linked to a digital record to protect asset history integrity." },
+          { stage: "05", title: "Technical Proof", meta: "Proof Screen", desc: "The user sees origin, RFID-UID, DNA-HASH, and verification status on the proof artifact screen." }
+        ]
+      },
       documents: {
         aktaPendirian: {
           title: "Company Establishment Deed",
@@ -409,11 +423,11 @@ const EN = {
       description: "Discover how we are transforming the luxury pearl industry through innovative technology and sustainable practices.",
       viewDetails: "View Details",
       items: [
-        { title: "Asset Tokenization (RWA)", desc: "Converting physical stock into digital assets.", slug: "real-world-asset" },
-        { title: "GDP Utility Token", desc: "Facilitating global luxury trade.", slug: "cryptocurrency" },
-        { title: "GDP Pearl Museum", desc: "Preserving maritime heritage.", slug: "gdp-museum-creation" },
-        { title: "NFT Certification", desc: "Digital provenance for physical gems.", slug: "pearl-certification" },
-        { title: "Global Trading Platform", desc: "Connecting Lombok to the world.", slug: "pearl-trading" }
+        { title: "Asset Tokenization (RWA)", desc: "Physical pearl reserves converted into fractional digital tokens, open to global investors.", slug: "real-world-asset" },
+        { title: "GDP Utility Token", desc: "A functional settlement currency built for the pearl ecosystem's global trade flow.", slug: "cryptocurrency" },
+        { title: "GDP Pearl Museum", desc: "A heritage landmark in Lombok dedicated to the history and craft of pearl cultivation.", slug: "gdp-museum-creation" },
+        { title: "NFT Certification", desc: "Immutable digital provenance for every pearl, linked from the point of nucleation.", slug: "pearl-certification" },
+        { title: "Global Trading Platform", desc: "Direct sourcing from Lombok to certified buyers worldwide, with no intermediaries.", slug: "pearl-trading" }
       ]
     },
     pearlDetails: {
@@ -453,17 +467,17 @@ const EN = {
       backToIRDeck: "Back to IR Deck",
       badge: "Fiscal Metrics",
       title: "Financial Performance",
-      description: "Detailed analysis of our revenue streams, asset valuation, and ecosystem volume.",
+      description: "A transparent view of our revenue streams, reserve asset valuation, and ecosystem trade volume — updated quarterly for registered partners.",
       metrics: {
-        revenue: "Revenue Growth", revenueDesc: "Consistent year-over-year expansion in luxury trade.",
-        ebitda: "EBITDA Margin", ebitdaDesc: "Efficient operational scaling and lean infrastructure.",
-        assets: "Total Assets", assetsDesc: "Reserve stock of verified South Sea Pearls.",
-        efficiency: "Yield Efficiency", efficiencyDesc: "Optimization of cultivation through ocean-tech."
+        revenue: "Revenue Growth", revenueDesc: "Sustained year-on-year expansion driven by certified pearl exports and digital asset issuance.",
+        ebitda: "EBITDA Margin", ebitdaDesc: "Lean operational structure with disciplined cost management across cultivation and technology.",
+        assets: "Total Assets", assetsDesc: "Verified South Sea Pearl reserves held in grade-A vaulted storage, independently appraised.",
+        efficiency: "Yield Efficiency", efficiencyDesc: "Cultivation output optimized through real-time ocean monitoring and AI-assisted farm management."
       },
       strategy: {
         title: "Capital Strategy",
-        content: "Our capital allocation is prioritized towards expanding our cultivation footprint in Lombok and enhancing our blockchain infrastructure. We maintain a conservative leverage ratio to ensure long-term stability for our asset-backed digital commodities.",
-        tags: ["Low Leverage", "High Liquidity", "Sustainable ROI"]
+        content: "Capital is allocated across three priorities: expanding our certified cultivation footprint in Lombok, deepening blockchain infrastructure for RWA issuance, and building out the global logistics network. We maintain conservative leverage and prioritize asset backing to protect partner value across market cycles.",
+        tags: ["Conservative Leverage", "Asset-Backed", "Sustainable ROI"]
       }
     },
     governance: {
@@ -542,25 +556,25 @@ const EN = {
     investor: {
       badge: "Ecosystem Partnerships",
       title: "Strategic Business Network",
-      description: "Join our global alliance of luxury commodity traders, technology providers, and institutional investors.",
+      description: "Indonesia's South Sea Pearl industry is entering its first digital infrastructure phase. We are building that infrastructure — and inviting strategic partners to grow with it.",
       cta: "EXPLORE THE ECOSYSTEM",
       ecosystem: {
-        blockchain: "Secure digital ledger technology.",
-        rwa: "Physical asset tokenization.",
-        cultivation: "Elite pearl nurturing in Lombok.",
-        museum: "Preserving pearl history and heritage.",
-        marketplace: "Global luxury trade platform."
+        blockchain: "Blockchain infrastructure ensuring every pearl transaction is immutable and independently auditable.",
+        rwa: "Physical pearl reserves converted to fractional digital tokens, tradeable on global markets.",
+        cultivation: "Premium Pinctada Maxima cultivation across certified Lombok reef sites.",
+        museum: "A heritage destination preserving the cultural and scientific legacy of Indonesian pearl farming.",
+        marketplace: "A B2B platform connecting certified pearl producers directly with international jewelry houses."
       },
       stats: {
-        growth: "Global Reach", growthVal: "24+", growthDesc: "Strategic node partners worldwide.",
-        security: "Asset Vaulting", securityVal: "100%", securityDesc: "Insured physical and digital custody.",
-        returns: "Projected Yield", returnsVal: "18.5%", returnsDesc: "Annual ecosystem volume growth."
+        growth: "Global Reach", growthVal: "24+", growthDesc: "Verified partner nodes across Asia, Europe, and the Middle East.",
+        security: "Asset Vaulting", securityVal: "100%", securityDesc: "Every physical asset is insured and independently audited in grade-A vaulting facilities.",
+        returns: "Projected Yield", returnsVal: "18.5%", returnsDesc: "Projected annual ecosystem volume growth based on current trade expansion data."
       },
       transparency: {
         title: "Transparency & Trust",
-        description: "We provide comprehensive reporting and real-time asset monitoring for all registered business partners.",
-        interestTitle: "Investor Relations",
-        interestDesc: "Access our detailed fiscal reports, strategic roadmaps, and governance frameworks in our secure document hub.",
+        description: "All registered partners receive access to real-time asset dashboards, quarterly fiscal reports, and on-chain audit trails.",
+        interestTitle: "Access the IR Deck",
+        interestDesc: "Our document hub contains detailed financial reports, strategic roadmaps, and governance frameworks — available to verified business partners.",
         downloadCta: "ACCESS IR DECK"
       }
     },
@@ -569,20 +583,20 @@ const EN = {
         badge: "Asset Evolution",
         title: "Real World Asset (RWA) Tokenization",
         subtitle: "The Future of Liquid Luxury",
-        narrativeHeader: "Democratizing Elite Commodities",
-        narrative: "Our RWA project transforms physical South Sea Pearl stock into high-liquidity digital assets. By fractionally tokenizing large-scale harvests, we enable institutional and private investors to participate in the value appreciation of luxury commodities without the logistical burden of physical storage and insurance.",
-        narrativeBadges: ["Blockchain Backed", "Instant Settlement"],
+        narrativeHeader: "Turning Pearl Reserves into Investable Assets",
+        narrative: "South Sea Pearls are among Indonesia's most valuable and underleveraged natural commodities. Our RWA project converts verified physical pearl stock into fractional digital tokens, giving investors a secure, trackable stake in a tangible asset. Each token is backed by real inventory — professionally vaulted and independently audited. This creates liquidity where it has never existed before: inside luxury maritime commodities.",
+        narrativeBadges: ["Blockchain Backed", "Audited Reserves"],
         budgetTitle: "Capital Allocation",
-        budgetText: "Strategic investment in technology and secure physical vaulting infrastructure.",
+        budgetText: "Investments are directed at the two pillars that make tokenization trustworthy: technology and physical security.",
         budgetList: [
-          { cost: "$1.5M", item: "Tech Infrastructure", desc: "Development of smart contracts and RWA minting platform." },
-          { cost: "$800K", item: "Security & Vaulting", desc: "Grade-A physical storage and insurance for reserve stocks." }
+          { cost: "$1.5M", item: "Tech Infrastructure", desc: "Smart contract development and RWA minting platform." },
+          { cost: "$800K", item: "Security & Vaulting", desc: "Grade-A physical storage and independent insurance for reserve stocks." }
         ],
-        benefitsTitle: "Ecosystem Benefits",
-        benefitsText: "Unlocking value for investors and producers alike.",
+        benefitsTitle: "Investor Benefits",
+        benefitsText: "Tangible asset backing with modern liquidity mechanics.",
         benefitsList: [
-          { title: "24/7 Liquidity", desc: "Trade digital twins of physical pearls on secondary markets." },
-          { title: "Asset Stability", desc: "Hedge against inflation with tangible, luxury commodities." }
+          { title: "Fractional Ownership", desc: "Access high-value pearl reserves without the cost of full acquisition." },
+          { title: "Verified Reserves", desc: "Every token is backed by audited, insured physical stock." }
         ],
         ctaTitle: "Join the RWA Movement",
         ctaButton: "Contact Partnership Team"
@@ -591,20 +605,20 @@ const EN = {
         badge: "Ecosystem Utility",
         title: "GDP Utility Token Integration",
         subtitle: "Global Trade Standard",
-        narrativeHeader: "Seamless Luxury Commerce",
-        narrative: "The GDP Token is the native currency of our ecosystem, designed to facilitate cross-border trade between cultivators, jewelry houses, and collectors. By eliminating traditional banking delays and high fees, we enable a truly global marketplace for Indonesian South Sea Pearls.",
-        narrativeBadges: ["Eco-Native", "Rapid Trade"],
+        narrativeHeader: "One Currency for the Entire Pearl Economy",
+        narrative: "Every transaction in our ecosystem — from farm to buyer — involves friction: banking delays, currency conversion, and high fees. The GDP Token eliminates these barriers with a shared settlement layer built for speed and compliance. Cultivators receive payment without delay. Buyers move capital across borders without legacy banking. The token is not speculative; it is functional infrastructure for a global trade network.",
+        narrativeBadges: ["Compliant by Design", "Rapid Settlement"],
         budgetTitle: "Development Budget",
-        budgetText: "Prioritizing security, compliance, and user accessibility.",
+        budgetText: "Investment is focused on regulatory compliance and liquidity depth — the two factors that determine real-world usability.",
         budgetList: [
           { cost: "$2.2M", item: "Tokenomics & Compliance", desc: "Regulatory licensing and economic model verification." },
-          { cost: "$1.2M", item: "Liquidity Pools", desc: "Ensuring stable exchange rates within the luxury marketplace." }
+          { cost: "$1.2M", item: "Liquidity Pools", desc: "Stable exchange rates within the luxury marketplace." }
         ],
         benefitsTitle: "Token Utility",
-        benefitsText: "Driving efficiency in the global luxury trade.",
+        benefitsText: "Built for transactions, not speculation.",
         benefitsList: [
-          { title: "Zero Fees", desc: "Native transactions within the GDP ecosystem are feeless." },
-          { title: "Staking Rewards", desc: "Earn rewards for supporting ecosystem stability." }
+          { title: "Zero Transfer Friction", desc: "Instant payments between producers and buyers, with no banking intermediary." },
+          { title: "Built-In Compliance", desc: "Every transaction is recorded on-chain, simplifying audit and regulatory reporting." }
         ],
         ctaTitle: "Explore GDP Currency",
         ctaButton: "View Whitepaper"
@@ -613,20 +627,20 @@ const EN = {
         badge: "Maritime Legacy",
         title: "The GDP Pearl Museum",
         subtitle: "Preserving Natural Heritage",
-        narrativeHeader: "Education & Inspiration",
-        narrative: "Located in the heart of Lombok, the GDP Pearl Museum is a state-of-the-art facility dedicated to the history, science, and art of pearl cultivation. We aim to preserve the maritime heritage of the Indonesian archipelago while showcasing the technological future of the industry.",
-        narrativeBadges: ["Cultural Hub", "Global Tourism"],
+        narrativeHeader: "A Physical Landmark for Indonesia's Pearl Heritage",
+        narrative: "Lombok produces some of the world's finest South Sea Pearls, yet their full story has never had a permanent home. The GDP Pearl Museum will change that — a dedicated destination in Lombok that documents the science, culture, and craft behind pearl cultivation across centuries. Beyond tourism, it serves as a training center for the next generation of marine biologists, pearl craftsmen, and sustainable aquaculture professionals.",
+        narrativeBadges: ["Cultural Destination", "Living Archive"],
         budgetTitle: "Project Funding",
-        budgetText: "A multi-phase construction and curation strategy.",
+        budgetText: "A phased investment covering construction, curation, and long-term educational programming.",
         budgetList: [
-          { cost: "$3.5M", item: "Facility Construction", desc: "Architectural design and sustainable building materials." },
-          { cost: "$1.2M", item: "Curation & Tech", desc: "Interactive exhibits and historical artifact acquisition." }
+          { cost: "$3.5M", item: "Facility Construction", desc: "Architectural design with sustainable, locally sourced materials." },
+          { cost: "$1.2M", item: "Curation & Technology", desc: "Interactive exhibits, digital archives, and historical artifact acquisition." }
         ],
         benefitsTitle: "Impact & Community",
-        benefitsText: "Empowering Lombok and preserving Indonesian history.",
+        benefitsText: "Economic and cultural value for Lombok and the wider region.",
         benefitsList: [
-          { title: "Global Tourism", desc: "Attracting international visitors to Lombok's coastal region." },
-          { title: "Education", desc: "Training for next-generation marine biologists and divers." }
+          { title: "Regional Tourism", desc: "A dedicated international destination that draws visitors directly to Lombok's coastal economy." },
+          { title: "Industry Education", desc: "Hands-on programs for the next generation of pearl professionals and marine scientists." }
         ],
         ctaTitle: "Visit the Legacy",
         ctaButton: "Book a Virtual Tour"
@@ -635,20 +649,20 @@ const EN = {
         badge: "Absolute Trust",
         title: "NFT Provenance Certification",
         subtitle: "Digital DNA for Every Gem",
-        narrativeHeader: "Eliminating Counterfeits",
-        narrative: "Every GDP pearl is issued with a secure NFT certificate. This 'Digital Birth Certificate' tracks every touchpoint from the exact oyster nucleation to the final sale, ensuring that buyers have absolute confidence in the authenticity and quality of their investment.",
-        narrativeBadges: ["Tamper Proof", "Immutable Ledger"],
+        narrativeHeader: "Every Pearl, Accounted For",
+        narrative: "In the luxury market, provenance is value. A buyer paying a premium for a South Sea Pearl needs certainty — not a paper certificate that can be replicated. Our NFT certification system links every physical pearl to an immutable digital record at the point of nucleation. That record follows the gem through harvest, grading, and sale. No counterfeits. No ambiguity. Just a verifiable history that travels with the pearl forever.",
+        narrativeBadges: ["Tamper-Proof", "Immutable Ledger"],
         budgetTitle: "Technical Budget",
-        budgetText: "Development of micro-RFID and blockchain linking protocols.",
+        budgetText: "Focused on the two layers that make certification credible: physical tagging and cryptographic permanence.",
         budgetList: [
-          { cost: "$900K", item: "R&D Protocol", desc: "Micro-RFID integration for juvenile oysters." },
-          { cost: "$600K", item: "Minting System", desc: "Automated high-throughput NFT issuance platform." }
+          { cost: "$900K", item: "R&D Protocol", desc: "Micro-RFID integration applied at the juvenile oyster stage." },
+          { cost: "$600K", item: "Minting System", desc: "Automated high-throughput NFT issuance linked to physical RFID data." }
         ],
         benefitsTitle: "Why Certification Matters",
-        benefitsText: "Protecting the integrity of high-value assets.",
+        benefitsText: "Trust that holds through the entire ownership lifecycle.",
         benefitsList: [
-          { title: "Resale Value", desc: "Proven authenticity increases value on secondary markets." },
-          { title: "Global Trust", desc: "Recognized standard for international trade compliance." }
+          { title: "Higher Resale Value", desc: "Authenticated pearls command measurably higher prices on secondary markets." },
+          { title: "End-to-End Traceability", desc: "Every touchpoint from oyster to owner is recorded and immutable." }
         ],
         ctaTitle: "Verify Your Gem",
         ctaButton: "Go to Validator"
@@ -657,20 +671,20 @@ const EN = {
         badge: "Global Node",
         title: "The B2B Trading Platform",
         subtitle: "Connecting Lombok to the World",
-        narrativeHeader: "Direct-to-Trade Efficiency",
-        narrative: "Our trading platform removes intermediaries from the supply chain, allowing jewelry houses and collectors to buy directly from the source. With integrated logistics and automated customs documentation, GDP is the new standard for luxury maritime trade.",
-        narrativeBadges: ["Direct Sourcing", "AI Logistics"],
+        narrativeHeader: "Direct from Lombok to the World's Jewelry Houses",
+        narrative: "A pearl leaving Lombok today passes through multiple intermediaries before reaching a buyer in Paris or Tokyo. Each link in that chain adds cost and reduces transparency. Our B2B trading platform removes the chain entirely — connecting certified producers directly with verified global buyers. Logistics are automated, customs documentation is generated at point of sale, and every transaction is recorded on-chain. The result is faster delivery, fairer pricing, and a fully auditable supply chain.",
+        narrativeBadges: ["Zero Intermediaries", "Automated Compliance"],
         budgetTitle: "Execution Budget",
-        budgetText: "Expanding our digital and physical logistics footprint.",
+        budgetText: "Investments target the platform engine and the physical logistics nodes that make global trade reliable.",
         budgetList: [
-          { cost: "$1.8M", item: "Platform Engine", desc: "AI-driven order matching and logistics automation." },
-          { cost: "$700K", item: "Global Nodes", desc: "Regional logistics centers in Singapore and Paris." }
+          { cost: "$1.8M", item: "Platform Engine", desc: "AI-driven order matching, automated compliance checks, and logistics orchestration." },
+          { cost: "$700K", item: "Global Nodes", desc: "Regional logistics and verification centers in Singapore and Paris." }
         ],
         benefitsTitle: "Trading Power",
-        benefitsText: "Faster, safer, and more transparent transactions.",
+        benefitsText: "Structural advantages for both producers and buyers.",
         benefitsList: [
-          { title: "Fair Pricing", desc: "Market-driven pricing benchmarks for producers and buyers." },
-          { title: "Instant Trade", desc: "Settlement in seconds via integrated blockchain rails." }
+          { title: "Lower Buyer Cost", desc: "No intermediaries means fairer, transparent pricing at every step of the transaction." },
+          { title: "Automated Compliance", desc: "Customs and trade documents are generated automatically at point of sale." }
         ],
         ctaTitle: "Start Trading",
         ctaButton: "Apply for Partner Account"
@@ -707,7 +721,14 @@ const EN = {
       provenanceTimeline: "Provenance Timeline",
       stage: "Stage",
       allStagesComplete: "All verification stages completed",
-      stagesInProgress: "Verification in progress"
+      stagesInProgress: "Verification in progress",
+      stages: [
+        { stage: "01", title: "Lombok Origin", meta: "Origin Ref", desc: "The asset starts from a clear cultivation source that can be referenced as the initial origin point." },
+        { stage: "02", title: "RFID Identity", meta: "RFID UID", desc: "Each pearl receives a unique RFID UID so the physical asset has a trackable identity." },
+        { stage: "03", title: "Provenance Record", meta: "Event Log", desc: "Key touchpoints such as cultivation, quality verification, and trade readiness are logged consistently." },
+        { stage: "04", title: "Blockchain Verification", meta: "Hash Anchor", desc: "Critical records are hashed and linked to a digital record to protect asset history integrity." },
+        { stage: "05", title: "Technical Proof", meta: "Proof Screen", desc: "The user sees origin, RFID-UID, DNA-HASH, and verification status on the proof artifact screen." }
+      ]
     },
     scanner: {
       badge: "QR Entry",
@@ -752,6 +773,43 @@ const EN = {
       ],
       ctaTitle: "Experience the Future",
       ctaButton: "View Technical Specs"
+    },
+    checkout: {
+      authenticatedBy: "Authenticated by GDP Protocol",
+      productDetailTitle: "Product Details",
+      viewDetail: "View Detail",
+      assetSpecifications: "Asset Specifications",
+      origin: "Origin",
+      species: "Species",
+      grade: "Grade",
+      luster: "Luster",
+      technicalSignature: "Technical Signature",
+      visualId: "Visual ID",
+      digitalDnaHash: "Digital DNA Hash",
+      officialIssueStatus: "Official Issue Status",
+      authenticityVerified: "Authenticity Verified",
+      technicalDnaSignature: "Technical DNA Signature",
+      acquisitionTrack: "Choose Certificate Acquisition Path:",
+      hardCopyEdition: "Hard-Copy Edition",
+      mintDigitalTwin: "Mint Digital Twin",
+      productName: "Premium South Sea Gem",
+      certificate: "Certificate",
+      certificateValue: "Authenticity Certificate Included",
+      free: "FREE",
+      authenticating: "Authenticating...",
+      encryptedAcquisition: "Encrypted Acquisition",
+      simulationSaved: "This simulated purchase is now saved to profile and certificate flow.",
+      viewProfile: "View Profile",
+      viewCertificate: "View Certificate",
+      verifyCertificate: "Verify Certificate",
+      localOnly: "This simulation stores data on this device only.",
+      minimalInput: "Minimal input for simulation",
+      optional: "Optional",
+      emailLabel: "Email",
+      nameRequired: "Full name is required.",
+      emailRequired: "Email is required.",
+      emailInvalid: "Enter a valid email address.",
+      acquiredAsset: "Simulated asset"
     }
   } as const;
 
@@ -910,6 +968,20 @@ const baseTranslations = {
       legalDocuments: "Dokumen Legal",
       legalDocumentsDesc: "Unduh dokumen resmi dan sertifikasi perusahaan",
       legalDocumentsDisclaimer: "Semua dokumen adalah resmi dan diperbarui secara berkala. Untuk versi terbaru, silakan hubungi kami.",
+      provenance: {
+        flowTitle: "Diagram Teknis Provenans",
+        flowSubtitle: "Dari sumber budidaya hingga layar bukti teknis, alur ini menunjukkan bagaimana RFID dan blockchain bekerja bersama.",
+        proofTitle: "Output Yang Dilihat User",
+        proofArtifactLabel: "artefak bukti",
+        statusVerified: "Keaslian Terverifikasi",
+        stages: [
+          { stage: "01", title: "Asal Lombok", meta: "Origin Ref", desc: "Aset dimulai dari sumber budidaya yang jelas dan dapat dirujuk sebagai origin awal." },
+          { stage: "02", title: "Identitas RFID", meta: "RFID UID", desc: "Setiap mutiara diberi UID RFID agar aset fisik memiliki identitas unik yang bisa dilacak." },
+          { stage: "03", title: "Catatan Provenans", meta: "Event Log", desc: "Touchpoint penting seperti budidaya, verifikasi kualitas, dan kesiapan perdagangan dicatat konsisten." },
+          { stage: "04", title: "Verifikasi Blockchain", meta: "Hash Anchor", desc: "Data penting di-hash dan ditautkan ke catatan digital untuk menjaga integritas riwayat aset." },
+          { stage: "05", title: "Bukti Teknis", meta: "Proof Screen", desc: "User melihat origin, RFID-UID, DNA-HASH, dan status verifikasi pada layar artefak bukti." }
+        ]
+      },
       documents: {
         aktaPendirian: {
           title: "Akta Pendirian Perusahaan",
@@ -948,7 +1020,14 @@ const baseTranslations = {
       provenanceTimeline: "Timeline Provenans",
       stage: "Tahap",
       allStagesComplete: "Semua tahap verifikasi selesai",
-      stagesInProgress: "Verifikasi sedang berlangsung"
+      stagesInProgress: "Verifikasi sedang berlangsung",
+      stages: [
+        { stage: "01", title: "Asal Lombok", meta: "Origin Ref", desc: "Aset dimulai dari sumber budidaya yang jelas dan dapat dirujuk sebagai origin awal." },
+        { stage: "02", title: "Identitas RFID", meta: "RFID UID", desc: "Setiap mutiara diberi UID RFID agar aset fisik memiliki identitas unik yang bisa dilacak." },
+        { stage: "03", title: "Catatan Provenans", meta: "Event Log", desc: "Touchpoint penting seperti budidaya, verifikasi kualitas, dan kesiapan perdagangan dicatat konsisten." },
+        { stage: "04", title: "Verifikasi Blockchain", meta: "Hash Anchor", desc: "Data penting di-hash dan ditautkan ke catatan digital untuk menjaga integritas riwayat aset." },
+        { stage: "05", title: "Bukti Teknis", meta: "Proof Screen", desc: "User melihat origin, RFID-UID, DNA-HASH, dan status verifikasi pada layar artefak bukti." }
+      ]
     },
     scanner: {
       badge: "Akses QR",
@@ -1305,6 +1384,43 @@ const baseTranslations = {
         ctaTitle: "Mulai Berdagang",
         ctaButton: "Ajukan Akun Mitra"
       }
+    },
+    checkout: {
+      authenticatedBy: "Diautentikasi oleh GDP Protocol",
+      productDetailTitle: "Detail Produk",
+      viewDetail: "Lihat Detail",
+      assetSpecifications: "Spesifikasi Aset",
+      origin: "Asal",
+      species: "Spesies",
+      grade: "Grade",
+      luster: "Kilau",
+      technicalSignature: "Tanda Tangan Teknis",
+      visualId: "ID Visual",
+      digitalDnaHash: "DNA Hash Digital",
+      officialIssueStatus: "Status Penerbitan Resmi",
+      authenticityVerified: "Keaslian Terverifikasi",
+      technicalDnaSignature: "Tanda Tangan DNA Teknis",
+      acquisitionTrack: "Pilih Jalur Akuisisi Sertifikat:",
+      hardCopyEdition: "Edisi Hard-Copy",
+      mintDigitalTwin: "Mint Digital Twin",
+      productName: "Premium South Sea Gem",
+      certificate: "Sertifikat",
+      certificateValue: "Sertifikat Keaslian Tersedia",
+      free: "GRATIS",
+      authenticating: "Mengautentikasi...",
+      encryptedAcquisition: "Akuisisi Terenkripsi",
+      simulationSaved: "Pembelian simulasi disimpan ke profil dan sertifikat digital.",
+      viewProfile: "Lihat Profil",
+      viewCertificate: "Lihat Sertifikat",
+      verifyCertificate: "Verifikasi Sertifikat",
+      localOnly: "Simulasi ini hanya menyimpan data di perangkat Anda.",
+      minimalInput: "Input minimum untuk simulasi",
+      optional: "Opsional",
+      emailLabel: "Email",
+      nameRequired: "Nama lengkap wajib diisi.",
+      emailRequired: "Email wajib diisi.",
+      emailInvalid: "Masukkan email yang valid.",
+      acquiredAsset: "Aset Tersimulasi"
     }
   },
   ZH: { 
@@ -1994,6 +2110,61 @@ const baseTranslations = {
       ],
       ctaTitle: "体验未来",
       ctaButton: "查看技术规格"
+    },
+    checkout: {
+      authenticatedBy: "由 GDP 协议认证",
+      productDetailTitle: "产品详情",
+      viewDetail: "查看详情",
+      assetSpecifications: "资产规格",
+      origin: "产地",
+      species: "品种",
+      grade: "等级",
+      luster: "光泽",
+      technicalSignature: "技术签名",
+      visualId: "可视化 ID",
+      digitalDnaHash: "数字 DNA 哈希",
+      officialIssueStatus: "正式发行状态",
+      authenticityVerified: "真伪已验证",
+      technicalDnaSignature: "技术 DNA 签名",
+      acquisitionTrack: "选择证书获取路径：",
+      hardCopyEdition: "纸质版本",
+      mintDigitalTwin: "铸造数字孪生",
+      productName: "Premium South Sea Gem",
+      certificate: "证书",
+      certificateValue: "附带真伪证书",
+      free: "免费",
+      authenticating: "认证中...",
+      encryptedAcquisition: "加密收购",
+      simulationSaved: "模拟购买已保存到个人资料和数字证书流程。",
+      viewProfile: "查看资料",
+      viewCertificate: "查看证书",
+      verifyCertificate: "验证证书",
+      localOnly: "此模拟仅将数据保存在您的本地设备中。",
+      minimalInput: "模拟仅需最少输入",
+      optional: "可选",
+      emailLabel: "电子邮箱",
+      nameRequired: "请输入姓名。",
+      emailRequired: "请输入电子邮箱。",
+      emailInvalid: "请输入有效的电子邮箱地址。",
+      acquiredAsset: "已模拟获取资产"
+    },
+    tracking: {
+      stages: [
+        { stage: "01", title: "龙目岛来源", meta: "Origin Ref", desc: "该资产始于清晰可追溯的养殖来源，可作为初始产地参考点。" },
+        { stage: "02", title: "RFID 身份", meta: "RFID UID", desc: "每颗珍珠都分配唯一的 RFID UID，使实体资产具备可追踪身份。" },
+        { stage: "03", title: "溯源记录", meta: "Event Log", desc: "养殖、质量验证与交易准备等关键触点都会被持续记录。" },
+        { stage: "04", title: "区块链验证", meta: "Hash Anchor", desc: "关键记录会被哈希并绑定到数字记录上，以保护资产历史完整性。" },
+        { stage: "05", title: "技术凭证", meta: "Proof Screen", desc: "用户可在凭证页面查看产地、RFID-UID、DNA-HASH 与验证状态。" }
+      ]
+    },
+    about: {
+      provenance: {
+        flowTitle: "技术溯源图",
+        flowSubtitle: "从养殖来源到凭证页面，展示 RFID 与区块链协同运作的完整流程。",
+        proofTitle: "用户可见输出",
+        proofArtifactLabel: "凭证页面",
+        statusVerified: "真伪已验证"
+      }
     }
   },
   ES: { 

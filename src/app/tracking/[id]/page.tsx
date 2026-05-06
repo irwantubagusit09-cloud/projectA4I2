@@ -86,55 +86,15 @@ export default function TrackingPage() {
 
   // Check if all stages completed
   const allStagesComplete = pearlData.stages.every(stage => stage.completed);
-  const trackingText = language === "ZH"
-    ? {
-        ...t.tracking,
-        title: "珍珠溯源追踪",
-        subtitle: "验证真实性与产地",
-        badge: "认证系统",
-        origin: "产地",
-        status: "状态",
-        timestamp: "验证时间",
-        verified: "真伪已验证",
-        notFound: "系统中未找到该珍珠 ID",
-        notFoundDesc: "您输入的 ID 与数据库中的任何珍珠都不匹配。请检查后再试。",
-        viewDetails: "查看完整详情",
-        backToHome: "返回首页",
-        provenanceTimeline: "溯源时间线",
-        stage: "阶段",
-        allStagesComplete: "所有验证阶段已完成",
-        stagesInProgress: "验证进行中",
-      }
-    : t.tracking;
-  const zhStages = [
-    {
-      title: "龙目岛来源",
-      desc: "该资产始于清晰可追溯的养殖来源，可作为初始产地参考点。",
-    },
-    {
-      title: "RFID 身份",
-      desc: "每颗珍珠都分配唯一的 RFID UID，使实体资产具备可追踪身份。",
-    },
-    {
-      title: "溯源记录",
-      desc: "养殖、质量验证与交易准备等关键触点都会被持续记录。",
-    },
-    {
-      title: "区块链验证",
-      desc: "关键记录会被哈希并绑定到数字记录上，以保护资产历史完整性。",
-    },
-    {
-      title: "技术凭证",
-      desc: "用户可在证明页面查看产地、RFID-UID、DNA-HASH 与验证状态。",
-    },
-  ];
-  const stages = language === "ZH"
-    ? pearlData.stages.map((stage, index) => ({
-        ...stage,
-        title: zhStages[index]?.title ?? stage.title,
-        desc: zhStages[index]?.desc ?? stage.desc,
-      }))
-    : pearlData.stages;
+    const trackingText = t.tracking;
+    const tStages = t.tracking.stages as Array<{ stage: string; title: string; meta: string; desc: string }> | undefined;
+    const stages = language === "ID"
+      ? pearlData.stages
+      : pearlData.stages.map((stage, index) => ({
+          ...stage,
+          title: tStages?.[index]?.title ?? stage.title,
+          desc: tStages?.[index]?.desc ?? stage.desc,
+        }));
 
   return (
     <main className="min-h-screen bg-background">
@@ -172,6 +132,7 @@ export default function TrackingPage() {
                       fill
                       sizes="128px"
                       className="object-cover"
+                       priority
                     />
                   </div>
 
@@ -186,59 +147,60 @@ export default function TrackingPage() {
                 </div>
 
                 {/* Pearl Information */}
-                <div className="grid md:grid-cols-2 gap-6 pt-8 border-t border-border">
+                <dl className="grid md:grid-cols-2 gap-6 pt-8 border-t border-border">
                   <Card className="bg-primary/5 border-primary/10">
                     <CardContent className="p-6 space-y-2">
-                      <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                      <dt className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                         {trackingText.origin}
-                      </p>
-                      <p className="text-xl font-light text-primary">
+                      </dt>
+                      <dd className="text-xl font-light text-primary">
                         {pearlData.origin}
-                      </p>
+                      </dd>
                     </CardContent>
                   </Card>
 
                   <Card className="bg-primary/5 border-primary/10">
                     <CardContent className="p-6 space-y-2">
-                      <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                      <dt className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                         {trackingText.rfidUid}
-                      </p>
-                      <p className="text-xl font-light text-primary font-mono">
+                      </dt>
+                      <dd className="text-xl font-light text-primary font-mono">
                         {pearlData.rfidUid}
-                      </p>
+                      </dd>
                     </CardContent>
                   </Card>
 
                   <Card className="bg-primary/5 border-primary/10">
                     <CardContent className="p-6 space-y-2">
-                      <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                      <dt className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                         {trackingText.dnaHash}
-                      </p>
-                      <p className="text-xl font-light text-primary font-mono">
+                      </dt>
+                      <dd className="text-xl font-light text-primary font-mono">
                         {pearlData.dnaHash}
-                      </p>
+                      </dd>
                     </CardContent>
                   </Card>
 
                   <Card className="bg-primary/5 border-primary/10">
                     <CardContent className="p-6 space-y-2">
-                      <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                      <dt className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                         {trackingText.status}
-                      </p>
-                      <div className="flex items-center gap-2">
+                      </dt>
+                      <dd className="flex items-center gap-2">
                         <CheckCircle2 className="w-5 h-5 text-green-500" />
                         <p className="text-xl font-light text-green-600">
                           {trackingText.verified}
                         </p>
-                      </div>
+                      </dd>
                     </CardContent>
                   </Card>
-                </div>
+                </dl>
 
                 {/* Timestamp */}
-                <div className="text-center text-sm text-muted-foreground font-light">
-                  {trackingText.timestamp}: {formattedDate}
-                </div>
+                <p className="text-center text-sm text-muted-foreground font-light">
+                  {trackingText.timestamp}:{" "}
+                  <time dateTime={new Date(pearlData.timestamp).toISOString()}>{formattedDate}</time>
+                </p>
 
                 {/* Provenance Timeline */}
                 <div className="pt-12 space-y-8">
@@ -251,55 +213,56 @@ export default function TrackingPage() {
                     </p>
                   </div>
 
-                  <div className="grid gap-6">
+                  <ol className="grid gap-6">
                     {stages.map((stage, index) => (
-                      <Card 
-                        key={index}
-                        className={cn(
-                          "border-2 transition-all",
-                          stage.completed 
-                            ? "border-secondary/30 bg-secondary/5" 
-                            : "border-muted bg-muted/30"
-                        )}
-                      >
-                        <CardContent className="p-8">
-                          <div className="flex items-start gap-6">
-                            <div className={cn(
-                              "flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center font-bold text-lg border-2",
-                              stage.completed
-                                ? "bg-secondary text-white border-secondary"
-                                : "bg-muted text-muted-foreground border-muted-foreground/30"
-                            )}>
-                              {stage.completed ? (
-                                <CheckCircle2 className="w-6 h-6" />
-                              ) : (
-                                <Clock className="w-6 h-6" />
-                              )}
-                            </div>
-
-                            <div className="flex-1 space-y-3">
-                              <div className="flex items-center gap-3">
-                                <Badge variant="outline" className="text-xs font-medium uppercase tracking-wider">
-                                  {trackingText.stage} {stage.stage}
-                                </Badge>
-                                <span className="text-xs text-muted-foreground uppercase tracking-widest">
-                                  {stage.meta}
-                                </span>
+                      <li key={index} className="list-none">
+                        <Card 
+                          className={cn(
+                            "border-2 transition-all",
+                            stage.completed 
+                              ? "border-secondary/30 bg-secondary/5" 
+                              : "border-muted bg-muted/30"
+                          )}
+                        >
+                          <CardContent className="p-8">
+                            <div className="flex items-start gap-6">
+                              <div className={cn(
+                                "flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center font-bold text-lg border-2",
+                                stage.completed
+                                  ? "bg-secondary text-white border-secondary"
+                                  : "bg-muted text-muted-foreground border-muted-foreground/30"
+                              )}>
+                                {stage.completed ? (
+                                  <CheckCircle2 className="w-6 h-6" />
+                                ) : (
+                                  <Clock className="w-6 h-6" />
+                                )}
                               </div>
-                              
-                              <h3 className="text-xl font-medium text-primary">
-                                {stage.title}
-                              </h3>
-                              
-                              <p className="text-muted-foreground leading-relaxed font-light">
-                                {stage.desc}
-                              </p>
+
+                              <div className="flex-1 space-y-3">
+                                <div className="flex items-center gap-3">
+                                  <Badge variant="outline" className="text-xs font-medium uppercase tracking-wider">
+                                    {trackingText.stage} {stage.stage}
+                                  </Badge>
+                                  <span className="text-xs text-muted-foreground uppercase tracking-widest">
+                                    {stage.meta}
+                                  </span>
+                                </div>
+                                
+                                <h3 className="text-xl font-medium text-primary">
+                                  {stage.title}
+                                </h3>
+                                
+                                <p className="text-muted-foreground leading-relaxed font-light">
+                                  {stage.desc}
+                                </p>
+                              </div>
                             </div>
-                          </div>
-                        </CardContent>
-                      </Card>
+                          </CardContent>
+                        </Card>
+                      </li>
                     ))}
-                  </div>
+                  </ol>
                 </div>
 
                 {/* CTA */}

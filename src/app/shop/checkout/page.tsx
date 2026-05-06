@@ -103,119 +103,17 @@ function CheckoutContent() {
   if (!mounted) return null;
 
   const data = t.checkout;
-  const checkoutUi = language === "ID"
-    ? {
-        authenticatedBy: "Diautentikasi oleh GDP Protocol",
-        productDetailTitle: "Detail Produk",
-        viewDetail: "Lihat Detail",
-        assetSpecifications: "Spesifikasi Aset",
-        origin: "Asal",
-        species: "Spesies",
-        grade: "Grade",
-        luster: "Kilau",
-        technicalSignature: "Tanda Tangan Teknis",
-        visualId: "ID Visual",
-        digitalDnaHash: "DNA Hash Digital",
-        officialIssueStatus: "Status Penerbitan Resmi",
-        authenticityVerified: "Keaslian Terverifikasi",
-        technicalDnaSignature: "Tanda Tangan DNA Teknis",
-        acquisitionTrack: "Pilih Jalur Akuisisi Sertifikat:",
-        hardCopyEdition: "Edisi Hard-Copy",
-        mintDigitalTwin: "Mint Digital Twin",
-        productName: "Premium South Sea Gem",
-        certificate: "Sertifikat",
-        certificateValue: "Sertifikat Keaslian Tersedia",
-        free: "GRATIS",
-        authenticating: "Mengautentikasi...",
-        encryptedAcquisition: "Akuisisi Terenkripsi",
-        simulationSaved: "Pembelian simulasi disimpan ke profil dan sertifikat digital.",
-        viewProfile: "Lihat Profil",
-        viewCertificate: "Lihat Sertifikat",
-        verifyCertificate: "Verifikasi Sertifikat",
-        localOnly: "Simulasi ini hanya menyimpan data di perangkat Anda.",
-        minimalInput: "Input minimum untuk simulasi",
-        optional: "Opsional",
-        emailLabel: "Email",
-        nameRequired: "Nama lengkap wajib diisi.",
-        emailRequired: "Email wajib diisi.",
-        emailInvalid: "Masukkan email yang valid.",
-        acquiredAsset: "Aset Tersimulasi",
-      }
-    : language === "ZH"
-      ? {
-          authenticatedBy: "由 GDP 协议认证",
-          productDetailTitle: "产品详情",
-          viewDetail: "查看详情",
-          assetSpecifications: "资产规格",
-          origin: "产地",
-          species: "品种",
-          grade: "等级",
-          luster: "光泽",
-          technicalSignature: "技术签名",
-          visualId: "可视化 ID",
-          digitalDnaHash: "数字 DNA 哈希",
-          officialIssueStatus: "正式发行状态",
-          authenticityVerified: "真伪已验证",
-          technicalDnaSignature: "技术 DNA 签名",
-          acquisitionTrack: "选择证书获取路径：",
-          hardCopyEdition: "纸质版本",
-          mintDigitalTwin: "铸造数字孪生",
-          productName: "Premium South Sea Gem",
-          certificate: "证书",
-          certificateValue: "附带真伪证书",
-          free: "免费",
-          authenticating: "认证中...",
-          encryptedAcquisition: "加密收购",
-          simulationSaved: "模拟购买已保存到个人资料和数字证书流程。",
-          viewProfile: "查看资料",
-          viewCertificate: "查看证书",
-          verifyCertificate: "验证证书",
-          localOnly: "此模拟仅将数据保存在您的本地设备中。",
-          minimalInput: "模拟仅需最少输入",
-          optional: "可选",
-          emailLabel: "电子邮箱",
-          nameRequired: "请输入姓名。",
-          emailRequired: "请输入电子邮箱。",
-          emailInvalid: "请输入有效的电子邮箱地址。",
-          acquiredAsset: "已模拟获取资产",
-        }
-      : {
-          authenticatedBy: "Authenticated by GDP Protocol",
-          productDetailTitle: "Product Details",
-          viewDetail: "View Detail",
-          assetSpecifications: "Asset Specifications",
-          origin: "Origin",
-          species: "Species",
-          grade: "Grade",
-          luster: "Luster",
-          technicalSignature: "Technical Signature",
-          visualId: "Visual ID",
-          digitalDnaHash: "Digital DNA Hash",
-          officialIssueStatus: "Official Issue Status",
-          authenticityVerified: "Authenticity Verified",
-          technicalDnaSignature: "Technical DNA Signature",
-          acquisitionTrack: "Choose Certificate Acquisition Path:",
-          hardCopyEdition: "Hard-Copy Edition",
-          mintDigitalTwin: "Mint Digital Twin",
-          productName: "Premium South Sea Gem",
-          certificate: "Certificate",
-          certificateValue: "Authenticity Certificate Included",
-          free: "FREE",
-          authenticating: "Authenticating...",
-          encryptedAcquisition: "Encrypted Acquisition",
-          simulationSaved: "This simulated purchase is now saved to profile and certificate flow.",
-          viewProfile: "View Profile",
-          viewCertificate: "View Certificate",
-          verifyCertificate: "Verify Certificate",
-          localOnly: "This simulation stores data on this device only.",
-          minimalInput: "Minimal input for simulation",
-          optional: "Optional",
-          emailLabel: "Email",
-          nameRequired: "Full name is required.",
-          emailRequired: "Email is required.",
-          emailInvalid: "Enter a valid email address.",
-          acquiredAsset: "Simulated asset",
-        };
+  const checkoutTitleId = "checkout-title";
+  const fullNameFieldId = "checkout-full-name";
+  const fullNameErrorId = "checkout-full-name-error";
+  const emailFieldId = "checkout-email";
+  const emailErrorId = "checkout-email-error";
+  const phoneFieldId = "checkout-phone";
+  const addressFieldId = "checkout-address";
+  const cityFieldId = "checkout-city";
+  const zipFieldId = "checkout-zip";
+  const orderNoteFieldId = "checkout-order-note";
+  const checkoutUi = t.checkout;
   const productName = language === "ID" ? checkoutDetails.nameID : checkoutDetails.name;
   const productPrice = checkoutDetails.price.replace("USD ", "$" );
   const galleryImages = checkoutGalleryByProductId[checkoutProduct.id] ?? [checkoutDetails.image, checkoutDetails.image];
@@ -256,6 +154,17 @@ function CheckoutContent() {
 
     if (Object.keys(nextErrors).length > 0) {
       setFormErrors(nextErrors);
+
+      const firstInvalidField = nextErrors.fullName
+        ? fullNameFieldId
+        : nextErrors.email
+          ? emailFieldId
+          : null;
+
+      if (firstInvalidField && typeof document !== "undefined") {
+        document.getElementById(firstInvalidField)?.focus();
+      }
+
       return;
     }
     
@@ -371,13 +280,13 @@ function CheckoutContent() {
                 <p className="text-xs font-bold uppercase tracking-widest text-secondary">
                   {checkoutUi.minimalInput}
                 </p>
-                <h1 className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-wider">
+                <h1 id={checkoutTitleId} className="text-3xl md:text-5xl font-headline font-light text-primary leading-tight uppercase tracking-wider">
                   {data.title}
                 </h1>
               </div>
             </div>
 
-            <form noValidate onSubmit={handleSubmit} className="grid lg:grid-cols-3 gap-12 items-start">
+            <form aria-labelledby={checkoutTitleId} noValidate onSubmit={handleSubmit} className="grid lg:grid-cols-3 gap-12 items-start">
               {/* Shipping & Payment Form */}
               <div className="lg:col-span-2 space-y-8">
                 <Card className="border-none shadow-2xl bg-white/80 backdrop-blur-md rounded-[2.5rem] overflow-hidden">
@@ -390,33 +299,40 @@ function CheckoutContent() {
                   <CardContent className="p-8 md:p-10 space-y-8">
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="space-y-2">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.fullName}</Label>
+                        <Label htmlFor={fullNameFieldId} className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.fullName}</Label>
                         <Input
+                          id={fullNameFieldId}
                           value={formValues.fullName}
+                          aria-describedby={formErrors.fullName ? fullNameErrorId : undefined}
+                          aria-invalid={formErrors.fullName ? "true" : "false"}
                           onChange={(event) => handleFieldChange("fullName", event.target.value)}
                           className={cn(
                             "rounded-xl bg-white/50 h-12",
                             formErrors.fullName ? "border-destructive" : "border-primary/10"
                           )}
                         />
-                        {formErrors.fullName && <p className="text-xs text-destructive ml-1">{formErrors.fullName}</p>}
+                        {formErrors.fullName && <p id={fullNameErrorId} className="text-xs text-destructive ml-1">{formErrors.fullName}</p>}
                       </div>
                       <div className="space-y-2">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{checkoutUi.emailLabel}</Label>
+                        <Label htmlFor={emailFieldId} className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{checkoutUi.emailLabel}</Label>
                         <Input
+                          id={emailFieldId}
                           type="email"
                           value={formValues.email}
+                          aria-describedby={formErrors.email ? emailErrorId : undefined}
+                          aria-invalid={formErrors.email ? "true" : "false"}
                           onChange={(event) => handleFieldChange("email", event.target.value)}
                           className={cn(
                             "rounded-xl bg-white/50 h-12",
                             formErrors.email ? "border-destructive" : "border-primary/10"
                           )}
                         />
-                        {formErrors.email && <p className="text-xs text-destructive ml-1">{formErrors.email}</p>}
+                        {formErrors.email && <p id={emailErrorId} className="text-xs text-destructive ml-1">{formErrors.email}</p>}
                       </div>
                       <div className="space-y-2">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.phone} ({checkoutUi.optional})</Label>
+                        <Label htmlFor={phoneFieldId} className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.phone} ({checkoutUi.optional})</Label>
                         <Input
+                          id={phoneFieldId}
                           type="tel"
                           value={formValues.phone}
                           onChange={(event) => handleFieldChange("phone", event.target.value)}
@@ -425,8 +341,9 @@ function CheckoutContent() {
                       </div>
                     </div>
                     <div className="space-y-2">
-                      <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.address} ({checkoutUi.optional})</Label>
+                      <Label htmlFor={addressFieldId} className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.address} ({checkoutUi.optional})</Label>
                       <Input
+                        id={addressFieldId}
                         value={formValues.address}
                         onChange={(event) => handleFieldChange("address", event.target.value)}
                         className="rounded-xl border-primary/10 bg-white/50 h-12"
@@ -434,16 +351,18 @@ function CheckoutContent() {
                     </div>
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="space-y-2">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.city} ({checkoutUi.optional})</Label>
+                        <Label htmlFor={cityFieldId} className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.city} ({checkoutUi.optional})</Label>
                         <Input
+                          id={cityFieldId}
                           value={formValues.city}
                           onChange={(event) => handleFieldChange("city", event.target.value)}
                           className="rounded-xl border-primary/10 bg-white/50 h-12"
                         />
                       </div>
                       <div className="space-y-2">
-                        <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.zip} ({checkoutUi.optional})</Label>
+                        <Label htmlFor={zipFieldId} className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.zip} ({checkoutUi.optional})</Label>
                         <Input
+                          id={zipFieldId}
                           value={formValues.zip}
                           onChange={(event) => handleFieldChange("zip", event.target.value)}
                           className="rounded-xl border-primary/10 bg-white/50 h-12"
@@ -451,8 +370,9 @@ function CheckoutContent() {
                       </div>
                     </div>
                     <div className="space-y-2">
-                      <Label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.orderNote}</Label>
+                      <Label htmlFor={orderNoteFieldId} className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground ml-1">{data.orderNote}</Label>
                       <Textarea
+                        id={orderNoteFieldId}
                         value={formValues.orderNote}
                         onChange={(event) => handleFieldChange("orderNote", event.target.value)}
                         className="rounded-xl border-primary/10 bg-white/50 resize-none h-24"
@@ -531,24 +451,24 @@ function CheckoutContent() {
                               <DialogTitle className="text-xl font-light text-primary uppercase tracking-widest mb-4">{checkoutUi.assetSpecifications}</DialogTitle>
                             </DialogHeader>
                             <div className="space-y-6">
-                              <div className="grid grid-cols-2 gap-6 py-6 border-y border-primary/5">
+                              <dl className="grid grid-cols-2 gap-6 py-6 border-y border-primary/5">
                                 <div className="space-y-1">
-                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.origin}</p>
-                                  <p className="text-sm font-medium text-primary">Lombok, Indonesia</p>
+                                  <dt className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.origin}</dt>
+                                  <dd className="text-sm font-medium text-primary">Lombok, Indonesia</dd>
                                 </div>
                                 <div className="space-y-1">
-                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.species}</p>
-                                  <p className="text-sm font-medium text-primary">Pinctada Maxima</p>
+                                  <dt className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.species}</dt>
+                                  <dd className="text-sm font-medium text-primary">Pinctada Maxima</dd>
                                 </div>
                                 <div className="space-y-1">
-                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.grade}</p>
-                                  <p className="text-sm font-medium text-emerald-600">AAA+ (Elite)</p>
+                                  <dt className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.grade}</dt>
+                                  <dd className="text-sm font-medium text-emerald-600">AAA+ (Elite)</dd>
                                 </div>
                                 <div className="space-y-1">
-                                  <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.luster}</p>
-                                  <p className="text-sm font-medium text-primary">Exceptional</p>
+                                  <dt className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.luster}</dt>
+                                  <dd className="text-sm font-medium text-primary">Exceptional</dd>
                                 </div>
-                              </div>
+                              </dl>
                               <div className="space-y-3">
                                 <p className="text-[9px] font-bold text-muted-foreground uppercase tracking-widest">{checkoutUi.technicalSignature}</p>
                                 <p className="text-[10px] font-mono text-primary/60 break-all bg-primary/5 p-4 rounded-2xl italic leading-relaxed">
