@@ -278,14 +278,14 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Clock Section - responsive compact mode to avoid desktop overlap */}
+        {/* Clock Section - icon-only on lg, time on xl, date+time on 2xl */}
         <div className="flex items-center gap-1.5 md:gap-2 shrink-0">
-          <div className="flex items-center space-x-1.5 md:space-x-2 lg:space-x-1.5 2xl:space-x-3 text-[8px] sm:text-[9px] md:text-[10px] font-bold uppercase tracking-tight text-primary-foreground bg-primary px-2.5 sm:px-3 md:px-4 lg:px-3 2xl:px-4 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
-            <Clock className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
-            <div className="flex items-center space-x-1.5 md:space-x-2 lg:space-x-1.5 2xl:space-x-3 whitespace-nowrap">
+          <div className="flex items-center space-x-1.5 md:space-x-2 text-[8px] sm:text-[9px] md:text-[10px] font-bold uppercase tracking-tight text-primary-foreground bg-primary px-2.5 sm:px-3 xl:px-4 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
+            <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
+            <div className="hidden xl:flex items-center space-x-1.5 2xl:space-x-3 whitespace-nowrap">
               <span className="hidden 2xl:inline text-primary-foreground/90 font-bold">{formattedDate}</span>
               <span className="hidden 2xl:inline text-secondary/40 font-thin">|</span>
-              <span className="text-secondary font-mono font-bold text-[10px] sm:text-[11px] md:text-sm tracking-tighter sm:tracking-normal">
+              <span className="text-secondary font-mono font-bold text-[11px] 2xl:text-sm tracking-tighter">
                 {formattedTime}
               </span>
             </div>
