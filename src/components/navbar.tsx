@@ -198,6 +198,8 @@ export function Navbar() {
     { name: t.nav.shop, href: "/shop" },
     { name: t.nav.investor, href: "/investor" },
   ];
+  const primaryDesktopLinks = navLinks.slice(0, 5);
+  const overflowDesktopLinks = navLinks.slice(5);
 
   const activeLocale = languageLocales[language] || "en-US";
 
@@ -276,13 +278,13 @@ export function Navbar() {
           </div>
         </Link>
 
-        {/* Clock Section - Ramping/Optimized for space */}
+        {/* Clock Section - responsive compact mode to avoid desktop overlap */}
         <div className="flex items-center gap-1.5 md:gap-2 shrink-0">
-          <div className="flex items-center space-x-1.5 md:space-x-3 text-[8px] sm:text-[9px] md:text-[10px] font-bold uppercase tracking-tight text-primary-foreground bg-primary px-2.5 sm:px-3 md:px-4 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
+          <div className="flex items-center space-x-1.5 md:space-x-2 lg:space-x-1.5 2xl:space-x-3 text-[8px] sm:text-[9px] md:text-[10px] font-bold uppercase tracking-tight text-primary-foreground bg-primary px-2.5 sm:px-3 md:px-4 lg:px-3 2xl:px-4 py-1.5 md:py-2 rounded-full border border-secondary/30 shadow-lg overflow-hidden animate-in fade-in zoom-in duration-500">
             <Clock className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-secondary shrink-0" />
-            <div className="flex items-center space-x-1.5 md:space-x-3 whitespace-nowrap">
-              <span className="text-primary-foreground/90 font-bold">{formattedDate}</span>
-              <span className="text-secondary/40 font-thin">|</span>
+            <div className="flex items-center space-x-1.5 md:space-x-2 lg:space-x-1.5 2xl:space-x-3 whitespace-nowrap">
+              <span className="hidden 2xl:inline text-primary-foreground/90 font-bold">{formattedDate}</span>
+              <span className="hidden 2xl:inline text-secondary/40 font-thin">|</span>
               <span className="text-secondary font-mono font-bold text-[10px] sm:text-[11px] md:text-sm tracking-tighter sm:tracking-normal">
                 {formattedTime}
               </span>
@@ -301,8 +303,8 @@ export function Navbar() {
 
         {/* Desktop Menu */}
         <div className="hidden lg:flex items-center text-primary flex-1 justify-end min-w-0">
-          <div className="flex items-center space-x-4 xl:space-x-8 mr-4 xl:mr-8 shrink-0">
-            {navLinks.map((link) => {
+          <div className="flex items-center space-x-3 xl:space-x-6 2xl:space-x-8 mr-3 xl:mr-6 2xl:mr-8 shrink-0">
+            {primaryDesktopLinks.map((link) => {
               const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
               return (
                 <Link
@@ -310,7 +312,7 @@ export function Navbar() {
                   href={link.href}
                   aria-current={isActive ? "page" : undefined}
                   className={cn(
-                    "text-[12px] xl:text-[15px] font-bold hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
+                    "text-[11px] xl:text-[14px] 2xl:text-[15px] font-bold hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
                     isActive ? "text-secondary" : "text-primary"
                   )}
                 >
@@ -322,6 +324,64 @@ export function Navbar() {
                 </Link>
               );
             })}
+
+            {overflowDesktopLinks.map((link) => {
+              const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
+              return (
+                <Link
+                  key={link.name}
+                  href={link.href}
+                  aria-current={isActive ? "page" : undefined}
+                  className={cn(
+                    "hidden xl:inline text-[11px] xl:text-[14px] 2xl:text-[15px] font-bold hover:text-secondary transition-colors uppercase tracking-widest relative group whitespace-nowrap",
+                    isActive ? "text-secondary" : "text-primary"
+                  )}
+                >
+                  {link.name}
+                  <span className={cn(
+                    "absolute -bottom-1 left-0 h-0.5 bg-secondary transition-all",
+                    isActive ? "w-full" : "w-0 group-hover:w-full"
+                  )} />
+                </Link>
+              );
+            })}
+
+            {overflowDesktopLinks.length > 0 && (
+              <DropdownMenu modal={false}>
+                <DropdownMenuTrigger asChild>
+                  <Button
+                    variant="ghost"
+                    className="xl:hidden h-9 px-3 text-[11px] font-bold uppercase tracking-widest rounded-full border border-primary/10 hover:bg-primary/5"
+                  >
+                    More
+                    <ChevronDown className="w-3.5 h-3.5 opacity-60" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent
+                  align="start"
+                  sideOffset={10}
+                  className="xl:hidden w-52 rounded-[1rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100]"
+                >
+                  {overflowDesktopLinks.map((link) => {
+                    const isActive = (link.href === '/#home' && pathname === '/') || pathname === link.href;
+                    return (
+                      <DropdownMenuItem
+                        key={link.name}
+                        asChild
+                        className={cn(
+                          "cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary",
+                          isActive ? "text-secondary bg-primary/5" : "text-primary"
+                        )}
+                      >
+                        <Link href={link.href} aria-current={isActive ? "page" : undefined}>
+                          {link.name}
+                        </Link>
+                      </DropdownMenuItem>
+                    );
+                  })}
+                </DropdownMenuContent>
+              </DropdownMenu>
+            )}
           </div>
           <div className="flex items-center space-x-3 xl:space-x-4 border-l border-primary/10 pl-4 xl:pl-10 shrink-0 min-w-fit">
             <LanguageSwitcher 
