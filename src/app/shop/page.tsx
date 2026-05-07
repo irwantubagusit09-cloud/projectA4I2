@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect, useId, useRef, useMemo } from "react";
+import { useState, useEffect, useId, useRef, useMemo, Suspense } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { useLanguage } from "@/context/language-context";
@@ -30,7 +30,7 @@ import { getSimulationCheckoutHref } from "@/lib/simulation/catalog";
 import { TRACKING_DATA } from "@/lib/tracking-data";
 import { cn } from "@/lib/utils";
 
-export default function ShopPage() {
+function ShopContent() {
   const { t } = useLanguage();
   const router = useRouter();
   const pathname = usePathname();
@@ -619,5 +619,13 @@ export default function ShopPage() {
 
       <Footer />
     </main>
+  );
+}
+
+export default function ShopPage() {
+  return (
+    <Suspense>
+      <ShopContent />
+    </Suspense>
   );
 }
