@@ -201,6 +201,24 @@ function CheckoutContent() {
         productId: checkoutProduct.id,
         productName,
       });
+      // Persist checkout request intent for soft-launch tracking
+      const userName = window.localStorage.getItem("username") ?? "unknown";
+      const requestRecord = {
+        id: `REQ-${checkoutProduct.id}-${Date.now()}`,
+        userId: userName,
+        userName,
+        itemId: checkoutProduct.id,
+        itemTitle: productName,
+        createdAt: new Date().toISOString(),
+        status: "requested" as const,
+      };
+      const existingRequests: typeof requestRecord[] = JSON.parse(
+        window.localStorage.getItem("gdp_checkout_requests") ?? "[]"
+      );
+      window.localStorage.setItem(
+        "gdp_checkout_requests",
+        JSON.stringify([...existingRequests, requestRecord])
+      );
       window.dispatchEvent(new Event("storage"));
       setIssuedCertificate(certificate);
       setIsProcessing(false);

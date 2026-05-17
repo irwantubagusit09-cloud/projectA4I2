@@ -70,7 +70,8 @@ const EN = {
       tabs: {
         verifications: "User Verifications",
         inquiries: "Customer Inquiries",
-        inventory: "Inventory Management"
+        inventory: "Inventory Management",
+        requests: "Incoming Requests"
       },
       inventory: {
         title: "Product Inventory",
@@ -1014,7 +1015,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Verifikasi Pengguna",
         inquiries: "Pertanyaan Pelanggan",
-        inventory: "Manajemen Inventaris"
+        inventory: "Manajemen Inventaris",
+        requests: "Permintaan Masuk"
       },
       inventory: {
         title: "Inventaris Produk",
@@ -2042,7 +2044,8 @@ const baseTranslations = {
       tabs: {
         verifications: "用户验证",
         inquiries: "客户咨询",
-        inventory: "库存管理"
+        inventory: "库存管理",
+        requests: "收到的请求"
       },
       inventory: {
         title: "产品库存",
@@ -3406,7 +3409,8 @@ const baseTranslations = {
       tabs: {
         verifications: "ユーザー認証",
         inquiries: "顧客問い合わせ",
-        inventory: "在庫管理"
+        inventory: "在庫管理",
+        requests: "受信リクエスト"
       },
       inventory: {
         title: "製品在庫",
@@ -4387,7 +4391,8 @@ const baseTranslations = {
       tabs: {
         verifications: "تحقق المستخدمين",
         inquiries: "استفسارات العملاء",
-        inventory: "إدارة المخزون"
+        inventory: "إدارة المخزون",
+        requests: "الطلبات الواردة"
       },
       inventory: {
         title: "مخزون المنتجات",
@@ -5064,7 +5069,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Проверка пользователей",
         inquiries: "Обращения клиентов",
-        inventory: "Управление запасами"
+        inventory: "Управление запасами",
+        requests: "Входящие запросы"
       },
       inventory: {
         title: "Инвентарь продуктов",
@@ -5741,7 +5747,8 @@ const baseTranslations = {
       tabs: {
         verifications: "사용자 검증",
         inquiries: "고객 문의",
-        inventory: "재고 관리"
+        inventory: "재고 관리",
+        requests: "수신 요청"
       },
       inventory: {
         title: "제품 재고",
@@ -6418,7 +6425,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Verifiche utenti",
         inquiries: "Richieste clienti",
-        inventory: "Gestione inventario"
+        inventory: "Gestione inventario",
+        requests: "Richieste in arrivo"
       },
       inventory: {
         title: "Inventario prodotti",
@@ -7946,7 +7954,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Kullanıcı Doğrulamaları",
         inquiries: "Müşteri Talepleri",
-        inventory: "Envanter Yönetimi"
+        inventory: "Envanter Yönetimi",
+        requests: "Gelen Talepler"
       },
       inventory: {
         title: "Ürün Envanteri",
@@ -9020,7 +9029,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Gebruikersverificaties",
         inquiries: "Klantvragen",
-        inventory: "Voorraadbeheer"
+        inventory: "Voorraadbeheer",
+        requests: "Inkomende verzoeken"
       },
       inventory: {
         title: "Productvoorraad",
@@ -9697,7 +9707,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Användarverifieringar",
         inquiries: "Kundförfrågningar",
-        inventory: "Lagerhantering"
+        inventory: "Lagerhantering",
+        requests: "Inkommande förfrågningar"
       },
       inventory: {
         title: "Produktlager",
@@ -10374,7 +10385,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Weryfikacje użytkowników",
         inquiries: "Zapytania klientów",
-        inventory: "Zarządzanie zapasami"
+        inventory: "Zarządzanie zapasami",
+        requests: "Przychodzące żądania"
       },
       inventory: {
         title: "Zapasy produktów",
@@ -11051,7 +11063,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Pengesahan Pengguna",
         inquiries: "Pertanyaan Pelanggan",
-        inventory: "Pengurusan Inventori"
+        inventory: "Pengurusan Inventori",
+        requests: "Permintaan Masuk"
       },
       inventory: {
         title: "Inventori Produk",
@@ -11728,7 +11741,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Верифікація користувачів",
         inquiries: "Звернення клієнтів",
-        inventory: "Управління запасами"
+        inventory: "Управління запасами",
+        requests: "Вхідні запити"
       },
       inventory: {
         title: "Інвентар продуктів",
@@ -12405,7 +12419,8 @@ const baseTranslations = {
       tabs: {
         verifications: "Επαληθεύσεις χρηστών",
         inquiries: "Ερωτήματα πελατών",
-        inventory: "Διαχείριση αποθέματος"
+        inventory: "Διαχείριση αποθέματος",
+        requests: "Εισερχόμενα αιτήματα"
       },
       inventory: {
         title: "Απόθεμα προϊόντων",

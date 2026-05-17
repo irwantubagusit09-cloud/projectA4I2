@@ -35,7 +35,8 @@ import {
   CreditCard,
   Coins,
   Camera,
-  RefreshCw
+  RefreshCw,
+  ClipboardList
 } from "lucide-react";
 import {
   DropdownMenu,
@@ -71,6 +72,7 @@ export default function ProfilePage() {
   const [swapMessageType, setSwapMessageType] = useState<"success" | "error" | null>(null);
   const [simulationMessage, setSimulationMessage] = useState("");
   const [certificates, setCertificates] = useState<SimulationCertificate[]>([]);
+  const [myRequests, setMyRequests] = useState<any[]>([]);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const loadUserData = useCallback(() => {
@@ -123,21 +125,32 @@ export default function ProfilePage() {
     setCertificates(getStoredCertificates(window.localStorage));
   }, []);
 
+  const loadMyRequests = useCallback(() => {
+    if (typeof window === "undefined") return;
+    const username = localStorage.getItem("username");
+    if (!username) return;
+    const all: any[] = JSON.parse(localStorage.getItem("gdp_checkout_requests") ?? "[]");
+    setMyRequests(all.filter((r) => r.userId === username).reverse());
+  }, []);
+
   useEffect(() => {
     setMounted(true);
     loadUserData();
     loadSimulationSummary();
     loadCertificates();
+    loadMyRequests();
     
     window.addEventListener("storage", loadUserData);
     window.addEventListener("storage", loadSimulationSummary);
     window.addEventListener("storage", loadCertificates);
+    window.addEventListener("storage", loadMyRequests);
     return () => {
       window.removeEventListener("storage", loadUserData);
       window.removeEventListener("storage", loadSimulationSummary);
       window.removeEventListener("storage", loadCertificates);
+      window.removeEventListener("storage", loadMyRequests);
     };
-  }, [loadCertificates, loadSimulationSummary, loadUserData]);
+  }, [loadCertificates, loadSimulationSummary, loadUserData, loadMyRequests]);
 
   const handleAvatarClick = () => {
     fileInputRef.current?.click();
@@ -556,6 +569,54 @@ export default function ProfilePage() {
                         </ul>
                       ) : (
                         <p className="text-sm text-muted-foreground font-light">{simulationCardText.certificatesEmpty}</p>
+                      )}
+                    </div>
+                  </Card>
+
+                  {/* My Requests Card */}
+                  <Card className="border-none shadow-xl bg-white/80 backdrop-blur-md rounded-3xl overflow-hidden p-6">
+                    <div className="space-y-4">
+                      <div className="flex items-center justify-between">
+                        <div className="space-y-1">
+                          <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">My Requests</p>
+                          <p className="text-2xl font-light text-primary tracking-tight">{myRequests.length}</p>
+                        </div>
+                        <div className="w-10 h-10 rounded-2xl bg-primary/5 flex items-center justify-center">
+                          <ClipboardList className="w-5 h-5 text-secondary" />
+                        </div>
+                      </div>
+
+                      {myRequests.length > 0 ? (
+                        <ul className="space-y-3">
+                          {myRequests.map((req) => {
+                            const statusColors: Record<string, string> = {
+                              requested: "bg-amber-50 text-amber-700",
+                              reviewed: "bg-blue-50 text-blue-700",
+                              processing: "bg-purple-50 text-purple-700",
+                              shipped: "bg-cyan-50 text-cyan-700",
+                              delivered: "bg-emerald-50 text-emerald-700",
+                            };
+                            return (
+                              <li key={req.id} className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-3xl border border-primary/5 bg-primary/[0.02] p-4">
+                                <div>
+                                  <p className="text-sm font-bold text-primary uppercase tracking-wider">{req.itemTitle}</p>
+                                  <p className="text-[10px] text-muted-foreground uppercase tracking-widest">{req.itemId}</p>
+                                  <p className="text-[10px] text-muted-foreground italic mt-0.5">
+                                    <time dateTime={req.createdAt}>{new Date(req.createdAt).toLocaleDateString()}</time>
+                                  </p>
+                                </div>
+                                <span className={cn(
+                                  "self-start md:self-center text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full",
+                                  statusColors[req.status] ?? "bg-primary/5 text-primary"
+                                )}>
+                                  {req.status}
+                                </span>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      ) : (
+                        <p className="text-sm text-muted-foreground font-light italic">No requests submitted yet.</p>
                       )}
                     </div>
                   </Card>

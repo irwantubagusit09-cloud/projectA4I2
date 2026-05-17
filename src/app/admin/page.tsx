@@ -24,7 +24,8 @@ import {
   Plus,
   Trash2,
   Image as ImageIcon,
-  Upload
+  Upload,
+  Inbox
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -69,6 +70,7 @@ export default function AdminDashboard() {
     { id: 1, name: "Budi Hartono", product: "Genesis Core Emerald", date: "2024-02-12", type: "Custom Order" },
     { id: 2, name: "Sarah Jenkins", product: "Heritage Digital Asset", date: "2024-02-11", type: "Certification" },
   ]);
+  const [checkoutRequests, setCheckoutRequests] = useState<any[]>([]);
 
   // Form State for New Product
   const [newProduct, setNewProduct] = useState({
@@ -87,7 +89,13 @@ export default function AdminDashboard() {
       loadData();
     } else {
       router.push("/login");
+      return;
     }
+
+    window.addEventListener("storage", loadData);
+    return () => {
+      window.removeEventListener("storage", loadData);
+    };
   }, [router]);
 
   const loadData = () => {
@@ -98,6 +106,10 @@ export default function AdminDashboard() {
     // Load Shop Products
     const products = JSON.parse(localStorage.getItem("gdp_shop_products") || "[]");
     setShopProducts(products);
+
+    // Load Checkout Requests
+    const requests = JSON.parse(localStorage.getItem("gdp_checkout_requests") || "[]");
+    setCheckoutRequests([...requests].reverse());
   };
 
   const handleApprove = (id: number) => {
@@ -160,6 +172,16 @@ export default function AdminDashboard() {
     const updatedProducts = shopProducts.filter(p => p.id !== id);
     localStorage.setItem("gdp_shop_products", JSON.stringify(updatedProducts));
     setShopProducts(updatedProducts);
+  };
+
+  type RequestStatus = "requested" | "reviewed" | "processing" | "shipped" | "delivered";
+
+  const handleUpdateRequestStatus = (requestId: string, newStatus: RequestStatus) => {
+    const all: any[] = JSON.parse(localStorage.getItem("gdp_checkout_requests") || "[]");
+    const updated = all.map((r) => r.id === requestId ? { ...r, status: newStatus } : r);
+    localStorage.setItem("gdp_checkout_requests", JSON.stringify(updated));
+    window.dispatchEvent(new Event("storage"));
+    setCheckoutRequests([...updated].reverse());
   };
 
   const togglePasswordVisibility = (id: number) => {
@@ -243,6 +265,9 @@ export default function AdminDashboard() {
               </TabsTrigger>
               <TabsTrigger value="inventory" className="rounded-full px-8 py-2.5 data-[state=active]:bg-primary data-[state=active]:text-white font-bold text-xs uppercase tracking-widest transition-all">
                 {adminData.tabs.inventory}
+              </TabsTrigger>
+              <TabsTrigger value="requests" className="rounded-full px-8 py-2.5 data-[state=active]:bg-primary data-[state=active]:text-white font-bold text-xs uppercase tracking-widest transition-all">
+                {adminData.tabs.requests}
               </TabsTrigger>
             </TabsList>
 
@@ -560,6 +585,79 @@ export default function AdminDashboard() {
                   </Table>
                 </Card>
               </div>
+            </TabsContent>
+
+            {/* Incoming Requests Tab */}
+            <TabsContent value="requests" className="animate-in fade-in slide-in-from-bottom-4 duration-500">
+              <Card className="border-none shadow-2xl bg-white rounded-[2.5rem] overflow-hidden">
+                <Table>
+                  <TableHeader className="bg-primary/5">
+                    <TableRow>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">Requester</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">Item</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6">Date</TableHead>
+                      <TableHead className="font-bold text-xs uppercase tracking-widest text-primary p-6 text-center">Status</TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
+                    {checkoutRequests.length === 0 ? (
+                      <TableRow>
+                        <TableCell colSpan={4} className="p-20 text-center text-muted-foreground font-light italic">
+                          <div className="flex flex-col items-center gap-3">
+                            <Inbox className="w-10 h-10 text-primary/10" />
+                            No incoming requests yet.
+                          </div>
+                        </TableCell>
+                      </TableRow>
+                    ) : (
+                      checkoutRequests.map((req) => {
+                        const statusColors: Record<string, string> = {
+                          requested: "bg-amber-50 text-amber-700 border-amber-200",
+                          reviewed: "bg-blue-50 text-blue-700 border-blue-200",
+                          processing: "bg-purple-50 text-purple-700 border-purple-200",
+                          shipped: "bg-cyan-50 text-cyan-700 border-cyan-200",
+                          delivered: "bg-emerald-50 text-emerald-700 border-emerald-200",
+                        };
+                        return (
+                          <TableRow key={req.id} className="hover:bg-primary/5 transition-colors border-b border-primary/5">
+                            <TableCell className="p-6">
+                              <div className="flex flex-col">
+                                <span className="font-bold text-primary">{req.userName}</span>
+                                <span className="text-xs text-muted-foreground">{req.userId}</span>
+                              </div>
+                            </TableCell>
+                            <TableCell className="p-6">
+                              <div className="flex flex-col">
+                                <span className="font-medium text-primary">{req.itemTitle}</span>
+                                <span className="text-[10px] text-secondary font-bold uppercase tracking-widest">{req.itemId}</span>
+                              </div>
+                            </TableCell>
+                            <TableCell className="p-6 text-muted-foreground text-sm italic">
+                              {new Date(req.createdAt).toLocaleDateString()}
+                            </TableCell>
+                            <TableCell className="p-6 text-center">
+                              <select
+                                value={req.status}
+                                onChange={(e) => handleUpdateRequestStatus(req.id, e.target.value as RequestStatus)}
+                                className={cn(
+                                  "text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full border cursor-pointer focus:outline-none focus:ring-2 focus:ring-secondary/40",
+                                  statusColors[req.status] ?? "bg-primary/5 text-primary border-primary/10"
+                                )}
+                              >
+                                <option value="requested">Requested</option>
+                                <option value="reviewed">Reviewed</option>
+                                <option value="processing">Processing</option>
+                                <option value="shipped">Shipped</option>
+                                <option value="delivered">Delivered</option>
+                              </select>
+                            </TableCell>
+                          </TableRow>
+                        );
+                      })
+                    )}
+                  </TableBody>
+                </Table>
+              </Card>
             </TabsContent>
           </Tabs>
         </div>
