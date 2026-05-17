@@ -116,7 +116,7 @@ export default function AboutPage() {
 
                   <div className="relative">
                     <div className="absolute bottom-6 left-[1.1rem] top-6 w-px bg-gradient-to-b from-secondary/20 via-secondary/70 to-secondary/20 xl:left-12 xl:right-12 xl:top-[3.05rem] xl:h-px xl:w-auto" />
-                    <div className="grid gap-5 xl:grid-cols-5 xl:gap-4">
+                    <div className="grid gap-5 xl:grid-cols-5 xl:gap-4 xl:items-start">
                       {technicalFlow.map((step, index) => (
                         <div key={step.title} className="relative pl-10 xl:pl-0 xl:pt-10">
                           <div className="absolute left-0 top-7 flex h-9 w-9 items-center justify-center rounded-full border border-secondary/40 bg-primary text-[10px] font-bold tracking-[0.18em] text-secondary shadow-[0_0_0_6px_rgba(255,255,255,0.04)] xl:left-1/2 xl:top-0 xl:-translate-x-1/2">
