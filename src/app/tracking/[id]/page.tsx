@@ -10,7 +10,7 @@ import { ArrowLeft, CheckCircle2, Clock, XCircle } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useParams } from "next/navigation";
-import { TRACKING_DATA, TRACKING_DATA_ID } from "@/lib/tracking-data";
+import { usePearlData } from "@/lib/use-pearl-data";
 import { cn } from "@/lib/utils";
 
 export default function TrackingPage() {
@@ -41,13 +41,25 @@ export default function TrackingPage() {
     UK: "uk-UA",
     EL: "el-GR",
   };
-  const dataSourceByLanguage: Partial<Record<Language, typeof TRACKING_DATA>> = {
-    ID: TRACKING_DATA_ID,
-  };
+  
+  // Get data dynamically from Supabase or fallback
+  const { data: pearlData, loading } = usePearlData(id, language);
 
-  // Get data based on language
-  const dataSource = dataSourceByLanguage[language] ?? TRACKING_DATA;
-  const pearlData = dataSource[id.toUpperCase()];
+  // Show loading indicator for asynchronous non-cached resolves
+  if (loading && !pearlData) {
+    return (
+      <main className="min-h-screen bg-background">
+        <Navbar />
+        <section className="pt-40 pb-24 relative overflow-hidden flex items-center justify-center min-h-[60vh]">
+          <div className="text-center space-y-4">
+            <div className="w-12 h-12 rounded-full border-4 border-secondary border-t-transparent animate-spin mx-auto" />
+            <p className="text-sm font-light text-muted-foreground tracking-widest uppercase">Loading Provenance...</p>
+          </div>
+        </section>
+        <Footer />
+      </main>
+    );
+  }
 
   // Check if pearl not found
   if (!pearlData) {
@@ -66,7 +78,7 @@ export default function TrackingPage() {
                   {t.tracking.backToHome}
                 </Link>
               </Button>
-
+              
               <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border border-border p-16 space-y-8">
                 <div className="w-24 h-24 mx-auto rounded-full bg-red-100 flex items-center justify-center">
                   <XCircle className="w-12 h-12 text-red-500" />
@@ -114,7 +126,7 @@ export default function TrackingPage() {
   // Check if all stages completed
   const allStagesComplete = pearlData.stages.every(stage => stage.completed);
   const trackingText = t.tracking;
-  const tStages = t.tracking.stages as Array<{ stage: string; title: string; meta: string; desc: string }> | undefined;
+  const tStages = t.tracking.stages as unknown as Array<{ stage: string; title: string; meta: string; desc: string }> | undefined;
   const stages = pearlData.stages.map((stage, index) => ({
     ...stage,
     title: tStages?.[index]?.title ?? stage.title,

@@ -197,7 +197,13 @@ function LoginContent() {
   );
 }
 
+import { SOFT_LAUNCH_MODE } from "@/config/soft-launch";
+import { PrivateBetaAccess } from "@/components/private-beta-access";
+
 export default function LoginPage() {
+  if (SOFT_LAUNCH_MODE) {
+    return <PrivateBetaAccess moduleName="Login Access" />;
+  }
   return (
     <main className="min-h-screen bg-background flex flex-col">
       <Navbar />

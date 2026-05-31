@@ -420,7 +420,7 @@ function ShopContent() {
                     {/* Hover Quick Buy Overlay */}
                     <div className="absolute bottom-6 left-0 right-0 flex justify-center opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
                       <Button asChild className="bg-white/95 backdrop-blur-md text-primary hover:bg-secondary hover:text-white rounded-full px-8 py-6 shadow-2xl font-bold uppercase tracking-widest text-[10px]">
-                        <Link href={getSimulationCheckoutHref(i)}>{t.shop.buyNow}</Link>
+                        <a href="mailto:partnership@gdppearl.com?subject=Contact%20Concierge%20-%20Inquiry%20Asset%20GDP">Contact Concierge</a>
                       </Button>
                     </div>
                   </div>
@@ -609,7 +609,7 @@ function ShopContent() {
                   <p className="text-white/40 text-xs tracking-wide">{t.shop.inquiry.conciergeSub}</p>
                 </div>
                 <Button asChild variant="outline" className="rounded-full border-white/20 text-white hover:bg-white hover:text-primary px-12 py-8 h-auto font-light text-lg uppercase tracking-widest transition-all">
-                  <Link href={getSimulationCheckoutHref(0)}>{t.nav.getStarted}</Link>
+                  <a href="mailto:partnership@gdppearl.com?subject=Contact%20Concierge%20-%20Inquiry%20Asset%20GDP">Contact Concierge</a>
                 </Button>
               </div>
             </Card>

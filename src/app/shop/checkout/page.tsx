@@ -626,7 +626,13 @@ function CheckoutContent() {
   );
 }
 
+import { SOFT_LAUNCH_MODE } from "@/config/soft-launch";
+import { PrivateBetaAccess } from "@/components/private-beta-access";
+
 export default function CheckoutPage() {
+  if (SOFT_LAUNCH_MODE) {
+    return <PrivateBetaAccess moduleName="Checkout System" />;
+  }
   return (
     <Suspense fallback={null}>
       <CheckoutContent />
