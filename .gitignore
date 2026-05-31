@@ -50,3 +50,4 @@ hasil*.txt
 .github-issue-*.md
 *.log.txt
 test-results/
+.env*.local

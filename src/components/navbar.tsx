@@ -404,36 +404,10 @@ export function Navbar() {
                 className="w-56 rounded-[1.25rem] p-2 shadow-2xl border-primary/5 bg-white/95 backdrop-blur-md animate-in fade-in zoom-in-95 duration-200 z-[100]"
               >
                 <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
-                  <Link href="/profile" className="flex items-center gap-3 w-full">
+                  <a href="mailto:partnership@gdppearl.com?subject=Private%20Beta%20Access%20Request" className="flex items-center gap-3 w-full">
                     <User className="w-4 h-4 text-secondary" />
-                    {t.nav.profile}
-                  </Link>
-                </DropdownMenuItem>
-                {!loggedInUser && (
-                  <>
-                    <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
-                      <Link href="/login" className="flex items-center gap-3 w-full">
-                        <LogIn className="w-4 h-4 text-secondary" />
-                        {t.nav.login}
-                      </Link>
-                    </DropdownMenuItem>
-                    <DropdownMenuItem asChild className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all hover:bg-primary/5 hover:text-secondary focus:bg-primary/5 focus:text-secondary">
-                      <Link href="/register" className="flex items-center gap-3 w-full">
-                        <UserPlus className="w-4 h-4 text-secondary" />
-                        {t.nav.register}
-                      </Link>
-                    </DropdownMenuItem>
-                  </>
-                )}
-                <DropdownMenuSeparator className="bg-primary/5 my-1" />
-                <DropdownMenuItem 
-                  onClick={handleLogout}
-                  className="cursor-pointer font-bold text-xs uppercase tracking-widest rounded-xl p-3 my-1 transition-all text-destructive hover:bg-destructive/5 hover:text-destructive focus:bg-destructive/5 focus:text-destructive outline-none"
-                >
-                  <div className="flex items-center gap-3 w-full">
-                    <LogOut className="w-4 h-4" />
-                    {t.nav.logout}
-                  </div>
+                    Private Beta Access
+                  </a>
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
@@ -495,36 +469,10 @@ export function Navbar() {
               className="w-[calc(100vw-2rem)] rounded-2xl p-2 shadow-2xl border-primary/5 bg-white mt-2"
             >
               <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
-                <Link href="/profile" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
+                <a href="mailto:partnership@gdppearl.com?subject=Private%20Beta%20Access%20Request" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
                   <User className="w-5 h-5 text-secondary" />
-                  {t.nav.profile}
-                </Link>
-              </DropdownMenuItem>
-              {!loggedInUser && (
-                <>
-                  <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
-                    <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
-                      <LogIn className="w-5 h-5 text-secondary" />
-                      {t.nav.login}
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl">
-                    <Link href="/register" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
-                      <UserPlus className="w-5 h-5 text-secondary" />
-                      {t.nav.register}
-                    </Link>
-                  </DropdownMenuItem>
-                </>
-              )}
-              <DropdownMenuSeparator />
-              <DropdownMenuItem 
-                onClick={handleLogout}
-                className="p-4 font-bold text-sm uppercase tracking-widest rounded-xl text-destructive"
-              >
-                <div className="flex items-center gap-3">
-                  <LogOut className="w-5 h-5" />
-                  {t.nav.logout}
-                </div>
+                  Private Beta Access
+                </a>
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>

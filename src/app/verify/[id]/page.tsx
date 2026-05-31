@@ -11,7 +11,13 @@ import { ArrowLeft, Eye, ShieldCheck, XCircle } from "lucide-react";
 import { getStoredCertificateById } from "@/lib/simulation/client";
 import type { SimulationCertificate } from "@/lib/simulation/types";
 
+import { SOFT_LAUNCH_MODE } from "@/config/soft-launch";
+import { PrivateBetaAccess } from "@/components/private-beta-access";
+
 export default function VerifyCertificatePage() {
+  if (SOFT_LAUNCH_MODE) {
+    return <PrivateBetaAccess moduleName="Verification Service" />;
+  }
   const params = useParams();
   const id = params.id as string;
   const [certificate, setCertificate] = useState<SimulationCertificate | null | undefined>(undefined);

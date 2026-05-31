@@ -57,7 +57,13 @@ import {
 import { getSimulationMembershipSummary } from "@/lib/simulation/membershipService";
 import type { SimulationCertificate, SimulationSummary } from "@/lib/simulation/types";
 
+import { SOFT_LAUNCH_MODE } from "@/config/soft-launch";
+import { PrivateBetaAccess } from "@/components/private-beta-access";
+
 export default function ProfilePage() {
+  if (SOFT_LAUNCH_MODE) {
+    return <PrivateBetaAccess moduleName="Profile Management" />;
+  }
   const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
   const [userData, setUserData] = useState<any>(null);

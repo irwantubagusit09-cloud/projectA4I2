@@ -1,0 +1,15 @@
+# Production robots.txt for Genesis Digital Pearl Platform
+# Allow search engines to index public marketing, scan, and tracking provenance assets,
+# but explicitly disallow indexing of private beta, administration, and transaction portals.
+
+User-agent: *
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+Disallow: /shop/checkout
+Disallow: /profile
+Disallow: /certificate-preview
+Disallow: /verify/
+
+# Sitemaps
+Sitemap: https://gdppearl.com/sitemap.xml

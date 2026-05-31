@@ -17,7 +17,13 @@ import { useRouter } from "next/navigation";
 import { useToast } from "@/hooks/use-toast";
 import { cn } from "@/lib/utils";
 
+import { SOFT_LAUNCH_MODE } from "@/config/soft-launch";
+import { PrivateBetaAccess } from "@/components/private-beta-access";
+
 export default function RegisterPage() {
+  if (SOFT_LAUNCH_MODE) {
+    return <PrivateBetaAccess moduleName="Registration" />;
+  }
   const { t } = useLanguage();
   const router = useRouter();
   const { toast } = useToast();

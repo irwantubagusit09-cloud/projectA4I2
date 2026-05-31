@@ -12,7 +12,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useParams } from "next/navigation";
 import { getStoredSimulationState } from "@/lib/simulation/client";
-import { TRACKING_DATA, TRACKING_DATA_ID } from "@/lib/tracking-data";
+import { usePearlData } from "@/lib/use-pearl-data";
 import { cn } from "@/lib/utils";
 
 export default function PearlDetailPage() {
@@ -21,9 +21,6 @@ export default function PearlDetailPage() {
   const id = params.id as string;
   const [ownedPurchaseDate, setOwnedPurchaseDate] = useState<string | null>(null);
   const detailText = t.pearlDetails.detailCard;
-  const dataSourceByLanguage: Partial<Record<Language, typeof TRACKING_DATA>> = {
-    ID: TRACKING_DATA_ID,
-  };
 
   useEffect(() => {
     if (typeof window === "undefined") {
@@ -46,9 +43,24 @@ export default function PearlDetailPage() {
     };
   }, [id]);
 
-  // Get data based on language
-  const dataSource = dataSourceByLanguage[language] ?? TRACKING_DATA;
-  const pearlData = dataSource[id.toUpperCase()];
+  // Get data dynamically from Supabase or fallback
+  const { data: pearlData, loading } = usePearlData(id, language);
+
+  // Show loading indicator for asynchronous non-cached resolves
+  if (loading && !pearlData) {
+    return (
+      <main className="min-h-screen bg-background">
+        <Navbar />
+        <section className="pt-40 pb-24 relative overflow-hidden flex items-center justify-center min-h-[60vh]">
+          <div className="text-center space-y-4">
+            <div className="w-12 h-12 rounded-full border-4 border-secondary border-t-transparent animate-spin mx-auto" />
+            <p className="text-sm font-light text-muted-foreground tracking-widest uppercase">Loading Provenance...</p>
+          </div>
+        </section>
+        <Footer />
+      </main>
+    );
+  }
 
   // Check if pearl not found
   if (!pearlData || !pearlData.details) {

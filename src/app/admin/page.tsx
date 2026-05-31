@@ -53,7 +53,13 @@ import Image from "next/image";
 import { useToast } from "@/hooks/use-toast";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
+import { SOFT_LAUNCH_MODE } from "@/config/soft-launch";
+import { PrivateBetaAccess } from "@/components/private-beta-access";
+
 export default function AdminDashboard() {
+  if (SOFT_LAUNCH_MODE) {
+    return <PrivateBetaAccess moduleName="Admin Dashboard" />;
+  }
   const { t } = useLanguage();
   const router = useRouter();
   const { toast } = useToast();
