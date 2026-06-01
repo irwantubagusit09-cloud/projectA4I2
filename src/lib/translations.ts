@@ -210,8 +210,8 @@ const EN = {
       badge: "Get in Touch",
       title: "Contact Us",
       description: "Our concierge team is available to assist you with asset verification, private acquisitions, and global trade inquiries.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -220,7 +220,7 @@ const EN = {
         visit: "Headquarters",
         headOffice: "HEAD OFFICE",
         pearlFarm: "PEARL FARM",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -1260,8 +1260,8 @@ const baseTranslations = {
       badge: "Hubungi Kami",
       title: "Kontak",
       description: "Tim concierge kami siap membantu Anda dengan verifikasi aset, akuisisi pribadi, dan pertanyaan perdagangan global.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Tersedia Berdasarkan Permintaan",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -1270,7 +1270,7 @@ const baseTranslations = {
         visit: "Kantor Pusat",
         headOffice: "KANTOR PUSAT",
         pearlFarm: "BUDIDAYA MUTIARA",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -1912,8 +1912,8 @@ const baseTranslations = {
       badge: "保持联系",
       title: "联系我们",
       description: "我们的礼宾团队随时为您提供资产验证、私人收购和全球贸易咨询服务。",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -1922,7 +1922,7 @@ const baseTranslations = {
         visit: "总部",
         headOffice: "总部办公室",
         pearlFarm: "珍珠养殖场",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     about: {
@@ -2763,8 +2763,8 @@ const baseTranslations = {
       badge: "Ponte en contacto",
       title: "Contáctenos",
       description: "Nuestro equipo de conserjería está disponible para asistirlo con la verificación de activos, adquisiciones privadas y consultas comerciales globales.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -2773,7 +2773,7 @@ const baseTranslations = {
         visit: "Sede central",
         headOffice: "OFICINA CENTRAL",
         pearlFarm: "GRANJA DE PERLAS",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     about: {
@@ -3157,8 +3157,8 @@ const baseTranslations = {
       badge: "Entrer en contact",
       title: "Contactez-nous",
       description: "Notre équipe de conciergerie est à votre disposition pour vous aider dans la vérification des actifs, les acquisitions privées et les demandes de commerce mondial.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -3167,7 +3167,7 @@ const baseTranslations = {
         visit: "Siège social",
         headOffice: "SIÈGE SOCIAL",
         pearlFarm: "FERME PERLIÈRE",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     about: {
@@ -3796,8 +3796,8 @@ const baseTranslations = {
       badge: "お問い合わせ",
       title: "お問い合わせ",
       description: "私たちのコンシェルジュチームは、資産検証、個人買収、およびグローバルな貿易に関するお問い合わせをサポートします。",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -4266,8 +4266,8 @@ const baseTranslations = {
       badge: "Kontakt aufnehmen",
       title: "Kontaktieren Sie uns",
       description: "Unser Concierge-Team steht Ihnen bei der Überprüfung von Vermögenswerten, privaten Akquisitionen und globalen Handelsanfragen zur Verfügung.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -4276,7 +4276,7 @@ const baseTranslations = {
         visit: "Hauptsitz",
         headOffice: "HAUPTSITZ",
         pearlFarm: "PERLENFARM",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     about: {
@@ -4766,8 +4766,8 @@ const baseTranslations = {
       badge: "تواصل معنا",
       title: "اتصل بنا",
       description: "فريق الكونسيرج لدينا متاح لمساعدتك في التحقق من الأصول والاستحواذات الخاصة واستفسارات التجارة العالمية.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -5444,8 +5444,8 @@ const baseTranslations = {
       badge: "Связаться с нами",
       title: "Контакты",
       description: "Наша консьерж-служба готова помочь вам с проверкой активов, частными приобретениями и вопросами глобальной торговли.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -5454,7 +5454,7 @@ const baseTranslations = {
         visit: "Штаб-квартира",
         headOffice: "ГОЛОВНОЙ ОФИС",
         pearlFarm: "ЖЕМЧУЖНАЯ ФЕРМА",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -6197,8 +6197,8 @@ const baseTranslations = {
       badge: "문의하기",
       title: "연락처",
       description: "컨시어지 팀이 자산 검증, 프라이빗 인수 및 글로벌 무역 문의를 지원합니다.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -6875,8 +6875,8 @@ const baseTranslations = {
       badge: "Mettiti in contatto",
       title: "Contattaci",
       description: "Il nostro team di concierge e disponibile per assisterti nella verifica degli asset, acquisizioni private e richieste di commercio globale.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -6885,7 +6885,7 @@ const baseTranslations = {
         visit: "Sede centrale",
         headOffice: "SEDE CENTRALE",
         pearlFarm: "FATTORIA PERLIFERA",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -7447,8 +7447,8 @@ const baseTranslations = {
       badge: "Entre em contato",
       title: "Fale Conosco",
       description: "Nossa equipe de concierge está disponível para ajudá-lo com verificação de ativos, aquisições privadas e consultas de comércio global.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -7457,7 +7457,7 @@ const baseTranslations = {
         visit: "Sede",
         headOffice: "ESCRITÓRIO CENTRAL",
         pearlFarm: "FAZENDA DE PÉROLAS",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     about: {
@@ -7904,8 +7904,8 @@ const baseTranslations = {
       badge: "संपर्क करें",
       title: "हमसे संपर्क करें",
       description: "हमारी कंसीयर्ज टीम संपत्ति सत्यापन, निजी अधिग्रहण और वैश्विक व्यापार पूछताछ में आपकी सहायता के लिए उपलब्ध है।",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -7914,7 +7914,7 @@ const baseTranslations = {
         visit: "मुख्यालय",
         headOffice: "प्रधान कार्यालय",
         pearlFarm: "मोती फार्म",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     about: {
@@ -8404,8 +8404,8 @@ const baseTranslations = {
       badge: "İletişime Geçin",
       title: "Bize Ulaşın",
       description: "Concierge ekibimiz varlık doğrulama, özel satın almalar ve küresel ticaret sorgularında size yardımcı olmaya hazırdır.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -8414,7 +8414,7 @@ const baseTranslations = {
         visit: "Genel Merkez",
         headOffice: "ANA OFİS",
         pearlFarm: "İNCİ ÇİFTLİĞİ",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -8925,8 +8925,8 @@ const baseTranslations = {
       badge: "Giữ liên lạc",
       title: "Liên hệ với chúng tôi",
       description: "Đội ngũ quản gia của chúng tôi sẵn sàng hỗ trợ bạn trong việc xác minh tài sản, mua lại tư nhân và các yêu cầu thương mại toàn cầu.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -8935,7 +8935,7 @@ const baseTranslations = {
         visit: "Trụ sở chính",
         headOffice: "VĂN PHÒNG CHÍNH",
         pearlFarm: "TRANG TRẠI NGỌC TRAI",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     about: { systemTitle: "HỆ THỐNG GDP", systemBadge: "Nền tảng công nghệ" }
@@ -8979,8 +8979,8 @@ const baseTranslations = {
       badge: "ติดต่อเรา",
       title: "ติดต่อสอบถาม",
       description: "ทีมงานดูแลลูกค้าของเราพร้อมให้บริการคุณในการตรวจสอบทรัพย์สิน การเข้าซื้อกิจการส่วนตัว และการสอบถามข้อมูลการค้าทั่วโลก",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -8989,7 +8989,7 @@ const baseTranslations = {
         visit: "สำนักงานใหญ่",
         headOffice: "สำนักงานใหญ่",
         pearlFarm: "ฟาร์มไข่มุก",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     about: {
@@ -9479,8 +9479,8 @@ const baseTranslations = {
       badge: "Neem contact op",
       title: "Contact",
       description: "Ons concierge-team staat klaar om u te helpen met assetverificatie, private acquisities en wereldwijde handelsvragen.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -9489,7 +9489,7 @@ const baseTranslations = {
         visit: "Hoofdkwartier",
         headOffice: "HOOFDKANTOOR",
         pearlFarm: "PARELBOERDERIJ",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -10157,8 +10157,8 @@ const baseTranslations = {
       badge: "Hör av dig",
       title: "Kontakta oss",
       description: "Vårt concierge-team finns tillgängligt för att hjälpa dig med tillgångsverifiering, privata förvärv och globala handelsfrågor.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -10167,7 +10167,7 @@ const baseTranslations = {
         visit: "Huvudkontor",
         headOffice: "HUVUDKONTOR",
         pearlFarm: "PÄRLFARM",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -10835,8 +10835,8 @@ const baseTranslations = {
       badge: "Skontaktuj się",
       title: "Kontakt",
       description: "Nasz zespół concierge jest dostępny, aby pomóc w weryfikacji aktywów, prywatnych przejęciach i globalnych zapytaniach handlowych.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -10845,7 +10845,7 @@ const baseTranslations = {
         visit: "Siedziba",
         headOffice: "BIURO GŁÓWNE",
         pearlFarm: "FARMA PEREŁ",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -11513,8 +11513,8 @@ const baseTranslations = {
       badge: "Hubungi Kami",
       title: "Hubungi Kami",
       description: "Pasukan concierge kami sedia membantu anda dengan pengesahan aset, pemerolehan peribadi dan pertanyaan perdagangan global.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -11523,7 +11523,7 @@ const baseTranslations = {
         visit: "Ibu Pejabat",
         headOffice: "PEJABAT UTAMA",
         pearlFarm: "LADANG MUTIARA",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -12191,8 +12191,8 @@ const baseTranslations = {
       badge: "Зв'яжіться з нами",
       title: "Контакти",
       description: "Наша команда concierge готова допомогти з верифікацією активів, приватними придбаннями та глобальними торговими запитами.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -12201,7 +12201,7 @@ const baseTranslations = {
         visit: "Штаб-квартира",
         headOffice: "ГОЛОВНИЙ ОФІС",
         pearlFarm: "ПЕРЛИННА ФЕРМА",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {
@@ -12869,8 +12869,8 @@ const baseTranslations = {
       badge: "Ελάτε σε επαφή",
       title: "Επικοινωνήστε μαζί μας",
       description: "Η ομάδα concierge είναι διαθέσιμη να σας βοηθήσει με επαλήθευση περιουσιακών στοιχείων, ιδιωτικές εξαγορές και ερωτήματα παγκόσμιου εμπορίου.",
-      emailContent: "concierge@genesisdigitalpearl.com",
-      phoneContent: "+62 812 3456 7890\n+62 811 9876 5432",
+      emailContent: "office@gdppearl.com",
+      phoneContent: "Available Upon Request",
       visitContent: "Jl. Raya Senggigi No. 88, Lombok Barat,\nNTB 83355, Indonesia",
       pearlFarmContent: "Jl Raya Sekotong 88x Lombok Barat",
       labels: {
@@ -12879,7 +12879,7 @@ const baseTranslations = {
         visit: "Κεντρικά Γραφεία",
         headOffice: "ΚΕΝΤΡΙΚΟ ΓΡΑΦΕΙΟ",
         pearlFarm: "ΦΑΡΜΑ ΜΑΡΓΑΡΙΤΑΡΙΩΝ",
-        whatsapp: "WHATSAPP"
+        whatsapp: "WhatsApp Corporate"
       }
     },
     shop: {

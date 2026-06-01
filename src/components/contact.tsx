@@ -11,8 +11,11 @@ interface ContactProps {
 }
 
 export function Contact({ hideImage = false }: ContactProps) {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const showcaseImage = PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")!;
+
+  const isIndonesian = language === "ID";
+  const partnershipLabel = isIndonesian ? "Kemitraan Strategis" : "Strategic Partnership";
 
   return (
     <section id="contact" className="py-24 bg-primary text-white relative">
@@ -29,7 +32,7 @@ export function Contact({ hideImage = false }: ContactProps) {
           "grid gap-16 items-center",
           hideImage ? "max-w-5xl mx-auto text-center" : "lg:grid-cols-2"
         )}>
-          <div className={cn("space-y-12", hideImage && "flex flex-col items-center")}>
+          <div className="space-y-12">
             <div className="space-y-6">
               {/* Elegant Badge */}
               <div className={cn(
@@ -59,8 +62,11 @@ export function Contact({ hideImage = false }: ContactProps) {
                 /* Home Page Layout: Responsive Horizontal/Vertical Hybrid */
                 <div className="flex flex-col items-center space-y-10 w-full">
                   <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6 lg:gap-8 w-full">
-                    {/* Email Button */}
-                    <div className="flex items-center gap-4 bg-white/5 border border-white/10 px-4 md:px-6 py-3.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm w-full md:w-auto md:min-w-[320px] lg:min-w-0">
+                    {/* Official Inquiry Email Button */}
+                    <a 
+                      href={`mailto:${t.contact.emailContent}`}
+                      className="flex items-center gap-4 bg-white/5 border border-white/10 px-4 md:px-6 py-3.5 rounded-2xl hover:bg-white/10 hover:border-secondary/30 transition-all duration-300 group cursor-pointer shadow-sm w-full md:w-auto md:min-w-[320px] lg:min-w-0"
+                    >
                       <div className="flex items-center gap-2 shrink-0">
                         <Mail className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
                         <span className="text-secondary text-[10px] md:text-sm font-bold uppercase tracking-widest">{t.contact.labels.email}</span>
@@ -69,21 +75,34 @@ export function Contact({ hideImage = false }: ContactProps) {
                       <p className="text-white text-sm md:text-lg font-light tracking-wide break-all text-left">
                         {t.contact.emailContent}
                       </p>
-                    </div>
-                    
-                    {/* WhatsApp Buttons */}
-                    {t.contact.phoneContent.split('\n').map((num, idx) => (
-                      <div key={idx} className="flex items-center gap-4 bg-white/5 border border-white/10 px-4 md:px-6 py-3.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer shadow-sm w-full md:w-auto md:min-w-[320px] lg:min-w-0">
-                        <div className="flex items-center gap-2 shrink-0">
-                          <MessageCircle className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
-                          <span className="text-secondary text-[10px] md:text-sm font-bold uppercase tracking-widest">{t.contact.labels.whatsapp} {idx + 1}</span>
-                        </div>
-                        <div className="w-px h-5 bg-white/20 shrink-0" />
-                        <p className="text-white text-sm md:text-lg font-light tracking-wide text-left">
-                          {num.trim()}
-                        </p>
+                    </a>
+
+                    {/* Strategic Partnership Email Button */}
+                    <a 
+                      href="mailto:partnership@gdppearl.com?subject=Strategic%20Partnership%20Inquiry"
+                      className="flex items-center gap-4 bg-white/5 border border-white/10 px-4 md:px-6 py-3.5 rounded-2xl hover:bg-white/10 hover:border-secondary/30 transition-all duration-300 group cursor-pointer shadow-sm w-full md:w-auto md:min-w-[320px] lg:min-w-0"
+                    >
+                      <div className="flex items-center gap-2 shrink-0">
+                        <Mail className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
+                        <span className="text-secondary text-[10px] md:text-sm font-bold uppercase tracking-widest">{partnershipLabel}</span>
                       </div>
-                    ))}
+                      <div className="w-px h-5 bg-white/20 shrink-0" />
+                      <p className="text-white text-sm md:text-lg font-light tracking-wide break-all text-left">
+                        partnership@gdppearl.com
+                      </p>
+                    </a>
+                    
+                    {/* WhatsApp Corporate Button */}
+                    <div className="flex items-center gap-4 bg-white/5 border border-white/10 px-4 md:px-6 py-3.5 rounded-2xl hover:bg-white/10 transition-all duration-300 group shadow-sm w-full md:w-auto md:min-w-[320px] lg:min-w-0">
+                      <div className="flex items-center gap-2 shrink-0">
+                        <MessageCircle className="w-5 h-5 text-secondary group-hover:scale-110 transition-transform" />
+                        <span className="text-secondary text-[10px] md:text-sm font-bold uppercase tracking-widest">{t.contact.labels.whatsapp}</span>
+                      </div>
+                      <div className="w-px h-5 bg-white/20 shrink-0" />
+                      <p className="text-white text-sm md:text-lg font-light tracking-wide text-left">
+                        {t.contact.phoneContent}
+                      </p>
+                    </div>
                   </div>
                   
                   {/* Centered Addresses */}
@@ -114,9 +133,10 @@ export function Contact({ hideImage = false }: ContactProps) {
               ) : (
                 /* Default Page Layout: Vertical with Labels */
                 [
-                  { title: t.contact.labels.email, content: t.contact.emailContent, icon: Mail },
-                  { title: t.contact.labels.phone, content: t.contact.phoneContent, icon: MessageCircle },
-                  { title: t.contact.labels.visit, content: t.contact.visitContent, icon: null },
+                  { title: t.contact.labels.email, content: t.contact.emailContent, icon: Mail, isLink: true, href: `mailto:${t.contact.emailContent}` },
+                  { title: partnershipLabel, content: "partnership@gdppearl.com", icon: Mail, isLink: true, href: "mailto:partnership@gdppearl.com?subject=Strategic%20Partnership%20Inquiry" },
+                  { title: t.contact.labels.whatsapp, content: t.contact.phoneContent, icon: MessageCircle, isLink: false, href: "" },
+                  { title: t.contact.labels.visit, content: t.contact.visitContent, icon: null, isLink: false, href: "" },
                 ].map((item, i) => (
                   <div key={i} className="flex items-start space-x-4">
                     <div className="mt-1">
@@ -124,7 +144,13 @@ export function Contact({ hideImage = false }: ContactProps) {
                     </div>
                     <div>
                       <p className="text-secondary text-[10px] font-light uppercase tracking-widest">{item.title}</p>
-                      <p className="text-white text-base md:text-lg font-light whitespace-pre-line break-words">{item.content}</p>
+                      {item.isLink ? (
+                        <a href={item.href} className="text-white text-base md:text-lg font-light hover:text-secondary transition-colors break-words">
+                          {item.content}
+                        </a>
+                      ) : (
+                        <p className="text-white text-base md:text-lg font-light whitespace-pre-line break-words">{item.content}</p>
+                      )}
                     </div>
                   </div>
                 ))

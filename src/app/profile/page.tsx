@@ -88,7 +88,7 @@ export default function ProfilePage() {
         if (loggedInUsername === "Admin") {
           setUserData({
             name: "System Administrator",
-            email: "admin@genesisdigitalpearl.com",
+            email: "office@gdppearl.com",
             id: "GDP-ADMIN-001",
             status: "approved",
             username: "Admin",
