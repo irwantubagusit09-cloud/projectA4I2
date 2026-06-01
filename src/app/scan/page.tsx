@@ -28,5 +28,32 @@ export const metadata: Metadata = {
 };
 
 export default function ScanPage() {
-  return <ScanClient />;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://gdppearl.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Scan",
+        "item": "https://gdppearl.com/scan"
+      }
+    ]
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <ScanClient />
+    </>
+  );
 }

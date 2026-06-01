@@ -47,12 +47,39 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const orgSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gdppearl.com/#organization",
+    "name": "Genesis Digital Pearl",
+    "url": "https://gdppearl.com",
+    "email": "partnership@gdppearl.com",
+    "logo": "https://gdppearl.com/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg",
+    "description": "Digital Pearl Provenance and Asset Traceability Platform"
+  };
+
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://gdppearl.com/#website",
+    "name": "Genesis Digital Pearl (GDP)",
+    "url": "https://gdppearl.com"
+  };
+
   return (
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
       </head>
       <body className="font-body antialiased bg-background text-foreground overflow-x-hidden" suppressHydrationWarning>
         <LanguageProvider>

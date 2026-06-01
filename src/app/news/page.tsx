@@ -28,5 +28,63 @@ export const metadata: Metadata = {
 };
 
 export default function NewsPage() {
-  return <NewsClient />;
+  const breadcrumbJson = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://gdppearl.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://gdppearl.com/news"
+      }
+    ]
+  };
+
+  const articleJson = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://gdppearl.com/news"
+    },
+    "headline": "Lombok South Sea Pearl Cultivation Efficiency Reaches Record Highs",
+    "description": "PT. Genesis Digital Pearl achieves outstanding harvest efficiency across Lombok marine grids via AI-driven water quality monitoring and IoT telemetry.",
+    "image": "https://gdppearl.com/asset%20foto/WhatsApp%20Image%202026-02-10%20at%2018.25.31.jpeg",
+    "datePublished": "2024-10-12T08:00:00+08:00",
+    "dateModified": "2026-06-01T18:40:00+08:00",
+    "author": {
+      "@type": "Organization",
+      "name": "Genesis Digital Pearl",
+      "url": "https://gdppearl.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Genesis Digital Pearl",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://gdppearl.com/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg"
+      }
+    }
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJson) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJson) }}
+      />
+      <NewsClient />
+    </>
+  );
 }
