@@ -5,8 +5,41 @@ import { ScrollToTop } from '@/components/scroll-to-top';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Genesis Digital Pearl | Luxury Digital Excellence',
-  description: 'Genesis Digital Pearl represents the pinnacle of digital innovation, luxury stability, and sophisticated technological solutions.',
+  metadataBase: new URL('https://gdppearl.com'),
+  title: {
+    default: 'Genesis Digital Pearl (GDP) | Pearl Provenance & Digital Asset Platform',
+    template: '%s | Genesis Digital Pearl (GDP)'
+  },
+  description: 'Genesis Digital Pearl (GDP) is the premier digital platform for pearl provenance, asset traceability, authentication, and digital transformation initiatives supporting the pearl industry ecosystem.',
+  robots: {
+    index: true,
+    follow: true,
+  },
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    title: 'Genesis Digital Pearl (GDP) | Pearl Provenance & Digital Asset Platform',
+    description: 'Genesis Digital Pearl (GDP) is the premier digital platform for pearl provenance, asset traceability, authentication, and digital transformation initiatives.',
+    url: 'https://gdppearl.com',
+    siteName: 'Genesis Digital Pearl',
+    images: [
+      {
+        url: '/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg',
+        width: 1200,
+        height: 630,
+        alt: 'Genesis Digital Pearl Platform',
+      }
+    ],
+    locale: 'en_US',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Genesis Digital Pearl (GDP) | Pearl Provenance & Digital Asset Platform',
+    description: 'Genesis Digital Pearl (GDP) is the premier digital platform for pearl provenance, asset traceability, authentication, and digital transformation initiatives.',
+    images: ['/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg'],
+  }
 };
 
 export default function RootLayout({
