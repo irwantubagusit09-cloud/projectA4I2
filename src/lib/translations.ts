@@ -470,8 +470,10 @@ const EN = {
         { title: "GDP Utility Token", desc: "A functional settlement currency built for the pearl ecosystem's global trade flow.", slug: "cryptocurrency" },
         { title: "GDP Pearl Museum", desc: "A heritage landmark in Lombok dedicated to the history and craft of pearl cultivation.", slug: "gdp-museum-creation" },
         { title: "NFT Certification", desc: "Immutable digital provenance for every pearl, linked from the point of nucleation.", slug: "pearl-certification" },
-        { title: "Global Trading Platform", desc: "Direct sourcing from Lombok to certified buyers worldwide, with no intermediaries.", slug: "pearl-trading" }
+        { title: "Global Trading Platform", desc: "Direct sourcing from Lombok to certified buyers worldwide, with no intermediaries.", slug: "pearl-trading" },
+        { title: "Bablla IDOC Showcase", desc: "Operational visibility and executive monitoring platform supporting transparent, secure, and efficient digital operations.", slug: "bablla-idoc" }
       ]
+
     },
     pearlDetails: {
       backToHome: "Back to Home",

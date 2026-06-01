@@ -35,7 +35,9 @@ export default function ProjectsPage() {
     PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "product-heritage-asset")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "ecosystem-blockchain")?.imageUrl,
   ];
+
 
   return (
     <main className="min-h-screen bg-background">

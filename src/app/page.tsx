@@ -5,6 +5,7 @@ import { About } from "@/components/about";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
 import { RarePearlExchange } from "@/components/rare-pearl-exchange";
+import { BabllaIdocShowcase } from "@/components/bablla-idoc-showcase";
 
 export const metadata: Metadata = {
   title: 'Genesis Digital Pearl (GDP) | Pearl Provenance & Digital Asset Platform',
@@ -39,8 +40,10 @@ export default function Home() {
       <Hero />
       <About isHomePage={true} />
       <RarePearlExchange />
+      <BabllaIdocShowcase />
       <Contact hideImage={true} />
       <Footer />
     </main>
   );
 }
+
