@@ -35,8 +35,9 @@ export default function ProjectsPage() {
     PlaceHolderImages.find(img => img.id === "museum-heritage")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "pearl-luxury-showcase")?.imageUrl,
     PlaceHolderImages.find(img => img.id === "product-heritage-asset")?.imageUrl,
-    PlaceHolderImages.find(img => img.id === "ecosystem-blockchain")?.imageUrl,
+    PlaceHolderImages.find(img => img.id === "bablla-idoc")?.imageUrl,
   ];
+
 
 
   return (
@@ -78,19 +79,20 @@ export default function ProjectsPage() {
                   <CarouselItem key={i} className="pl-4 md:pl-6 basis-full md:basis-1/2 lg:basis-1/3">
                     <Card className="border-none shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] bg-white rounded-[2.5rem] overflow-hidden group hover:shadow-primary/10 transition-all duration-700 flex flex-col h-full">
                       {/* Image Section (Top) */}
-                      <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+                      <div className={`relative aspect-[4/3] overflow-hidden ${i === 5 ? "bg-[#003823]" : "bg-muted"}`}>
                         {projectImages[i] && (
                           <Image 
                             src={projectImages[i]} 
                             alt={project.title} 
                             fill 
                             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                            className="object-cover transition-transform duration-1000 group-hover:scale-110"
+                            className={`transition-transform duration-1000 group-hover:scale-105 ${i === 5 ? "object-contain p-6" : "object-cover"}`}
                             priority={i < 3}
                           />
                         )}
                         <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                       </div>
+
 
                       {/* Content Section (Bottom) */}
                       <CardContent className="p-8 flex flex-col flex-1 justify-between space-y-6">
