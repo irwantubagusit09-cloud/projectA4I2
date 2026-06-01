@@ -1,42 +1,32 @@
-import type { Metadata } from 'next';
+"use client";
+
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
-import { ShieldCheck, Cpu, Waves, Database, Compass, Eye, TrendingUp } from "lucide-react";
+import { useLanguage } from "@/context/language-context";
+import { ShieldCheck, Cpu, Waves, Database, Compass, Eye, TrendingUp, ArrowLeft } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import Image from "next/image";
-
-export const metadata: Metadata = {
-  title: 'Bablla IDOC | Operational Visibility Platform | Genesis Digital Pearl',
-  description: 'Bablla Integrated Digital Operations Center (IDOC) showcases operational visibility, executive monitoring, and digital transformation capabilities within the Genesis Digital Pearl ecosystem.',
-  alternates: {
-    canonical: 'https://gdppearl.com/projects/bablla-idoc',
-  },
-  openGraph: {
-    title: 'Bablla IDOC | Operational Visibility Platform | Genesis Digital Pearl',
-    description: 'Bablla Integrated Digital Operations Center (IDOC) showcases operational visibility, executive monitoring, and digital transformation capabilities within the Genesis Digital Pearl ecosystem.',
-    url: 'https://gdppearl.com/projects/bablla-idoc',
-    images: [
-      {
-        url: '/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg',
-        width: 1200,
-        height: 630,
-        alt: 'Bablla IDOC Platform Overview',
-      }
-    ],
-  },
-  twitter: {
-    title: 'Bablla IDOC | Operational Visibility Platform | Genesis Digital Pearl',
-    description: 'Bablla Integrated Digital Operations Center (IDOC) showcases operational visibility, executive monitoring, and digital transformation capabilities within the Genesis Digital Pearl ecosystem.',
-    images: ['/asset%20foto/WhatsApp%20Image%202026-02-06%20at%2019.27.41.jpeg'],
-  }
-};
+import { useState, useEffect } from "react";
 
 export default function BabllaIdocPage() {
+  const { t } = useLanguage();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
+  const data = t.projectDetails.babllaIdoc;
+
   const diagnosticLogs = [
-    { time: "18:42:01", msg: "Lombok South grid connection stable", status: "ok" },
-    { time: "18:42:04", msg: "Nursery Wave Sensor [Grid-1A] transmitting", status: "ok" },
-    { time: "18:42:15", msg: "Sea Surface Temperature stable at 28.2°C", status: "ok" },
-    { time: "18:43:10", msg: "Vault Gate 02 status: SECURE (Autolock active)", status: "ok" },
-    { time: "18:43:12", msg: "Biometric and RFID synchronization match: 100%", status: "ok" }
+    { time: "18:42:01", msg: data.systemAuditLogs[0], status: "ok" },
+    { time: "18:42:04", msg: data.systemAuditLogs[1], status: "ok" },
+    { time: "18:42:15", msg: data.systemAuditLogs[2], status: "ok" },
+    { time: "18:43:10", msg: data.systemAuditLogs[3], status: "ok" },
+    { time: "18:43:12", msg: data.systemAuditLogs[4], status: "ok" }
   ];
 
   return (
@@ -59,13 +49,13 @@ export default function BabllaIdocPage() {
         
         <div className="container mx-auto px-6 relative z-10 text-center space-y-6 max-w-4xl">
           <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-secondary text-[10px] font-bold uppercase tracking-[0.3em] mx-auto">
-            <span>Strategic Showcase</span>
+            <span>{data.badge}</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-headline font-light tracking-widest uppercase leading-tight">
-            Bablla Integrated Operations Center (IDOC)
+            {data.title}
           </h1>
           <p className="text-lg md:text-xl font-light tracking-wide italic text-primary-foreground/90 max-w-2xl mx-auto">
-            Operational visibility and executive monitoring platform supporting transparent, secure, and efficient digital operations across the pearl aquaculture grid.
+            {data.heroDescription}
           </p>
         </div>
       </section>
@@ -74,18 +64,28 @@ export default function BabllaIdocPage() {
       <section className="py-20">
         <div className="container mx-auto px-6 max-w-5xl space-y-20">
           
+          {/* Back Button */}
+          <div className="flex justify-start">
+            <Button asChild variant="ghost" className="gap-2 text-primary hover:bg-primary hover:text-white group transition-all duration-300 rounded-full px-6 font-light">
+              <Link href="/projects">
+                <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                {t.common.back}
+              </Link>
+            </Button>
+          </div>
+          
           {/* Executive Summary */}
-          <div className="grid md:grid-cols-[1fr_2fr] gap-12 items-start border-b border-primary/10 pb-16">
+          <div className="grid md:grid-cols-[1fr_2fr] gap-12 items-start border-b border-primary/10 pb-16 mt-0">
             <div className="space-y-3">
-              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">01 / OVERVIEW</span>
-              <h2 className="text-2xl font-light tracking-widest uppercase text-primary">Executive Summary</h2>
+              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">{data.overviewBadge}</span>
+              <h2 className="text-2xl font-light tracking-widest uppercase text-primary">{data.overviewTitle}</h2>
             </div>
             <div className="space-y-6 text-muted-foreground font-light leading-relaxed text-justify">
               <p>
-                Biological assets and vaulted reserves are the physical backbones of PT. Genesis Digital Pearl’s (GDP) digital tokenization and dynamic digital twin networks. Managing offshore aquacultures in Lombok Selatan and secure processing environments requires high-level risk mitigation and absolute visibility.
+                {data.overviewNarrative1}
               </p>
               <p>
-                The <strong>Bablla Integrated Digital Operations Center (IDOC)</strong> establishes the definitive physical intelligence layer. By combining multi-point remote marine camera feeds, water telemetry sensor grids, and automated vault audit trails, the Bablla grid provides executive management and strategic investment partners with an immutable, live observation window into daily offshore realities.
+                {data.overviewNarrative2}
               </p>
             </div>
           </div>
@@ -93,29 +93,29 @@ export default function BabllaIdocPage() {
           {/* Business Challenge */}
           <div className="grid md:grid-cols-[1fr_2fr] gap-12 items-start border-b border-primary/10 pb-16">
             <div className="space-y-3">
-              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">02 / RISK MANAGEMENT</span>
-              <h2 className="text-2xl font-light tracking-widest uppercase text-primary">The Business Challenge</h2>
+              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">{data.riskBadge}</span>
+              <h2 className="text-2xl font-light tracking-widest uppercase text-primary">{data.riskTitle}</h2>
             </div>
             <div className="grid sm:grid-cols-2 gap-6 text-muted-foreground font-light text-sm">
               <div className="p-6 bg-primary/5 rounded-[2rem] border border-primary/10 space-y-3">
                 <span className="h-2 w-2 rounded-full bg-red-400 inline-block" />
-                <h4 className="font-bold text-primary uppercase tracking-wider text-xs">Fragmented Remote Sites</h4>
-                <p className="leading-relaxed">Offshore cultivation grids and vaulted holdings exist in remote marine zones, historically cut off from unified management portals.</p>
+                <h4 className="font-bold text-primary uppercase tracking-wider text-xs">{data.challenges.c1Title}</h4>
+                <p className="leading-relaxed">{data.challenges.c1Desc}</p>
               </div>
               <div className="p-6 bg-primary/5 rounded-[2rem] border border-primary/10 space-y-3">
                 <span className="h-2 w-2 rounded-full bg-red-400 inline-block" />
-                <h4 className="font-bold text-primary uppercase tracking-wider text-xs">Delayed Awareness</h4>
-                <p className="leading-relaxed">Traditional aquaculture relies on manual data recording, making environmental shifts or physical security alerts visible only hours too late.</p>
+                <h4 className="font-bold text-primary uppercase tracking-wider text-xs">{data.challenges.c2Title}</h4>
+                <p className="leading-relaxed">{data.challenges.c2Desc}</p>
               </div>
               <div className="p-6 bg-primary/5 rounded-[2rem] border border-primary/10 space-y-3">
                 <span className="h-2 w-2 rounded-full bg-red-400 inline-block" />
-                <h4 className="font-bold text-primary uppercase tracking-wider text-xs">Lack of Custody Visibility</h4>
-                <p className="leading-relaxed">Premium asset movements inside physical vault areas require visible, real-time logging to prove secure chain of custody to underwriters.</p>
+                <h4 className="font-bold text-primary uppercase tracking-wider text-xs">{data.challenges.c3Title}</h4>
+                <p className="leading-relaxed">{data.challenges.c3Desc}</p>
               </div>
               <div className="p-6 bg-primary/5 rounded-[2rem] border border-primary/10 space-y-3">
                 <span className="h-2 w-2 rounded-full bg-red-400 inline-block" />
-                <h4 className="font-bold text-primary uppercase tracking-wider text-xs">Disconnected Metrics</h4>
-                <p className="leading-relaxed">Physical custody records and marine environmental grids are treated as software silos, decoupled from corporate financial ledgers.</p>
+                <h4 className="font-bold text-primary uppercase tracking-wider text-xs">{data.challenges.c4Title}</h4>
+                <p className="leading-relaxed">{data.challenges.c4Desc}</p>
               </div>
             </div>
           </div>
@@ -123,16 +123,16 @@ export default function BabllaIdocPage() {
           {/* Strategic Vision */}
           <div className="grid md:grid-cols-[1fr_2fr] gap-12 items-start border-b border-primary/10 pb-16">
             <div className="space-y-3">
-              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">03 / FUTURE STATE</span>
-              <h2 className="text-2xl font-light tracking-widest uppercase text-primary">Strategic Vision</h2>
+              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">{data.visionBadge}</span>
+              <h2 className="text-2xl font-light tracking-widest uppercase text-primary">{data.visionTitle}</h2>
             </div>
             <div className="bg-primary text-white rounded-[3rem] p-8 md:p-12 relative overflow-hidden shadow-2xl space-y-6">
               <div className="absolute top-0 right-0 w-48 h-48 bg-secondary/15 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
               <h3 className="text-xl md:text-2xl font-light uppercase tracking-widest text-secondary">
-                "Securing the Physical Anchor of Digital Trust"
+                "{data.visionQuoteTitle}"
               </h3>
               <p className="text-base md:text-lg leading-relaxed font-light italic text-primary-foreground/90">
-                PT. Genesis Digital Pearl is bridging the physical world with immutable digital ledgers. The Bablla IDOC is our standard for remote operations oversight, guaranteeing crop safety, lowering bank underwriting margins, and providing military-grade custody audit trails for international jewelry commerce.
+                {data.visionQuote}
               </p>
             </div>
           </div>
@@ -140,9 +140,9 @@ export default function BabllaIdocPage() {
           {/* Mockup Dashboard wireframe */}
           <div className="space-y-6 border-b border-primary/10 pb-16">
             <div className="text-center space-y-2">
-              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">04 / THE SYSTEM</span>
-              <h2 className="text-2xl font-light tracking-widest uppercase text-primary">Executive Dashboard Concept</h2>
-              <p className="text-muted-foreground font-light text-sm italic">Simulated real-time tracking interface designed for executive board auditing.</p>
+              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">{data.systemBadge}</span>
+              <h2 className="text-2xl font-light tracking-widest uppercase text-primary">{data.systemTitle}</h2>
+              <p className="text-muted-foreground font-light text-sm italic">{data.systemSubtitle}</p>
             </div>
 
             <div className="rounded-[3rem] border border-primary/15 bg-slate-950 p-6 md:p-10 shadow-2xl font-mono text-[11px] leading-6 text-emerald-300">
@@ -150,46 +150,46 @@ export default function BabllaIdocPage() {
               <div className="flex flex-col sm:flex-row justify-between border-b border-emerald-500/20 pb-4 mb-6 gap-3">
                 <div className="flex items-center gap-3">
                   <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span className="text-white font-bold tracking-widest uppercase text-xs">GDP LOMBOK IDOC SYSTEM</span>
+                  <span className="text-white font-bold tracking-widest uppercase text-xs">{data.systemNodeName}</span>
                 </div>
                 <div className="flex gap-4 text-emerald-400/70 text-[10px]">
-                  <span>NODE: ACTIVE</span>
-                  <span>SECURITY CODE: GDP-88X-OK</span>
+                  <span>{data.systemNodeStatus}</span>
+                  <span>{data.systemSecurityCode}</span>
                 </div>
               </div>
 
               {/* Grid content */}
               <div className="grid md:grid-cols-2 gap-8 mb-6">
                 <div className="space-y-4 rounded-2xl border border-emerald-500/10 bg-emerald-500/5 p-5">
-                  <p className="text-white font-bold uppercase tracking-wider text-xs border-b border-emerald-500/10 pb-2">Active Site Directory</p>
+                  <p className="text-white font-bold uppercase tracking-wider text-xs border-b border-emerald-500/10 pb-2">{data.systemDirectoryTitle}</p>
                   <ul className="space-y-2 text-emerald-300/80">
-                    <li className="flex justify-between"><span>[+] Lombok South Cluster</span> <span className="text-emerald-400">ONLINE</span></li>
-                    <li className="pl-4 flex justify-between"><span>|- Farm Grid 01 (Nurseries)</span> <span className="text-emerald-400">ACTIVE</span></li>
-                    <li className="pl-4 flex justify-between"><span>|- Farm Grid 02 (Grow-out)</span> <span className="text-emerald-400">ACTIVE</span></li>
-                    <li className="flex justify-between"><span>[+] Primary Vault Reserve</span> <span className="text-emerald-400">SECURE</span></li>
-                    <li className="pl-4 flex justify-between"><span>|- Vault Gate 02 Vault Portal</span> <span className="text-emerald-400">MONITORED</span></li>
+                    <li className="flex justify-between"><span>{data.systemDirectoryLombokSouth}</span> <span className="text-emerald-400">{data.systemDirectoryOnline}</span></li>
+                    <li className="pl-4 flex justify-between"><span>{data.systemDirectoryFarm01}</span> <span className="text-emerald-400">{data.systemDirectoryActive}</span></li>
+                    <li className="pl-4 flex justify-between"><span>{data.systemDirectoryFarm02}</span> <span className="text-emerald-400">{data.systemDirectoryActive}</span></li>
+                    <li className="flex justify-between"><span>{data.systemDirectoryVault}</span> <span className="text-emerald-400">{data.systemDirectoryVaultSecure}</span></li>
+                    <li className="pl-4 flex justify-between"><span>{data.systemDirectoryVaultPortal}</span> <span className="text-emerald-400">{data.systemDirectoryMonitored}</span></li>
                   </ul>
                 </div>
 
                 <div className="space-y-4 rounded-2xl border border-emerald-500/10 bg-emerald-500/5 p-5">
-                  <p className="text-white font-bold uppercase tracking-wider text-xs border-b border-emerald-500/10 pb-2">Nursery Marine Telemetry</p>
+                  <p className="text-white font-bold uppercase tracking-wider text-xs border-b border-emerald-500/10 pb-2">{data.systemTelemetryTitle}</p>
                   <ul className="space-y-2 text-emerald-300/80">
-                    <li className="flex justify-between"><span>- Sea Surface Temp:</span> <span className="text-white">28.2 °C (Optimal)</span></li>
-                    <li className="flex justify-between"><span>- Salinity Level  :</span> <span className="text-white">34.1 ppt (Optimal)</span></li>
-                    <li className="flex justify-between"><span>- Active Wave Amp :</span> <span className="text-white">1.15 m</span></li>
-                    <li className="flex justify-between"><span>- Nacre Growth Rate:</span> <span className="text-emerald-400">98% (Excellent)</span></li>
+                    <li className="flex justify-between"><span>{data.systemTelemetryTemp}</span> <span className="text-white">28.2 °C ({data.systemTelemetryOptimal})</span></li>
+                    <li className="flex justify-between"><span>{data.systemTelemetrySalinity}</span> <span className="text-white">34.1 ppt ({data.systemTelemetryOptimal})</span></li>
+                    <li className="flex justify-between"><span>{data.systemTelemetryWaveAmp}</span> <span className="text-white">1.15 m</span></li>
+                    <li className="flex justify-between"><span>{data.systemTelemetryNacreRate}</span> <span className="text-emerald-400">98% ({data.systemTelemetryExcellent})</span></li>
                   </ul>
                 </div>
               </div>
 
               {/* Console Logs */}
               <div className="rounded-2xl border border-emerald-500/10 bg-slate-900 p-5 space-y-3">
-                <p className="text-white font-bold uppercase tracking-wider text-xs border-b border-emerald-500/10 pb-2">Live Vault Gate Audit Feed</p>
+                <p className="text-white font-bold uppercase tracking-wider text-xs border-b border-emerald-500/10 pb-2">{data.systemAuditTitle}</p>
                 <div className="space-y-1 font-mono text-[10px] text-emerald-400/90">
                   {diagnosticLogs.map((log, i) => (
                     <div key={i} className="flex justify-between gap-4 border-b border-white/5 pb-1.5 last:border-0 last:pb-0">
                       <span className="text-emerald-400/70">{log.time} -- {log.msg}</span>
-                      <span className="text-emerald-400 font-bold">[VERIFIED]</span>
+                      <span className="text-emerald-400 font-bold">[{data.systemAuditVerified}]</span>
                     </div>
                   ))}
                 </div>
@@ -200,18 +200,18 @@ export default function BabllaIdocPage() {
           {/* Relationship and Roadmap */}
           <div className="grid md:grid-cols-2 gap-12">
             <div className="space-y-4 p-8 bg-primary/5 rounded-[2.5rem] border border-primary/10">
-              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">INTEGRATION</span>
-              <h3 className="text-xl font-headline font-light tracking-widest text-primary uppercase">Relationship to GDP</h3>
+              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">{data.integrationBadge}</span>
+              <h3 className="text-xl font-headline font-light tracking-widest text-primary uppercase">{data.integrationTitle}</h3>
               <p className="text-sm text-muted-foreground font-light leading-relaxed text-justify">
-                The Bablla IDOC links biological realities to decentralized data structures. By securing the offshore environments and physical vault assets, it guarantees the validity of our NFT provenance certificates and dynamic digital twin ledgers. It provides the immutable operational anchor that makes tokenized luxury commodities verifiable.
+                {data.relationshipToGdp}
               </p>
             </div>
 
             <div className="space-y-4 p-8 bg-primary/5 rounded-[2.5rem] border border-primary/10">
-              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">ROADMAP</span>
-              <h3 className="text-xl font-headline font-light tracking-widest text-primary uppercase">Future Capabilities</h3>
+              <span className="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase block">{data.roadmapBadge}</span>
+              <h3 className="text-xl font-headline font-light tracking-widest text-primary uppercase">{data.roadmapTitle}</h3>
               <p className="text-sm text-muted-foreground font-light leading-relaxed text-justify">
-                Future phases will integrate automated multispectral drone diagnostics for nacre health auditing, real-time smart-contract triggers linked to telemetry arrays, and secure biometric vault linkages for third-party custodian vault operations, cementing Lombok's status as a global leader in high-tech digital luxury.
+                {data.futureCapabilities}
               </p>
             </div>
           </div>

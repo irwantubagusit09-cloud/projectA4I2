@@ -7,7 +7,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 
 export function BabllaIdocShowcase() {
-  const { language } = useLanguage();
+  const { t } = useLanguage();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -16,32 +16,25 @@ export function BabllaIdocShowcase() {
 
   if (!mounted) return null;
 
-  const isIndonesian = language === "ID";
+  const data = t.projectDetails.babllaIdoc;
 
   const copy = {
-    badge: isIndonesian ? "Transformasi Digital" : "Digital Transformation",
-    title: isIndonesian 
-      ? "Grid Bablla: Pusat Operasi Terpadu (IDOC)" 
-      : "The Bablla Grid: Integrated Operations Center (IDOC)",
-    subtitle: isIndonesian
-      ? "Sistem Saraf dari Grid Akuakultur Lombok"
-      : "The Nervous System of the Lombok Aquaculture Grid",
-    desc: isIndonesian
-      ? "Menghubungkan klaster budidaya lepas pantai Lombok Selatan secara langsung dengan pusat pemantauan pengawasan kubah penyimpanan. Membuktikan integritas cadangan fisik mutiara untuk transparansi audit absolut."
-      : "Seamlessly linking Lombok's offshore pearl aquaculture grids with centralized live telemetry and vault-custody assurance, anchoring digital provenance in verifiable physical operations.",
-    cta: isIndonesian ? "Pelajari Kapabilitas IDOC" : "Explore IDOC Capability",
-    sensorTitle: isIndonesian ? "Sensor Grid Aktif" : "Active Sensor Grid",
-    sensorWave: isIndonesian ? "Amplitudo Gelombang" : "Wave Amplitude",
-    sensorTemp: isIndonesian ? "Suhu Permukaan Laut" : "Sea Surface Temp",
-    sensorStatus: isIndonesian ? "Keamanan Vault" : "Vault Custody",
-    logTitle: isIndonesian ? "Log Audit Kubah Live" : "Live Vault Audit Log",
-    verified: isIndonesian ? "TERVERIFIKASI" : "VERIFIED"
+    badge: data.showcaseBadge,
+    title: data.showcaseTitle,
+    subtitle: data.showcaseSubtitle,
+    desc: data.showcaseDesc,
+    cta: data.showcaseCta,
+    sensorWave: data.showcaseWave,
+    sensorTemp: data.showcaseTemp,
+    sensorStatus: data.showcaseVault,
+    logTitle: data.showcaseLogTitle,
+    verified: data.showcaseVerified
   };
 
   const miniLogs = [
-    { time: "18:42:01", msg: isIndonesian ? "Koneksi grid Lombok Selatan stabil" : "Lombok South grid connection stable" },
-    { time: "18:42:04", msg: isIndonesian ? "Sensor gelombang Grid-1A aktif" : "Wave Sensor [Grid-1A] active" },
-    { time: "18:43:10", msg: isIndonesian ? "Vault Gate 02 status: AMAN" : "Vault Gate 02 status: SECURE" }
+    { time: "18:42:01", msg: data.systemAuditLogs[0] },
+    { time: "18:42:04", msg: data.systemAuditLogs[1] },
+    { time: "18:43:10", msg: data.systemAuditLogs[3] }
   ];
 
   return (
