@@ -34,21 +34,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default {
-  ...nextConfig,
-  async redirects() {
-    return [
-      {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'www.gdppearl.com',
-          },
-        ],
-        destination: 'https://gdppearl.com/:path*',
-        permanent: true,
-      },
-    ]
-  }
-};
+export default nextConfig;
