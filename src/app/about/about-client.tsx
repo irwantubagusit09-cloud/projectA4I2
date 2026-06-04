@@ -203,6 +203,20 @@ export default function AboutClient() {
           </div>
         </section>
 
+        <section className="w-full relative">
+          <div className="w-full relative h-[80vh] min-h-[600px]">
+            <Image 
+              src="/media/about_bottom.png" 
+              alt="Genesis Digital Pearl Infrastructure" 
+              fill 
+              className="object-cover"
+            />
+            {/* Dark overlay gradient to blend with the dark theme */}
+            <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-transparent opacity-50" />
+          </div>
+        </section>
+
         <Footer />
       </div>
     </main>
