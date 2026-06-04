@@ -139,9 +139,9 @@ export default function AboutClient() {
                                 </div>
                                 <div className="mt-4 space-y-2.5 font-mono text-[11px] leading-6 text-emerald-200/90">
                                   {proofConsole.map((item) => (
-                                    <div key={item.label} className="flex items-start justify-between gap-4 border-b border-white/5 pb-2 last:border-b-0 last:pb-0">
-                                      <span className="text-white/45">{item.label}</span>
-                                      <span className="text-right text-emerald-200">{item.value}</span>
+                                    <div key={item.label} className="flex flex-col gap-1 border-b border-white/5 pb-2.5 last:border-b-0 last:pb-0">
+                                      <span className="text-white/45 text-[10px] uppercase tracking-wider">{item.label}</span>
+                                      <span className="text-emerald-200 break-words">{item.value}</span>
                                     </div>
                                   ))}
                                 </div>
